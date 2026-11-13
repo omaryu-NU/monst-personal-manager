@@ -188,6 +188,29 @@ jobs:
           path: local-reports/image-integration/actions-report.json
           if-no-files-found: warn
           retention-days: 14
+      # GameWith safe supplement runs AFTER Technophere collection, BEFORE audits/commit.
+      # Disabled by default; enable Repository Variable GAMEWITH_MERGE_ENABLED=true
+      # only after reviewing local preview and validating against the production snapshot.
+      - name: Verify safe GameWith merge tests
+        if: vars.GAMEWITH_MERGE_ENABLED == 'true'
+        run: python3 -m unittest discover -s tests -p 'test_gamewith_safe_merge.py'
+      - name: Apply safe GameWith merge
+        if: vars.GAMEWITH_MERGE_ENABLED == 'true'
+        run: |
+          python3 scripts/merge_gamewith_primary.py \
+            --catalog public/catalog \
+            --gamewith config/data/gamewith-reviewed-4455.json \
+            --public public \
+            --preview local-reports/gamewith-safe-actions \
+            --apply --ci
+      - name: Upload safe merge conflict report
+        if: always() && vars.GAMEWITH_MERGE_ENABLED == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: gamewith-safe-merge-report
+          path: local-reports/gamewith-safe-actions/merge-report.json
+          if-no-files-found: warn
+          retention-days: 14
       - name: Audit local catalog
         run: python scripts/catalog_progress.py public/catalog --output catalog-audit-summary.json
       - name: Phase 5 catalog structural integrity gate
