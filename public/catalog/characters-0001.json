@@ -2913,15 +2913,47 @@
       "speed": 180.37
     },
     {
+      "id": "328",
+      "name": "草薙フウカ",
+      "attribute": "木",
+      "abilities": [
+        "飛行",
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/328.webp",
+      "source": "https://game.technophere.com/monst/char/328/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "race": "ロボット",
+      "friendship": "大爆発 （無）",
+      "ss": "大地の武具の力で、自身のスピードとパワーが大アップ 13ターン",
+      "rarity": 4,
+      "hp": 6403,
+      "attack": 8437,
+      "speed": 321.43
+    },
+    {
       "id": "329",
       "name": "フウカ",
       "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/328/#f329",
+      "abilities": [
+        "飛行",
+        "超アンチ重力バリア",
+        "重力バリアキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/329.webp",
+      "source": "https://game.technophere.com/monst/char/328/",
       "evolution": "進化",
       "type": "反射",
       "style": "スピード",
-      "race": "ロボット"
+      "race": "ロボット",
+      "friendship": "大々爆発 （無）",
+      "ss": "2本の機械刀で、敵を貫く 16ターン",
+      "rarity": 5,
+      "hp": 14245,
+      "attack": 14837,
+      "speed": 372.87
     },
     {
       "id": "333",
@@ -3431,17 +3463,6 @@
       "attribute": "光",
       "abilities": [],
       "source": "https://game.technophere.com/monst/char/466/#f468",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "亜人"
-    },
-    {
-      "id": "474",
-      "name": "桃太郎",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/472/#f474",
       "evolution": "神化",
       "type": "反射",
       "style": "パワー",

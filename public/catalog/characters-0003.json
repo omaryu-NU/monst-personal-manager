@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "1149",
+      "name": "滝夜叉姫",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1147/#f1149",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "魔人"
+    },
+    {
       "id": "1152",
       "name": "獣撃機動兵 ナナミ",
       "attribute": "水",
@@ -2321,17 +2332,6 @@
       "evolution": "神化",
       "type": "貫通",
       "style": "スピード",
-      "race": "ファイター"
-    },
-    {
-      "id": "1832",
-      "name": "ガイル",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1422/#f1832",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "砲撃",
       "race": "ファイター"
     }
   ]

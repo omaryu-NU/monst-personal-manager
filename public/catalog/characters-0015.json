@@ -2,6 +2,76 @@
   "version": 1,
   "characters": [
     {
+      "id": "7307",
+      "name": "エクスカリバー",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4511/#f7307",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "聖騎士"
+    },
+    {
+      "id": "7308",
+      "name": "エクスカリバー（新春）",
+      "attribute": "火",
+      "abilities": [
+        "超アンチワープ",
+        "アンチ魔法陣",
+        "ビットンブレイカー バリアM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7308.webp",
+      "source": "https://game.technophere.com/monst/char/5255/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "聖騎士",
+      "friendship": "オートジャベリンバースト （火） 副友情 超強放電 （無）",
+      "ss": "壁にふれる毎にパワーがアップ＆味方を動かし敵へ撃ちこむ 12+12ターン",
+      "rarity": 6,
+      "hp": 19201,
+      "attack": 21930,
+      "speed": 309.6,
+      "gaugeAbilities": [
+        "超アンチ減速壁",
+        "超SSターン短縮"
+      ]
+    },
+    {
+      "id": "7310",
+      "name": "ガブリエル",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1742/#f7310",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超スピード",
+      "race": "妖精"
+    },
+    {
+      "id": "7311",
+      "name": "ガブリエル（新春）",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2401/#f7311",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超砲撃",
+      "race": "妖精"
+    },
+    {
+      "id": "7312",
+      "name": "ガブリエルMV",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3646/#f7312",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超砲撃",
+      "race": "妖精"
+    },
+    {
       "id": "7313",
       "name": "ハレルヤ",
       "attribute": "水",
@@ -3345,101 +3415,6 @@
       "speed": 170.47,
       "gaugeAbilities": [
         "連撃キラーM ドレインS"
-      ]
-    },
-    {
-      "id": "7589",
-      "name": "足利義輝",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4570/#f7589",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超砲撃",
-      "race": "サムライ"
-    },
-    {
-      "id": "7590",
-      "name": "ギムレット",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/442/#f7590",
-      "evolution": "真獣神化",
-      "type": "貫通",
-      "style": "超スピード",
-      "race": "妖精"
-    },
-    {
-      "id": "7592",
-      "name": "オデュッセイア",
-      "attribute": "火",
-      "abilities": [
-        "アンチダメージウォール",
-        "超アンチワープ",
-        "アンチ転送壁"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7592.webp",
-      "source": "https://game.technophere.com/monst/char/7591/",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人",
-      "friendship": "超強8方向炸裂弾 （火） 副友情 6方向爆撃 （無）",
-      "ss": "ふれた味方のパワーとスピードを一定期間アップ 16+4ターン",
-      "rarity": 6,
-      "hp": 18264,
-      "attack": 20506,
-      "speed": 411.2,
-      "gaugeAbilities": [
-        "バイタルキラー 回復M"
-      ]
-    },
-    {
-      "id": "7594",
-      "name": "金枝篇",
-      "attribute": "木",
-      "abilities": [
-        "超アンチ重力バリア",
-        "アンチワープ",
-        "アンチ転送壁",
-        "アップポジションキラー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7594.webp",
-      "source": "https://game.technophere.com/monst/char/7593/",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "聖騎士",
-      "friendship": "超強スナイプバレット （木） 副友情 爆絶斬撃 （無）",
-      "ss": "スピードとパワーがアップ＆ふれた味方にガイドを付与する 12+8ターン",
-      "rarity": 6,
-      "hp": 18619,
-      "attack": 25917,
-      "speed": 307.3
-    },
-    {
-      "id": "7596",
-      "name": "羅生門",
-      "attribute": "闇",
-      "abilities": [
-        "超アンチダメージウォール",
-        "アンチ転送壁",
-        "毒キラー 全属性耐性"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7596.webp",
-      "source": "https://game.technophere.com/monst/char/7595/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔人",
-      "friendship": "鋭角3方向追従型貫通弾 （闇） 副友情 爆絶爆発 （無）",
-      "ss": "スピードとパワーがアップ＆ふれた壁すべてに加速壁を張る 12+8ターン",
-      "rarity": 6,
-      "hp": 18881,
-      "attack": 20834,
-      "speed": 328.77,
-      "gaugeAbilities": [
-        "アンチブロック"
       ]
     }
   ]

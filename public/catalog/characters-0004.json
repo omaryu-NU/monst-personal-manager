@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "1832",
+      "name": "ガイル",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1422/#f1832",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "ファイター"
+    },
+    {
       "id": "1833",
       "name": "ベガ",
       "attribute": "闇",
@@ -2266,17 +2277,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "神"
-    },
-    {
-      "id": "2514",
-      "name": "スカラベ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2513/#f2514",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "獣"
     }
   ]
 }

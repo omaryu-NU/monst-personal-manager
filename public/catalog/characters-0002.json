@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "474",
+      "name": "桃太郎",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/472/#f474",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "亜人"
+    },
+    {
       "id": "476",
       "name": "浦島太郎",
       "attribute": "水",
@@ -2280,17 +2291,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "魔族"
-    },
-    {
-      "id": "1149",
-      "name": "滝夜叉姫",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1147/#f1149",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "魔人"
     }
   ]
 }

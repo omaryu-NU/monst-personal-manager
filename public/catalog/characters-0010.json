@@ -2,6 +2,75 @@
   "version": 1,
   "characters": [
     {
+      "id": "5263",
+      "name": "ジャスティス",
+      "attribute": "光",
+      "abilities": [
+        "アンチ重力バリア",
+        "友情コンボ×2"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5263.webp",
+      "source": "https://game.technophere.com/monst/char/5262/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "超強クロスウェーブ （無）",
+      "ss": "ふれた最初の敵で爆発し、周囲の敵を巻き込み大ダメージ 28ターン",
+      "rarity": 6,
+      "hp": 18115,
+      "attack": 17574,
+      "speed": 267.07,
+      "gaugeAbilities": [
+        "アンチ魔法陣",
+        "SSターン短縮"
+      ]
+    },
+    {
+      "id": "5273",
+      "name": "ウスゴロー",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5272/#f5273",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "サムライ"
+    },
+    {
+      "id": "5276",
+      "name": "えまり",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5274/#f5276",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "神"
+    },
+    {
+      "id": "5278",
+      "name": "ヤッコ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5277/#f5278",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "5286",
+      "name": "パスカル",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5285/#f5286",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "亜人"
+    },
+    {
       "id": "5290",
       "name": "テレックキーネス",
       "attribute": "水",
@@ -2199,72 +2268,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "死神"
-    },
-    {
-      "id": "5783",
-      "name": "フレアミス",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5438/#f5783",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "神"
-    },
-    {
-      "id": "5785",
-      "name": "香り立つ幸福の妄想乙女 紫式部",
-      "attribute": "闇",
-      "abilities": [
-        "アンチダメージウォール",
-        "超マインスイーパーM",
-        "光属性キラー 光属性耐性"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5785.webp",
-      "source": "https://game.technophere.com/monst/char/2694/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "魔人",
-      "friendship": "攻スピアップ （無） 副友情 超強エナジーバースト6 （無）",
-      "ss": "スピードとパワーがアップ＆ふれた敵の攻撃ターンを増加させる 24+4ターン",
-      "rarity": 6,
-      "hp": 21172,
-      "attack": 36128,
-      "speed": 257
-    },
-    {
-      "id": "5793",
-      "name": "アルパキャーノ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5792/#f5793",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "獣"
-    },
-    {
-      "id": "5795",
-      "name": "ワラビッカ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5794/#f5795",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "獣"
-    },
-    {
-      "id": "5798",
-      "name": "ヌビルベックス",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5796/#f5798",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "魔族"
     }
   ]
 }

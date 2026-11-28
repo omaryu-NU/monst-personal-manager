@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "2514",
+      "name": "スカラベ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2513/#f2514",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "獣"
+    },
+    {
       "id": "2517",
       "name": "スフィンクス",
       "attribute": "光",
@@ -3646,15 +3657,48 @@
       ]
     },
     {
+      "id": "2782",
+      "name": "エンヴィー",
+      "attribute": "木",
+      "abilities": [
+        "水属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2782.webp",
+      "source": "https://game.technophere.com/monst/char/2782/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "friendship": "貫通ロックオン衝撃波6 （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 13132,
+      "attack": 13116,
+      "speed": 245.03
+    },
+    {
       "id": "2783",
       "name": "エンヴィー",
       "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2782/#f2783",
+      "abilities": [
+        "マインスイーパーM",
+        "亜侍封じ 水属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2783.webp",
+      "source": "https://game.technophere.com/monst/char/2782/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "ホムンクルス"
+      "race": "ホムンクルス",
+      "friendship": "超絶貫通ロックオン衝撃波6 （無）",
+      "ss": "スピードとパワーがアップ＆停止後に最初にふれた味方に変身 20ターン",
+      "rarity": 6,
+      "hp": 16558,
+      "attack": 18473,
+      "speed": 256.33,
+      "gaugeAbilities": [
+        "アンチ転送壁",
+        "SSターン短縮"
+      ]
     },
     {
       "id": "2787",
@@ -3840,28 +3884,6 @@
       "attribute": "水",
       "abilities": [],
       "source": "https://game.technophere.com/monst/char/2849/#f2850",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "2853",
-      "name": "カレン",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2851/#f2853",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "聖騎士"
-    },
-    {
-      "id": "2855",
-      "name": "キャリック",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2854/#f2855",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",

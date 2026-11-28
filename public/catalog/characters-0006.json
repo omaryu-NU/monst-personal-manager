@@ -2,6 +2,28 @@
   "version": 1,
   "characters": [
     {
+      "id": "2853",
+      "name": "カレン",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2851/#f2853",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "聖騎士"
+    },
+    {
+      "id": "2855",
+      "name": "キャリック",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2854/#f2855",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
       "id": "2858",
       "name": "クシナダ廻",
       "attribute": "木",
@@ -2198,28 +2220,6 @@
       "evolution": "進化",
       "type": "反射",
       "style": "スピード",
-      "race": "ミッキー&フレンズ"
-    },
-    {
-      "id": "3603",
-      "name": "ミッキー",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3601/#f3603",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "ミッキー&フレンズ"
-    },
-    {
-      "id": "3605",
-      "name": "グーフィー",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3604/#f3605",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
       "race": "ミッキー&フレンズ"
     }
   ]
