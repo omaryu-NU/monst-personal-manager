@@ -2,6 +2,28 @@
   "version": 1,
   "characters": [
     {
+      "id": "1144",
+      "name": "道満法師",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1143/#f1144",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "魔人"
+    },
+    {
+      "id": "1146",
+      "name": "餓鬼",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1145/#f1146",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔族"
+    },
+    {
       "id": "1149",
       "name": "滝夜叉姫",
       "attribute": "闇",
@@ -31,6 +53,27 @@
       "hp": 19419,
       "attack": 21892,
       "speed": 324.67
+    },
+    {
+      "id": "1153",
+      "name": "分離迎撃兵 ヒカリ",
+      "attribute": "光",
+      "abilities": [
+        "飛行",
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1153.webp",
+      "source": "https://game.technophere.com/monst/char/330/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "ロボット",
+      "friendship": "貫通拡散弾EL3 （光） 副友情 全属性ホーミング10 （全）",
+      "ss": "ふれた敵すべてに、雷メテオで追い討ち 30ターン",
+      "rarity": 6,
+      "hp": 18684,
+      "attack": 20119,
+      "speed": 348.27
     },
     {
       "id": "1159",
@@ -2300,39 +2343,6 @@
       "type": "反射",
       "style": "パワー",
       "race": "聖騎士"
-    },
-    {
-      "id": "1826",
-      "name": "かまいたち",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1824/#f1826",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "1830",
-      "name": "クシナダ零",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1829/#f1830",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "亜人"
-    },
-    {
-      "id": "1831",
-      "name": "春麗",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1420/#f1831",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "ファイター"
     }
   ]
 }

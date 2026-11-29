@@ -2,6 +2,234 @@
   "version": 1,
   "characters": [
     {
+      "id": "9434",
+      "name": "ジャスミン",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5015/#f9434",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超パワー",
+      "race": "妖精"
+    },
+    {
+      "id": "9436",
+      "name": "ララバイ",
+      "attribute": "水",
+      "abilities": [
+        "アンチワープ",
+        "アンチブロック",
+        "アンチ減速壁",
+        "アンチ減速床",
+        "メダルアップ（ラック）"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9436.webp",
+      "source": "https://game.technophere.com/monst/char/9435/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "超強全敵貫通ロックオン衝撃波3 （水） 副友情 白爆発EL （無）",
+      "ss": "ダメージウォール/重力バリア/ワープ/地雷を無効化する 8+4ターン",
+      "rarity": 6,
+      "hp": 18621,
+      "attack": 21758,
+      "speed": 307.87
+    },
+    {
+      "id": "9437",
+      "name": "セレボラ",
+      "attribute": "火",
+      "abilities": [
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9437.webp",
+      "source": "https://game.technophere.com/monst/char/9437/",
+      "evolution": "真獣神化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "幻妖",
+      "friendship": "超強3方向追従型貫通弾 （火）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 6,
+      "hp": 19697,
+      "attack": 21781,
+      "speed": 260.53
+    },
+    {
+      "id": "9438",
+      "name": "セレボラ",
+      "attribute": "火",
+      "abilities": [
+        "超アンチワープ",
+        "超アンチウィンド",
+        "アンチ減速壁",
+        "木属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9438.webp",
+      "source": "https://game.technophere.com/monst/char/9437/",
+      "evolution": "真獣神化",
+      "type": "反射",
+      "style": "超バランス",
+      "race": "幻妖",
+      "friendship": "超強3方向追従型貫通弾 （火） 副友情 超絶SS短縮弾 （無）",
+      "ss": "ふれた敵の攻撃ターンを増加させる 16+8ターン",
+      "rarity": 6,
+      "hp": 20914,
+      "attack": 17138,
+      "speed": 259.1,
+      "gaugeAbilities": [
+        "アンチ減速床",
+        "防御力チャージ"
+      ]
+    },
+    {
+      "id": "9439",
+      "name": "テンシュリー",
+      "attribute": "闇",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9439.webp",
+      "source": "https://game.technophere.com/monst/char/9439/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "白爆発M （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 17013,
+      "attack": 16813,
+      "speed": 320.13
+    },
+    {
+      "id": "9440",
+      "name": "テンシュリー",
+      "attribute": "闇",
+      "abilities": [
+        "アンチ重力バリア",
+        "アンチウィンド",
+        "リジェネ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9440.webp",
+      "source": "https://game.technophere.com/monst/char/9439/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "白爆発EL （無）",
+      "ss": "スピードとパワーがアップ＆停止後にHPを範囲回復 13ターン",
+      "rarity": 6,
+      "hp": 20113,
+      "attack": 17511,
+      "speed": 349.03,
+      "gaugeAbilities": [
+        "アンチ減速壁",
+        "アンチ減速床"
+      ]
+    },
+    {
+      "id": "9442",
+      "name": "平家物語",
+      "attribute": "火",
+      "abilities": [
+        "超アンチダメージウォール",
+        "超マインスイーパーM",
+        "アンチ減速床",
+        "ザコキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9442.webp",
+      "source": "https://game.technophere.com/monst/char/9441/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "ツインインボリュートスフィア・モア （火） 副友情 ラジアルエッジ （火）",
+      "ss": "スピードとパワーがアップ＆連撃/カウンター/ファーストキラーになる 12+8ターン",
+      "rarity": 6,
+      "hp": 21875,
+      "attack": 21678,
+      "speed": 318.1,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "ソウルスティール"
+      ]
+    },
+    {
+      "id": "9444",
+      "name": "紅楼夢",
+      "attribute": "水",
+      "abilities": [
+        "超アンチダメージウォール",
+        "超アンチ減速壁",
+        "アンチ減速床",
+        "ウォールブースト"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9444.webp",
+      "source": "https://game.technophere.com/monst/char/9443/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔人",
+      "friendship": "超強貫通ターゲットロックオン衝撃波8 （水） 副友情 爆絶爆発 （無）",
+      "ss": "スピードがアップ＆ふれた敵の防御力を一定期間ダウン 8+8ターン",
+      "rarity": 6,
+      "hp": 19275,
+      "attack": 21886,
+      "speed": 356.3,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "バブリーチャージ"
+      ]
+    },
+    {
+      "id": "9446",
+      "name": "マザーグース",
+      "attribute": "光",
+      "abilities": [
+        "アンチダメージウォール",
+        "超マインスイーパーM",
+        "状態異常回復 パワーオーラ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9446.webp",
+      "source": "https://game.technophere.com/monst/char/9445/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "妖精",
+      "friendship": "超強チェイススフィア （光） 副友情 超絶状態異常回復ブラスト （無）",
+      "ss": "スピードとパワーがアップ＆ショット前にHPを回復する 16+8ターン",
+      "rarity": 6,
+      "hp": 23210,
+      "attack": 21992,
+      "speed": 326.1,
+      "gaugeAbilities": [
+        "超アンチ減速壁",
+        "アンチ減速床"
+      ]
+    },
+    {
+      "id": "9447",
+      "name": "猿夢",
+      "attribute": "火",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9447.webp",
+      "source": "https://game.technophere.com/monst/char/9447/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "race": "獣",
+      "friendship": "超強トライデントチップソー （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 16589,
+      "attack": 27714,
+      "speed": 248.8
+    },
+    {
       "id": "9448",
       "name": "猿夢",
       "attribute": "火",

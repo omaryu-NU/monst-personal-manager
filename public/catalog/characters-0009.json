@@ -2,6 +2,90 @@
   "version": 1,
   "characters": [
     {
+      "id": "4891",
+      "name": "絆に滾る忠を背負いし勇将 真田幸村",
+      "attribute": "火",
+      "abilities": [
+        "アンチワープ",
+        "アンチ魔法陣",
+        "超レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4891.webp",
+      "source": "https://game.technophere.com/monst/char/303/",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超スピード",
+      "race": "サムライ",
+      "friendship": "超強反射拡散弾EL5 （火） 副友情 反射衝撃波12 （光）",
+      "ss": "スピードとパワーがアップ＆最初にふれた敵種族に大ダメージ 12+8ターン",
+      "rarity": 6,
+      "hp": 21064,
+      "attack": 19565,
+      "speed": 396.3,
+      "gaugeAbilities": [
+        "カウンターキラーM"
+      ],
+      "connectAbilities": [
+        "アンチ重力バリア",
+        "条件: サムライ以外が2体以上／合計ラック100以上"
+      ]
+    },
+    {
+      "id": "4897",
+      "name": "アスナ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3495/#f4897",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "神"
+    },
+    {
+      "id": "4898",
+      "name": "シノン",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3499/#f4898",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神"
+    },
+    {
+      "id": "4899",
+      "name": "キリト",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3501/#f4899",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "4901",
+      "name": "ロニエ＆ティーゼ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4900/#f4901",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "4903",
+      "name": "ユージオ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4902/#f4903",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
       "id": "4905",
       "name": "ベルクーリ",
       "attribute": "木",
@@ -3428,150 +3512,6 @@
         "アンチブロック",
         "全属性キラー 底力"
       ]
-    },
-    {
-      "id": "5256",
-      "name": "新たなる年の聖剣 エクスカリバー",
-      "attribute": "火",
-      "abilities": [
-        "超アンチワープ",
-        "バリア SSターン短縮"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5256.webp",
-      "source": "https://game.technophere.com/monst/char/5255/",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "聖騎士",
-      "friendship": "オートジャベリン （火） 副友情 放電 （無）",
-      "ss": "壁にふれる毎にパワーがアップ＆味方を動かし敵へ撃ちこむ 25ターン",
-      "rarity": 6,
-      "hp": 18937,
-      "attack": 26564,
-      "speed": 304.73
-    },
-    {
-      "id": "5257",
-      "name": "正月の名探偵 シャーロック・ホームズ",
-      "attribute": "闇",
-      "abilities": [
-        "マインスイーパーM",
-        "超アンチダメージウォール"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5257.webp",
-      "source": "https://game.technophere.com/monst/char/5257/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人",
-      "friendship": "超強全方位ショットガン （闇）",
-      "ss": "比類なき探偵能力で自身のスピードとパワーがアップ 20ターン",
-      "rarity": 6,
-      "hp": 17987,
-      "attack": 20812,
-      "speed": 450.87,
-      "gaugeAbilities": [
-        "アンチ減速壁",
-        "連撃キラーM"
-      ]
-    },
-    {
-      "id": "5258",
-      "name": "美しき新春探偵 シャーロック・ホームズ",
-      "attribute": "闇",
-      "abilities": [
-        "マインスイーパーL",
-        "光属性耐性"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5258.webp",
-      "source": "https://game.technophere.com/monst/char/5257/",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人",
-      "friendship": "ウォールムービングバレット （闇） 副友情 跳弾 （無）",
-      "ss": "壁をすり抜け、ふれた敵の数に応じて威力が増すメテオで追い討ち 28ターン",
-      "rarity": 6,
-      "hp": 17947,
-      "attack": 19376,
-      "speed": 400.27,
-      "gaugeAbilities": [
-        "アンチワープ",
-        "SSターン短縮"
-      ]
-    },
-    {
-      "id": "5260",
-      "name": "怪盗アルセーヌ：アナーキーモード",
-      "attribute": "闇",
-      "abilities": [
-        "アンチ重力バリア",
-        "アンチワープ",
-        "ファーストキラー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5260.webp",
-      "source": "https://game.technophere.com/monst/char/5259/",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人",
-      "friendship": "クロス爆撃 （無） 副友情 反射衝撃波12 （闇）",
-      "ss": "壁をすり抜けた最初の敵を乱打し、ふっとばす 20+8ターン",
-      "rarity": 6,
-      "hp": 15170,
-      "attack": 21258,
-      "speed": 434.83,
-      "gaugeAbilities": [
-        "超アンチ減速壁",
-        "連撃キラー SSターンブースト"
-      ]
-    },
-    {
-      "id": "5261",
-      "name": "怪盗アルセーヌ：ファントムモード",
-      "attribute": "闇",
-      "abilities": [
-        "アンチ重力バリア",
-        "超アンチウィンド",
-        "プロテクション"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5261.webp",
-      "source": "https://game.technophere.com/monst/char/5259/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人",
-      "friendship": "パワードライブ （闇） 副友情 マーキングボム （無）",
-      "ss": "フィールド上にあるアイテムを1段階成長させ吸収する＆スピードとパワーがアップ 8+8ターン",
-      "rarity": 6,
-      "hp": 18737,
-      "attack": 20470,
-      "speed": 419.77,
-      "gaugeAbilities": [
-        "アンチブロック",
-        "アンチ減速壁",
-        "ダッシュ"
-      ]
-    },
-    {
-      "id": "5262",
-      "name": "ジャスティス市長",
-      "attribute": "光",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5262.webp",
-      "source": "https://game.technophere.com/monst/char/5262/",
-      "evolution": "進化前",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "クロスウェーブ （無）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 18205,
-      "attack": 17472,
-      "speed": 267.7
     }
   ]
 }

@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "2499",
+      "name": "モーグリ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2499/#f2499",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "幻獣"
+    },
+    {
+      "id": "2500",
+      "name": "サボテンダー",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2500/#f2500",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "妖精"
+    },
+    {
+      "id": "2512",
+      "name": "メジェド",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2511/#f2512",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神"
+    },
+    {
       "id": "2514",
       "name": "スカラベ",
       "attribute": "木",
@@ -275,6 +308,31 @@
       "speed": 262.3,
       "gaugeAbilities": [
         "回復"
+      ]
+    },
+    {
+      "id": "2601",
+      "name": "星光の機巧闘姫 ヒカリ",
+      "attribute": "光",
+      "abilities": [
+        "マインスイーパーM",
+        "アンチ重力バリア",
+        "回復"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2601.webp",
+      "source": "https://game.technophere.com/monst/char/330/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "ロボット",
+      "friendship": "超強全属性エナジーサークル （全） 副友情 超絶全属性ホーミング15 （全）",
+      "ss": "貫通タイプになり、ふれた敵に雷メテオで追い討ち 16+8ターン",
+      "rarity": 6,
+      "hp": 19337,
+      "attack": 20405,
+      "speed": 430.07,
+      "gaugeAbilities": [
+        "ダッシュ SSターンチャージ"
       ]
     },
     {
@@ -3701,6 +3759,47 @@
       ]
     },
     {
+      "id": "2784",
+      "name": "キング・ブラッドレイ",
+      "attribute": "光",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2784.webp",
+      "source": "https://game.technophere.com/monst/char/2784/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "friendship": "次元斬 （無）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15548,
+      "attack": 15847,
+      "speed": 288.73
+    },
+    {
+      "id": "2785",
+      "name": "大総統 キング・ブラッドレイ",
+      "attribute": "光",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2785.webp",
+      "source": "https://game.technophere.com/monst/char/2784/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "friendship": "次元斬 （無）",
+      "ss": "自身のスピードがアップ＆弱点ヒットで大ダメージを与える剣で攻撃 23ターン",
+      "rarity": 6,
+      "hp": 20343,
+      "attack": 16489,
+      "speed": 269,
+      "gaugeAbilities": [
+        "アンチ魔法陣"
+      ]
+    },
+    {
       "id": "2787",
       "name": "グリード",
       "attribute": "闇",
@@ -3805,85 +3904,6 @@
       "attribute": "火",
       "abilities": [],
       "source": "https://game.technophere.com/monst/char/2819/#f2820",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "2822",
-      "name": "羽川翼",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2821/#f2822",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "怪異"
-    },
-    {
-      "id": "2824",
-      "name": "八九寺真宵",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2823/#f2824",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "怪異"
-    },
-    {
-      "id": "2827",
-      "name": "忍野忍",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2825/#f2827",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "怪異"
-    },
-    {
-      "id": "2836",
-      "name": "終極天魔王 ノブナガ",
-      "attribute": "闇",
-      "abilities": [
-        "アンチダメージウォール",
-        "魔法陣ブースト"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2836.webp",
-      "source": "https://game.technophere.com/monst/char/311/",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "サムライ",
-      "friendship": "超強斬撃 （無） 副友情 超強次元斬 （無）",
-      "ss": "天下一のカリスマで、仲間を導いて敵へ撃ちこむ 20+8ターン",
-      "rarity": 6,
-      "hp": 16682,
-      "attack": 23068,
-      "speed": 275.87,
-      "gaugeAbilities": [
-        "カウンターキラー"
-      ]
-    },
-    {
-      "id": "2848",
-      "name": "サンカモメーノ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2847/#f2848",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "鳥"
-    },
-    {
-      "id": "2850",
-      "name": "リーベ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2849/#f2850",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",

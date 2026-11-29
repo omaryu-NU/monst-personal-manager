@@ -2,6 +2,28 @@
   "version": 1,
   "characters": [
     {
+      "id": "465",
+      "name": "ミント",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/464/#f465",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
+      "id": "468",
+      "name": "ビースト",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/466/#f468",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "亜人"
+    },
+    {
       "id": "474",
       "name": "桃太郎",
       "attribute": "火",
@@ -2267,28 +2289,6 @@
       "source": "https://game.technophere.com/monst/char/1141/#f1142",
       "evolution": "進化",
       "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "1144",
-      "name": "道満法師",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1143/#f1144",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "魔人"
-    },
-    {
-      "id": "1146",
-      "name": "餓鬼",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1145/#f1146",
-      "evolution": "進化",
-      "type": "貫通",
       "style": "バランス",
       "race": "魔族"
     }

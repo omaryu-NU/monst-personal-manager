@@ -2956,6 +2956,48 @@
       "speed": 372.87
     },
     {
+      "id": "330",
+      "name": "螢光院ヒカリ",
+      "attribute": "光",
+      "abilities": [
+        "飛行",
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/330.webp",
+      "source": "https://game.technophere.com/monst/char/330/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "race": "ロボット",
+      "friendship": "拡散弾EL3 （光）",
+      "ss": "ふれた最初の敵を乱打し、光の武具で追い討ち 14ターン",
+      "rarity": 5,
+      "hp": 11970,
+      "attack": 12196,
+      "speed": 311.53
+    },
+    {
+      "id": "331",
+      "name": "螢光院ヒカリ 【爛武】",
+      "attribute": "光",
+      "abilities": [
+        "飛行",
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/331.webp",
+      "source": "https://game.technophere.com/monst/char/330/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "ロボット",
+      "friendship": "拡散弾EL3 （光）",
+      "ss": "巨大な電磁力で、敵を貫く 18ターン",
+      "rarity": 6,
+      "hp": 18768,
+      "attack": 18560,
+      "speed": 345.5
+    },
+    {
       "id": "333",
       "name": "黒神サヤ",
       "attribute": "闇",
@@ -3445,28 +3487,6 @@
       "type": "反射",
       "style": "パワー",
       "race": "魔王"
-    },
-    {
-      "id": "465",
-      "name": "ミント",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/464/#f465",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "468",
-      "name": "ビースト",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/466/#f468",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "亜人"
     }
   ]
 }

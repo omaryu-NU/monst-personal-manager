@@ -2,6 +2,72 @@
   "version": 1,
   "characters": [
     {
+      "id": "4283",
+      "name": "お登勢",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4282/#f4283",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "4285",
+      "name": "坂田金時",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4284/#f4285",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "サムライ"
+    },
+    {
+      "id": "4287",
+      "name": "佐々木異三郎＆今井信女",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4286/#f4287",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "サムライ"
+    },
+    {
+      "id": "4290",
+      "name": "ニルヴァーナ廻",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2235/#f4290",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "闘神"
+    },
+    {
+      "id": "4292",
+      "name": "マダオ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4288/#f4292",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "4293",
+      "name": "神楽",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3335/#f4293",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
       "id": "4294",
       "name": "坂田銀時",
       "attribute": "水",
@@ -2335,90 +2401,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "幻妖"
-    },
-    {
-      "id": "4891",
-      "name": "絆に滾る忠を背負いし勇将 真田幸村",
-      "attribute": "火",
-      "abilities": [
-        "アンチワープ",
-        "アンチ魔法陣",
-        "超レーザーストップ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4891.webp",
-      "source": "https://game.technophere.com/monst/char/303/",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超スピード",
-      "race": "サムライ",
-      "friendship": "超強反射拡散弾EL5 （火） 副友情 反射衝撃波12 （光）",
-      "ss": "スピードとパワーがアップ＆最初にふれた敵種族に大ダメージ 12+8ターン",
-      "rarity": 6,
-      "hp": 21064,
-      "attack": 19565,
-      "speed": 396.3,
-      "gaugeAbilities": [
-        "カウンターキラーM"
-      ],
-      "connectAbilities": [
-        "アンチ重力バリア",
-        "条件: サムライ以外が2体以上／合計ラック100以上"
-      ]
-    },
-    {
-      "id": "4897",
-      "name": "アスナ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3495/#f4897",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "神"
-    },
-    {
-      "id": "4898",
-      "name": "シノン",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3499/#f4898",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "神"
-    },
-    {
-      "id": "4899",
-      "name": "キリト",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3501/#f4899",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "4901",
-      "name": "ロニエ＆ティーゼ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4900/#f4901",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "4903",
-      "name": "ユージオ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4902/#f4903",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
     }
   ]
 }

@@ -2,6 +2,150 @@
   "version": 1,
   "characters": [
     {
+      "id": "5256",
+      "name": "新たなる年の聖剣 エクスカリバー",
+      "attribute": "火",
+      "abilities": [
+        "超アンチワープ",
+        "バリア SSターン短縮"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5256.webp",
+      "source": "https://game.technophere.com/monst/char/5255/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "聖騎士",
+      "friendship": "オートジャベリン （火） 副友情 放電 （無）",
+      "ss": "壁にふれる毎にパワーがアップ＆味方を動かし敵へ撃ちこむ 25ターン",
+      "rarity": 6,
+      "hp": 18937,
+      "attack": 26564,
+      "speed": 304.73
+    },
+    {
+      "id": "5257",
+      "name": "正月の名探偵 シャーロック・ホームズ",
+      "attribute": "闇",
+      "abilities": [
+        "マインスイーパーM",
+        "超アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5257.webp",
+      "source": "https://game.technophere.com/monst/char/5257/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "超強全方位ショットガン （闇）",
+      "ss": "比類なき探偵能力で自身のスピードとパワーがアップ 20ターン",
+      "rarity": 6,
+      "hp": 17987,
+      "attack": 20812,
+      "speed": 450.87,
+      "gaugeAbilities": [
+        "アンチ減速壁",
+        "連撃キラーM"
+      ]
+    },
+    {
+      "id": "5258",
+      "name": "美しき新春探偵 シャーロック・ホームズ",
+      "attribute": "闇",
+      "abilities": [
+        "マインスイーパーL",
+        "光属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5258.webp",
+      "source": "https://game.technophere.com/monst/char/5257/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "ウォールムービングバレット （闇） 副友情 跳弾 （無）",
+      "ss": "壁をすり抜け、ふれた敵の数に応じて威力が増すメテオで追い討ち 28ターン",
+      "rarity": 6,
+      "hp": 17947,
+      "attack": 19376,
+      "speed": 400.27,
+      "gaugeAbilities": [
+        "アンチワープ",
+        "SSターン短縮"
+      ]
+    },
+    {
+      "id": "5260",
+      "name": "怪盗アルセーヌ：アナーキーモード",
+      "attribute": "闇",
+      "abilities": [
+        "アンチ重力バリア",
+        "アンチワープ",
+        "ファーストキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5260.webp",
+      "source": "https://game.technophere.com/monst/char/5259/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "クロス爆撃 （無） 副友情 反射衝撃波12 （闇）",
+      "ss": "壁をすり抜けた最初の敵を乱打し、ふっとばす 20+8ターン",
+      "rarity": 6,
+      "hp": 15170,
+      "attack": 21258,
+      "speed": 434.83,
+      "gaugeAbilities": [
+        "超アンチ減速壁",
+        "連撃キラー SSターンブースト"
+      ]
+    },
+    {
+      "id": "5261",
+      "name": "怪盗アルセーヌ：ファントムモード",
+      "attribute": "闇",
+      "abilities": [
+        "アンチ重力バリア",
+        "超アンチウィンド",
+        "プロテクション"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5261.webp",
+      "source": "https://game.technophere.com/monst/char/5259/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "パワードライブ （闇） 副友情 マーキングボム （無）",
+      "ss": "フィールド上にあるアイテムを1段階成長させ吸収する＆スピードとパワーがアップ 8+8ターン",
+      "rarity": 6,
+      "hp": 18737,
+      "attack": 20470,
+      "speed": 419.77,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "アンチ減速壁",
+        "ダッシュ"
+      ]
+    },
+    {
+      "id": "5262",
+      "name": "ジャスティス市長",
+      "attribute": "光",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5262.webp",
+      "source": "https://game.technophere.com/monst/char/5262/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "クロスウェーブ （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 18205,
+      "attack": 17472,
+      "speed": 267.7
+    },
+    {
       "id": "5263",
       "name": "ジャスティス",
       "attribute": "光",
@@ -24,6 +168,31 @@
       "gaugeAbilities": [
         "アンチ魔法陣",
         "SSターン短縮"
+      ]
+    },
+    {
+      "id": "5265",
+      "name": "世界を切り取る者 ディヴィジョン",
+      "attribute": "火",
+      "abilities": [
+        "超アンチ重力バリア",
+        "超アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5265.webp",
+      "source": "https://game.technophere.com/monst/char/5264/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "幻妖",
+      "friendship": "クロススティンガー （火） 副友情 アタッチボム6 （無）",
+      "ss": "狙った方向に、ふれた敵の数に応じて攻撃ターン数を増加させる貫通弾を放つ 22+8ターン",
+      "rarity": 6,
+      "hp": 20660,
+      "attack": 21307,
+      "speed": 200.1,
+      "gaugeAbilities": [
+        "アンチ減速壁",
+        "弱点キラー"
       ]
     },
     {
@@ -2191,83 +2360,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "十刃"
-    },
-    {
-      "id": "5772",
-      "name": "ハリベル",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5771/#f5772",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "十刃"
-    },
-    {
-      "id": "5774",
-      "name": "スターク",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5773/#f5774",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "十刃"
-    },
-    {
-      "id": "5776",
-      "name": "グリムジョー",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5775/#f5776",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "十刃"
-    },
-    {
-      "id": "5777",
-      "name": "市丸ギン",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4060/#f5777",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "死神"
-    },
-    {
-      "id": "5779",
-      "name": "ウルキオラ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5778/#f5779",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "十刃"
-    },
-    {
-      "id": "5780",
-      "name": "平子真子",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5780/#f5780",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "仮面の軍勢"
-    },
-    {
-      "id": "5782",
-      "name": "藍染惣右介",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4064/#f5782",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "死神"
     }
   ]
 }

@@ -2,6 +2,85 @@
   "version": 1,
   "characters": [
     {
+      "id": "2822",
+      "name": "羽川翼",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2821/#f2822",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "怪異"
+    },
+    {
+      "id": "2824",
+      "name": "八九寺真宵",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2823/#f2824",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "怪異"
+    },
+    {
+      "id": "2827",
+      "name": "忍野忍",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2825/#f2827",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "怪異"
+    },
+    {
+      "id": "2836",
+      "name": "終極天魔王 ノブナガ",
+      "attribute": "闇",
+      "abilities": [
+        "アンチダメージウォール",
+        "魔法陣ブースト"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2836.webp",
+      "source": "https://game.technophere.com/monst/char/311/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "サムライ",
+      "friendship": "超強斬撃 （無） 副友情 超強次元斬 （無）",
+      "ss": "天下一のカリスマで、仲間を導いて敵へ撃ちこむ 20+8ターン",
+      "rarity": 6,
+      "hp": 16682,
+      "attack": 23068,
+      "speed": 275.87,
+      "gaugeAbilities": [
+        "カウンターキラー"
+      ]
+    },
+    {
+      "id": "2848",
+      "name": "サンカモメーノ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2847/#f2848",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "鳥"
+    },
+    {
+      "id": "2850",
+      "name": "リーベ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2849/#f2850",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
       "id": "2853",
       "name": "カレン",
       "attribute": "光",
@@ -2155,72 +2234,6 @@
       "type": "反射",
       "style": "パワー",
       "race": "鉱物"
-    },
-    {
-      "id": "3589",
-      "name": "白金大将",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3587/#f3589",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "鉱物"
-    },
-    {
-      "id": "3591",
-      "name": "銀中佐",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3590/#f3591",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "鉱物"
-    },
-    {
-      "id": "3593",
-      "name": "カルナ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3592/#f3593",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "幻妖"
-    },
-    {
-      "id": "3596",
-      "name": "プルート",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3595/#f3596",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "ミッキー&フレンズ"
-    },
-    {
-      "id": "3598",
-      "name": "ドナルド",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3597/#f3598",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ミッキー&フレンズ"
-    },
-    {
-      "id": "3600",
-      "name": "チップ＆デール",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3599/#f3600",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "ミッキー&フレンズ"
     }
   ]
 }
