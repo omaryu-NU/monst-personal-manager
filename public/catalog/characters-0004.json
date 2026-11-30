@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "1818",
+      "name": "三日坊主",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1817/#f1818",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔族"
+    },
+    {
       "id": "1820",
       "name": "なまはげ",
       "attribute": "木",
@@ -2265,17 +2276,6 @@
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "2494",
-      "name": "セフィロス",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2493/#f2494",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
       "race": "亜人"
     }
   ]

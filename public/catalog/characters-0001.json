@@ -3080,15 +3080,44 @@
       "speed": 311.97
     },
     {
+      "id": "336",
+      "name": "カスカード",
+      "attribute": "水",
+      "abilities": [
+        "ユニバキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/336.webp",
+      "source": "https://game.technophere.com/monst/char/336/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "race": "ロボット",
+      "friendship": "ホーミング4 （水）",
+      "ss": "ふれた最初の敵を乱打し、頭のカノン砲で追い討ち 12ターン",
+      "rarity": 4,
+      "hp": 8019,
+      "attack": 11617,
+      "speed": 131.33
+    },
+    {
       "id": "337",
       "name": "カスカード",
       "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/336/#f337",
+      "abilities": [
+        "ユニバキラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/337.webp",
+      "source": "https://game.technophere.com/monst/char/336/",
       "evolution": "進化",
       "type": "反射",
       "style": "パワー",
-      "race": "ロボット"
+      "race": "ロボット",
+      "friendship": "ホーミング6 （水）",
+      "ss": "ふれた最初の敵を乱打し、胸の巨大カノン砲で追い討ち 14ターン",
+      "rarity": 5,
+      "hp": 13736,
+      "attack": 20562,
+      "speed": 144.93
     },
     {
       "id": "339",
@@ -3494,27 +3523,6 @@
       "hp": 20546,
       "attack": 18888,
       "speed": 379.3
-    },
-    {
-      "id": "455",
-      "name": "ワールズ・エンド",
-      "attribute": "闇",
-      "abilities": [
-        "飛行",
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/455.webp",
-      "source": "https://game.technophere.com/monst/char/199/",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "神",
-      "friendship": "超強ホーミング8 （闇） 副友情 拡散弾L2 （光）",
-      "ss": "ふれた敵の攻撃ターンを3ターン増加させる 30ターン",
-      "rarity": 6,
-      "hp": 20916,
-      "attack": 18875,
-      "speed": 278.97
     }
   ]
 }

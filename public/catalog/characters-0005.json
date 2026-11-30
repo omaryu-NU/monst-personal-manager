@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "2494",
+      "name": "セフィロス",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2493/#f2494",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
       "id": "2496",
       "name": "アルティミシア",
       "attribute": "光",
@@ -3865,70 +3876,112 @@
       ]
     },
     {
+      "id": "2788",
+      "name": "グラトニー",
+      "attribute": "光",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2788.webp",
+      "source": "https://game.technophere.com/monst/char/2788/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "friendship": "バーティカルレーザーM （光）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 8487,
+      "attack": 15305,
+      "speed": 156.03
+    },
+    {
       "id": "2789",
       "name": "グラトニー",
       "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2788/#f2789",
+      "abilities": [
+        "マインスイーパーM",
+        "ライトポジションキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2789.webp",
+      "source": "https://game.technophere.com/monst/char/2788/",
       "evolution": "進化",
       "type": "反射",
       "style": "パワー",
-      "race": "ホムンクルス"
+      "race": "ホムンクルス",
+      "friendship": "トライデントダンクレーザーL （光）",
+      "ss": "狙った方向を丸ごと飲み込む 18ターン",
+      "rarity": 5,
+      "hp": 14708,
+      "attack": 18374,
+      "speed": 147.97,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
     },
     {
-      "id": "2804",
-      "name": "猫又",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2803/#f2804",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "幻獣"
-    },
-    {
-      "id": "2807",
-      "name": "こゆき",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2805/#f2807",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "幻獣"
-    },
-    {
-      "id": "2809",
-      "name": "山姥",
+      "id": "2794",
+      "name": "竹中半兵衛",
       "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2808/#f2809",
+      "abilities": [
+        "アンチ重力バリア",
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2794.webp",
+      "source": "https://game.technophere.com/monst/char/2794/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "サムライ",
+      "friendship": "次元斬 （無）",
+      "ss": "ふれた仲間を一定期間、スピードアップ 20ターン",
+      "rarity": 5,
+      "hp": 16642,
+      "attack": 21008,
+      "speed": 212.07
+    },
+    {
+      "id": "2795",
+      "name": "病身の天才軍師 竹中半兵衛",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア",
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2795.webp",
+      "source": "https://game.technophere.com/monst/char/2794/",
       "evolution": "進化",
       "type": "反射",
       "style": "砲撃",
-      "race": "魔族"
+      "race": "サムライ",
+      "friendship": "次元斬 （無）",
+      "ss": "ふれた仲間を一定期間、スピードアップ 20ターン",
+      "rarity": 6,
+      "hp": 20279,
+      "attack": 27393,
+      "speed": 215.6
     },
     {
-      "id": "2811",
-      "name": "小豆あらい",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2810/#f2811",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ロボット"
-    },
-    {
-      "id": "2814",
-      "name": "マツリ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2813/#f2814",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "妖精"
+      "id": "2796",
+      "name": "今孔明 竹中半兵衛",
+      "attribute": "木",
+      "abilities": [
+        "幻獣キラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2796.webp",
+      "source": "https://game.technophere.com/monst/char/2794/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "サムライ",
+      "friendship": "次元斬 （無） 副友情 短距離拡散弾9 （火）",
+      "ss": "自身のスピードとパワーがアップ＆ブロックを無効化する 8ターン",
+      "rarity": 6,
+      "hp": 20339,
+      "attack": 24177,
+      "speed": 215.07,
+      "gaugeAbilities": [
+        "アンチ重力バリア"
+      ]
     }
   ]
 }

@@ -2,6 +2,73 @@
   "version": 1,
   "characters": [
     {
+      "id": "5243",
+      "name": "阿鼻",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5242/#f5243",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔人"
+    },
+    {
+      "id": "5246",
+      "name": "愛染明王廻",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3537/#f5246",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "聖騎士"
+    },
+    {
+      "id": "5248",
+      "name": "紅星ましろ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5247/#f5248",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "神"
+    },
+    {
+      "id": "5251",
+      "name": "ミルク",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5250/#f5251",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "獣"
+    },
+    {
+      "id": "5252",
+      "name": "ニューイヤーキッド",
+      "attribute": "火",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5252.webp",
+      "source": "https://game.technophere.com/monst/char/5252/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "超強ブレス （火）",
+      "ss": "敵にふれる毎にフレアを放つ 20ターン",
+      "rarity": 6,
+      "hp": 18366,
+      "attack": 16737,
+      "speed": 253.37,
+      "gaugeAbilities": [
+        "アンチ魔法陣"
+      ]
+    },
+    {
       "id": "5253",
       "name": "初春御前",
       "attribute": "木",
@@ -292,6 +359,27 @@
       "gaugeAbilities": [
         "アンチブロック"
       ]
+    },
+    {
+      "id": "5269",
+      "name": "嵐をノセる大海の神器 トライデント",
+      "attribute": "木",
+      "abilities": [
+        "超アンチワープ",
+        "魔封じL ドレイン"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5269.webp",
+      "source": "https://game.technophere.com/monst/char/5268/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "妖精",
+      "friendship": "トライデントレーザーEL （木） 副友情 ウォールセットトライデントレーザー （水）",
+      "ss": "壁にふれる毎にトライデントレーザーで敵を攻撃 8+8ターン",
+      "rarity": 6,
+      "hp": 17433,
+      "attack": 23858,
+      "speed": 393.83
     },
     {
       "id": "5273",
@@ -1954,6 +2042,31 @@
       "race": "ドラゴン"
     },
     {
+      "id": "5666",
+      "name": "平和を護りし天才軍師 竹中半兵衛",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア",
+        "超アンチウィンド",
+        "幻竜封じL ゲージ倍率保持"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5666.webp",
+      "source": "https://game.technophere.com/monst/char/2794/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "サムライ",
+      "friendship": "超絶斬撃 （無） 副友情 超絶爆発 （無）",
+      "ss": "スピードとパワーがアップ＆ふれた敵の攻撃力を吸収する 8+12ターン",
+      "rarity": 6,
+      "hp": 20887,
+      "attack": 24735,
+      "speed": 247.97,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
       "id": "5670",
       "name": "アストラル",
       "attribute": "火",
@@ -2337,83 +2450,6 @@
       "type": "反射",
       "style": "砲撃",
       "race": "神"
-    },
-    {
-      "id": "5751",
-      "name": "ロベリス",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5750/#f5751",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "5754",
-      "name": "キュウキ廻",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4164/#f5754",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "幻獣"
-    },
-    {
-      "id": "5756",
-      "name": "日番谷冬獅郎",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4043/#f5756",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "死神"
-    },
-    {
-      "id": "5757",
-      "name": "朽木ルキア",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4047/#f5757",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "死神"
-    },
-    {
-      "id": "5758",
-      "name": "黒崎一護",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4049/#f5758",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "死神"
-    },
-    {
-      "id": "5760",
-      "name": "浦原喜助",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5759/#f5760",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "死神"
-    },
-    {
-      "id": "5762",
-      "name": "松本乱菊",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5761/#f5762",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "死神"
     }
   ]
 }

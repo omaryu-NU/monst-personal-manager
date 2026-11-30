@@ -2,6 +2,180 @@
   "version": 1,
   "characters": [
     {
+      "id": "7566",
+      "name": "マリュー＆アークエンジェル",
+      "attribute": "水",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7566.webp",
+      "source": "https://game.technophere.com/monst/char/7566/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "ロボット",
+      "friendship": "ヘキサゴンボム （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 9062,
+      "attack": 9372,
+      "speed": 262.23
+    },
+    {
+      "id": "7567",
+      "name": "マリュー",
+      "attribute": "水",
+      "abilities": [
+        "超マインスイーパーM",
+        "アンチ魔法陣",
+        "アンチ転送壁",
+        "超レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7567.webp",
+      "source": "https://game.technophere.com/monst/char/7566/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "ロボット",
+      "friendship": "ヘキサゴンボム （無）",
+      "ss": "スピードとパワーがアップ＆停止後に最初にふれた敵に全火力一斉射撃 10ターン",
+      "rarity": 5,
+      "hp": 15707,
+      "attack": 16209,
+      "speed": 307.53
+    },
+    {
+      "id": "7569",
+      "name": "アスラン",
+      "attribute": "木",
+      "abilities": [
+        "超アンチダメージウォール",
+        "超マインスイーパーM",
+        "アンチ魔法陣",
+        "SSターンアクセル"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7569.webp",
+      "source": "https://game.technophere.com/monst/char/7568/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "ロボット",
+      "friendship": "ラウンドバースト （無） 副友情 超強壁バウンド弾 （木）",
+      "ss": "スピードとパワーがアップ＆停止後に最初にふれた敵を近接格闘攻撃 12+12ターン",
+      "rarity": 6,
+      "hp": 17669,
+      "attack": 22210,
+      "speed": 379.3,
+      "gaugeAbilities": [
+        "アンチ転送壁",
+        "連撃キラーM"
+      ]
+    },
+    {
+      "id": "7571",
+      "name": "キラ＆ラクス",
+      "attribute": "光",
+      "abilities": [
+        "超アンチ重力バリア",
+        "アンチ魔法陣",
+        "超アンチ転送壁",
+        "超レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7571.webp",
+      "source": "https://game.technophere.com/monst/char/7570/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ロボット",
+      "friendship": "タッチ貫通弾 （光） 副友情 ハイリレーションカッター （光）",
+      "ss": "スピードとパワーがアップ＆停止後にすべての敵を電撃で攻撃し、斬撃で攻撃 18+8ターン",
+      "rarity": 6,
+      "hp": 17174,
+      "attack": 24981,
+      "speed": 327.07,
+      "gaugeAbilities": [
+        "アンチワープ",
+        "バイタルキラー ソウルスティールM"
+      ]
+    },
+    {
+      "id": "7573",
+      "name": "シン",
+      "attribute": "闇",
+      "abilities": [
+        "超マインスイーパーM",
+        "アンチ転送壁",
+        "全属性耐性 無属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7573.webp",
+      "source": "https://game.technophere.com/monst/char/7572/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ロボット",
+      "friendship": "ツインインボリュートスフィア （闇） 副友情 防スピアップ （無）",
+      "ss": "分身して駆け回る＆停止後に近くの敵を攻撃 16+8ターン",
+      "rarity": 6,
+      "hp": 16481,
+      "attack": 23772,
+      "speed": 360.1,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "全属性キラー SSターン短縮"
+      ]
+    },
+    {
+      "id": "7574",
+      "name": "ムウ",
+      "attribute": "光",
+      "abilities": [
+        "超マインスイーパーL",
+        "アンチ魔法陣",
+        "超レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7574.webp",
+      "source": "https://game.technophere.com/monst/char/7574/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ロボット",
+      "friendship": "超強ラウンドスパーク （光） 副友情 超強グロウスフィア （無）",
+      "ss": "スピードとパワーがアップ＆一定期間、味方をかばう 16+8ターン",
+      "rarity": 6,
+      "hp": 20894,
+      "attack": 22652,
+      "speed": 279.73,
+      "gaugeAbilities": [
+        "超アンチ減速壁",
+        "カウンターキラー"
+      ]
+    },
+    {
+      "id": "7575",
+      "name": "シュラ",
+      "attribute": "火",
+      "abilities": [
+        "アンチダメージウォール",
+        "アンチ魔法陣",
+        "レフトポジションキラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7575.webp",
+      "source": "https://game.technophere.com/monst/char/7575/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "ロボット",
+      "friendship": "超強反射増殖弾 （火）",
+      "ss": "スピードとパワーがアップ＆停止後に近くの敵をヒート剣で攻撃 17ターン",
+      "rarity": 6,
+      "hp": 18575,
+      "attack": 17578,
+      "speed": 304.33,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
       "id": "7576",
       "name": "ダニエル",
       "attribute": "水",
@@ -837,15 +1011,49 @@
       ]
     },
     {
+      "id": "7630",
+      "name": "ハウメア",
+      "attribute": "光",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7630.webp",
+      "source": "https://game.technophere.com/monst/char/7630/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "剛落雷 （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15512,
+      "attack": 16949,
+      "speed": 205.1
+    },
+    {
       "id": "7631",
       "name": "ハウメア",
       "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7630/#f7631",
+      "abilities": [
+        "アンチ重力バリア",
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7631.webp",
+      "source": "https://game.technophere.com/monst/char/7630/",
       "evolution": "進化",
       "type": "反射",
       "style": "砲撃",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "剛落雷 （無）",
+      "ss": "スピードとパワーがアップ＆停止後にふれた敵の数に応じて威力が増す電撃で追い討ち 16ターン",
+      "rarity": 6,
+      "hp": 19318,
+      "attack": 18114,
+      "speed": 262.17,
+      "gaugeAbilities": [
+        "アンチ転送壁",
+        "SSターンチャージ"
+      ]
     },
     {
       "id": "7633",
@@ -2526,94 +2734,6 @@
       "source": "https://game.technophere.com/monst/char/4574/#f7892",
       "evolution": "獣神化・改",
       "type": "貫通",
-      "style": "超バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "7893",
-      "name": "神威α",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4720/#f7893",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "聖騎士"
-    },
-    {
-      "id": "7894",
-      "name": "ハーレーα",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4722/#f7894",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超砲撃",
-      "race": "魔族"
-    },
-    {
-      "id": "7895",
-      "name": "ケロンα",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4724/#f7895",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "7896",
-      "name": "ぴえヨン",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7896/#f7896",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "亜人"
-    },
-    {
-      "id": "7897",
-      "name": "斉藤ミヤコ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7897/#f7897",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "7898",
-      "name": "アルキメデス",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1638/#f7898",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "7900",
-      "name": "フォーミュラ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4544/#f7900",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超スピード",
-      "race": "聖騎士"
-    },
-    {
-      "id": "7901",
-      "name": "司馬昭",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4626/#f7901",
-      "evolution": "獣神化・改",
-      "type": "反射",
       "style": "超バランス",
       "race": "サムライ"
     }

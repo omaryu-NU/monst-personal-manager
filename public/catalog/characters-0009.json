@@ -2,6 +2,61 @@
   "version": 1,
   "characters": [
     {
+      "id": "4856",
+      "name": "ホド",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4855/#f4856",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
+      "id": "4862",
+      "name": "真イシス",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4861/#f4862",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "神"
+    },
+    {
+      "id": "4874",
+      "name": "可児才蔵",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4873/#f4874",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "サムライ"
+    },
+    {
+      "id": "4876",
+      "name": "仙石秀久",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4875/#f4876",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "サムライ"
+    },
+    {
+      "id": "4879",
+      "name": "徳川秀忠",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4877/#f4879",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "サムライ"
+    },
+    {
       "id": "4881",
       "name": "空弥",
       "attribute": "光",
@@ -3404,73 +3459,6 @@
       "speed": 237.27,
       "gaugeAbilities": [
         "アンチブロック"
-      ]
-    },
-    {
-      "id": "5243",
-      "name": "阿鼻",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5242/#f5243",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔人"
-    },
-    {
-      "id": "5246",
-      "name": "愛染明王廻",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3537/#f5246",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "聖騎士"
-    },
-    {
-      "id": "5248",
-      "name": "紅星ましろ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5247/#f5248",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "神"
-    },
-    {
-      "id": "5251",
-      "name": "ミルク",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5250/#f5251",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "獣"
-    },
-    {
-      "id": "5252",
-      "name": "ニューイヤーキッド",
-      "attribute": "火",
-      "abilities": [
-        "アンチダメージウォール"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5252.webp",
-      "source": "https://game.technophere.com/monst/char/5252/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "超強ブレス （火）",
-      "ss": "敵にふれる毎にフレアを放つ 20ターン",
-      "rarity": 6,
-      "hp": 18366,
-      "attack": 16737,
-      "speed": 253.37,
-      "gaugeAbilities": [
-        "アンチ魔法陣"
       ]
     }
   ]

@@ -2,6 +2,83 @@
   "version": 1,
   "characters": [
     {
+      "id": "6201",
+      "name": "ルナ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/6200/#f6201",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "神"
+    },
+    {
+      "id": "6202",
+      "name": "ザビエル",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3390/#f6202",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "6203",
+      "name": "猪八戒",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1229/#f6203",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超バランス",
+      "race": "魔族"
+    },
+    {
+      "id": "6204",
+      "name": "ケセド廻",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4503/#f6204",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔族"
+    },
+    {
+      "id": "6206",
+      "name": "李信α",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/6205/#f6206",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "サムライ"
+    },
+    {
+      "id": "6208",
+      "name": "アナスタシアα",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/6207/#f6208",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "亜人"
+    },
+    {
+      "id": "6210",
+      "name": "エルマルーα",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/6209/#f6210",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "聖騎士"
+    },
+    {
       "id": "6212",
       "name": "串名姫子",
       "attribute": "水",
@@ -2123,98 +2200,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "魔族"
-    },
-    {
-      "id": "6577",
-      "name": "薔薇園の魔女",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6576/#f6577",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "魔族"
-    },
-    {
-      "id": "6578",
-      "name": "ワルプルギスの夜",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6578/#f6578",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "魔族"
-    },
-    {
-      "id": "6580",
-      "name": "影の魔女",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6579/#f6580",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "6582",
-      "name": "お菓子の魔女",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6581/#f6582",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "6585",
-      "name": "打神鞭",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3249/#f6585",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "6589",
-      "name": "風神雷神",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4649/#f6589",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "神"
-    },
-    {
-      "id": "6590",
-      "name": "責務を全うせし湖の騎士 ランスロット",
-      "attribute": "水",
-      "abilities": [
-        "アンチワープ",
-        "マインスイーパーM",
-        "火属性耐性 友情底力"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6590.webp",
-      "source": "https://game.technophere.com/monst/char/284/",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "聖騎士",
-      "friendship": "超強スパークバレット （水） 副友情 超絶貫通ホーミング8 （光）",
-      "ss": "貫通タイプになり、敵を貫く＆ブロックを無効化する 4+16ターン",
-      "rarity": 6,
-      "hp": 21682,
-      "attack": 26648,
-      "speed": 370.83,
-      "connectAbilities": [
-        "超アンチダメージウォール",
-        "聖精封じM 条件: 亜人が2体以上／砲撃型が2体以上"
-      ]
     }
   ]
 }
