@@ -2,6 +2,79 @@
   "version": 1,
   "characters": [
     {
+      "id": "5253",
+      "name": "初春御前",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア",
+        "レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5253.webp",
+      "source": "https://game.technophere.com/monst/char/5253/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "サムライ",
+      "friendship": "超強ホーミング12 （木） 副友情 超強ホーミング12 （木）",
+      "ss": "仲間たちを率いて敵へ撃ちこむ 20ターン",
+      "rarity": 6,
+      "hp": 18225,
+      "attack": 15513,
+      "speed": 303.97,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "5254",
+      "name": "はつひ",
+      "attribute": "光",
+      "abilities": [
+        "マインスイーパー",
+        "友情底力"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5254.webp",
+      "source": "https://game.technophere.com/monst/char/5254/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "神",
+      "friendship": "ツインダンクレーザーEL （光）",
+      "ss": "スピードがアップ＆最初にふれた敵の位置に移動 12ターン",
+      "rarity": 6,
+      "hp": 17125,
+      "attack": 15886,
+      "speed": 334.03,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
+    },
+    {
+      "id": "5255",
+      "name": "賀正の聖剣 エクスカリバー",
+      "attribute": "火",
+      "abilities": [
+        "アンチ魔法陣",
+        "超SSターンアクセル プロテクション"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5255.webp",
+      "source": "https://game.technophere.com/monst/char/5255/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "聖騎士",
+      "friendship": "全敵ロックオンレーザーEL （火）",
+      "ss": "HPを消費しパワーがアップ＆DW、バリア、ワープ、地雷を無効化 12ターン",
+      "rarity": 6,
+      "hp": 16463,
+      "attack": 22323,
+      "speed": 438.73,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "全属性キラー 底力"
+      ]
+    },
+    {
       "id": "5256",
       "name": "新たなる年の聖剣 エクスカリバー",
       "attribute": "火",
@@ -193,6 +266,31 @@
       "gaugeAbilities": [
         "アンチ減速壁",
         "弱点キラー"
+      ]
+    },
+    {
+      "id": "5267",
+      "name": "豊穣と破壊の宝物 打出の小槌",
+      "attribute": "火",
+      "abilities": [
+        "アンチダメージウォール",
+        "アンチウィンド",
+        "ロボットキラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5267.webp",
+      "source": "https://game.technophere.com/monst/char/5266/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "神",
+      "friendship": "超強貫通ホーミング18 （火） 副友情 超メテオ （無）",
+      "ss": "ふれた敵の攻撃ターンを増加させる 20+4ターン",
+      "rarity": 6,
+      "hp": 15388,
+      "attack": 20493,
+      "speed": 296.73,
+      "gaugeAbilities": [
+        "アンチブロック"
       ]
     },
     {
@@ -2316,50 +2414,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "死神"
-    },
-    {
-      "id": "5764",
-      "name": "井上織姫",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5763/#f5764",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "5766",
-      "name": "石田雨竜",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5765/#f5766",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "5768",
-      "name": "茶渡泰虎",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5767/#f5768",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "亜人"
-    },
-    {
-      "id": "5770",
-      "name": "ザエルアポロ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5769/#f5770",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "十刃"
     }
   ]
 }

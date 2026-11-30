@@ -2,6 +2,66 @@
   "version": 1,
   "characters": [
     {
+      "id": "6593",
+      "name": "ツタンカーメン",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4239/#f6593",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "6594",
+      "name": "ルー",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3522/#f6594",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神"
+    },
+    {
+      "id": "6595",
+      "name": "アーサー",
+      "attribute": "光",
+      "abilities": [
+        "超アンチ重力バリア",
+        "超アンチワープ",
+        "超マインスイーパー",
+        "超SSターン短縮"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6595.webp",
+      "source": "https://game.technophere.com/monst/char/288/",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超バランス",
+      "race": "聖騎士",
+      "friendship": "スクランブルレーザーEL （光） 副友情 オートジャベリン （光）",
+      "ss": "狙った方向に反射十字砲を放ち、すべての敵に剣で追い討ち 25+5ターン",
+      "rarity": 6,
+      "hp": 20785,
+      "attack": 26936,
+      "speed": 342.5,
+      "connectAbilities": [
+        "超アンチダメージウォール",
+        "重力バリアキラー 条件: 火属性が1体以上／合計ラック100以上"
+      ]
+    },
+    {
+      "id": "6596",
+      "name": "アーサーMV",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2359/#f6596",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超バランス",
+      "race": "聖騎士"
+    },
+    {
       "id": "6597",
       "name": "オベロン",
       "attribute": "闇",
@@ -2277,50 +2337,6 @@
       "type": "貫通",
       "style": "超砲撃",
       "race": "神"
-    },
-    {
-      "id": "6951",
-      "name": "タモアンチャン",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6950/#f6951",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "鳥"
-    },
-    {
-      "id": "6952",
-      "name": "ガーネット",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3747/#f6952",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "聖騎士"
-    },
-    {
-      "id": "6953",
-      "name": "ゲイボルグ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2060/#f6953",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超スピード",
-      "race": "鉱物"
-    },
-    {
-      "id": "6954",
-      "name": "オリハルコン廻",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4923/#f6954",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "鉱物"
     }
   ]
 }

@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "3573",
+      "name": "ヤクシニー（ストア）",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2872/#f3573",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神"
+    },
+    {
+      "id": "3584",
+      "name": "燐銅少佐",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3583/#f3584",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "鉱物"
+    },
+    {
+      "id": "3586",
+      "name": "鉄整備兵長",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3585/#f3586",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "鉱物"
+    },
+    {
       "id": "3589",
       "name": "白金大将",
       "attribute": "光",
@@ -2217,39 +2250,6 @@
       "type": "貫通",
       "style": "スピード",
       "race": "サムライ"
-    },
-    {
-      "id": "4276",
-      "name": "ハタ皇子",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4275/#f4276",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "4278",
-      "name": "柳生九兵衛",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4277/#f4278",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "サムライ"
-    },
-    {
-      "id": "4281",
-      "name": "神威",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4279/#f4281",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
     }
   ]
 }

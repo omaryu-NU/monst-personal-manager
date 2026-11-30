@@ -2998,26 +2998,86 @@
       "speed": 345.5
     },
     {
+      "id": "332",
+      "name": "黒神サヤ",
+      "attribute": "闇",
+      "abilities": [
+        "飛行",
+        "ロボットキラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/332.webp",
+      "source": "https://game.technophere.com/monst/char/332/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "ロボット",
+      "friendship": "拡散弾L2 （闇）",
+      "ss": "闇の武具の力で、スピードが大アップ 12ターン",
+      "rarity": 4,
+      "hp": 6370,
+      "attack": 7441,
+      "speed": 309.53
+    },
+    {
       "id": "333",
       "name": "黒神サヤ",
       "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/332/#f333",
+      "abilities": [
+        "飛行",
+        "ロボットキラーEL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/333.webp",
+      "source": "https://game.technophere.com/monst/char/332/",
       "evolution": "進化",
       "type": "貫通",
       "style": "スピード",
-      "race": "ロボット"
+      "race": "ロボット",
+      "friendship": "拡散弾EL3 （闇）",
+      "ss": "合体した闇武で、味方のHPが少ないほど強力な連撃を放つ 36ターン",
+      "rarity": 5,
+      "hp": 11122,
+      "attack": 12849,
+      "speed": 342.4
+    },
+    {
+      "id": "334",
+      "name": "フラム・フュジ",
+      "attribute": "火",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/334.webp",
+      "source": "https://game.technophere.com/monst/char/334/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ロボット",
+      "friendship": "バーティカルレーザーL （火）",
+      "ss": "赤き機械翼の力で、スピードとパワーが大アップ 18ターン",
+      "rarity": 5,
+      "hp": 14319,
+      "attack": 16021,
+      "speed": 324.13
     },
     {
       "id": "335",
       "name": "エールソレイユ",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/334/#f335",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/335.webp",
+      "source": "https://game.technophere.com/monst/char/334/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "ロボット"
+      "race": "ロボット",
+      "friendship": "クロスレーザーL （火）",
+      "ss": "ふれた最初の敵を乱打し、全弾発射で追い討ち 15ターン",
+      "rarity": 6,
+      "hp": 18563,
+      "attack": 21725,
+      "speed": 311.97
     },
     {
       "id": "337",
@@ -3455,38 +3515,6 @@
       "hp": 20916,
       "attack": 18875,
       "speed": 278.97
-    },
-    {
-      "id": "456",
-      "name": "エメラルドドラゴン",
-      "attribute": "光",
-      "abilities": [
-        "飛行",
-        "アンチワープ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/456.webp",
-      "source": "https://game.technophere.com/monst/char/298/",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "鉱物",
-      "friendship": "超爆発 （無） 副友情 拡散弾L2 （火）",
-      "ss": "ふれた最初の敵を乱打し、激しい閃光で追い討ち 14ターン",
-      "rarity": 6,
-      "hp": 20452,
-      "attack": 16589,
-      "speed": 377.17
-    },
-    {
-      "id": "458",
-      "name": "電撃のタートルアサシン",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/457/#f458",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔王"
     }
   ]
 }

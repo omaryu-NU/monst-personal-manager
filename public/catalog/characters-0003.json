@@ -2,6 +2,28 @@
   "version": 1,
   "characters": [
     {
+      "id": "1140",
+      "name": "羅刹",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1138/#f1140",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔人"
+    },
+    {
+      "id": "1142",
+      "name": "骸金魚",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1141/#f1142",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔族"
+    },
+    {
       "id": "1144",
       "name": "道満法師",
       "attribute": "木",
@@ -2321,28 +2343,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "魔族"
-    },
-    {
-      "id": "1820",
-      "name": "なまはげ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1819/#f1820",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "亜人"
-    },
-    {
-      "id": "1823",
-      "name": "信号鬼",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1821/#f1823",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "聖騎士"
     }
   ]
 }

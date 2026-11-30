@@ -2,6 +2,105 @@
   "version": 1,
   "characters": [
     {
+      "id": "7576",
+      "name": "ダニエル",
+      "attribute": "水",
+      "abilities": [
+        "アンチダメージウォール",
+        "レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7576.webp",
+      "source": "https://game.technophere.com/monst/char/7576/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "ロボット",
+      "friendship": "超強ヨーヨー弾 （水）",
+      "ss": "スピードとパワーがアップし、敵にふれる毎に剣で攻撃 12ターン",
+      "rarity": 6,
+      "hp": 18440,
+      "attack": 17988,
+      "speed": 252,
+      "gaugeAbilities": [
+        "アンチ重力バリア",
+        "アンチ減速壁",
+        "SSターン短縮"
+      ]
+    },
+    {
+      "id": "7577",
+      "name": "グリフィン",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア",
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7577.webp",
+      "source": "https://game.technophere.com/monst/char/7577/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "ロボット",
+      "friendship": "インボリュートスフィア （木）",
+      "ss": "ふれた最初の敵を剣で攻撃 16ターン",
+      "rarity": 6,
+      "hp": 17685,
+      "attack": 17455,
+      "speed": 310.33,
+      "gaugeAbilities": [
+        "アンチ転送壁",
+        "底力"
+      ]
+    },
+    {
+      "id": "7578",
+      "name": "リデラード",
+      "attribute": "光",
+      "abilities": [
+        "アンチワープ",
+        "マインスイーパーM",
+        "アンチウィンド",
+        "シールドブレイカー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7578.webp",
+      "source": "https://game.technophere.com/monst/char/7578/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "ロボット",
+      "friendship": "鋭角3方向追従型貫通弾 （光）",
+      "ss": "スピードとパワーがアップ＆停止後に一番遠くにいる敵にビームライフルを放つ 18ターン",
+      "rarity": 5,
+      "hp": 13583,
+      "attack": 13485,
+      "speed": 245.7
+    },
+    {
+      "id": "7579",
+      "name": "オルフェ",
+      "attribute": "光",
+      "abilities": [
+        "超アンチ重力バリア",
+        "アンチダメージウォール",
+        "アンチブロック"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7579.webp",
+      "source": "https://game.technophere.com/monst/char/7579/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ロボット",
+      "friendship": "ユナイトブリッツ （無）",
+      "ss": "スピードとパワーがアップ＆敵にふれる毎にドラグーンで攻撃 21ターン",
+      "rarity": 6,
+      "hp": 20029,
+      "attack": 18762,
+      "speed": 271.97,
+      "gaugeAbilities": [
+        "ライトポジションキラー 状態異常底力"
+      ]
+    },
+    {
       "id": "7580",
       "name": "リュー",
       "attribute": "闇",
@@ -693,15 +792,49 @@
       ]
     },
     {
+      "id": "7628",
+      "name": "カロン",
+      "attribute": "木",
+      "abilities": [
+        "全属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7628.webp",
+      "source": "https://game.technophere.com/monst/char/7628/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "race": "亜人",
+      "friendship": "エナジーボール （木）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 19058,
+      "attack": 17281,
+      "speed": 217.37
+    },
+    {
       "id": "7629",
       "name": "カロン",
       "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7628/#f7629",
+      "abilities": [
+        "アンチダメージウォール",
+        "マインスイーパーM",
+        "全属性耐性 友情ブースト"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7629.webp",
+      "source": "https://game.technophere.com/monst/char/7628/",
       "evolution": "進化",
       "type": "反射",
       "style": "パワー",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "エナジーボール （木）",
+      "ss": "スピードとパワーがアップ＆停止後に一定期間、敵から攻撃を受けると近くの敵をCLAP!で攻撃 16ターン",
+      "rarity": 6,
+      "hp": 24722,
+      "attack": 23080,
+      "speed": 218.73,
+      "gaugeAbilities": [
+        "アンチ重力バリア"
+      ]
     },
     {
       "id": "7631",
@@ -2483,61 +2616,6 @@
       "type": "反射",
       "style": "超バランス",
       "race": "サムライ"
-    },
-    {
-      "id": "7903",
-      "name": "ゲキリンα",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7902/#f7903",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ドラゴン"
-    },
-    {
-      "id": "7905",
-      "name": "モールスα",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7904/#f7905",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "7907",
-      "name": "島左近α",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7906/#f7907",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "サムライ"
-    },
-    {
-      "id": "7910",
-      "name": "リップレー",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7908/#f7910",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "妖精"
-    },
-    {
-      "id": "7912",
-      "name": "ビビーQ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7911/#f7912",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "魔人"
     }
   ]
 }

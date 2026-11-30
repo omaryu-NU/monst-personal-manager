@@ -2,6 +2,28 @@
   "version": 1,
   "characters": [
     {
+      "id": "1820",
+      "name": "なまはげ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1819/#f1820",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "亜人"
+    },
+    {
+      "id": "1823",
+      "name": "信号鬼",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1821/#f1823",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "聖騎士"
+    },
+    {
       "id": "1826",
       "name": "かまいたち",
       "attribute": "闇",
@@ -2251,28 +2273,6 @@
       "attribute": "闇",
       "abilities": [],
       "source": "https://game.technophere.com/monst/char/2493/#f2494",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "2496",
-      "name": "アルティミシア",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2495/#f2496",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔王"
-    },
-    {
-      "id": "2498",
-      "name": "ヤシュトラ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2497/#f2498",
       "evolution": "進化",
       "type": "反射",
       "style": "砲撃",
