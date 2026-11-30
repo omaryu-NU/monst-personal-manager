@@ -3120,15 +3120,44 @@
       "speed": 144.93
     },
     {
+      "id": "338",
+      "name": "ブルジオン",
+      "attribute": "木",
+      "abilities": [
+        "魔王キラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/338.webp",
+      "source": "https://game.technophere.com/monst/char/338/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "race": "ロボット",
+      "friendship": "ホーミング6 （木）",
+      "ss": "蕾の息吹で、スピードが大アップ 12ターン",
+      "rarity": 5,
+      "hp": 16947,
+      "attack": 12173,
+      "speed": 372.13
+    },
+    {
       "id": "339",
       "name": "フルール",
       "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/338/#f339",
+      "abilities": [
+        "魔王キラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/339.webp",
+      "source": "https://game.technophere.com/monst/char/338/",
       "evolution": "進化",
       "type": "反射",
       "style": "スピード",
-      "race": "ロボット"
+      "race": "ロボット",
+      "friendship": "ホーミング8 （木）",
+      "ss": "狙った方向に、機械花の総攻撃 20ターン",
+      "rarity": 6,
+      "hp": 22522,
+      "attack": 14947,
+      "speed": 356.77
     },
     {
       "id": "341",
@@ -3503,26 +3532,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "亜人"
-    },
-    {
-      "id": "454",
-      "name": "大荒神 建速須佐之男命",
-      "attribute": "水",
-      "abilities": [
-        "アンチダメージウォール"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/454.webp",
-      "source": "https://game.technophere.com/monst/char/193/",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "神",
-      "friendship": "ワンウェイレーザーEL （水） 副友情 バーティカルレーザーS （水）",
-      "ss": "敵にバウンドする毎に、天叢雲の刃を周囲に放つ 24ターン",
-      "rarity": 6,
-      "hp": 20546,
-      "attack": 18888,
-      "speed": 379.3
     }
   ]
 }

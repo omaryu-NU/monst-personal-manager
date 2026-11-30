@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "4848",
+      "name": "ルシファー＆カエサル",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4847/#f4848",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "妖精"
+    },
+    {
+      "id": "4850",
+      "name": "ゲブラー",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4849/#f4850",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "亜人"
+    },
+    {
+      "id": "4852",
+      "name": "コクマー",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4851/#f4852",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "魔族"
+    },
+    {
+      "id": "4854",
+      "name": "ネツァク",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4853/#f4854",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
       "id": "4856",
       "name": "ホド",
       "attribute": "光",
@@ -2815,6 +2859,31 @@
       "race": "亜人"
     },
     {
+      "id": "5200",
+      "name": "終極天魔王を支えし忠義者 森蘭丸",
+      "attribute": "光",
+      "abilities": [
+        "超アンチワープ",
+        "魔王キラーM 魔封じM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5200.webp",
+      "source": "https://game.technophere.com/monst/char/2797/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "サムライ",
+      "friendship": "超強全方位ショットガン （光） 副友情 超絶爆発 （無）",
+      "ss": "貫通タイプになり、敵を激しく貫く＆DW、バリア、ワープ、地雷が無効 12+8ターン",
+      "rarity": 6,
+      "hp": 20116,
+      "attack": 20919,
+      "speed": 420.57,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "ダッシュ"
+      ]
+    },
+    {
       "id": "5203",
       "name": "マーチ",
       "attribute": "闇",
@@ -3347,118 +3416,6 @@
       "speed": 297.83,
       "gaugeAbilities": [
         "アンチ重力バリア"
-      ]
-    },
-    {
-      "id": "5237",
-      "name": "パーティナ",
-      "attribute": "水",
-      "abilities": [
-        "アンチ魔法陣",
-        "火属性耐性"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5237.webp",
-      "source": "https://game.technophere.com/monst/char/5235/",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔人",
-      "friendship": "超氷塊 （無） 副友情 拡大爆破弾 （無）",
-      "ss": "スピードとパワーがアップ＆敵にふれる毎にHPが回復 20ターン",
-      "rarity": 6,
-      "hp": 19803,
-      "attack": 16969,
-      "speed": 240.43,
-      "gaugeAbilities": [
-        "アンチワープ",
-        "SSターン短縮"
-      ]
-    },
-    {
-      "id": "5238",
-      "name": "柊木参太郎",
-      "attribute": "木",
-      "abilities": [
-        "レーザーストップ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5238.webp",
-      "source": "https://game.technophere.com/monst/char/5238/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "race": "サムライ",
-      "friendship": "長薙ぎ払い （木）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 14309,
-      "attack": 21670,
-      "speed": 224.63
-    },
-    {
-      "id": "5239",
-      "name": "柊木参太郎",
-      "attribute": "木",
-      "abilities": [
-        "レーザーストップ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5239.webp",
-      "source": "https://game.technophere.com/monst/char/5238/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "サムライ",
-      "friendship": "長薙ぎ払い （木）",
-      "ss": "ダメージウォール、バリア、ワープ、地雷を無効化する 8ターン",
-      "rarity": 6,
-      "hp": 17070,
-      "attack": 18038,
-      "speed": 217.6,
-      "gaugeAbilities": [
-        "アンチ減速壁"
-      ]
-    },
-    {
-      "id": "5240",
-      "name": "ホワイト☆さむ",
-      "attribute": "光",
-      "abilities": [
-        "アンチワープ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5240.webp",
-      "source": "https://game.technophere.com/monst/char/5240/",
-      "evolution": "進化前",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "妖精",
-      "friendship": "乱気弾 （光）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 15440,
-      "attack": 19094,
-      "speed": 266.97
-    },
-    {
-      "id": "5241",
-      "name": "ホワイトさむ",
-      "attribute": "光",
-      "abilities": [
-        "アンチワープ",
-        "亜人キラー 神キラー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5241.webp",
-      "source": "https://game.technophere.com/monst/char/5240/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "妖精",
-      "friendship": "乱気弾 （光）",
-      "ss": "壁に反射する毎に威力が増す弾を放つ 21ターン",
-      "rarity": 6,
-      "hp": 18143,
-      "attack": 16835,
-      "speed": 237.27,
-      "gaugeAbilities": [
-        "アンチブロック"
       ]
     }
   ]

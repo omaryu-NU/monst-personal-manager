@@ -2,6 +2,83 @@
   "version": 1,
   "characters": [
     {
+      "id": "7260",
+      "name": "モールス",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7259/#f7260",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "7262",
+      "name": "フォトネル",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7261/#f7262",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "魔人"
+    },
+    {
+      "id": "7265",
+      "name": "バロイケン",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7263/#f7265",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔人"
+    },
+    {
+      "id": "7267",
+      "name": "クウガンス",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7266/#f7267",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔人"
+    },
+    {
+      "id": "7268",
+      "name": "シキノクローネ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7268/#f7268",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔人"
+    },
+    {
+      "id": "7269",
+      "name": "トパーズ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4327/#f7269",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超スピード",
+      "race": "聖騎士"
+    },
+    {
+      "id": "7273",
+      "name": "新島八重",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7272/#f7273",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "サムライ"
+    },
+    {
       "id": "7274",
       "name": "周瑜",
       "attribute": "水",
@@ -3057,122 +3134,6 @@
       "speed": 199.67,
       "gaugeAbilities": [
         "アンチブロック"
-      ]
-    },
-    {
-      "id": "7558",
-      "name": "西施",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5337/#f7558",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "7560",
-      "name": "月下老人",
-      "attribute": "水",
-      "abilities": [
-        "超アンチダメージウォール",
-        "超アンチワープ",
-        "超マインスイーパーM",
-        "魔王キラーM"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7560.webp",
-      "source": "https://game.technophere.com/monst/char/7559/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "神",
-      "friendship": "全敵貫通分裂弾 （水） 副友情 バウンドチャージ （無）",
-      "ss": "縁結びの魔法で味方を動かし敵へ撃ちこむ＆ふれた敵の弱点を一定期間、すべて出現させる 16+8ターン",
-      "rarity": 6,
-      "hp": 18657,
-      "attack": 20952,
-      "speed": 419.57,
-      "gaugeAbilities": [
-        "ユニバキラーM バリア付与 SSターン短縮"
-      ]
-    },
-    {
-      "id": "7561",
-      "name": "オニャンコポン",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5385/#f7561",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超パワー",
-      "race": "神"
-    },
-    {
-      "id": "7562",
-      "name": "佐々木小次郎",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1855/#f7562",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "7563",
-      "name": "ベルスター",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2011/#f7563",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超パワー",
-      "race": "魔人"
-    },
-    {
-      "id": "7564",
-      "name": "ルナマリア＆ゲルググメナース",
-      "attribute": "火",
-      "abilities": [
-        "アンチワープ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7564.webp",
-      "source": "https://game.technophere.com/monst/char/7564/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "スピード",
-      "race": "ロボット",
-      "friendship": "超絶貫通ホーミング4 （火）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 4,
-      "hp": 7620,
-      "attack": 11030,
-      "speed": 292.97
-    },
-    {
-      "id": "7565",
-      "name": "ルナマリア",
-      "attribute": "火",
-      "abilities": [
-        "超アンチワープ",
-        "アンチ魔法陣",
-        "友情ブーストL"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7565.webp",
-      "source": "https://game.technophere.com/monst/char/7564/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "ロボット",
-      "friendship": "超絶貫通ホーミング6 （火）",
-      "ss": "スピードとパワーがアップ＆最初にふれた敵をビームライフルで攻撃 14ターン",
-      "rarity": 5,
-      "hp": 14661,
-      "attack": 14280,
-      "speed": 380.33,
-      "gaugeAbilities": [
-        "アンチブロック",
-        "ウォールブースト"
       ]
     }
   ]

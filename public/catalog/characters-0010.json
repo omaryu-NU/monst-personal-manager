@@ -2,6 +2,118 @@
   "version": 1,
   "characters": [
     {
+      "id": "5237",
+      "name": "パーティナ",
+      "attribute": "水",
+      "abilities": [
+        "アンチ魔法陣",
+        "火属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5237.webp",
+      "source": "https://game.technophere.com/monst/char/5235/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔人",
+      "friendship": "超氷塊 （無） 副友情 拡大爆破弾 （無）",
+      "ss": "スピードとパワーがアップ＆敵にふれる毎にHPが回復 20ターン",
+      "rarity": 6,
+      "hp": 19803,
+      "attack": 16969,
+      "speed": 240.43,
+      "gaugeAbilities": [
+        "アンチワープ",
+        "SSターン短縮"
+      ]
+    },
+    {
+      "id": "5238",
+      "name": "柊木参太郎",
+      "attribute": "木",
+      "abilities": [
+        "レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5238.webp",
+      "source": "https://game.technophere.com/monst/char/5238/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "サムライ",
+      "friendship": "長薙ぎ払い （木）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 14309,
+      "attack": 21670,
+      "speed": 224.63
+    },
+    {
+      "id": "5239",
+      "name": "柊木参太郎",
+      "attribute": "木",
+      "abilities": [
+        "レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5239.webp",
+      "source": "https://game.technophere.com/monst/char/5238/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "サムライ",
+      "friendship": "長薙ぎ払い （木）",
+      "ss": "ダメージウォール、バリア、ワープ、地雷を無効化する 8ターン",
+      "rarity": 6,
+      "hp": 17070,
+      "attack": 18038,
+      "speed": 217.6,
+      "gaugeAbilities": [
+        "アンチ減速壁"
+      ]
+    },
+    {
+      "id": "5240",
+      "name": "ホワイト☆さむ",
+      "attribute": "光",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5240.webp",
+      "source": "https://game.technophere.com/monst/char/5240/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "妖精",
+      "friendship": "乱気弾 （光）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15440,
+      "attack": 19094,
+      "speed": 266.97
+    },
+    {
+      "id": "5241",
+      "name": "ホワイトさむ",
+      "attribute": "光",
+      "abilities": [
+        "アンチワープ",
+        "亜人キラー 神キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5241.webp",
+      "source": "https://game.technophere.com/monst/char/5240/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "妖精",
+      "friendship": "乱気弾 （光）",
+      "ss": "壁に反射する毎に威力が増す弾を放つ 21ターン",
+      "rarity": 6,
+      "hp": 18143,
+      "attack": 16835,
+      "speed": 237.27,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
       "id": "5243",
       "name": "阿鼻",
       "attribute": "光",
@@ -382,15 +494,73 @@
       "speed": 393.83
     },
     {
+      "id": "5271",
+      "name": "不思議の国の絶対王剣 ヴォーパルソード",
+      "attribute": "光",
+      "abilities": [
+        "アンチダメージウォール",
+        "アンチワープ",
+        "ゲージ倍率保持"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5271.webp",
+      "source": "https://game.technophere.com/monst/char/5270/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "聖騎士",
+      "friendship": "ランページレーザーEL （光） 副友情 超絶斬撃 （無）",
+      "ss": "ふれた敵の攻撃アップ、防御アップ、反撃モード、怒りを打ち消す 8+16ターン",
+      "rarity": 6,
+      "hp": 20317,
+      "attack": 21330,
+      "speed": 321.73,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "5272",
+      "name": "餅永ウスゴロー",
+      "attribute": "火",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5272.webp",
+      "source": "https://game.technophere.com/monst/char/5272/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "race": "サムライ",
+      "friendship": "エナジーバースト6 （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15123,
+      "attack": 21582,
+      "speed": 107.23
+    },
+    {
       "id": "5273",
       "name": "ウスゴロー",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5272/#f5273",
+      "abilities": [
+        "アンチワープ",
+        "亜人耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5273.webp",
+      "source": "https://game.technophere.com/monst/char/5272/",
       "evolution": "進化",
       "type": "反射",
       "style": "パワー",
-      "race": "サムライ"
+      "race": "サムライ",
+      "friendship": "エナジーバースト6 （無）",
+      "ss": "ふれた最初の敵を乱打し、ふっとばす 8ターン",
+      "rarity": 6,
+      "hp": 19909,
+      "attack": 21888,
+      "speed": 191.7,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
     },
     {
       "id": "5276",
@@ -2373,83 +2543,6 @@
       "type": "反射",
       "style": "砲撃",
       "race": "亜人"
-    },
-    {
-      "id": "5735",
-      "name": "十文字雷葉α",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5734/#f5735",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "サムライ"
-    },
-    {
-      "id": "5737",
-      "name": "アザトースα",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5736/#f5737",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "幻妖"
-    },
-    {
-      "id": "5739",
-      "name": "那須与一α",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5738/#f5739",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "サムライ"
-    },
-    {
-      "id": "5741",
-      "name": "スィーカ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5740/#f5741",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "5744",
-      "name": "サマイラ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5742/#f5744",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "ドラゴン"
-    },
-    {
-      "id": "5746",
-      "name": "トヒーナ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5745/#f5746",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "妖精"
-    },
-    {
-      "id": "5749",
-      "name": "真ホルス",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5748/#f5749",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "神"
     }
   ]
 }

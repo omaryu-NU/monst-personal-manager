@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "1124",
+      "name": "ゴースト",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1122/#f1124",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "魔族"
+    },
+    {
       "id": "1126",
       "name": "ハングドマン",
       "attribute": "闇",
@@ -2332,17 +2343,6 @@
       "type": "反射",
       "style": "パワー",
       "race": "魔王"
-    },
-    {
-      "id": "1816",
-      "name": "からかさ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1815/#f1816",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "魔族"
     }
   ]
 }

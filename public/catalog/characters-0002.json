@@ -2,6 +2,26 @@
   "version": 1,
   "characters": [
     {
+      "id": "454",
+      "name": "大荒神 建速須佐之男命",
+      "attribute": "水",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/454.webp",
+      "source": "https://game.technophere.com/monst/char/193/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "神",
+      "friendship": "ワンウェイレーザーEL （水） 副友情 バーティカルレーザーS （水）",
+      "ss": "敵にバウンドする毎に、天叢雲の刃を周囲に放つ 24ターン",
+      "rarity": 6,
+      "hp": 20546,
+      "attack": 18888,
+      "speed": 379.3
+    },
+    {
       "id": "455",
       "name": "ワールズ・エンド",
       "attribute": "闇",
@@ -2300,17 +2320,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "魔王"
-    },
-    {
-      "id": "1124",
-      "name": "ゴースト",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1122/#f1124",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "魔族"
     }
   ]
 }
