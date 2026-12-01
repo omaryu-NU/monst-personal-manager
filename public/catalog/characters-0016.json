@@ -2,6 +2,179 @@
   "version": 1,
   "characters": [
     {
+      "id": "7550",
+      "name": "赤兎馬",
+      "attribute": "木",
+      "abilities": [
+        "アンチダメージウォール",
+        "アンチウィンド",
+        "友情ブースト"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7550.webp",
+      "source": "https://game.technophere.com/monst/char/7548/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "サムライ",
+      "friendship": "パワードライブ （木） 副友情 超絶拡大貫通ロックオン衝撃波 （無）",
+      "ss": "スピードとパワーがアップ＆停止後に周りにパワーフィールドを展開する 12ターン",
+      "rarity": 6,
+      "hp": 17933,
+      "attack": 18083,
+      "speed": 256.93,
+      "gaugeAbilities": [
+        "アンチワープ",
+        "アンチ転送壁"
+      ]
+    },
+    {
+      "id": "7551",
+      "name": "青海波",
+      "attribute": "闇",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7551.webp",
+      "source": "https://game.technophere.com/monst/char/7551/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "サムライ",
+      "friendship": "超強ウォールムービングバレット （闇）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15054,
+      "attack": 22315,
+      "speed": 318.07
+    },
+    {
+      "id": "7552",
+      "name": "青海波",
+      "attribute": "闇",
+      "abilities": [
+        "アンチダメージウォール",
+        "アンチ魔法陣",
+        "ダウンポジションキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7552.webp",
+      "source": "https://game.technophere.com/monst/char/7551/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "サムライ",
+      "friendship": "超強ウォールムービングバレット （闇）",
+      "ss": "貫通タイプになり、スピードとパワーがアップ＆壁にふれると反射タイプに戻る 8ターン",
+      "rarity": 6,
+      "hp": 17662,
+      "attack": 18015,
+      "speed": 278.83,
+      "gaugeAbilities": [
+        "アンチ転送壁"
+      ]
+    },
+    {
+      "id": "7554",
+      "name": "タルタロス",
+      "attribute": "木",
+      "abilities": [
+        "超マインスイーパーL",
+        "アンチ魔法陣",
+        "アンチ減速壁",
+        "友情コンボ×2 状態異常レジスト"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7554.webp",
+      "source": "https://game.technophere.com/monst/char/7553/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "神",
+      "friendship": "超強パワードライブ （木） 副友情 友スピアップ （無）",
+      "ss": "ダメージウォール/重力バリア/ワープ/地雷を無効化する 6+18ターン",
+      "rarity": 6,
+      "hp": 15358,
+      "attack": 21122,
+      "speed": 337.97,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "バリア付与"
+      ]
+    },
+    {
+      "id": "7555",
+      "name": "芙蓉",
+      "attribute": "光",
+      "abilities": [
+        "飛行",
+        "アンチ魔法陣",
+        "重力バリアキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7555.webp",
+      "source": "https://game.technophere.com/monst/char/2732/",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超バランス",
+      "race": "妖精",
+      "friendship": "超絶スパークバレット （光） 副友情 爆絶爆発 （無）",
+      "ss": "貫通タイプになり、スピードがアップ＆壁にふれると反射タイプに戻る 8+8ターン",
+      "rarity": 6,
+      "hp": 21556,
+      "attack": 22733,
+      "speed": 333.87,
+      "gaugeAbilities": [
+        "アンチ転送壁",
+        "状態異常回復"
+      ],
+      "connectAbilities": [
+        "超アンチ重力バリア",
+        "レーザーバリアキラー 条件: 妖精以外が2体以上／バランス型以外が2体以上"
+      ]
+    },
+    {
+      "id": "7556",
+      "name": "ファイト",
+      "attribute": "火",
+      "abilities": [
+        "アンチ転送壁"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7556.webp",
+      "source": "https://game.technophere.com/monst/char/7556/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "亜人",
+      "friendship": "クロス分身弾 （火）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 18940,
+      "attack": 32499,
+      "speed": 221.87
+    },
+    {
+      "id": "7557",
+      "name": "ファイト",
+      "attribute": "火",
+      "abilities": [
+        "アンチ重力バリア",
+        "アンチ転送壁",
+        "弱点キラー ゲージ倍率保持"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7557.webp",
+      "source": "https://game.technophere.com/monst/char/7556/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "亜人",
+      "friendship": "超強クロス分身弾 （火） 副友情 攻防アップ （無）",
+      "ss": "壁をすり抜けふれた最初の敵を乱打し、ふっとばす 8ターン",
+      "rarity": 6,
+      "hp": 19816,
+      "attack": 21738,
+      "speed": 199.67,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
       "id": "7558",
       "name": "西施",
       "attribute": "木",
@@ -1212,23 +1385,51 @@
       "id": "7635",
       "name": "武久火縄",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7635/#f7635",
+      "abilities": [
+        "アンチワープ",
+        "アンチ転送壁",
+        "カウンターキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7635.webp",
+      "source": "https://game.technophere.com/monst/char/7635/",
       "evolution": "進化",
       "type": "貫通",
       "style": "バランス",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "超強跳弾 （無）",
+      "ss": "スピードとパワーがアップ＆停止後に最初にふれた敵を弾速暴走で攻撃 12ターン",
+      "rarity": 6,
+      "hp": 20023,
+      "attack": 17669,
+      "speed": 285.27,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
     },
     {
       "id": "7636",
       "name": "アイリス",
       "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7636/#f7636",
+      "abilities": [
+        "アンチ重力バリア",
+        "マインスイーパーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7636.webp",
+      "source": "https://game.technophere.com/monst/char/7636/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "パワーフィールド （無）",
+      "ss": "スピードとパワーがアップ＆停止後に味方のHPと状態異常を回復 12ターン",
+      "rarity": 6,
+      "hp": 18510,
+      "attack": 17590,
+      "speed": 267.57,
+      "gaugeAbilities": [
+        "アンチワープ",
+        "回復M"
+      ]
     },
     {
       "id": "7637",
@@ -2709,83 +2910,6 @@
       "attribute": "水",
       "abilities": [],
       "source": "https://game.technophere.com/monst/char/7867/#f7868",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "7872",
-      "name": "MEMちょ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7871/#f7872",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "7875",
-      "name": "アイ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7875/#f7875",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "7877",
-      "name": "有馬かな",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7876/#f7877",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "7879",
-      "name": "MEMちょ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7878/#f7879",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "7881",
-      "name": "アクア",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7880/#f7881",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "7882",
-      "name": "黒川あかね",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7882/#f7882",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "7884",
-      "name": "ルビー",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7883/#f7884",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",

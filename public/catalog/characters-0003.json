@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "1121",
+      "name": "ポルターガイスト",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1119/#f1121",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "魔王"
+    },
+    {
       "id": "1124",
       "name": "ゴースト",
       "attribute": "光",
@@ -2332,17 +2343,6 @@
       "type": "貫通",
       "style": "スピード",
       "race": "魔族"
-    },
-    {
-      "id": "1814",
-      "name": "モロク",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1813/#f1814",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔王"
     }
   ]
 }

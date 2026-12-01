@@ -3160,15 +3160,46 @@
       "speed": 356.77
     },
     {
+      "id": "340",
+      "name": "ブラン・ゼフィール",
+      "attribute": "光",
+      "abilities": [
+        "飛行",
+        "ロボットキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/340.webp",
+      "source": "https://game.technophere.com/monst/char/340/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "ロボット",
+      "friendship": "ワンウェイレーザーM （光）",
+      "ss": "飛行形態で加速し、スピードが大アップ 12ターン",
+      "rarity": 4,
+      "hp": 5961,
+      "attack": 7937,
+      "speed": 162.47
+    },
+    {
       "id": "341",
       "name": "ブランゼフィール",
       "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/340/#f341",
+      "abilities": [
+        "飛行",
+        "ロボットキラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/341.webp",
+      "source": "https://game.technophere.com/monst/char/340/",
       "evolution": "進化",
       "type": "反射",
       "style": "砲撃",
-      "race": "ロボット"
+      "race": "ロボット",
+      "friendship": "ワンウェイレーザーL （光）",
+      "ss": "光の輝きで加速し、スピードが特大アップ 12ターン",
+      "rarity": 5,
+      "hp": 10432,
+      "attack": 13890,
+      "speed": 189.83
     },
     {
       "id": "343",
@@ -3521,17 +3552,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "幻獣"
-    },
-    {
-      "id": "453",
-      "name": "アルミラージ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/165/#f453",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
     }
   ]
 }

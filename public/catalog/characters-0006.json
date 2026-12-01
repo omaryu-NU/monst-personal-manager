@@ -2,6 +2,27 @@
   "version": 1,
   "characters": [
     {
+      "id": "2795",
+      "name": "病身の天才軍師 竹中半兵衛",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア",
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2795.webp",
+      "source": "https://game.technophere.com/monst/char/2794/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "サムライ",
+      "friendship": "次元斬 （無）",
+      "ss": "ふれた仲間を一定期間、スピードアップ 20ターン",
+      "rarity": 6,
+      "hp": 20279,
+      "attack": 27393,
+      "speed": 215.6
+    },
+    {
       "id": "2796",
       "name": "今孔明 竹中半兵衛",
       "attribute": "木",
@@ -93,6 +114,78 @@
       "speed": 401.1,
       "gaugeAbilities": [
         "アンチワープ"
+      ]
+    },
+    {
+      "id": "2800",
+      "name": "長宗我部元親",
+      "attribute": "闇",
+      "abilities": [
+        "マインスイーパーM",
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2800.webp",
+      "source": "https://game.technophere.com/monst/char/2800/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "サムライ",
+      "friendship": "防御アップ （無）",
+      "ss": "ふれた最初の敵を乱打しふっとばす＆HPを回復 12ターン",
+      "rarity": 5,
+      "hp": 16297,
+      "attack": 14242,
+      "speed": 292.23,
+      "gaugeAbilities": [
+        "底力 SSターン短縮"
+      ]
+    },
+    {
+      "id": "2801",
+      "name": "鬼若子 長宗我部元親",
+      "attribute": "闇",
+      "abilities": [
+        "マインスイーパーM",
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2801.webp",
+      "source": "https://game.technophere.com/monst/char/2800/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "サムライ",
+      "friendship": "防御アップ （無）",
+      "ss": "ふれた最初の敵を乱打しふっとばす＆HPを回復 16ターン",
+      "rarity": 6,
+      "hp": 19678,
+      "attack": 21948,
+      "speed": 291.33,
+      "gaugeAbilities": [
+        "底力 SSターン短縮"
+      ]
+    },
+    {
+      "id": "2802",
+      "name": "四国の覇者 長宗我部元親",
+      "attribute": "闇",
+      "abilities": [
+        "飛行",
+        "カウンターキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2802.webp",
+      "source": "https://game.technophere.com/monst/char/2800/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "サムライ",
+      "friendship": "攻撃アップ （無） 副友情 扇形拡散弾10 （木）",
+      "ss": "敵の弱点にヒットした際に特大ダメージを与える 16ターン",
+      "rarity": 6,
+      "hp": 14965,
+      "attack": 21973,
+      "speed": 347.17,
+      "gaugeAbilities": [
+        "底力 ダッシュ"
       ]
     },
     {
@@ -2240,50 +2333,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "妖精"
-    },
-    {
-      "id": "3543",
-      "name": "緋村剣心",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3541/#f3543",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "3545",
-      "name": "明神弥彦",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3544/#f3545",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "3547",
-      "name": "相楽左之助",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3546/#f3547",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "3549",
-      "name": "比古清十郎",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3548/#f3549",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "サムライ"
     }
   ]
 }
