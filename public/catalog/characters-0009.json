@@ -2,6 +2,57 @@
   "version": 1,
   "characters": [
     {
+      "id": "4830",
+      "name": "ビヤーキー",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4829/#f4830",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "鳥"
+    },
+    {
+      "id": "4832",
+      "name": "焔摩天廻",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3050/#f4832",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "魔王"
+    },
+    {
+      "id": "4834",
+      "name": "星海を護りし鋼鉄機巧戦姫 ナナミ",
+      "attribute": "水",
+      "abilities": [
+        "アンチワープ",
+        "SSターンアクセル"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4834.webp",
+      "source": "https://game.technophere.com/monst/char/326/",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超スピード",
+      "race": "ロボット",
+      "friendship": "超強ブレス （水） 副友情 中距離拡散弾9 （闇）",
+      "ss": "ふれた敵をふっとばす 16+4ターン",
+      "rarity": 6,
+      "hp": 19867,
+      "attack": 18432,
+      "speed": 385.33,
+      "gaugeAbilities": [
+        "アンチ魔法陣",
+        "光属性キラー"
+      ],
+      "connectAbilities": [
+        "超アンチ重力バリア",
+        "条件: 全ての種族が異なる／スピード型以外が2体以上"
+      ]
+    },
+    {
       "id": "4840",
       "name": "フォルネウス＆カシエル",
       "attribute": "火",
@@ -3294,77 +3345,6 @@
       "hp": 15668,
       "attack": 18432,
       "speed": 330.47
-    },
-    {
-      "id": "5226",
-      "name": "邪馬台国の女神 まほろば",
-      "attribute": "木",
-      "abilities": [
-        "超アンチ重力バリア",
-        "重力バリアキラー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5226.webp",
-      "source": "https://game.technophere.com/monst/char/5225/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "神",
-      "friendship": "コピー （無）",
-      "ss": "ふれた敵の数に応じて敵の攻撃ターン数を増加させる 30ターン",
-      "rarity": 6,
-      "hp": 20251,
-      "attack": 22829,
-      "speed": 324.1,
-      "gaugeAbilities": [
-        "アンチワープ",
-        "超SSターン短縮"
-      ]
-    },
-    {
-      "id": "5227",
-      "name": "狗奴国の傀儡神 まほろば",
-      "attribute": "木",
-      "abilities": [
-        "超マインスイーパーM",
-        "超アンチダメージウォール",
-        "アンチ魔法陣"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5227.webp",
-      "source": "https://game.technophere.com/monst/char/5225/",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "神",
-      "friendship": "全敵ロックオンレーザーEL （木） 副友情 チャージショット （木）",
-      "ss": "スピードとパワーがアップ＆ヒットした敵の弱点を全て出現させる 16ターン",
-      "rarity": 6,
-      "hp": 18301,
-      "attack": 25331,
-      "speed": 398.23
-    },
-    {
-      "id": "5230",
-      "name": "快活なる南の島のサンタ王 カメハメハα",
-      "attribute": "水",
-      "abilities": [
-        "アンチ減速壁",
-        "SSターン短縮 ゲージ倍率保持"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5230.webp",
-      "source": "https://game.technophere.com/monst/char/5229/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人",
-      "friendship": "超強ソリッドバレット （水） 副友情 電撃弾 （無）",
-      "ss": "スピードとパワーがアップ＆反撃モードになる 16+8ターン",
-      "rarity": 6,
-      "hp": 13831,
-      "attack": 21566,
-      "speed": 329.07,
-      "gaugeAbilities": [
-        "アンチブロック"
-      ]
     }
   ]
 }

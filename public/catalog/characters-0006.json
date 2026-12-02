@@ -2,6 +2,51 @@
   "version": 1,
   "characters": [
     {
+      "id": "2789",
+      "name": "グラトニー",
+      "attribute": "光",
+      "abilities": [
+        "マインスイーパーM",
+        "ライトポジションキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2789.webp",
+      "source": "https://game.technophere.com/monst/char/2788/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "ホムンクルス",
+      "friendship": "トライデントダンクレーザーL （光）",
+      "ss": "狙った方向を丸ごと飲み込む 18ターン",
+      "rarity": 5,
+      "hp": 14708,
+      "attack": 18374,
+      "speed": 147.97,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
+    },
+    {
+      "id": "2794",
+      "name": "竹中半兵衛",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア",
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2794.webp",
+      "source": "https://game.technophere.com/monst/char/2794/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "サムライ",
+      "friendship": "次元斬 （無）",
+      "ss": "ふれた仲間を一定期間、スピードアップ 20ターン",
+      "rarity": 5,
+      "hp": 16642,
+      "attack": 21008,
+      "speed": 212.07
+    },
+    {
       "id": "2795",
       "name": "病身の天才軍師 竹中半兵衛",
       "attribute": "木",
@@ -189,15 +234,47 @@
       ]
     },
     {
+      "id": "2803",
+      "name": "猫又",
+      "attribute": "火",
+      "abilities": [
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2803.webp",
+      "source": "https://game.technophere.com/monst/char/2803/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "race": "幻獣",
+      "friendship": "大々爆発 （無）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15990,
+      "attack": 20170,
+      "speed": 200.37
+    },
+    {
       "id": "2804",
       "name": "猫又",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2803/#f2804",
+      "abilities": [
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2804.webp",
+      "source": "https://game.technophere.com/monst/char/2803/",
       "evolution": "進化",
       "type": "反射",
       "style": "パワー",
-      "race": "幻獣"
+      "race": "幻獣",
+      "friendship": "超爆発 （無）",
+      "ss": "仲間たちを率いて敵へ撃ちこむ 26ターン",
+      "rarity": 6,
+      "hp": 22239,
+      "attack": 20744,
+      "speed": 180.87,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
     },
     {
       "id": "2807",
@@ -2298,39 +2375,6 @@
       "source": "https://game.technophere.com/monst/char/3528/#f3529",
       "evolution": "進化",
       "type": "反射",
-      "style": "バランス",
-      "race": "妖精"
-    },
-    {
-      "id": "3531",
-      "name": "センプウガー",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3530/#f3531",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "ロボット"
-    },
-    {
-      "id": "3533",
-      "name": "ドドッカリー",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3532/#f3533",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "幻獣"
-    },
-    {
-      "id": "3536",
-      "name": "ほたね",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3534/#f3536",
-      "evolution": "神化",
-      "type": "貫通",
       "style": "バランス",
       "race": "妖精"
     }

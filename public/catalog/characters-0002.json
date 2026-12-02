@@ -2,6 +2,28 @@
   "version": 1,
   "characters": [
     {
+      "id": "446",
+      "name": "バカルディ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/445/#f446",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "幻獣"
+    },
+    {
+      "id": "449",
+      "name": "スプリッツァー",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/447/#f449",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "幻獣"
+    },
+    {
       "id": "453",
       "name": "アルミラージ",
       "attribute": "木",
@@ -2298,28 +2320,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "妖精"
-    },
-    {
-      "id": "1116",
-      "name": "レギオン",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1115/#f1116",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "1118",
-      "name": "デプス",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1117/#f1118",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔族"
     }
   ]
 }

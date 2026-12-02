@@ -1,7 +1,7 @@
 {
-  "nextPage": 7,
+  "nextPage": 11,
   "totalPages": 50,
-  "lastRun": "2026-12-01T16:06:07.243935+00:00",
+  "lastRun": "2026-12-02T15:08:37.172032+00:00",
   "visitedPages": [
     1,
     2,
@@ -54,8 +54,8 @@
     49,
     50
   ],
-  "runNumber": 78,
-  "profileCursor": 384,
+  "runNumber": 79,
+  "profileCursor": 389,
   "profileRetry": {},
   "detailRefreshAfterRun": {
     "https://game.technophere.com/monst/char/9531/": 84,
@@ -188,6 +188,7 @@
     "https://game.technophere.com/monst/char/2797/",
     "https://game.technophere.com/monst/char/280/",
     "https://game.technophere.com/monst/char/2800/",
+    "https://game.technophere.com/monst/char/2803/",
     "https://game.technophere.com/monst/char/282/",
     "https://game.technophere.com/monst/char/284/",
     "https://game.technophere.com/monst/char/286/",
@@ -217,6 +218,8 @@
     "https://game.technophere.com/monst/char/336/",
     "https://game.technophere.com/monst/char/338/",
     "https://game.technophere.com/monst/char/340/",
+    "https://game.technophere.com/monst/char/342/",
+    "https://game.technophere.com/monst/char/344/",
     "https://game.technophere.com/monst/char/5085/",
     "https://game.technophere.com/monst/char/5093/",
     "https://game.technophere.com/monst/char/5097/",
@@ -291,6 +294,7 @@
     "https://game.technophere.com/monst/char/5270/",
     "https://game.technophere.com/monst/char/5272/",
     "https://game.technophere.com/monst/char/5274/",
+    "https://game.technophere.com/monst/char/5277/",
     "https://game.technophere.com/monst/char/7439/",
     "https://game.technophere.com/monst/char/7441/",
     "https://game.technophere.com/monst/char/7446/",
@@ -365,6 +369,7 @@
     "https://game.technophere.com/monst/char/7634/",
     "https://game.technophere.com/monst/char/7635/",
     "https://game.technophere.com/monst/char/7636/",
+    "https://game.technophere.com/monst/char/7638/",
     "https://game.technophere.com/monst/char/9370/",
     "https://game.technophere.com/monst/char/9372/",
     "https://game.technophere.com/monst/char/9374/",
@@ -2020,6 +2025,25 @@
     ],
     "https://game.technophere.com/monst/char/7636/": [
       "7636"
+    ],
+    "https://game.technophere.com/monst/char/342/": [
+      "342",
+      "343"
+    ],
+    "https://game.technophere.com/monst/char/2803/": [
+      "2803",
+      "2804"
+    ],
+    "https://game.technophere.com/monst/char/5277/": [
+      "5277",
+      "5278"
+    ],
+    "https://game.technophere.com/monst/char/7638/": [
+      "7638"
+    ],
+    "https://game.technophere.com/monst/char/344/": [
+      "344",
+      "345"
     ]
   }
 }

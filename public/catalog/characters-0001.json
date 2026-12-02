@@ -3202,26 +3202,86 @@
       "speed": 189.83
     },
     {
+      "id": "342",
+      "name": "グリーズ・アーム",
+      "attribute": "闇",
+      "abilities": [
+        "飛行",
+        "神キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/342.webp",
+      "source": "https://game.technophere.com/monst/char/342/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "ロボット",
+      "friendship": "ロックオン衝撃波3 （無）",
+      "ss": "死神の力で、スピードが大アップ 12ターン",
+      "rarity": 4,
+      "hp": 6302,
+      "attack": 7441,
+      "speed": 312.73
+    },
+    {
       "id": "343",
       "name": "グリーズアーム",
       "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/342/#f343",
+      "abilities": [
+        "飛行",
+        "神キラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/343.webp",
+      "source": "https://game.technophere.com/monst/char/342/",
       "evolution": "進化",
       "type": "貫通",
       "style": "スピード",
-      "race": "ロボット"
+      "race": "ロボット",
+      "friendship": "ロックオン衝撃波6 （無）",
+      "ss": "暗黒イリュージョンで、反射タイプに変化 16ターン",
+      "rarity": 5,
+      "hp": 11003,
+      "attack": 12849,
+      "speed": 345.93
+    },
+    {
+      "id": "344",
+      "name": "マチルダⅡ",
+      "attribute": "火",
+      "abilities": [
+        "ユニバキラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/344.webp",
+      "source": "https://game.technophere.com/monst/char/344/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "friendship": "ワンウェイレーザーM （火）",
+      "ss": "ふれた最初の敵を乱打し、大きな大砲で追い討ち 12ターン",
+      "rarity": 4,
+      "hp": 6873,
+      "attack": 14142,
+      "speed": 125.83
     },
     {
       "id": "345",
       "name": "チャーチル",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/344/#f345",
+      "abilities": [
+        "超アンチワープ",
+        "ユニバキラーEL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/345.webp",
+      "source": "https://game.technophere.com/monst/char/344/",
       "evolution": "進化",
       "type": "反射",
       "style": "パワー",
-      "race": "ユニオン"
+      "race": "ユニオン",
+      "friendship": "ボムスロー （無）",
+      "ss": "ふれた最初の敵を乱打し、特大ミサイルで追い討ち 14ターン",
+      "rarity": 5,
+      "hp": 11774,
+      "attack": 25033,
+      "speed": 138.9
     },
     {
       "id": "347",
@@ -3530,28 +3590,6 @@
       "type": "反射",
       "style": "パワー",
       "race": "ドラゴン"
-    },
-    {
-      "id": "446",
-      "name": "バカルディ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/445/#f446",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "幻獣"
-    },
-    {
-      "id": "449",
-      "name": "スプリッツァー",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/447/#f449",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "幻獣"
     }
   ]
 }

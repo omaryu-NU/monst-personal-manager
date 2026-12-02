@@ -2,6 +2,88 @@
   "version": 1,
   "characters": [
     {
+      "id": "7545",
+      "name": "ジョワユーズ",
+      "attribute": "光",
+      "abilities": [
+        "アンチ重力バリア",
+        "アンチワープ",
+        "魔封じM 神王封じM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7545.webp",
+      "source": "https://game.technophere.com/monst/char/7544/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "聖騎士",
+      "friendship": "超絶貫通拡散弾EL5 （光） 副友情 ユナイトブリッツ （無）",
+      "ss": "壁をすり抜けふれた最初の敵を乱打し、ふっとばす 8+12ターン",
+      "rarity": 6,
+      "hp": 16510,
+      "attack": 19831,
+      "speed": 287.6,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "ダッシュM"
+      ]
+    },
+    {
+      "id": "7547",
+      "name": "マレンゴ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7546/#f7547",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "聖騎士"
+    },
+    {
+      "id": "7548",
+      "name": "赤兎馬",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7548.webp",
+      "source": "https://game.technophere.com/monst/char/7548/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "サムライ",
+      "friendship": "超強反射増殖弾 （木）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 11263,
+      "attack": 13202,
+      "speed": 340.93
+    },
+    {
+      "id": "7549",
+      "name": "美髯公のじゃじゃ馬 赤兎馬",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア",
+        "マインスイーパーM",
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7549.webp",
+      "source": "https://game.technophere.com/monst/char/7548/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "サムライ",
+      "friendship": "超強反射増殖弾 （木）",
+      "ss": "スピードとパワーがアップ＆停止後に周りに回復フィールドを展開する 16ターン",
+      "rarity": 6,
+      "hp": 19144,
+      "attack": 17631,
+      "speed": 343.07,
+      "gaugeAbilities": [
+        "幻竜封じM ダッシュM"
+      ]
+    },
+    {
       "id": "7550",
       "name": "赤兎馬",
       "attribute": "木",
@@ -1446,12 +1528,27 @@
       "id": "7638",
       "name": "象日下部",
       "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7638/#f7638",
+      "abilities": [
+        "超アンチ重力バリア",
+        "アンチダメージウォール",
+        "ウォールブーストM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7638.webp",
+      "source": "https://game.technophere.com/monst/char/7638/",
       "evolution": "進化",
       "type": "貫通",
       "style": "スピード",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "全敵貫通分裂弾 （光）",
+      "ss": "スピードとパワーがアップ＆停止後に近くの敵を切リ離シタ宇宙で攻撃 23ターン",
+      "rarity": 6,
+      "hp": 17325,
+      "attack": 18625,
+      "speed": 345.33,
+      "gaugeAbilities": [
+        "アンチ転送壁",
+        "SSターン短縮"
+      ]
     },
     {
       "id": "7639",
@@ -2869,50 +2966,6 @@
       "evolution": "獣神化・改",
       "type": "反射",
       "style": "超砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "7861",
-      "name": "マナ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3086/#f7861",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "聖騎士"
-    },
-    {
-      "id": "7863",
-      "name": "マナ（新春）",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3814/#f7863",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "聖騎士"
-    },
-    {
-      "id": "7864",
-      "name": "マナMV",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3645/#f7864",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超砲撃",
-      "race": "聖騎士"
-    },
-    {
-      "id": "7868",
-      "name": "黒川あかね",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7867/#f7868",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
       "race": "亜人"
     }
   ]

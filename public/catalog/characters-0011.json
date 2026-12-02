@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "5710",
+      "name": "ルガッサ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5710/#f5710",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "獣"
+    },
+    {
+      "id": "5711",
+      "name": "ベリンダ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5711/#f5711",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "魔王"
+    },
+    {
+      "id": "5712",
+      "name": "ピスカス",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5712/#f5712",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "5713",
+      "name": "石神千空",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5713/#f5713",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
       "id": "5714",
       "name": "クロム",
       "attribute": "木",
@@ -2248,50 +2292,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "魔族"
-    },
-    {
-      "id": "6170",
-      "name": "魘夢",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6169/#f6170",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "6171",
-      "name": "村田",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6171/#f6171",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "6172",
-      "name": "珠世＆愈史郎",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6172/#f6172",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "魔族"
-    },
-    {
-      "id": "6173",
-      "name": "炭子＆善子＆猪子",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6173/#f6173",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
     }
   ]
 }
