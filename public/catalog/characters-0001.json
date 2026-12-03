@@ -3284,15 +3284,43 @@
       "speed": 138.9
     },
     {
+      "id": "346",
+      "name": "シェフィールド",
+      "attribute": "水",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/346.webp",
+      "source": "https://game.technophere.com/monst/char/346/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "friendship": "クロスレーザーS （水）",
+      "ss": "駆逐艦の底力で、スピードが大アップ 12ターン",
+      "rarity": 4,
+      "hp": 6681,
+      "attack": 8437,
+      "speed": 252.57
+    },
+    {
       "id": "347",
       "name": "シェフィールド",
       "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/346/#f347",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/347.webp",
+      "source": "https://game.technophere.com/monst/char/346/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "ユニオン"
+      "race": "ユニオン",
+      "friendship": "クロスレーザーM （水）",
+      "ss": "バウンドする毎に、主要兵器からミサイルを周囲に放つ 20ターン",
+      "rarity": 5,
+      "hp": 11577,
+      "attack": 14837,
+      "speed": 292.97
     },
     {
       "id": "351",
@@ -3579,17 +3607,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "魔族"
-    },
-    {
-      "id": "436",
-      "name": "キリンAS",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/435/#f436",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "ドラゴン"
     }
   ]
 }

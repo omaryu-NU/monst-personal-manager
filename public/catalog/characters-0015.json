@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "7238",
+      "name": "汗明",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7237/#f7238",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "亜人"
+    },
+    {
+      "id": "7240",
+      "name": "慶舎",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7239/#f7240",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "7242",
+      "name": "呉鳳明",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7241/#f7242",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
       "id": "7244",
       "name": "オルド",
       "attribute": "光",
@@ -2930,77 +2963,6 @@
       "hp": 18975,
       "attack": 26819,
       "speed": 190.23
-    },
-    {
-      "id": "7539",
-      "name": "コルティーナ",
-      "attribute": "闇",
-      "abilities": [
-        "アンチブロック",
-        "魔法陣ブーストM",
-        "全属性キラー バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7539.webp",
-      "source": "https://game.technophere.com/monst/char/7539/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "神",
-      "friendship": "ディバインピラー （無） 副友情 超強放電 （無）",
-      "ss": "停止後にふれた敵に白爆発で追い討ち 8+20ターン",
-      "rarity": 6,
-      "hp": 4077,
-      "attack": 6385,
-      "speed": 56.8
-    },
-    {
-      "id": "7541",
-      "name": "薄墨",
-      "attribute": "火",
-      "abilities": [
-        "超アンチ重力バリア",
-        "アンチワープ",
-        "リジェネM"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7541.webp",
-      "source": "https://game.technophere.com/monst/char/7540/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "魔人",
-      "friendship": "全敵超強毒メテオ （無） 副友情 爆絶爆発 （無）",
-      "ss": "スピードとパワーがアップ＆ふれた味方のSSターンを半分にする 16+4ターン",
-      "rarity": 6,
-      "hp": 18327,
-      "attack": 20700,
-      "speed": 369.3,
-      "gaugeAbilities": [
-        "アンチブロック",
-        "ウォールブースト"
-      ]
-    },
-    {
-      "id": "7543",
-      "name": "冷艶鋸",
-      "attribute": "水",
-      "abilities": [
-        "超アンチ重力バリア",
-        "アンチダメージウォール",
-        "マインスイーパーL",
-        "魔族キラーL"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7543.webp",
-      "source": "https://game.technophere.com/monst/char/7542/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "亜人",
-      "friendship": "超強グリッターボール （水） 副友情 防友アップ （無）",
-      "ss": "スピードとパワーがアップ＆ふれた壁すべてにヒーリングウォールを張る 12+8ターン",
-      "rarity": 6,
-      "hp": 18804,
-      "attack": 24602,
-      "speed": 359.33
     }
   ]
 }

@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "436",
+      "name": "キリンAS",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/435/#f436",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "ドラゴン"
+    },
+    {
       "id": "446",
       "name": "バカルディ",
       "attribute": "光",
@@ -2308,17 +2319,6 @@
       "evolution": "進化",
       "type": "反射",
       "style": "パワー",
-      "race": "妖精"
-    },
-    {
-      "id": "1111",
-      "name": "シルフ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1110/#f1111",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
       "race": "妖精"
     }
   ]

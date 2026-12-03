@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "4209",
+      "name": "オールマイト",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4209/#f4209",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "亜人"
+    },
+    {
+      "id": "4210",
+      "name": "イレイザーヘッド",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4210/#f4210",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "4211",
+      "name": "頑張れって感じのデク",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4211/#f4211",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
       "id": "4217",
       "name": "ネオン（ストア）",
       "attribute": "闇",
@@ -2350,39 +2383,6 @@
       "type": "貫通",
       "style": "砲撃",
       "race": "亜人"
-    },
-    {
-      "id": "4823",
-      "name": "クトゥグア",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4822/#f4823",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "幻妖"
-    },
-    {
-      "id": "4825",
-      "name": "イタクァ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4824/#f4825",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "幻妖"
-    },
-    {
-      "id": "4828",
-      "name": "ハスター",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4826/#f4828",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "幻妖"
     }
   ]
 }

@@ -2,6 +2,25 @@
   "version": 1,
   "characters": [
     {
+      "id": "2788",
+      "name": "グラトニー",
+      "attribute": "光",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2788.webp",
+      "source": "https://game.technophere.com/monst/char/2788/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "friendship": "バーティカルレーザーM （光）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 8487,
+      "attack": 15305,
+      "speed": 156.03
+    },
+    {
       "id": "2789",
       "name": "グラトニー",
       "attribute": "光",
@@ -288,26 +307,90 @@
       "race": "幻獣"
     },
     {
+      "id": "2808",
+      "name": "山姥",
+      "attribute": "木",
+      "abilities": [
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2808.webp",
+      "source": "https://game.technophere.com/monst/char/2808/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "魔族",
+      "friendship": "斬撃 （無）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 16491,
+      "attack": 13509,
+      "speed": 218.97
+    },
+    {
       "id": "2809",
       "name": "山姥",
       "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2808/#f2809",
+      "abilities": [
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2809.webp",
+      "source": "https://game.technophere.com/monst/char/2808/",
       "evolution": "進化",
       "type": "反射",
       "style": "砲撃",
-      "race": "魔族"
+      "race": "魔族",
+      "friendship": "斬撃 （無）",
+      "ss": "自身のスピードとパワーが大アップ＆ビットンに大ダメージ 21ターン",
+      "rarity": 6,
+      "hp": 20141,
+      "attack": 15054,
+      "speed": 197.7,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
+    },
+    {
+      "id": "2810",
+      "name": "小豆あらい",
+      "attribute": "光",
+      "abilities": [
+        "幻獣キラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2810.webp",
+      "source": "https://game.technophere.com/monst/char/2810/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ロボット",
+      "friendship": "ワンウェイレーザーM （光）",
+      "ss": "ふれた最初の敵を乱打し、レーザーで追い討ち 12ターン",
+      "rarity": 4,
+      "hp": 5373,
+      "attack": 5357,
+      "speed": 198
     },
     {
       "id": "2811",
       "name": "小豆あらい",
       "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2810/#f2811",
+      "abilities": [
+        "幻獣キラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2811.webp",
+      "source": "https://game.technophere.com/monst/char/2810/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "ロボット"
+      "race": "ロボット",
+      "friendship": "ワンウェイレーザーL （光）",
+      "ss": "ふれた最初の敵を乱打し、レーザーで追い討ち 12ターン",
+      "rarity": 5,
+      "hp": 9406,
+      "attack": 8065,
+      "speed": 231.37,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
     },
     {
       "id": "2814",
@@ -2344,39 +2427,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "亜人"
-    },
-    {
-      "id": "3514",
-      "name": "デスガン",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3513/#f3514",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "3516",
-      "name": "ユウキ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3515/#f3516",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "妖精"
-    },
-    {
-      "id": "3529",
-      "name": "ストロング志賀井",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3528/#f3529",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "妖精"
     }
   ]
 }

@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "5705",
+      "name": "コンブリット",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5704/#f5705",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "聖騎士"
+    },
+    {
+      "id": "5707",
+      "name": "リドリゲ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5706/#f5707",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "獣"
+    },
+    {
+      "id": "5709",
+      "name": "サージョンキリー",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5708/#f5709",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
       "id": "5710",
       "name": "ルガッサ",
       "attribute": "木",
@@ -2259,39 +2292,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "亜人"
-    },
-    {
-      "id": "6160",
-      "name": "蜘蛛の鬼",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6159/#f6160",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "6164",
-      "name": "堕姫",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6163/#f6164",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "6168",
-      "name": "お堂の鬼",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6167/#f6168",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "魔族"
     }
   ]
 }

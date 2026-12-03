@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "1111",
+      "name": "シルフ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1110/#f1111",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "妖精"
+    },
+    {
       "id": "1116",
       "name": "レギオン",
       "attribute": "火",
@@ -2332,17 +2343,6 @@
       "type": "反射",
       "style": "パワー",
       "race": "聖騎士"
-    },
-    {
-      "id": "1799",
-      "name": "マックスむらい",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1798/#f1799",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
     }
   ]
 }
