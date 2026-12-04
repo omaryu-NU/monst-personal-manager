@@ -3363,15 +3363,45 @@
       "speed": 371.8
     },
     {
+      "id": "350",
+      "name": "フェアリーTSR",
+      "attribute": "光",
+      "abilities": [
+        "飛行",
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/350.webp",
+      "source": "https://game.technophere.com/monst/char/350/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "friendship": "白爆発S （無）",
+      "ss": "空軍の力で、パワーが大アップ 12ターン",
+      "rarity": 4,
+      "hp": 7451,
+      "attack": 6710,
+      "speed": 152.5
+    },
+    {
       "id": "351",
       "name": "フェアリーTSR",
       "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/350/#f351",
+      "abilities": [
+        "飛行",
+        "超アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/351.webp",
+      "source": "https://game.technophere.com/monst/char/350/",
       "evolution": "進化",
       "type": "反射",
       "style": "砲撃",
-      "race": "ユニオン"
+      "race": "ユニオン",
+      "friendship": "バウンドボム （無）",
+      "ss": "ミサイル爆弾で、敵の装備に大ダメージ 18ターン",
+      "rarity": 5,
+      "hp": 13040,
+      "attack": 11744,
+      "speed": 178.2
     },
     {
       "id": "355",
@@ -3614,17 +3644,6 @@
       "type": "貫通",
       "style": "スピード",
       "race": "魔族"
-    },
-    {
-      "id": "428",
-      "name": "ビゼラー",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/427/#f428",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "幻獣"
     }
   ]
 }

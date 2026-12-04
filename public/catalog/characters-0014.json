@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "6889",
+      "name": "ガビル",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/6888/#f6889",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "魔族"
+    },
+    {
+      "id": "6891",
+      "name": "ゲルド",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/6890/#f6891",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔族"
+    },
+    {
+      "id": "6893",
+      "name": "ラミリス",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/6892/#f6893",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "妖精"
+    },
+    {
       "id": "6895",
       "name": "フォビオ",
       "attribute": "闇",
@@ -2197,39 +2230,6 @@
       "type": "反射",
       "style": "超砲撃",
       "race": "魔王"
-    },
-    {
-      "id": "7219",
-      "name": "雑賀孫市",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3870/#f7219",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "サムライ"
-    },
-    {
-      "id": "7221",
-      "name": "チコレット",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7220/#f7221",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "7222",
-      "name": "如意棒",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2373/#f7222",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超パワー",
-      "race": "魔族"
     }
   ]
 }

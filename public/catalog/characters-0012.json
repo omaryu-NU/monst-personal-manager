@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "6141",
+      "name": "サマ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/6140/#f6141",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "幻妖"
+    },
+    {
+      "id": "6142",
+      "name": "チンギスハン",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/825/#f6142",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超パワー",
+      "race": "魔人"
+    },
+    {
+      "id": "6143",
+      "name": "ジュリエット",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1194/#f6143",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超砲撃",
+      "race": "魔王"
+    },
+    {
       "id": "6144",
       "name": "ジュリエット（クリスマス）",
       "attribute": "光",
@@ -2166,39 +2199,6 @@
       "evolution": "進化",
       "type": "貫通",
       "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "6518",
-      "name": "フガン",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6517/#f6518",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "6520",
-      "name": "クリーム",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6519/#f6520",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "6524",
-      "name": "ジェイク",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6523/#f6524",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
       "race": "亜人"
     }
   ]

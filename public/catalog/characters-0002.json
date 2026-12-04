@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "428",
+      "name": "ビゼラー",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/427/#f428",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "幻獣"
+    },
+    {
       "id": "431",
       "name": "ロリポップ",
       "attribute": "火",
@@ -2305,17 +2316,6 @@
       "attribute": "光",
       "abilities": [],
       "source": "https://game.technophere.com/monst/char/1098/#f1098",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "1099",
-      "name": "TMNT ドナテロ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1099/#f1099",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",

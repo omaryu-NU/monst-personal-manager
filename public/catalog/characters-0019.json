@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "8488",
+      "name": "梃子場亜流太",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5346/#f8488",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超スピード",
+      "race": "サムライ"
+    },
+    {
+      "id": "8490",
+      "name": "三途α",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8489/#f8490",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "8492",
+      "name": "物干し竿α",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8491/#f8492",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "8494",
+      "name": "チヨα",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8493/#f8494",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "亜人"
+    },
+    {
       "id": "8497",
       "name": "祝面",
       "attribute": "火",
@@ -2322,65 +2366,6 @@
       "evolution": "神化",
       "type": "反射",
       "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "8787",
-      "name": "コカゲ",
-      "attribute": "木",
-      "abilities": [
-        "マインスイーパーM",
-        "超レーザーストップM"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8787.webp",
-      "source": "https://game.technophere.com/monst/char/5101/",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超砲撃",
-      "race": "ロボット",
-      "friendship": "8方向ウィンドミル （木） 副友情 超絶防御ダウンブラスト （無）",
-      "ss": "ふれた最初の敵を乱打&一定期間、反撃モードになる 8+8ターン",
-      "rarity": 6,
-      "hp": 17933,
-      "attack": 25996,
-      "speed": 416.77,
-      "connectAbilities": [
-        "超アンチウィンド",
-        "超アンチ減速壁",
-        "条件: ロボット以外が2体以上／砲撃型以外が2体以上"
-      ]
-    },
-    {
-      "id": "8788",
-      "name": "浜路",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5873/#f8788",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "8790",
-      "name": "サバイール",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8789/#f8790",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "幻妖"
-    },
-    {
-      "id": "8791",
-      "name": "時透無一郎",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7148/#f8791",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
       "race": "亜人"
     }
   ]

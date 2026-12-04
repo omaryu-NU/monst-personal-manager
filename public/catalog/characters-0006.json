@@ -2,6 +2,25 @@
   "version": 1,
   "characters": [
     {
+      "id": "2784",
+      "name": "キング・ブラッドレイ",
+      "attribute": "光",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2784.webp",
+      "source": "https://game.technophere.com/monst/char/2784/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "friendship": "次元斬 （無）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15548,
+      "attack": 15847,
+      "speed": 288.73
+    },
+    {
       "id": "2785",
       "name": "大総統 キング・ブラッドレイ",
       "attribute": "光",
@@ -501,15 +520,47 @@
       ]
     },
     {
+      "id": "2815",
+      "name": "クィーン・スプラティア",
+      "attribute": "光",
+      "abilities": [
+        "ドラゴンキラー ロボットキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2815.webp",
+      "source": "https://game.technophere.com/monst/char/2815/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "エナジーサークルS （光）",
+      "ss": "自身のスピード＆パワーがアップ＆反撃モードになる 16ターン",
+      "rarity": 5,
+      "hp": 13555,
+      "attack": 9854,
+      "speed": 297.27
+    },
+    {
       "id": "2816",
       "name": "クィーンスプラティア",
       "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2815/#f2816",
+      "abilities": [
+        "ドラゴンキラーM ロボットキラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2816.webp",
+      "source": "https://game.technophere.com/monst/char/2815/",
       "evolution": "進化",
       "type": "反射",
       "style": "スピード",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "エナジーサークルM （光）",
+      "ss": "自身のスピード＆パワーがアップ＆反撃モードになる 16ターン",
+      "rarity": 6,
+      "hp": 17584,
+      "attack": 13160,
+      "speed": 299.13,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
     },
     {
       "id": "2818",
@@ -2458,28 +2509,6 @@
       "type": "反射",
       "style": "砲撃",
       "race": "亜人"
-    },
-    {
-      "id": "3498",
-      "name": "リーファ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3497/#f3498",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "妖精"
-    },
-    {
-      "id": "3505",
-      "name": "ユージーン",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3504/#f3505",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "妖精"
     }
   ]
 }

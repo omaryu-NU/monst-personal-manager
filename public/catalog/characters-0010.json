@@ -2,6 +2,49 @@
   "version": 1,
   "characters": [
     {
+      "id": "5214",
+      "name": "コクスティア",
+      "attribute": "火",
+      "abilities": [
+        "マインスイーパーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5214.webp",
+      "source": "https://game.technophere.com/monst/char/5212/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔人",
+      "friendship": "気弾 （火） 副友情 毒メテオ （無）",
+      "ss": "ふれた敵で爆発し、周囲の敵を巻き込み大ダメージ 20ターン",
+      "rarity": 6,
+      "hp": 19414,
+      "attack": 16998,
+      "speed": 263.7,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "5215",
+      "name": "クルーディル",
+      "attribute": "光",
+      "abilities": [
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5215.webp",
+      "source": "https://game.technophere.com/monst/char/5215/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔人",
+      "friendship": "三反射分裂弾 （光）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 16693,
+      "attack": 16708,
+      "speed": 279.83
+    },
+    {
       "id": "5216",
       "name": "クルーディル",
       "attribute": "光",
@@ -1107,15 +1150,48 @@
       ]
     },
     {
+      "id": "5291",
+      "name": "グラウソン",
+      "attribute": "木",
+      "abilities": [
+        "回復S"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5291.webp",
+      "source": "https://game.technophere.com/monst/char/5291/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "獣",
+      "friendship": "中距離毒拡散弾9 （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 16426,
+      "attack": 17435,
+      "speed": 240.83
+    },
+    {
       "id": "5292",
       "name": "グラウソン",
       "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5291/#f5292",
+      "abilities": [
+        "アンチワープ",
+        "回復S"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5292.webp",
+      "source": "https://game.technophere.com/monst/char/5291/",
       "evolution": "進化",
       "type": "反射",
       "style": "砲撃",
-      "race": "獣"
+      "race": "獣",
+      "friendship": "中距離毒拡散弾9 （無）",
+      "ss": "ふれた最初の敵を乱打し、ふっとばす＆HPを回復 20ターン",
+      "rarity": 6,
+      "hp": 19236,
+      "attack": 16302,
+      "speed": 224.43,
+      "gaugeAbilities": [
+        "アンチ減速壁"
+      ]
     },
     {
       "id": "5297",
@@ -2804,39 +2880,6 @@
       "type": "反射",
       "style": "砲撃",
       "race": "サムライ"
-    },
-    {
-      "id": "5685",
-      "name": "三毛乃",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5684/#f5685",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "5687",
-      "name": "火天狗",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5686/#f5687",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔人"
-    },
-    {
-      "id": "5689",
-      "name": "バローニャ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5688/#f5689",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "聖騎士"
     }
   ]
 }

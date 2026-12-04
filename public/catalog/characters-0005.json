@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "2466",
+      "name": "モスキート",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2465/#f2466",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "幻獣"
+    },
+    {
       "id": "2469",
       "name": "プラム",
       "attribute": "火",
@@ -3878,25 +3889,6 @@
         "アンチ転送壁",
         "SSターン短縮"
       ]
-    },
-    {
-      "id": "2784",
-      "name": "キング・ブラッドレイ",
-      "attribute": "光",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2784.webp",
-      "source": "https://game.technophere.com/monst/char/2784/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "friendship": "次元斬 （無）",
-      "ss": "自身のスピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 15548,
-      "attack": 15847,
-      "speed": 288.73
     }
   ]
 }

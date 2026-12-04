@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "7219",
+      "name": "雑賀孫市",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3870/#f7219",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "サムライ"
+    },
+    {
+      "id": "7221",
+      "name": "チコレット",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7220/#f7221",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "7222",
+      "name": "如意棒",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2373/#f7222",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超パワー",
+      "race": "魔族"
+    },
+    {
       "id": "7225",
       "name": "ビデルザ",
       "attribute": "闇",
@@ -2869,76 +2902,6 @@
       "hp": 6195,
       "attack": 7356,
       "speed": 252.47
-    },
-    {
-      "id": "7529",
-      "name": "重面春太",
-      "attribute": "光",
-      "abilities": [
-        "アンチ魔法陣",
-        "アンチ減速壁",
-        "友情ブースト シールドモード"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7529.webp",
-      "source": "https://game.technophere.com/monst/char/7528/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人",
-      "friendship": "超強ブーメラン （無）",
-      "ss": "スピードとパワーがアップ＆停止後に弱った敵に剣が落ちてくる 12ターン",
-      "rarity": 5,
-      "hp": 10738,
-      "attack": 9071,
-      "speed": 252.37,
-      "gaugeAbilities": [
-        "連撃キラーM"
-      ]
-    },
-    {
-      "id": "7530",
-      "name": "疱瘡神",
-      "attribute": "闇",
-      "abilities": [
-        "アンチワープ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7530.webp",
-      "source": "https://game.technophere.com/monst/char/7530/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人",
-      "friendship": "超絶貫通毒ロックオン衝撃波6 （無）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 16951,
-      "attack": 14635,
-      "speed": 215.53
-    },
-    {
-      "id": "7531",
-      "name": "疱瘡神",
-      "attribute": "闇",
-      "abilities": [
-        "アンチダメージウォール",
-        "アンチワープ",
-        "レーザーストップ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7531.webp",
-      "source": "https://game.technophere.com/monst/char/7530/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人",
-      "friendship": "超絶貫通毒ロックオン衝撃波6 （無）",
-      "ss": "スピードとパワーがアップ＆停止後にHPが多い敵を攻撃 20ターン",
-      "rarity": 6,
-      "hp": 19073,
-      "attack": 17063,
-      "speed": 263.2,
-      "gaugeAbilities": [
-        "アンチ減速壁"
-      ]
     }
   ]
 }
