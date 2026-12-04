@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "2469",
+      "name": "プラム",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2468/#f2469",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "妖精"
+    },
+    {
+      "id": "2473",
+      "name": "オラゴンテレビちゃん",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2472/#f2473",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ロボット"
+    },
+    {
+      "id": "2479",
+      "name": "バッツ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2478/#f2479",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
       "id": "2481",
       "name": "ヴァン",
       "attribute": "木",
@@ -3864,71 +3897,6 @@
       "hp": 15548,
       "attack": 15847,
       "speed": 288.73
-    },
-    {
-      "id": "2785",
-      "name": "大総統 キング・ブラッドレイ",
-      "attribute": "光",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2785.webp",
-      "source": "https://game.technophere.com/monst/char/2784/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "friendship": "次元斬 （無）",
-      "ss": "自身のスピードがアップ＆弱点ヒットで大ダメージを与える剣で攻撃 23ターン",
-      "rarity": 6,
-      "hp": 20343,
-      "attack": 16489,
-      "speed": 269,
-      "gaugeAbilities": [
-        "アンチ魔法陣"
-      ]
-    },
-    {
-      "id": "2786",
-      "name": "グリード",
-      "attribute": "闇",
-      "abilities": [
-        "全属性耐性"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2786.webp",
-      "source": "https://game.technophere.com/monst/char/2786/",
-      "evolution": "進化前",
-      "type": "貫通",
-      "style": "スピード",
-      "friendship": "毒拡散8 （無）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 16293,
-      "attack": 9463,
-      "speed": 372.63
-    },
-    {
-      "id": "2787",
-      "name": "グリード",
-      "attribute": "闇",
-      "abilities": [
-        "アンチダメージウォール",
-        "レフトポジションキラー 全属性耐性"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2787.webp",
-      "source": "https://game.technophere.com/monst/char/2786/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "ホムンクルス",
-      "friendship": "超絶毒拡散16 （無）",
-      "ss": "スピードとパワーがアップ＆一定期間、力を増強 16ターン",
-      "rarity": 6,
-      "hp": 21616,
-      "attack": 18917,
-      "speed": 296.17,
-      "gaugeAbilities": [
-        "アンチ転送壁"
-      ]
     }
   ]
 }

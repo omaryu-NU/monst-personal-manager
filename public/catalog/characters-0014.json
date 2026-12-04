@@ -2,6 +2,113 @@
   "version": 1,
   "characters": [
     {
+      "id": "6895",
+      "name": "フォビオ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/6894/#f6895",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "魔族"
+    },
+    {
+      "id": "6897",
+      "name": "ミリム",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/6896/#f6897",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔王"
+    },
+    {
+      "id": "6899",
+      "name": "まほろば",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア",
+        "超アンチダメージウォール",
+        "超マインスイーパーM",
+        "アンチ魔法陣"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6899.webp",
+      "source": "https://game.technophere.com/monst/char/5225/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "神",
+      "friendship": "クイックチャージショット （木） 副友情 全敵貫通分裂弾 （木）",
+      "ss": "スピードがアップ＆ヒットした敵の弱点の効果を大アップさせる 12+8ターン",
+      "rarity": 6,
+      "hp": 18301,
+      "attack": 20694,
+      "speed": 406.17,
+      "gaugeAbilities": [
+        "バイタルキラーM シールドブレイカー"
+      ]
+    },
+    {
+      "id": "6900",
+      "name": "織田信長X",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/368/#f6900",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超バランス",
+      "race": "サムライ"
+    },
+    {
+      "id": "6901",
+      "name": "織田信長X（バレンタイン）",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3181/#f6901",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超バランス",
+      "race": "サムライ"
+    },
+    {
+      "id": "6902",
+      "name": "織田信長",
+      "attribute": "闇",
+      "abilities": [
+        "超アンチダメージウォール",
+        "超マインスイーパー",
+        "レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6902.webp",
+      "source": "https://game.technophere.com/monst/char/311/",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超バランス",
+      "race": "サムライ",
+      "friendship": "貫通ターゲットロックオン衝撃波4 （闇） 副友情 爆絶斬撃 （無）",
+      "ss": "5人に分身＆天下一のカリスマで仲間たちを率いて敵へ撃ちこむ 16+8ターン",
+      "rarity": 6,
+      "hp": 18697,
+      "attack": 29679,
+      "speed": 309.4,
+      "connectAbilities": [
+        "魔法陣ブースト",
+        "カウンターキラー 条件: サムライ以外が2体以上／貫通が2体以上"
+      ]
+    },
+    {
+      "id": "6903",
+      "name": "織田信長（バレンタイン）",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3180/#f6903",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超バランス",
+      "race": "サムライ"
+    },
+    {
       "id": "6904",
       "name": "ダイヤモンド",
       "attribute": "光",
@@ -2123,83 +2230,6 @@
       "type": "貫通",
       "style": "超パワー",
       "race": "魔族"
-    },
-    {
-      "id": "7225",
-      "name": "ビデルザ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7223/#f7225",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "7227",
-      "name": "王賁",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7226/#f7227",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "7229",
-      "name": "信",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7228/#f7229",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "7231",
-      "name": "蒙恬",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7230/#f7231",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "7233",
-      "name": "羌瘣",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7232/#f7233",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "7235",
-      "name": "王騎",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7234/#f7235",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "7236",
-      "name": "楊端和",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7236/#f7236",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "亜人"
     }
   ]
 }

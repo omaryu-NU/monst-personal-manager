@@ -3323,6 +3323,46 @@
       "speed": 292.97
     },
     {
+      "id": "348",
+      "name": "ワイルドキャット",
+      "attribute": "木",
+      "abilities": [
+        "飛行",
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/348.webp",
+      "source": "https://game.technophere.com/monst/char/348/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "friendship": "バーティカルレーザーL （木）",
+      "ss": "空軍の命令と共に、仲間を弾いて敵へ撃ちこむ 24ターン",
+      "rarity": 5,
+      "hp": 9575,
+      "attack": 13492,
+      "speed": 335.23
+    },
+    {
+      "id": "349",
+      "name": "コルセア",
+      "attribute": "木",
+      "abilities": [
+        "飛行",
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/349.webp",
+      "source": "https://game.technophere.com/monst/char/348/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "friendship": "反射クロスレーザーL （木）",
+      "ss": "空軍の命令と共に、仲間を弾いて敵へ撃ちこむ 26ターン",
+      "rarity": 6,
+      "hp": 15015,
+      "attack": 20531,
+      "speed": 371.8
+    },
+    {
       "id": "351",
       "name": "フェアリーTSR",
       "attribute": "光",
@@ -3585,28 +3625,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "幻獣"
-    },
-    {
-      "id": "431",
-      "name": "ロリポップ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/430/#f431",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "434",
-      "name": "バクーレン",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/419/#f434",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
     }
   ]
 }

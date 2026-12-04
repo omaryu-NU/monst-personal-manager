@@ -2,6 +2,102 @@
   "version": 1,
   "characters": [
     {
+      "id": "8497",
+      "name": "祝面",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8495/#f8497",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "魔族"
+    },
+    {
+      "id": "8499",
+      "name": "マリザーリ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8498/#f8499",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "魔人"
+    },
+    {
+      "id": "8501",
+      "name": "奈々花ほうる",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8500/#f8501",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "8502",
+      "name": "紫苑",
+      "attribute": "火",
+      "abilities": [
+        "アンチダメージウォール",
+        "木属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8502.webp",
+      "source": "https://game.technophere.com/monst/char/2726/",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超バランス",
+      "race": "妖精",
+      "friendship": "超強反射クロスレーザーEL （火） 副友情 爆絶爆発 （無）",
+      "ss": "味方を率いて敵へ撃ちこむ 12+8ターン",
+      "rarity": 6,
+      "hp": 21253,
+      "attack": 23375,
+      "speed": 354.13,
+      "gaugeAbilities": [
+        "アンチ減速床",
+        "回復M"
+      ],
+      "connectAbilities": [
+        "超アンチワープ",
+        "マインスイーパーM",
+        "ユニバキラーL 条件: 妖精以外が1体以上／バランス型以外が1体以上"
+      ]
+    },
+    {
+      "id": "8503",
+      "name": "包青天",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/6062/#f8503",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "8504",
+      "name": "テンペスト",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4421/#f8504",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "8506",
+      "name": "シュリン＆ガーラ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8505/#f8506",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "幻妖"
+    },
+    {
       "id": "8508",
       "name": "スケアトラ",
       "attribute": "木",
@@ -2285,83 +2381,6 @@
       "evolution": "獣神化・改",
       "type": "反射",
       "style": "超バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "8792",
-      "name": "甘露寺蜜璃",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7150/#f8792",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超パワー",
-      "race": "亜人"
-    },
-    {
-      "id": "8793",
-      "name": "炭治郎＆禰豆子",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7152/#f8793",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "8795",
-      "name": "我妻善逸",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8794/#f8795",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "8797",
-      "name": "炭治郎＆義勇",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8796/#f8797",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "8799",
-      "name": "不死川実弥",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8798/#f8799",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "8801",
-      "name": "栗花落カナヲ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8800/#f8801",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "8803",
-      "name": "伊黒小芭内",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8802/#f8803",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
       "race": "亜人"
     }
   ]

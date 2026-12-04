@@ -2,6 +2,83 @@
   "version": 1,
   "characters": [
     {
+      "id": "8178",
+      "name": "ミサカ妹",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8178/#f8178",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "8179",
+      "name": "婚后光子",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8179/#f8179",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "8180",
+      "name": "ヴァルキリー",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/386/#f8180",
+      "evolution": "真獣神化",
+      "type": "反射",
+      "style": "超バランス",
+      "race": "神"
+    },
+    {
+      "id": "8181",
+      "name": "クエリー",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3193/#f8181",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超砲撃",
+      "race": "コスモ"
+    },
+    {
+      "id": "8182",
+      "name": "アクセラレータ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8182/#f8182",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "8184",
+      "name": "マジカルメルルンず",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8183/#f8184",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
+      "id": "8185",
+      "name": "グィネヴィア",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2452/#f8185",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超バランス",
+      "race": "亜人"
+    },
+    {
       "id": "8186",
       "name": "グィネヴィア（クリスマス）",
       "attribute": "水",
@@ -1291,12 +1368,31 @@
       "id": "8365",
       "name": "フランクリン",
       "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5287/#f8365",
+      "abilities": [
+        "アンチ重力バリア",
+        "アンチワープ",
+        "SSターンアクセル"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8365.webp",
+      "source": "https://game.technophere.com/monst/char/5287/",
       "evolution": "獣神化・改",
       "type": "貫通",
       "style": "超スピード",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "超強放電 （無） 副友情 超強ウォールボム （無）",
+      "ss": "スピードがアップ＆周りに電気攻撃 8+20ターン",
+      "rarity": 6,
+      "hp": 19004,
+      "attack": 21647,
+      "speed": 449.37,
+      "gaugeAbilities": [
+        "ダッシュM"
+      ],
+      "connectAbilities": [
+        "超マインスイーパーL",
+        "アンチ減速壁",
+        "友情コンボ×2 条件: 亜人以外が1体以上／スピード型以外が1体以上"
+      ]
     },
     {
       "id": "8366",
@@ -2276,102 +2372,6 @@
       "type": "反射",
       "style": "パワー",
       "race": "亜人"
-    },
-    {
-      "id": "8497",
-      "name": "祝面",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8495/#f8497",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "魔族"
-    },
-    {
-      "id": "8499",
-      "name": "マリザーリ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8498/#f8499",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "魔人"
-    },
-    {
-      "id": "8501",
-      "name": "奈々花ほうる",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8500/#f8501",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "8502",
-      "name": "紫苑",
-      "attribute": "火",
-      "abilities": [
-        "アンチダメージウォール",
-        "木属性耐性"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8502.webp",
-      "source": "https://game.technophere.com/monst/char/2726/",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "妖精",
-      "friendship": "超強反射クロスレーザーEL （火） 副友情 爆絶爆発 （無）",
-      "ss": "味方を率いて敵へ撃ちこむ 12+8ターン",
-      "rarity": 6,
-      "hp": 21253,
-      "attack": 23375,
-      "speed": 354.13,
-      "gaugeAbilities": [
-        "アンチ減速床",
-        "回復M"
-      ],
-      "connectAbilities": [
-        "超アンチワープ",
-        "マインスイーパーM",
-        "ユニバキラーL 条件: 妖精以外が1体以上／バランス型以外が1体以上"
-      ]
-    },
-    {
-      "id": "8503",
-      "name": "包青天",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6062/#f8503",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "8504",
-      "name": "テンペスト",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4421/#f8504",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "8506",
-      "name": "シュリン＆ガーラ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8505/#f8506",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "幻妖"
     }
   ]
 }
