@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "1090",
+      "name": "三宅タカト",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1090/#f1090",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
       "id": "1092",
       "name": "モンストテレビちゃん",
       "attribute": "火",
@@ -2352,17 +2363,6 @@
       "type": "反射",
       "style": "パワー",
       "race": "亜人"
-    },
-    {
-      "id": "1759",
-      "name": "孫策",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1758/#f1759",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "サムライ"
     }
   ]
 }

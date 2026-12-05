@@ -2,6 +2,29 @@
   "version": 1,
   "characters": [
     {
+      "id": "2777",
+      "name": "ウィンリィ",
+      "attribute": "光",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2777.webp",
+      "source": "https://game.technophere.com/monst/char/2777/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "十字レーザーM （光）",
+      "ss": "ふれた敵のレーザーバリアを3ターン消滅させる 18ターン",
+      "rarity": 5,
+      "hp": 12935,
+      "attack": 9019,
+      "speed": 218.17,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
       "id": "2778",
       "name": "スカー",
       "attribute": "火",
@@ -824,15 +847,46 @@
       ]
     },
     {
+      "id": "2823",
+      "name": "八九寺真宵",
+      "attribute": "木",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2823.webp",
+      "source": "https://game.technophere.com/monst/char/2823/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "砲撃",
+      "friendship": "超強ホーミング4 （木）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 16664,
+      "attack": 9326,
+      "speed": 288.67
+    },
+    {
       "id": "2824",
       "name": "八九寺真宵",
       "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2823/#f2824",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2824.webp",
+      "source": "https://game.technophere.com/monst/char/2823/",
       "evolution": "進化",
       "type": "貫通",
       "style": "砲撃",
-      "race": "怪異"
+      "race": "怪異",
+      "friendship": "超強ホーミング8 （木）",
+      "ss": "最初に触れた壁にヒーリングウォールを張る 19ターン",
+      "rarity": 6,
+      "hp": 20353,
+      "attack": 12083,
+      "speed": 260.57,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
     },
     {
       "id": "2827",
@@ -2614,28 +2668,6 @@
       "type": "反射",
       "style": "砲撃",
       "race": "神"
-    },
-    {
-      "id": "3454",
-      "name": "司馬懿SP",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2341/#f3454",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "3455",
-      "name": "マグメルSP",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2548/#f3455",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
     }
   ]
 }

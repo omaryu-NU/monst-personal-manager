@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "6106",
+      "name": "ベルゼブブ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/626/#f6106",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超スピード",
+      "race": "魔王"
+    },
+    {
+      "id": "6107",
+      "name": "ヒュース",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5321/#f6107",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "ボーダー隊員"
+    },
+    {
+      "id": "6109",
+      "name": "ピリカ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/6108/#f6109",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "亜人"
+    },
+    {
+      "id": "6110",
+      "name": "出雲",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1129/#f6110",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超バランス",
+      "race": "魔族"
+    },
+    {
       "id": "6111",
       "name": "雪舟",
       "attribute": "木",
@@ -2170,50 +2214,6 @@
       "evolution": "進化",
       "type": "貫通",
       "style": "パワー",
-      "race": "亜人"
-    },
-    {
-      "id": "6488",
-      "name": "ハンコック",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6488/#f6488",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "6489",
-      "name": "ドフラミンゴ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6489/#f6489",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "6490",
-      "name": "ミホーク",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6490/#f6490",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "6491",
-      "name": "ウタ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6491/#f6491",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
       "race": "亜人"
     }
   ]

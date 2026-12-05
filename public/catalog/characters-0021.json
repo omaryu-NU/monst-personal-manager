@@ -2,6 +2,72 @@
   "version": 1,
   "characters": [
     {
+      "id": "9062",
+      "name": "井伊直弼",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/9060/#f9062",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "サムライ"
+    },
+    {
+      "id": "9063",
+      "name": "マスターコーヴ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5447/#f9063",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超バランス",
+      "race": "獣"
+    },
+    {
+      "id": "9065",
+      "name": "アフェレデイン",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/9064/#f9065",
+      "evolution": "真獣神化",
+      "type": "反射",
+      "style": "超パワー",
+      "race": "幻妖"
+    },
+    {
+      "id": "9066",
+      "name": "コーヒーブレイクオラゴン",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/9066/#f9066",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "ドラゴン"
+    },
+    {
+      "id": "9069",
+      "name": "ミライ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/9067/#f9069",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "9070",
+      "name": "モグディガー",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2428/#f9070",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超バランス",
+      "race": "ロボット"
+    },
+    {
       "id": "9071",
       "name": "ジークフリート",
       "attribute": "闇",
@@ -2265,90 +2331,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "聖域の狩人"
-    },
-    {
-      "id": "9351",
-      "name": "エシカル",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/9351/#f9351",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "聖域の狩人"
-    },
-    {
-      "id": "9352",
-      "name": "テンリン",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/9352/#f9352",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "神獣"
-    },
-    {
-      "id": "9353",
-      "name": "竹中半兵衛",
-      "attribute": "木",
-      "abilities": [
-        "超アンチ重力バリア",
-        "超アンチウィンド",
-        "ゲージ倍率保持"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9353.webp",
-      "source": "https://game.technophere.com/monst/char/2794/",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超パワー",
-      "race": "サムライ",
-      "friendship": "超強全敵貫通ロックオン衝撃波3 （木） 副友情 爆絶爆発 （無）",
-      "ss": "スピードとパワーがアップ＆ふれた敵の攻撃力を吸収する 8+8ターン",
-      "rarity": 6,
-      "hp": 22413,
-      "attack": 26138,
-      "speed": 269.87,
-      "gaugeAbilities": [
-        "アンチブロック",
-        "アンチ転送壁"
-      ],
-      "connectAbilities": [
-        "妖精キラーM 魔王キラーM 幻竜封じM 条件: パワー型以外が2体以上／合計ラック100以上"
-      ]
-    },
-    {
-      "id": "9355",
-      "name": "ヴェイン",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/9354/#f9355",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "幻妖"
-    },
-    {
-      "id": "9357",
-      "name": "アンドロイドダイナーα",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/9356/#f9357",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "ロボット"
-    },
-    {
-      "id": "9359",
-      "name": "風火輪α",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/9358/#f9359",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "妖精"
     }
   ]
 }

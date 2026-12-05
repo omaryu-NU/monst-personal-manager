@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "2440",
+      "name": "モンストバタフライ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2439/#f2440",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "聖騎士"
+    },
+    {
       "id": "2443",
       "name": "ケビン緑川",
       "attribute": "木",
@@ -3799,29 +3810,6 @@
       "speed": 290.97,
       "gaugeAbilities": [
         "獣キラー"
-      ]
-    },
-    {
-      "id": "2777",
-      "name": "ウィンリィ",
-      "attribute": "光",
-      "abilities": [
-        "マインスイーパー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2777.webp",
-      "source": "https://game.technophere.com/monst/char/2777/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "十字レーザーM （光）",
-      "ss": "ふれた敵のレーザーバリアを3ターン消滅させる 18ターン",
-      "rarity": 5,
-      "hp": 12935,
-      "attack": 9019,
-      "speed": 218.17,
-      "gaugeAbilities": [
-        "アンチブロック"
       ]
     }
   ]

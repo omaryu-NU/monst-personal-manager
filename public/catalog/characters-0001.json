@@ -3523,15 +3523,45 @@
       ]
     },
     {
+      "id": "358",
+      "name": "シュヴァルベ",
+      "attribute": "木",
+      "abilities": [
+        "飛行",
+        "ロボットキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/358.webp",
+      "source": "https://game.technophere.com/monst/char/358/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "friendship": "ホーミング4 （木）",
+      "ss": "ふれた最初の敵を乱打し、大砲で追い討ち 12ターン",
+      "rarity": 4,
+      "hp": 6542,
+      "attack": 9963,
+      "speed": 218.13
+    },
+    {
       "id": "359",
       "name": "シュヴァルベ",
       "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/358/#f359",
+      "abilities": [
+        "飛行",
+        "ロボットキラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/359.webp",
+      "source": "https://game.technophere.com/monst/char/358/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "アクシス"
+      "race": "アクシス",
+      "friendship": "ホーミング6 （木）",
+      "ss": "狙った方向にレーザーを放ち、ホーミング弾で追い討ち 20ターン",
+      "rarity": 5,
+      "hp": 11336,
+      "attack": 17521,
+      "speed": 253
     },
     {
       "id": "361",
@@ -3686,17 +3716,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "ドラゴン"
-    },
-    {
-      "id": "412",
-      "name": "レオニダルス",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/411/#f412",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "聖騎士"
     }
   ]
 }

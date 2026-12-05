@@ -2,6 +2,53 @@
   "version": 1,
   "characters": [
     {
+      "id": "5197",
+      "name": "ガラン",
+      "attribute": "闇",
+      "abilities": [
+        "亜人キラーM 聖騎士キラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5197.webp",
+      "source": "https://game.technophere.com/monst/char/5197/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "超強拡大貫通ロックオン衝撃波 （無）",
+      "ss": "ふれた最初の敵に”伐裟利”で攻撃 12ターン",
+      "rarity": 5,
+      "hp": 13581,
+      "attack": 14811,
+      "speed": 198.7,
+      "gaugeAbilities": [
+        "アンチ重力バリア"
+      ]
+    },
+    {
+      "id": "5198",
+      "name": "メラスキュラ",
+      "attribute": "闇",
+      "abilities": [
+        "マインスイーパー",
+        "弱点キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5198.webp",
+      "source": "https://game.technophere.com/monst/char/5198/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "四反射分裂弾 （闇）",
+      "ss": "スピードとパワーがアップ＆停止後に最初にふれた敵を”暗憺の繭”で包み込み攻撃 17ターン",
+      "rarity": 5,
+      "hp": 12834,
+      "attack": 11538,
+      "speed": 281.37,
+      "gaugeAbilities": [
+        "アンチ減速壁"
+      ]
+    },
+    {
       "id": "5199",
       "name": "メリオダス＆エリザベス",
       "attribute": "光",
@@ -1507,15 +1554,49 @@
       "race": "サムライ"
     },
     {
+      "id": "5299",
+      "name": "持国天",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5299.webp",
+      "source": "https://game.technophere.com/monst/char/5299/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "ヨーヨー弾 （木）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15750,
+      "attack": 16366,
+      "speed": 233.8
+    },
+    {
       "id": "5300",
       "name": "持国天",
       "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5299/#f5300",
+      "abilities": [
+        "アンチ重力バリア",
+        "鉱物キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5300.webp",
+      "source": "https://game.technophere.com/monst/char/5299/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "神"
+      "race": "神",
+      "friendship": "ヨーヨー弾 （木）",
+      "ss": "パワーがアップ＆重力バリアにふれる毎にパワーがアップ 28ターン",
+      "rarity": 6,
+      "hp": 19222,
+      "attack": 16729,
+      "speed": 207.43,
+      "gaugeAbilities": [
+        "アンチ魔法陣",
+        "SSターン短縮"
+      ]
     },
     {
       "id": "5302",
@@ -1549,6 +1630,29 @@
       "type": "貫通",
       "style": "バランス",
       "race": "神"
+    },
+    {
+      "id": "5306",
+      "name": "玉狛第１エースアタッカー 小南桐絵",
+      "attribute": "火",
+      "abilities": [
+        "超アンチダメージウォール",
+        "弱点キラー 友情コンボ×2"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5306.webp",
+      "source": "https://game.technophere.com/monst/char/5305/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "friendship": "超強拡大貫通ロックオン衝撃波 （無） 副友情 超強クロスウェーブ （無）",
+      "ss": "スピードとパワーがアップし周囲の敵を斬りつける＆近くの敵に連結させた「双月」で攻撃 20+4ターン",
+      "rarity": 6,
+      "hp": 17696,
+      "attack": 22146,
+      "speed": 330,
+      "gaugeAbilities": [
+        "アンチ減速壁"
+      ]
     },
     {
       "id": "5310",
@@ -2982,50 +3086,6 @@
       "evolution": "進化",
       "type": "貫通",
       "style": "スピード",
-      "race": "獣"
-    },
-    {
-      "id": "5654",
-      "name": "魔のサソリ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5654/#f5654",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "5655",
-      "name": "鉄球デーモン",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5655/#f5655",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔族"
-    },
-    {
-      "id": "5656",
-      "name": "はぐれメタル",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5656/#f5656",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "鉱物"
-    },
-    {
-      "id": "5657",
-      "name": "オーク",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5657/#f5657",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
       "race": "獣"
     }
   ]

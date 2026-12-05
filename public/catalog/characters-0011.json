@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "5654",
+      "name": "魔のサソリ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5654/#f5654",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔族"
+    },
+    {
+      "id": "5655",
+      "name": "鉄球デーモン",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5655/#f5655",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔族"
+    },
+    {
+      "id": "5656",
+      "name": "はぐれメタル",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5656/#f5656",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "鉱物"
+    },
+    {
+      "id": "5657",
+      "name": "オーク",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5657/#f5657",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "獣"
+    },
+    {
       "id": "5658",
       "name": "フレイム",
       "attribute": "火",
@@ -2043,12 +2087,29 @@
       "id": "6073",
       "name": "小南桐絵",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5305/#f6073",
+      "abilities": [
+        "超アンチダメージウォール",
+        "弱点キラー 友情コンボ×2"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6073.webp",
+      "source": "https://game.technophere.com/monst/char/5305/",
       "evolution": "獣神化・改",
       "type": "貫通",
       "style": "超バランス",
-      "race": "ボーダー隊員"
+      "race": "ボーダー隊員",
+      "friendship": "超強拡大貫通ロックオン衝撃波 （無） 副友情 超強クロスウェーブ （無）",
+      "ss": "スピードとパワーがアップし、周囲の敵を斬りつける＆停止後に近くの敵を連結させた「双月」でぶった斬る 20+4ターン",
+      "rarity": 6,
+      "hp": 18780,
+      "attack": 24657,
+      "speed": 342.1,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ],
+      "connectAbilities": [
+        "アンチ減速壁",
+        "条件: ボーダー隊員以外が2体以上／合計ラック100以上"
+      ]
     },
     {
       "id": "6074",
@@ -2247,50 +2308,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "魔王"
-    },
-    {
-      "id": "6106",
-      "name": "ベルゼブブ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/626/#f6106",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超スピード",
-      "race": "魔王"
-    },
-    {
-      "id": "6107",
-      "name": "ヒュース",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5321/#f6107",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "ボーダー隊員"
-    },
-    {
-      "id": "6109",
-      "name": "ピリカ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6108/#f6109",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "亜人"
-    },
-    {
-      "id": "6110",
-      "name": "出雲",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1129/#f6110",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "魔族"
     }
   ]
 }

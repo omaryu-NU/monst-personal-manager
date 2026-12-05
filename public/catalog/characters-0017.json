@@ -2,6 +2,72 @@
   "version": 1,
   "characters": [
     {
+      "id": "7803",
+      "name": "亜白ミナ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7803/#f7803",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "7805",
+      "name": "フィリノソマ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7804/#f7805",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "怪獣"
+    },
+    {
+      "id": "7807",
+      "name": "プリミジニウス",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7806/#f7807",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "怪獣"
+    },
+    {
+      "id": "7809",
+      "name": "ミクソガステロ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7808/#f7809",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "怪獣"
+    },
+    {
+      "id": "7811",
+      "name": "トリコネフィラ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7810/#f7811",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "怪獣"
+    },
+    {
+      "id": "7813",
+      "name": "プレオンダクティル",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7812/#f7813",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "怪獣"
+    },
+    {
       "id": "7814",
       "name": "怪獣9号",
       "attribute": "闇",
@@ -2253,72 +2319,6 @@
       "type": "貫通",
       "style": "砲撃",
       "race": "魔王"
-    },
-    {
-      "id": "8132",
-      "name": "珊瑚",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2280/#f8132",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "聖騎士"
-    },
-    {
-      "id": "8133",
-      "name": "レビィ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4698/#f8133",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "聖騎士"
-    },
-    {
-      "id": "8135",
-      "name": "ナイトメアα",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8134/#f8135",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "8137",
-      "name": "オデュッセイアα",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8136/#f8137",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "8139",
-      "name": "塚原卜伝α",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8138/#f8139",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "聖騎士"
-    },
-    {
-      "id": "8142",
-      "name": "赤馬乃もみ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8140/#f8142",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "サムライ"
     }
   ]
 }

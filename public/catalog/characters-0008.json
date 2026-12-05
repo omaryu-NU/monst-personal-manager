@@ -2,6 +2,28 @@
   "version": 1,
   "characters": [
     {
+      "id": "4160",
+      "name": "アサイー",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4159/#f4160",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "妖精"
+    },
+    {
+      "id": "4163",
+      "name": "ロコモコ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4161/#f4163",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "妖精"
+    },
+    {
       "id": "4167",
       "name": "フラパハクビ",
       "attribute": "火",
@@ -2374,28 +2396,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "エヴァパイロット"
-    },
-    {
-      "id": "4758",
-      "name": "ミサト＆加持",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4757/#f4758",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "4760",
-      "name": "ゲンドウ＆冬月",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4759/#f4760",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
     }
   ]
 }
