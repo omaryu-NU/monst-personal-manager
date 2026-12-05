@@ -2,6 +2,51 @@
   "version": 1,
   "characters": [
     {
+      "id": "2778",
+      "name": "スカー",
+      "attribute": "火",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2778.webp",
+      "source": "https://game.technophere.com/monst/char/2778/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "フレア （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 13203,
+      "attack": 15436,
+      "speed": 243.77
+    },
+    {
+      "id": "2779",
+      "name": "スカー",
+      "attribute": "火",
+      "abilities": [
+        "アンチワープ",
+        "カウンターキラー（ラック）"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2779.webp",
+      "source": "https://game.technophere.com/monst/char/2778/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "超絶フレア （無）",
+      "ss": "ふれた最初の敵を攻撃し、破壊の右手で追い討ち 19ターン",
+      "rarity": 6,
+      "hp": 18106,
+      "attack": 17931,
+      "speed": 228,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "アンチ減速壁"
+      ]
+    },
+    {
       "id": "2780",
       "name": "ラスト",
       "attribute": "水",
@@ -693,26 +738,90 @@
       ]
     },
     {
+      "id": "2819",
+      "name": "戦場ヶ原ひたぎ",
+      "attribute": "火",
+      "abilities": [
+        "魔封じM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2819.webp",
+      "source": "https://game.technophere.com/monst/char/2819/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "超強ロックオン衝撃波6 （無）",
+      "ss": "ふれた最初の敵で爆発し、周囲の敵を巻き込み大ダメージ 20ターン",
+      "rarity": 5,
+      "hp": 13548,
+      "attack": 14971,
+      "speed": 246.9
+    },
+    {
       "id": "2820",
       "name": "戦場ヶ原ひたぎ",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2819/#f2820",
+      "abilities": [
+        "魔封じM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2820.webp",
+      "source": "https://game.technophere.com/monst/char/2819/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "超強ロックオン衝撃波6 （無）",
+      "ss": "ふれた最初の敵で爆発し、周囲の敵を巻き込み大ダメージ 20ターン",
+      "rarity": 6,
+      "hp": 17474,
+      "attack": 17363,
+      "speed": 233.47,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
+    },
+    {
+      "id": "2821",
+      "name": "羽川翼",
+      "attribute": "水",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2821.webp",
+      "source": "https://game.technophere.com/monst/char/2821/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "プラズマ （水）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 12927,
+      "attack": 13985,
+      "speed": 296.23
     },
     {
       "id": "2822",
       "name": "羽川翼",
       "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2821/#f2822",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2822.webp",
+      "source": "https://game.technophere.com/monst/char/2821/",
       "evolution": "進化",
       "type": "反射",
       "style": "スピード",
-      "race": "怪異"
+      "race": "怪異",
+      "friendship": "プラズマ （水）",
+      "ss": "自身のスピードとパワーがアップ 18ターン",
+      "rarity": 6,
+      "hp": 17026,
+      "attack": 15252,
+      "speed": 291.67,
+      "gaugeAbilities": [
+        "えにゃじードレイン"
+      ]
     },
     {
       "id": "2824",
@@ -1028,12 +1137,24 @@
       "id": "2930",
       "name": "西武ティーガー",
       "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/356/#f2930",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2930.webp",
+      "source": "https://game.technophere.com/monst/char/356/",
       "evolution": "進化",
       "type": "反射",
       "style": "スピード",
-      "race": "アクシス"
+      "race": "アクシス",
+      "friendship": "超爆発 （無）",
+      "ss": "狙った方向に、高射砲の総攻撃 18ターン",
+      "rarity": 6,
+      "hp": 22127,
+      "attack": 15110,
+      "speed": 360.53,
+      "gaugeAbilities": [
+        "魔法陣ブースト"
+      ]
     },
     {
       "id": "2931",
@@ -2514,64 +2635,6 @@
       "evolution": "神化",
       "type": "貫通",
       "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "3456",
-      "name": "エルドラドSP",
-      "attribute": "光",
-      "abilities": [
-        "アンチ重力バリア",
-        "アンチ魔法陣",
-        "リジェネ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3456.webp",
-      "source": "https://game.technophere.com/monst/char/2651/",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ユニバース",
-      "friendship": "ラウンドフラッシュ （無） 副友情 バウンドヒール （無）",
-      "ss": "ふれた敵すべてを、ふっとばす 18ターン",
-      "rarity": 6,
-      "hp": 19930,
-      "attack": 16151,
-      "speed": 216.83,
-      "gaugeAbilities": [
-        "回復 状態異常回復"
-      ]
-    },
-    {
-      "id": "3457",
-      "name": "エレシュキガルSP",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3134/#f3457",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔人"
-    },
-    {
-      "id": "3460",
-      "name": "フラッグ&エクスコーン",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3459/#f3460",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "3477",
-      "name": "超人ジー",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3476/#f3477",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
       "race": "亜人"
     }
   ]

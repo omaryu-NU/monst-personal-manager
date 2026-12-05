@@ -2,6 +2,28 @@
   "version": 1,
   "characters": [
     {
+      "id": "414",
+      "name": "ディルロッテ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/413/#f414",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "聖騎士"
+    },
+    {
+      "id": "418",
+      "name": "エヴァン",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/417/#f418",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "聖騎士"
+    },
+    {
       "id": "422",
       "name": "ドガフィール",
       "attribute": "水",
@@ -2298,28 +2320,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "亜人"
-    },
-    {
-      "id": "1092",
-      "name": "モンストテレビちゃん",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1091/#f1092",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ロボット"
-    },
-    {
-      "id": "1094",
-      "name": "チャンピオンテレビちゃん",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1094/#f1094",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "race": "妖精"
     }
   ]
 }

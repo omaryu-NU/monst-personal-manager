@@ -2,6 +2,83 @@
   "version": 1,
   "characters": [
     {
+      "id": "9071",
+      "name": "ジークフリート",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/984/#f9071",
+      "evolution": "真獣神化",
+      "type": "反射",
+      "style": "超バランス",
+      "race": "聖騎士"
+    },
+    {
+      "id": "9072",
+      "name": "ルビカンテ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/9072/#f9072",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔人"
+    },
+    {
+      "id": "9074",
+      "name": "めぐみん",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/9073/#f9074",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "9076",
+      "name": "アクア",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/9075/#f9076",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "神"
+    },
+    {
+      "id": "9078",
+      "name": "カズマ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/9077/#f9078",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "9080",
+      "name": "ダクネス",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/9079/#f9080",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "9082",
+      "name": "ウィズ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/9081/#f9082",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "魔族"
+    },
+    {
       "id": "9083",
       "name": "ゆんゆん",
       "attribute": "火",
@@ -2272,107 +2349,6 @@
       "type": "反射",
       "style": "砲撃",
       "race": "妖精"
-    },
-    {
-      "id": "9361",
-      "name": "ユグドラシルα",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/9360/#f9361",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "妖精"
-    },
-    {
-      "id": "9363",
-      "name": "佐宗リザ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/9362/#f9363",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "神"
-    },
-    {
-      "id": "9366",
-      "name": "チルサマーナ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/9364/#f9366",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "9368",
-      "name": "ダルマツリン",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/9367/#f9368",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "ロボット"
-    },
-    {
-      "id": "9369",
-      "name": "ペリー",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3059/#f9369",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "9370",
-      "name": "麗夏映夢",
-      "attribute": "光",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9370.webp",
-      "source": "https://game.technophere.com/monst/char/9370/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "race": "幻妖",
-      "friendship": "SS短縮弾 （無）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 15463,
-      "attack": 21844,
-      "speed": 299.93
-    },
-    {
-      "id": "9371",
-      "name": "麗夏映夢",
-      "attribute": "光",
-      "abilities": [
-        "アンチ重力バリア",
-        "超アンチダメージウォール（ラック）",
-        "マインスイーパーL"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9371.webp",
-      "source": "https://game.technophere.com/monst/char/9370/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "幻妖",
-      "friendship": "超強SS短縮弾 （無）",
-      "ss": "壁をすり抜け反対側から出現する＆ふれた味方のスピードと友情コンボ威力を一定期間アップ 16ターン",
-      "rarity": 6,
-      "hp": 19947,
-      "attack": 17408,
-      "speed": 320.9,
-      "gaugeAbilities": [
-        "アンチ転送壁",
-        "ソウルスティール"
-      ]
     }
   ]
 }

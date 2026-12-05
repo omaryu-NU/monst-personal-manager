@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "4167",
+      "name": "フラパハクビ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3473/#f4167",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "獣"
+    },
+    {
+      "id": "4168",
+      "name": "フラパホールズ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3196/#f4168",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "ユニバース"
+    },
+    {
+      "id": "4169",
+      "name": "フラパシャンバラ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1931/#f4169",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "鳥"
+    },
+    {
+      "id": "4170",
+      "name": "フラパ玉藻前",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3403/#f4170",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "獣"
+    },
+    {
       "id": "4171",
       "name": "フラパカナン",
       "attribute": "闇",
@@ -2352,50 +2396,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "亜人"
-    },
-    {
-      "id": "4762",
-      "name": "第5使徒",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4761/#f4762",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "使徒"
-    },
-    {
-      "id": "4764",
-      "name": "第8使徒",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4763/#f4764",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "使徒"
-    },
-    {
-      "id": "4766",
-      "name": "第4使徒",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4765/#f4766",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "使徒"
-    },
-    {
-      "id": "4768",
-      "name": "第7使徒",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4767/#f4768",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "使徒"
     }
   ]
 }

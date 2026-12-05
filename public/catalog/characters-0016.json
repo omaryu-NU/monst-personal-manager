@@ -2,6 +2,115 @@
   "version": 1,
   "characters": [
     {
+      "id": "7516",
+      "name": "日下部篤也",
+      "attribute": "光",
+      "abilities": [
+        "アンチブロック"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7516.webp",
+      "source": "https://game.technophere.com/monst/char/7516/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "3方向追撃貫通弾 （光）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 8009,
+      "attack": 10121,
+      "speed": 297.23
+    },
+    {
+      "id": "7517",
+      "name": "日下部篤也",
+      "attribute": "光",
+      "abilities": [
+        "超アンチダメージウォール",
+        "超マインスイーパーM",
+        "アンチブロック",
+        "友情ブースト"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7517.webp",
+      "source": "https://game.technophere.com/monst/char/7516/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "3方向追撃貫通弾 （光）",
+      "ss": "スピードとパワーがアップ＆停止後に近くの敵に「抜刀」で攻撃 18ターン",
+      "rarity": 5,
+      "hp": 13883,
+      "attack": 17503,
+      "speed": 348.67
+    },
+    {
+      "id": "7518",
+      "name": "猪野琢真",
+      "attribute": "闇",
+      "abilities": [
+        "アンチ減速壁"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7518.webp",
+      "source": "https://game.technophere.com/monst/char/7518/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "フェロー拡大爆破弾 （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 8067,
+      "attack": 11126,
+      "speed": 162.23
+    },
+    {
+      "id": "7519",
+      "name": "猪野琢真",
+      "attribute": "闇",
+      "abilities": [
+        "超アンチワープ",
+        "超マインスイーパーM",
+        "アンチ減速壁",
+        "弱点キラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7519.webp",
+      "source": "https://game.technophere.com/monst/char/7518/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "フェロー拡大爆破弾 （無）",
+      "ss": "スピードとパワーがアップ＆停止後に「獬豸」で攻撃 18ターン",
+      "rarity": 5,
+      "hp": 13100,
+      "attack": 17216,
+      "speed": 309.27
+    },
+    {
+      "id": "7520",
+      "name": "五条＆夏油",
+      "attribute": "光",
+      "abilities": [
+        "アンチワープ",
+        "超マインスイーパーL",
+        "アンチ魔法陣",
+        "全属性キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7520.webp",
+      "source": "https://game.technophere.com/monst/char/7520/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "超絶全方位ショットガン （光） 副友情 超強放電 （無）",
+      "ss": "貫通タイプになり、スピードとパワーがアップ＆停止後に近くの敵に向かって再度走り出し、最初にふれた敵に攻撃 20+4ターン",
+      "rarity": 6,
+      "hp": 17872,
+      "attack": 27270,
+      "speed": 340.27
+    },
+    {
       "id": "7521",
       "name": "脹相",
       "attribute": "火",
@@ -2185,15 +2294,74 @@
       ]
     },
     {
+      "id": "7653",
+      "name": "井原西鶴",
+      "attribute": "闇",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7653.webp",
+      "source": "https://game.technophere.com/monst/char/7653/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔人",
+      "friendship": "ヒーリングボムスロー （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 20090,
+      "attack": 21756,
+      "speed": 205.97
+    },
+    {
+      "id": "7654",
+      "name": "江戸を騒がす浮世草子作家 井原西鶴",
+      "attribute": "闇",
+      "abilities": [
+        "マインスイーパー",
+        "アップポジションキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7654.webp",
+      "source": "https://game.technophere.com/monst/char/7653/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔人",
+      "friendship": "ヒーリングボムスロー （無）",
+      "ss": "ふれた味方のパワーとスピードを一定期間アップ 16ターン",
+      "rarity": 6,
+      "hp": 22279,
+      "attack": 24384,
+      "speed": 217.03,
+      "gaugeAbilities": [
+        "アンチ重力バリア",
+        "アンチブロック"
+      ]
+    },
+    {
       "id": "7655",
       "name": "井原西鶴",
       "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7653/#f7655",
+      "abilities": [
+        "マインスイーパー",
+        "アンチブロック",
+        "アンチ魔法陣"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7655.webp",
+      "source": "https://game.technophere.com/monst/char/7653/",
       "evolution": "神化",
       "type": "貫通",
       "style": "スピード",
-      "race": "魔人"
+      "race": "魔人",
+      "friendship": "3方向追従型貫通弾 （闇） 副友情 スピードアップS （無）",
+      "ss": "スピードとパワーがアップ＆停止後に最初にふれた敵に貫通弾を放つ 16ターン",
+      "rarity": 6,
+      "hp": 19936,
+      "attack": 17372,
+      "speed": 334.37,
+      "gaugeAbilities": [
+        "ソウルスティール"
+      ]
     },
     {
       "id": "7656",
@@ -3166,83 +3334,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "怪獣"
-    },
-    {
-      "id": "7814",
-      "name": "怪獣9号",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7814/#f7814",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "怪獣"
-    },
-    {
-      "id": "7815",
-      "name": "葵＆ハルイチ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7815/#f7815",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "7816",
-      "name": "カフカ＆レノ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7816/#f7816",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "7817",
-      "name": "ラベンダー",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5013/#f7817",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超砲撃",
-      "race": "妖精"
-    },
-    {
-      "id": "7818",
-      "name": "怪獣10号",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7818/#f7818",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "怪獣"
-    },
-    {
-      "id": "7819",
-      "name": "アロンズロッド",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4525/#f7819",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "聖騎士"
-    },
-    {
-      "id": "7820",
-      "name": "トール",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1566/#f7820",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "神"
     }
   ]
 }

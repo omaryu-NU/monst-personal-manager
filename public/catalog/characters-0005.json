@@ -2,6 +2,28 @@
   "version": 1,
   "characters": [
     {
+      "id": "2443",
+      "name": "ケビン緑川",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2441/#f2443",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "ロボット"
+    },
+    {
+      "id": "2445",
+      "name": "ミミロロ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2444/#f2445",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "聖騎士"
+    },
+    {
       "id": "2447",
       "name": "ダイナ",
       "attribute": "闇",
@@ -3800,51 +3822,6 @@
       "speed": 218.17,
       "gaugeAbilities": [
         "アンチブロック"
-      ]
-    },
-    {
-      "id": "2778",
-      "name": "スカー",
-      "attribute": "火",
-      "abilities": [
-        "アンチワープ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2778.webp",
-      "source": "https://game.technophere.com/monst/char/2778/",
-      "evolution": "進化前",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "フレア （無）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 13203,
-      "attack": 15436,
-      "speed": 243.77
-    },
-    {
-      "id": "2779",
-      "name": "スカー",
-      "attribute": "火",
-      "abilities": [
-        "アンチワープ",
-        "カウンターキラー（ラック）"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2779.webp",
-      "source": "https://game.technophere.com/monst/char/2778/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "超絶フレア （無）",
-      "ss": "ふれた最初の敵を攻撃し、破壊の右手で追い討ち 19ターン",
-      "rarity": 6,
-      "hp": 18106,
-      "attack": 17931,
-      "speed": 228,
-      "gaugeAbilities": [
-        "アンチブロック",
-        "アンチ減速壁"
       ]
     }
   ]

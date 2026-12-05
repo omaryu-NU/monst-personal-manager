@@ -3482,6 +3482,47 @@
       "speed": 300.2
     },
     {
+      "id": "356",
+      "name": "クルップⅣD",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/356.webp",
+      "source": "https://game.technophere.com/monst/char/356/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "friendship": "大々爆発 （無）",
+      "ss": "ふれた最初の敵を乱打し、機関銃で追い討ち 14ターン",
+      "rarity": 5,
+      "hp": 16694,
+      "attack": 11988,
+      "speed": 375.47
+    },
+    {
+      "id": "357",
+      "name": "ティーガーⅠ",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/357.webp",
+      "source": "https://game.technophere.com/monst/char/356/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "friendship": "超爆発 （無）",
+      "ss": "狙った方向に、高射砲の総攻撃 18ターン",
+      "rarity": 6,
+      "hp": 22127,
+      "attack": 15110,
+      "speed": 360.53,
+      "gaugeAbilities": [
+        "魔法陣ブースト"
+      ]
+    },
+    {
       "id": "359",
       "name": "シュヴァルベ",
       "attribute": "木",
@@ -3655,28 +3696,6 @@
       "evolution": "進化",
       "type": "反射",
       "style": "パワー",
-      "race": "聖騎士"
-    },
-    {
-      "id": "414",
-      "name": "ディルロッテ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/413/#f414",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "聖騎士"
-    },
-    {
-      "id": "418",
-      "name": "エヴァン",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/417/#f418",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
       "race": "聖騎士"
     }
   ]

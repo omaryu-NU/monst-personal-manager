@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "4762",
+      "name": "第5使徒",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4761/#f4762",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "使徒"
+    },
+    {
+      "id": "4764",
+      "name": "第8使徒",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4763/#f4764",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "使徒"
+    },
+    {
+      "id": "4766",
+      "name": "第4使徒",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4765/#f4766",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "使徒"
+    },
+    {
+      "id": "4768",
+      "name": "第7使徒",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4767/#f4768",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "使徒"
+    },
+    {
       "id": "4770",
       "name": "第3使徒",
       "attribute": "闇",
@@ -3106,78 +3150,6 @@
       "gaugeAbilities": [
         "アンチ減速壁"
       ]
-    },
-    {
-      "id": "5199",
-      "name": "メリオダス＆エリザベス",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2904/#f5199",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "5200",
-      "name": "終極天魔王を支えし忠義者 森蘭丸",
-      "attribute": "光",
-      "abilities": [
-        "超アンチワープ",
-        "魔王キラーM 魔封じM"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5200.webp",
-      "source": "https://game.technophere.com/monst/char/2797/",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "サムライ",
-      "friendship": "超強全方位ショットガン （光） 副友情 超絶爆発 （無）",
-      "ss": "貫通タイプになり、敵を激しく貫く＆DW、バリア、ワープ、地雷が無効 12+8ターン",
-      "rarity": 6,
-      "hp": 20116,
-      "attack": 20919,
-      "speed": 420.57,
-      "gaugeAbilities": [
-        "アンチブロック",
-        "ダッシュ"
-      ]
-    },
-    {
-      "id": "5203",
-      "name": "マーチ",
-      "attribute": "闇",
-      "abilities": [
-        "アンチ重力バリア",
-        "超アンチウィンド"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5203.webp",
-      "source": "https://game.technophere.com/monst/char/5202/",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "幻妖",
-      "friendship": "超強分裂貫通衝撃波3 （闇） 副友情 エナジーソード （闇）",
-      "ss": "貫通タイプになり、敵を貫く 12+12ターン",
-      "rarity": 6,
-      "hp": 20251,
-      "attack": 15135,
-      "speed": 254.93,
-      "gaugeAbilities": [
-        "アンチ減速壁",
-        "ダッシュ"
-      ]
-    },
-    {
-      "id": "5204",
-      "name": "胡喜媚（ストア）",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3964/#f5204",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔人"
     }
   ]
 }
