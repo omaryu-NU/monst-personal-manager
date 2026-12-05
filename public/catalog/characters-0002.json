@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "422",
+      "name": "ドガフィール",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/421/#f422",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "幻獣"
+    },
+    {
+      "id": "424",
+      "name": "ガッチェス",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/423/#f424",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "幻獣"
+    },
+    {
+      "id": "426",
+      "name": "アーバネルゼ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/425/#f426",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "魔族"
+    },
+    {
       "id": "428",
       "name": "ビゼラー",
       "attribute": "闇",
@@ -2287,39 +2320,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "妖精"
-    },
-    {
-      "id": "1096",
-      "name": "ミュータント・タートルズ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1095/#f1096",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "1097",
-      "name": "TMNT レオナルド",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1097/#f1097",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "1098",
-      "name": "TMNT ミケランジェロ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1098/#f1098",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
     }
   ]
 }

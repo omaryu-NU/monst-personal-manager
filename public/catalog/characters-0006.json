@@ -2,6 +2,93 @@
   "version": 1,
   "characters": [
     {
+      "id": "2780",
+      "name": "ラスト",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2780.webp",
+      "source": "https://game.technophere.com/monst/char/2780/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "friendship": "超強貫通拡散弾L2 （水）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 6881,
+      "attack": 9085,
+      "speed": 265.6
+    },
+    {
+      "id": "2781",
+      "name": "ラスト",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア",
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2781.webp",
+      "source": "https://game.technophere.com/monst/char/2780/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ホムンクルス",
+      "friendship": "超絶貫通拡散弾EL3 （水）",
+      "ss": "狙った方向に、刃に変えた指先を伸ばして攻撃 12ターン",
+      "rarity": 5,
+      "hp": 11925,
+      "attack": 11204,
+      "speed": 265.47,
+      "gaugeAbilities": [
+        "ソウルスティール"
+      ]
+    },
+    {
+      "id": "2782",
+      "name": "エンヴィー",
+      "attribute": "木",
+      "abilities": [
+        "水属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2782.webp",
+      "source": "https://game.technophere.com/monst/char/2782/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "friendship": "貫通ロックオン衝撃波6 （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 13132,
+      "attack": 13116,
+      "speed": 245.03
+    },
+    {
+      "id": "2783",
+      "name": "エンヴィー",
+      "attribute": "木",
+      "abilities": [
+        "マインスイーパーM",
+        "亜侍封じ 水属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2783.webp",
+      "source": "https://game.technophere.com/monst/char/2782/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ホムンクルス",
+      "friendship": "超絶貫通ロックオン衝撃波6 （無）",
+      "ss": "スピードとパワーがアップ＆停止後に最初にふれた味方に変身 20ターン",
+      "rarity": 6,
+      "hp": 16558,
+      "attack": 18473,
+      "speed": 256.33,
+      "gaugeAbilities": [
+        "アンチ転送壁",
+        "SSターン短縮"
+      ]
+    },
+    {
       "id": "2784",
       "name": "キング・ブラッドレイ",
       "attribute": "光",
@@ -563,15 +650,47 @@
       ]
     },
     {
+      "id": "2817",
+      "name": "サーティワン・オラゴン",
+      "attribute": "木",
+      "abilities": [
+        "水属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2817.webp",
+      "source": "https://game.technophere.com/monst/char/2817/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "race": "ドラゴン",
+      "friendship": "クロスレーザーM （木）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 11280,
+      "attack": 10737,
+      "speed": 269.87
+    },
+    {
       "id": "2818",
       "name": "サーティワンオラゴン",
       "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2817/#f2818",
+      "abilities": [
+        "水属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2818.webp",
+      "source": "https://game.technophere.com/monst/char/2817/",
       "evolution": "進化",
       "type": "反射",
       "style": "スピード",
-      "race": "ドラゴン"
+      "race": "ドラゴン",
+      "friendship": "クロスレーザーL （木）",
+      "ss": "4人に分身して、駆け回る 21ターン",
+      "rarity": 6,
+      "hp": 15131,
+      "attack": 12706,
+      "speed": 295.77,
+      "gaugeAbilities": [
+        "アンチ重力バリア"
+      ]
     },
     {
       "id": "2820",
@@ -2453,61 +2572,6 @@
       "evolution": "進化",
       "type": "反射",
       "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "3479",
-      "name": "ネズビリー",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3478/#f3479",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "獣"
-    },
-    {
-      "id": "3481",
-      "name": "シロアラント",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3480/#f3481",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "ロボット"
-    },
-    {
-      "id": "3485",
-      "name": "カンナ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3484/#f3485",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "3492",
-      "name": "クィーンバタフライ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3492/#f3492",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "3494",
-      "name": "シリカ&リズベット",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3493/#f3494",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
       "race": "亜人"
     }
   ]

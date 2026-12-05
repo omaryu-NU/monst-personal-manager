@@ -2,6 +2,124 @@
   "version": 1,
   "characters": [
     {
+      "id": "5207",
+      "name": "輝かしき高貴の竜騎士 タンザナイト",
+      "attribute": "水",
+      "abilities": [
+        "アンチワープ",
+        "アンチ魔法陣",
+        "魔封じ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5207.webp",
+      "source": "https://game.technophere.com/monst/char/5206/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "聖騎士",
+      "friendship": "超強電撃 （無） 副友情 全敵超メテオ （無）",
+      "ss": "スピードとパワーがアップ＆壁をすり抜け反対側から出現する 8+12ターン",
+      "rarity": 6,
+      "hp": 19752,
+      "attack": 20669,
+      "speed": 315.43,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "5209",
+      "name": "輝かしき幸福の魔砲士 ペリドット",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア",
+        "鳥獣封じ SSターンアクセル"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5209.webp",
+      "source": "https://game.technophere.com/monst/char/5208/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "聖騎士",
+      "friendship": "8方向炸裂弾 （木） 副友情 8方向レーザーEL （光）",
+      "ss": "スピードとパワーがアップ＆弱点ヒットで敵がマヒ 20+8ターン",
+      "rarity": 6,
+      "hp": 15199,
+      "attack": 20036,
+      "speed": 396.23,
+      "gaugeAbilities": [
+        "アンチ減速壁",
+        "底力L"
+      ]
+    },
+    {
+      "id": "5211",
+      "name": "輝かしき洞見の特攻拳士 タイガーアイ",
+      "attribute": "闇",
+      "abilities": [
+        "超アンチウィンド",
+        "弱点キラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5211.webp",
+      "source": "https://game.technophere.com/monst/char/5210/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "超強拡大貫通ロックオン衝撃波 （無） 副友情 超絶爆発 （無）",
+      "ss": "狙った方向にいる敵に、状態異常弾で攻撃 12+12ターン",
+      "rarity": 6,
+      "hp": 19843,
+      "attack": 20027,
+      "speed": 302.33,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "状態異常回復"
+      ]
+    },
+    {
+      "id": "5212",
+      "name": "コクスティア",
+      "attribute": "火",
+      "abilities": [
+        "アンチ魔法陣"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5212.webp",
+      "source": "https://game.technophere.com/monst/char/5212/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔人",
+      "friendship": "ウォールムービングバレット （火）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 16860,
+      "attack": 15457,
+      "speed": 224.17
+    },
+    {
+      "id": "5213",
+      "name": "骸炭の呪具使い コクスティア",
+      "attribute": "火",
+      "abilities": [
+        "聖精封じM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5213.webp",
+      "source": "https://game.technophere.com/monst/char/5212/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔人",
+      "friendship": "ウォールムービングバレット （火）",
+      "ss": "ダメージウォール、バリア、ワープ、地雷を無効化する 8ターン",
+      "rarity": 6,
+      "hp": 19630,
+      "attack": 17253,
+      "speed": 225.47,
+      "gaugeAbilities": [
+        "アンチ魔法陣"
+      ]
+    },
+    {
       "id": "5214",
       "name": "コクスティア",
       "attribute": "火",
@@ -1191,6 +1309,74 @@
       "speed": 224.43,
       "gaugeAbilities": [
         "アンチ減速壁"
+      ]
+    },
+    {
+      "id": "5293",
+      "name": "テレシー＆パレシー",
+      "attribute": "光",
+      "abilities": [
+        "アンチ魔法陣"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5293.webp",
+      "source": "https://game.technophere.com/monst/char/5293/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "race": "魔人",
+      "friendship": "クロス炸裂弾 （光）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 10499,
+      "attack": 13748,
+      "speed": 250.63
+    },
+    {
+      "id": "5294",
+      "name": "デモニック・シスターズ テレシー＆パレシー",
+      "attribute": "光",
+      "abilities": [
+        "アンチ魔法陣",
+        "闇属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5294.webp",
+      "source": "https://game.technophere.com/monst/char/5293/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "魔人",
+      "friendship": "クロス炸裂弾 （光）",
+      "ss": "スピードとパワーがアップ＆反撃モードになる 12ターン",
+      "rarity": 6,
+      "hp": 16605,
+      "attack": 16259,
+      "speed": 320.33,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "5295",
+      "name": "魔性のパフォーマー テレシー＆パレシー",
+      "attribute": "光",
+      "abilities": [
+        "アンチブロック",
+        "リジェネ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5295.webp",
+      "source": "https://game.technophere.com/monst/char/5293/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔人",
+      "friendship": "十字炸裂弾 （光） 副友情 超メテオ （無）",
+      "ss": "スピードとパワーがアップ＆シールドンとビットンに大ダメージ 18ターン",
+      "rarity": 6,
+      "hp": 15291,
+      "attack": 17185,
+      "speed": 282.93,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
       ]
     },
     {
@@ -2405,12 +2591,25 @@
       "id": "5599",
       "name": "ドットテレシー＆パレシー",
       "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5293/#f5599",
+      "abilities": [
+        "アンチブロック",
+        "リジェネ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5599.webp",
+      "source": "https://game.technophere.com/monst/char/5293/",
       "evolution": "神化",
       "type": "貫通",
       "style": "バランス",
-      "race": "魔人"
+      "race": "魔人",
+      "friendship": "十字炸裂弾 （光） 副友情 超メテオ （無）",
+      "ss": "スピードとパワーがアップ＆シールドンとビットンに大ダメージ 18ターン",
+      "rarity": 6,
+      "hp": 15291,
+      "attack": 17185,
+      "speed": 282.93,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
     },
     {
       "id": "5600",
@@ -2778,108 +2977,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "魔族"
-    },
-    {
-      "id": "5663",
-      "name": "ミイラおとこ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5663/#f5663",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔人"
-    },
-    {
-      "id": "5664",
-      "name": "アレキサンドライト",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2984/#f5664",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "幻獣"
-    },
-    {
-      "id": "5665",
-      "name": "バラン",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5639/#f5665",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "ドラゴン"
-    },
-    {
-      "id": "5666",
-      "name": "平和を護りし天才軍師 竹中半兵衛",
-      "attribute": "木",
-      "abilities": [
-        "アンチ重力バリア",
-        "超アンチウィンド",
-        "幻竜封じL ゲージ倍率保持"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5666.webp",
-      "source": "https://game.technophere.com/monst/char/2794/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "サムライ",
-      "friendship": "超絶斬撃 （無） 副友情 超絶爆発 （無）",
-      "ss": "スピードとパワーがアップ＆ふれた敵の攻撃力を吸収する 8+12ターン",
-      "rarity": 6,
-      "hp": 20887,
-      "attack": 24735,
-      "speed": 247.97,
-      "gaugeAbilities": [
-        "アンチブロック"
-      ]
-    },
-    {
-      "id": "5670",
-      "name": "アストラル",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5669/#f5670",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "ユニバース"
-    },
-    {
-      "id": "5679",
-      "name": "李牧",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5677/#f5679",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "5681",
-      "name": "項燕",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5680/#f5681",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "サムライ"
-    },
-    {
-      "id": "5683",
-      "name": "昌平君",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5682/#f5683",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "サムライ"
     }
   ]
 }

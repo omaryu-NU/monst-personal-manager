@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "1768",
+      "name": "ピンポンパンダ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1767/#f1768",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "獣"
+    },
+    {
+      "id": "1771",
+      "name": "貂蝉",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1769/#f1771",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "サムライ"
+    },
+    {
+      "id": "1774",
+      "name": "袁紹",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1772/#f1774",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "サムライ"
+    },
+    {
+      "id": "1776",
+      "name": "兀突骨",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1775/#f1776",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔人"
+    },
+    {
       "id": "1788",
       "name": "ブリアレーオ",
       "attribute": "火",
@@ -2233,50 +2277,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "聖騎士"
-    },
-    {
-      "id": "2447",
-      "name": "ダイナ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2446/#f2447",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "ドラゴン"
-    },
-    {
-      "id": "2459",
-      "name": "アルラウネ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2458/#f2459",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "幻獣"
-    },
-    {
-      "id": "2462",
-      "name": "ジャバウォック",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2460/#f2462",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "幻獣"
-    },
-    {
-      "id": "2464",
-      "name": "デュラハン",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2463/#f2464",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "幻獣"
     }
   ]
 }

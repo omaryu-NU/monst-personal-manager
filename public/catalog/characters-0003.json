@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "1096",
+      "name": "ミュータント・タートルズ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1095/#f1096",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "1097",
+      "name": "TMNT レオナルド",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1097/#f1097",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "1098",
+      "name": "TMNT ミケランジェロ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1098/#f1098",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
       "id": "1099",
       "name": "TMNT ドナテロ",
       "attribute": "闇",
@@ -195,6 +228,28 @@
       "hp": 18684,
       "attack": 20119,
       "speed": 348.27
+    },
+    {
+      "id": "1154",
+      "name": "超弩級艦砲 モンタナ",
+      "attribute": "闇",
+      "abilities": [
+        "カウンターキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1154.webp",
+      "source": "https://game.technophere.com/monst/char/352/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "friendship": "ホーミング18 （闇） 副友情 爆破拡散弾 （火）",
+      "ss": "敵にバウンドする毎に、レーザーを放つ 24ターン",
+      "rarity": 6,
+      "hp": 18449,
+      "attack": 21792,
+      "speed": 264.97,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
     },
     {
       "id": "1159",
@@ -2308,50 +2363,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "獣"
-    },
-    {
-      "id": "1768",
-      "name": "ピンポンパンダ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1767/#f1768",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "獣"
-    },
-    {
-      "id": "1771",
-      "name": "貂蝉",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1769/#f1771",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "1774",
-      "name": "袁紹",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1772/#f1774",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "サムライ"
-    },
-    {
-      "id": "1776",
-      "name": "兀突骨",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1775/#f1776",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔人"
     }
   ]
 }

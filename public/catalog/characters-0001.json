@@ -3404,15 +3404,82 @@
       "speed": 178.2
     },
     {
-      "id": "355",
-      "name": "プリンツオイゲン",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/354/#f355",
+      "id": "352",
+      "name": "ボルチモア",
+      "attribute": "闇",
+      "abilities": [
+        "魔王キラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/352.webp",
+      "source": "https://game.technophere.com/monst/char/352/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "friendship": "ホーミング12 （闇）",
+      "ss": "自身のスピードとパワーがアップ＆ビットンに大ダメージ 18ターン",
+      "rarity": 5,
+      "hp": 11358,
+      "attack": 17638,
+      "speed": 216.1
+    },
+    {
+      "id": "353",
+      "name": "モンタナ",
+      "attribute": "闇",
+      "abilities": [
+        "魔王キラーEL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/353.webp",
+      "source": "https://game.technophere.com/monst/char/352/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "アクシス"
+      "friendship": "超強ホーミング8 （闇）",
+      "ss": "自身のスピードとパワーが大アップ＆ビットンに大ダメージ 18ターン",
+      "rarity": 6,
+      "hp": 17964,
+      "attack": 28032,
+      "speed": 246.3
+    },
+    {
+      "id": "354",
+      "name": "プリンツ・オイゲン",
+      "attribute": "火",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/354.webp",
+      "source": "https://game.technophere.com/monst/char/354/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "friendship": "クロスレーザーS （火）",
+      "ss": "ふれた敵に特製ミサイルで追い討ち 25ターン",
+      "rarity": 4,
+      "hp": 6472,
+      "attack": 10232,
+      "speed": 213.53
+    },
+    {
+      "id": "355",
+      "name": "プリンツオイゲン",
+      "attribute": "火",
+      "abilities": [
+        "アンチダメージウォール",
+        "マインスイーパーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/355.webp",
+      "source": "https://game.technophere.com/monst/char/354/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "アクシス",
+      "friendship": "クロススティンガー （火）",
+      "ss": "貫通タイプになり、ふれた敵に雷メテオで追い討ち 12ターン",
+      "rarity": 5,
+      "hp": 12790,
+      "attack": 17994,
+      "speed": 300.2
     },
     {
       "id": "359",
@@ -3611,39 +3678,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "聖騎士"
-    },
-    {
-      "id": "422",
-      "name": "ドガフィール",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/421/#f422",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "幻獣"
-    },
-    {
-      "id": "424",
-      "name": "ガッチェス",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/423/#f424",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "幻獣"
-    },
-    {
-      "id": "426",
-      "name": "アーバネルゼ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/425/#f426",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "魔族"
     }
   ]
 }

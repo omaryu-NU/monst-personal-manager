@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "2447",
+      "name": "ダイナ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2446/#f2447",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "ドラゴン"
+    },
+    {
+      "id": "2459",
+      "name": "アルラウネ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2458/#f2459",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "幻獣"
+    },
+    {
+      "id": "2462",
+      "name": "ジャバウォック",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2460/#f2462",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "幻獣"
+    },
+    {
+      "id": "2464",
+      "name": "デュラハン",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2463/#f2464",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "幻獣"
+    },
+    {
       "id": "2466",
       "name": "モスキート",
       "attribute": "光",
@@ -3801,93 +3845,6 @@
       "gaugeAbilities": [
         "アンチブロック",
         "アンチ減速壁"
-      ]
-    },
-    {
-      "id": "2780",
-      "name": "ラスト",
-      "attribute": "水",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2780.webp",
-      "source": "https://game.technophere.com/monst/char/2780/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "friendship": "超強貫通拡散弾L2 （水）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 4,
-      "hp": 6881,
-      "attack": 9085,
-      "speed": 265.6
-    },
-    {
-      "id": "2781",
-      "name": "ラスト",
-      "attribute": "水",
-      "abilities": [
-        "アンチ重力バリア",
-        "アンチダメージウォール"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2781.webp",
-      "source": "https://game.technophere.com/monst/char/2780/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ホムンクルス",
-      "friendship": "超絶貫通拡散弾EL3 （水）",
-      "ss": "狙った方向に、刃に変えた指先を伸ばして攻撃 12ターン",
-      "rarity": 5,
-      "hp": 11925,
-      "attack": 11204,
-      "speed": 265.47,
-      "gaugeAbilities": [
-        "ソウルスティール"
-      ]
-    },
-    {
-      "id": "2782",
-      "name": "エンヴィー",
-      "attribute": "木",
-      "abilities": [
-        "水属性耐性"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2782.webp",
-      "source": "https://game.technophere.com/monst/char/2782/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "friendship": "貫通ロックオン衝撃波6 （無）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 13132,
-      "attack": 13116,
-      "speed": 245.03
-    },
-    {
-      "id": "2783",
-      "name": "エンヴィー",
-      "attribute": "木",
-      "abilities": [
-        "マインスイーパーM",
-        "亜侍封じ 水属性耐性"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2783.webp",
-      "source": "https://game.technophere.com/monst/char/2782/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ホムンクルス",
-      "friendship": "超絶貫通ロックオン衝撃波6 （無）",
-      "ss": "スピードとパワーがアップ＆停止後に最初にふれた味方に変身 20ターン",
-      "rarity": 6,
-      "hp": 16558,
-      "attack": 18473,
-      "speed": 256.33,
-      "gaugeAbilities": [
-        "アンチ転送壁",
-        "SSターン短縮"
       ]
     }
   ]

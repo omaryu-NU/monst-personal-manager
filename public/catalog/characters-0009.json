@@ -2,6 +2,61 @@
   "version": 1,
   "characters": [
     {
+      "id": "4770",
+      "name": "第3使徒",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4769/#f4770",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "使徒"
+    },
+    {
+      "id": "4772",
+      "name": "カヲル＆リリス",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4771/#f4772",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "エヴァパイロット"
+    },
+    {
+      "id": "4773",
+      "name": "マリ8号機",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4773/#f4773",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "エヴァパイロット"
+    },
+    {
+      "id": "4775",
+      "name": "ジューダス廻",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2945/#f4775",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔人"
+    },
+    {
+      "id": "4776",
+      "name": "ニューワード",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4776/#f4776",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神"
+    },
+    {
       "id": "4780",
       "name": "ノクターン",
       "attribute": "水",
@@ -3123,124 +3178,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "魔人"
-    },
-    {
-      "id": "5207",
-      "name": "輝かしき高貴の竜騎士 タンザナイト",
-      "attribute": "水",
-      "abilities": [
-        "アンチワープ",
-        "アンチ魔法陣",
-        "魔封じ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5207.webp",
-      "source": "https://game.technophere.com/monst/char/5206/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "聖騎士",
-      "friendship": "超強電撃 （無） 副友情 全敵超メテオ （無）",
-      "ss": "スピードとパワーがアップ＆壁をすり抜け反対側から出現する 8+12ターン",
-      "rarity": 6,
-      "hp": 19752,
-      "attack": 20669,
-      "speed": 315.43,
-      "gaugeAbilities": [
-        "アンチブロック"
-      ]
-    },
-    {
-      "id": "5209",
-      "name": "輝かしき幸福の魔砲士 ペリドット",
-      "attribute": "木",
-      "abilities": [
-        "アンチ重力バリア",
-        "鳥獣封じ SSターンアクセル"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5209.webp",
-      "source": "https://game.technophere.com/monst/char/5208/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "聖騎士",
-      "friendship": "8方向炸裂弾 （木） 副友情 8方向レーザーEL （光）",
-      "ss": "スピードとパワーがアップ＆弱点ヒットで敵がマヒ 20+8ターン",
-      "rarity": 6,
-      "hp": 15199,
-      "attack": 20036,
-      "speed": 396.23,
-      "gaugeAbilities": [
-        "アンチ減速壁",
-        "底力L"
-      ]
-    },
-    {
-      "id": "5211",
-      "name": "輝かしき洞見の特攻拳士 タイガーアイ",
-      "attribute": "闇",
-      "abilities": [
-        "超アンチウィンド",
-        "弱点キラーM"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5211.webp",
-      "source": "https://game.technophere.com/monst/char/5210/",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "超強拡大貫通ロックオン衝撃波 （無） 副友情 超絶爆発 （無）",
-      "ss": "狙った方向にいる敵に、状態異常弾で攻撃 12+12ターン",
-      "rarity": 6,
-      "hp": 19843,
-      "attack": 20027,
-      "speed": 302.33,
-      "gaugeAbilities": [
-        "アンチブロック",
-        "状態異常回復"
-      ]
-    },
-    {
-      "id": "5212",
-      "name": "コクスティア",
-      "attribute": "火",
-      "abilities": [
-        "アンチ魔法陣"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5212.webp",
-      "source": "https://game.technophere.com/monst/char/5212/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔人",
-      "friendship": "ウォールムービングバレット （火）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 16860,
-      "attack": 15457,
-      "speed": 224.17
-    },
-    {
-      "id": "5213",
-      "name": "骸炭の呪具使い コクスティア",
-      "attribute": "火",
-      "abilities": [
-        "聖精封じM"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5213.webp",
-      "source": "https://game.technophere.com/monst/char/5212/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔人",
-      "friendship": "ウォールムービングバレット （火）",
-      "ss": "ダメージウォール、バリア、ワープ、地雷を無効化する 8ターン",
-      "rarity": 6,
-      "hp": 19630,
-      "attack": 17253,
-      "speed": 225.47,
-      "gaugeAbilities": [
-        "アンチ魔法陣"
-      ]
     }
   ]
 }
