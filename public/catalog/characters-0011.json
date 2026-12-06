@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "5650",
+      "name": "少年ダイ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5650/#f5650",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "5651",
+      "name": "ドラゴン",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5651/#f5651",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ドラゴン"
+    },
+    {
+      "id": "5652",
+      "name": "ヒドラ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5652/#f5652",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "ドラゴン"
+    },
+    {
+      "id": "5653",
+      "name": "ライオンヘッド",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5653/#f5653",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "獣"
+    },
+    {
       "id": "5654",
       "name": "魔のサソリ",
       "attribute": "水",
@@ -2115,12 +2159,30 @@
       "id": "6074",
       "name": "迅悠一",
       "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5307/#f6074",
+      "abilities": [
+        "超アンチ重力バリア",
+        "超アンチウィンド",
+        "無属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6074.webp",
+      "source": "https://game.technophere.com/monst/char/5307/",
       "evolution": "獣神化・改",
       "type": "貫通",
       "style": "超砲撃",
-      "race": "ボーダー隊員"
+      "race": "ボーダー隊員",
+      "friendship": "トライアングルボム （無） 副友情 ブーメラン （無）",
+      "ss": "スピードとパワーがアップ＆停止後に最初にふれた敵を「風刃」で攻撃 12+12ターン",
+      "rarity": 6,
+      "hp": 20684,
+      "attack": 22634,
+      "speed": 335.3,
+      "gaugeAbilities": [
+        "アンチワープ",
+        "状態異常回復"
+      ],
+      "connectAbilities": [
+        "プロテクション 重力バリアキラー 条件: ボーダー隊員以外が2体以上／反射が1体以上"
+      ]
     },
     {
       "id": "6075",
@@ -2264,50 +2326,6 @@
       "type": "貫通",
       "style": "砲撃",
       "race": "ボーダー隊員"
-    },
-    {
-      "id": "6100",
-      "name": "ガトリン",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6099/#f6100",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "近界民"
-    },
-    {
-      "id": "6101",
-      "name": "玉狛第2",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6101/#f6101",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "ボーダー隊員"
-    },
-    {
-      "id": "6102",
-      "name": "三輪隊",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6102/#f6102",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "ボーダー隊員"
-    },
-    {
-      "id": "6103",
-      "name": "グランディオーソ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6103/#f6103",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "魔王"
     }
   ]
 }

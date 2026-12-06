@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "1089",
+      "name": "バッキンガム",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1088/#f1089",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
       "id": "1090",
       "name": "三宅タカト",
       "attribute": "闇",
@@ -2352,17 +2363,6 @@
       "type": "貫通",
       "style": "スピード",
       "race": "獣"
-    },
-    {
-      "id": "1751",
-      "name": "葵愛用フォックスメタル",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1750/#f1751",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "亜人"
     }
   ]
 }

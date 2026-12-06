@@ -2,6 +2,77 @@
   "version": 1,
   "characters": [
     {
+      "id": "5194",
+      "name": "デリエリ",
+      "attribute": "光",
+      "abilities": [
+        "アンチ減速壁",
+        "レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5194.webp",
+      "source": "https://game.technophere.com/monst/char/5194/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "神",
+      "friendship": "超メテオ （無）",
+      "ss": "スピードとパワーがアップ＆敵にふれる毎にパワーがアップ 20ターン",
+      "rarity": 6,
+      "hp": 18731,
+      "attack": 15798,
+      "speed": 300,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "5195",
+      "name": "フラウドリン",
+      "attribute": "水",
+      "abilities": [
+        "アンチワープ",
+        "アンチブロック"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5195.webp",
+      "source": "https://game.technophere.com/monst/char/5195/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "神",
+      "friendship": "爆破拡散弾 （水）",
+      "ss": "巨大化＆貫通タイプになり、敵を貫く 17ターン",
+      "rarity": 5,
+      "hp": 14870,
+      "attack": 15993,
+      "speed": 169.17,
+      "gaugeAbilities": [
+        "アンチダメージウォール",
+        "ダッシュ"
+      ]
+    },
+    {
+      "id": "5196",
+      "name": "グレイロード",
+      "attribute": "水",
+      "abilities": [
+        "マインスイーパー",
+        "アンチウィンド",
+        "ロボットキラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5196.webp",
+      "source": "https://game.technophere.com/monst/char/5196/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "神",
+      "friendship": "超強貫通ホーミング6 （水）",
+      "ss": "ふれた敵のターンを”呪縛怨鎖”で増加させる 23ターン",
+      "rarity": 5,
+      "hp": 12368,
+      "attack": 13834,
+      "speed": 248.57
+    },
+    {
       "id": "5197",
       "name": "ガラン",
       "attribute": "闇",
@@ -1655,6 +1726,31 @@
       ]
     },
     {
+      "id": "5308",
+      "name": "実力派エリート 迅悠一",
+      "attribute": "水",
+      "abilities": [
+        "超アンチ重力バリア",
+        "超アンチウィンド",
+        "無属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5308.webp",
+      "source": "https://game.technophere.com/monst/char/5307/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "friendship": "トライアングルボム （無） 副友情 ブーメラン （無）",
+      "ss": "スピードとパワーがアップ＆停止後に最初にふれた敵を「風刃」で攻撃 12+12ターン",
+      "rarity": 6,
+      "hp": 19141,
+      "attack": 21500,
+      "speed": 319.03,
+      "gaugeAbilities": [
+        "アンチワープ",
+        "状態異常回復"
+      ]
+    },
+    {
       "id": "5310",
       "name": "三雲修",
       "attribute": "木",
@@ -3043,50 +3139,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "亜人"
-    },
-    {
-      "id": "5650",
-      "name": "少年ダイ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5650/#f5650",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "5651",
-      "name": "ドラゴン",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5651/#f5651",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ドラゴン"
-    },
-    {
-      "id": "5652",
-      "name": "ヒドラ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5652/#f5652",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "ドラゴン"
-    },
-    {
-      "id": "5653",
-      "name": "ライオンヘッド",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5653/#f5653",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "獣"
     }
   ]
 }

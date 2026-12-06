@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "7496",
+      "name": "ラーヴァナ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7494/#f7496",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "魔王"
+    },
+    {
+      "id": "7498",
+      "name": "インドラジット",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7497/#f7498",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔王"
+    },
+    {
+      "id": "7500",
+      "name": "ドゥルヨーダナ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7499/#f7500",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔王"
+    },
+    {
+      "id": "7501",
+      "name": "ジェラルド",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/902/#f7501",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超バランス",
+      "race": "聖騎士"
+    },
+    {
       "id": "7502",
       "name": "シトリン",
       "attribute": "光",
@@ -2464,6 +2508,59 @@
       ]
     },
     {
+      "id": "7660",
+      "name": "戦士アイゼンの一番弟子 シュタルク",
+      "attribute": "火",
+      "abilities": [
+        "アンチダメージウォール",
+        "超アンチワープ",
+        "魔族キラーM 無属性耐性M"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7660.webp",
+      "source": "https://game.technophere.com/monst/char/7659/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "亜人",
+      "friendship": "超強ラウンドスパーク （火） 副友情 フェロートライアングルボム （無）",
+      "ss": "スピードとパワーがアップ＆停止後に最初にふれた敵を閃天撃で攻撃 18+4ターン",
+      "rarity": 6,
+      "hp": 21053,
+      "attack": 31158,
+      "speed": 299,
+      "gaugeAbilities": [
+        "アンチ減速壁",
+        "底力"
+      ]
+    },
+    {
+      "id": "7662",
+      "name": "フリーレンの弟子 フェルン",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア",
+        "超アンチダメージウォール",
+        "超マインスイーパーM",
+        "レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7662.webp",
+      "source": "https://game.technophere.com/monst/char/7661/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "超強ワンウェイレーザーEL （木） 副友情 ランページウォールボム （無）",
+      "ss": "スピードとパワーがアップ＆停止後に最初にふれた敵に魔族を殺す魔法＜ゾルトラーク＞を放つ 12+8ターン",
+      "rarity": 6,
+      "hp": 16598,
+      "attack": 21578,
+      "speed": 387.33,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "バリア付与"
+      ]
+    },
+    {
       "id": "7665",
       "name": "ヒンメル",
       "attribute": "水",
@@ -3276,87 +3373,6 @@
       "type": "貫通",
       "style": "超バランス",
       "race": "神"
-    },
-    {
-      "id": "7792",
-      "name": "ワールド",
-      "attribute": "闇",
-      "abilities": [
-        "超アンチ重力バリア",
-        "マインスイーパーL",
-        "レーザーストップ ウォールブースト"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7792.webp",
-      "source": "https://game.technophere.com/monst/char/199/",
-      "evolution": "真獣神化",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "神",
-      "friendship": "超絶ホーミング18 （闇） 副友情 超強貫通扇形拡散弾10 （闇）",
-      "ss": "スピードとパワーがアップ＆ふれた敵の攻撃ターンを増加させる 24+4ターン",
-      "rarity": 6,
-      "hp": 22117,
-      "attack": 20219,
-      "speed": 319.63,
-      "gaugeAbilities": [
-        "超アンチ減速壁",
-        "SSターン短縮"
-      ]
-    },
-    {
-      "id": "7794",
-      "name": "日比野カフカ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7793/#f7794",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "怪獣"
-    },
-    {
-      "id": "7796",
-      "name": "市川レノ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7795/#f7796",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "7798",
-      "name": "古橋伊春",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7797/#f7798",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "7800",
-      "name": "四ノ宮キコル",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7799/#f7800",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "7802",
-      "name": "保科宗四郎",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7801/#f7802",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
     }
   ]
 }

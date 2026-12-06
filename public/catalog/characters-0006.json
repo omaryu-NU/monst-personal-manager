@@ -2,6 +2,29 @@
   "version": 1,
   "characters": [
     {
+      "id": "2776",
+      "name": "リザホークアイ",
+      "attribute": "火",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2776.webp",
+      "source": "https://game.technophere.com/monst/char/2775/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "跳弾 （無）",
+      "ss": "貫通タイプになり、敵を貫く 18ターン",
+      "rarity": 6,
+      "hp": 14234,
+      "attack": 12577,
+      "speed": 290.97,
+      "gaugeAbilities": [
+        "獣キラー"
+      ]
+    },
+    {
       "id": "2777",
       "name": "ウィンリィ",
       "attribute": "光",
@@ -889,15 +912,71 @@
       ]
     },
     {
+      "id": "2825",
+      "name": "忍野忍",
+      "attribute": "光",
+      "abilities": [
+        "アンチダメージウォール",
+        "エナジードレイン"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2825.webp",
+      "source": "https://game.technophere.com/monst/char/2825/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "friendship": "エナジーバースト4 （無）",
+      "ss": "自身のスピードとパワーがアップ＆弱点ヒットで敵がマヒ 24ターン",
+      "rarity": 5,
+      "hp": 13779,
+      "attack": 17412,
+      "speed": 274.77
+    },
+    {
+      "id": "2826",
+      "name": "阿良々木暦&忍野忍",
+      "attribute": "光",
+      "abilities": [
+        "アンチダメージウォール",
+        "エナジードレイン"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2826.webp",
+      "source": "https://game.technophere.com/monst/char/2825/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "friendship": "エナジーバースト4 （無）",
+      "ss": "自身のスピードとパワーがアップ＆弱点ヒットで敵がマヒ 28ターン",
+      "rarity": 6,
+      "hp": 18028,
+      "attack": 18117,
+      "speed": 255.97,
+      "gaugeAbilities": [
+        "弱点キラー SSターン短縮"
+      ]
+    },
+    {
       "id": "2827",
       "name": "忍野忍",
       "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2825/#f2827",
+      "abilities": [
+        "アンチワープ",
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2827.webp",
+      "source": "https://game.technophere.com/monst/char/2825/",
       "evolution": "神化",
       "type": "貫通",
       "style": "バランス",
-      "race": "怪異"
+      "race": "怪異",
+      "friendship": "エナジーバースト4 （無） 副友情 エナジーサークルS （闇）",
+      "ss": "仲間たちを率いて敵へ撃ち込む 24ターン",
+      "rarity": 6,
+      "hp": 19557,
+      "attack": 18485,
+      "speed": 224,
+      "gaugeAbilities": [
+        "エナジードレイン"
+      ]
     },
     {
       "id": "2836",
@@ -2634,39 +2713,6 @@
       "evolution": "神化",
       "type": "貫通",
       "style": "バランス",
-      "race": "神"
-    },
-    {
-      "id": "3439",
-      "name": "杉田玄白",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3438/#f3439",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "3441",
-      "name": "ピタゴラス",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3440/#f3441",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "3453",
-      "name": "みくもSP",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2413/#f3453",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "砲撃",
       "race": "神"
     }
   ]

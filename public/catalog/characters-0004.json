@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "1751",
+      "name": "葵愛用フォックスメタル",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1750/#f1751",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "亜人"
+    },
+    {
       "id": "1759",
       "name": "孫策",
       "attribute": "木",
@@ -2266,17 +2277,6 @@
       "type": "反射",
       "style": "砲撃",
       "race": "魔人"
-    },
-    {
-      "id": "2438",
-      "name": "ファイヤーフライ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2437/#f2438",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "聖騎士"
     }
   ]
 }
