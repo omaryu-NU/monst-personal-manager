@@ -3643,6 +3643,46 @@
       "speed": 282.37
     },
     {
+      "id": "364",
+      "name": "アポロX",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/364.webp",
+      "source": "https://game.technophere.com/monst/char/364/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "コスモ",
+      "friendship": "バーティカルレーザーL （木）",
+      "ss": "敵にバウンドする毎に、緑陽の矢を周囲に放つ 20ターン",
+      "rarity": 5,
+      "hp": 12060,
+      "attack": 14995,
+      "speed": 279.67
+    },
+    {
+      "id": "365",
+      "name": "太陽機神アポロX",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/365.webp",
+      "source": "https://game.technophere.com/monst/char/364/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "コスモ",
+      "friendship": "ワンウェイレーザーEL （木）",
+      "ss": "敵にバウンドする毎に、胡蝶の舞で、風刃を周囲に放つ 24ターン",
+      "rarity": 6,
+      "hp": 19961,
+      "attack": 22192,
+      "speed": 287.33
+    },
+    {
       "id": "367",
       "name": "ベイビードールFⅡ",
       "attribute": "木",
@@ -3728,28 +3768,6 @@
       "evolution": "神化",
       "type": "反射",
       "style": "バランス",
-      "race": "ドラゴン"
-    },
-    {
-      "id": "400",
-      "name": "アクアドラゴン",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/399/#f400",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "ドラゴン"
-    },
-    {
-      "id": "402",
-      "name": "ドリアード",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/401/#f402",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
       "race": "ドラゴン"
     }
   ]

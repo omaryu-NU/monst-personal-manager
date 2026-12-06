@@ -2,6 +2,28 @@
   "version": 1,
   "characters": [
     {
+      "id": "400",
+      "name": "アクアドラゴン",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/399/#f400",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "ドラゴン"
+    },
+    {
+      "id": "402",
+      "name": "ドリアード",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/401/#f402",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "ドラゴン"
+    },
+    {
       "id": "404",
       "name": "サンダーバード",
       "attribute": "光",
@@ -2298,28 +2320,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "亜人"
-    },
-    {
-      "id": "1082",
-      "name": "ルイ13世",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1080/#f1082",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔人"
-    },
-    {
-      "id": "1084",
-      "name": "イモ男爵",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1083/#f1084",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "妖精"
     }
   ]
 }

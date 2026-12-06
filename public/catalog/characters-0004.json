@@ -2,6 +2,58 @@
   "version": 1,
   "characters": [
     {
+      "id": "1736",
+      "name": "天降荒神スサノオノミコト",
+      "attribute": "水",
+      "abilities": [
+        "超アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1736.webp",
+      "source": "https://game.technophere.com/monst/char/193/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "神",
+      "friendship": "ワンウェイレーザーEL （水） 副友情 超強次元斬 （無）",
+      "ss": "敵にバウンドする毎に、貫通する天叢雲の刃を周囲に放つ 20+4ターン",
+      "rarity": 6,
+      "hp": 20546,
+      "attack": 24138,
+      "speed": 396.8
+    },
+    {
+      "id": "1737",
+      "name": "アンダーワールド",
+      "attribute": "闇",
+      "abilities": [
+        "飛行",
+        "超アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1737.webp",
+      "source": "https://game.technophere.com/monst/char/199/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "超強ホーミング18 （闇） 副友情 扇形拡散弾10 （闇）",
+      "ss": "ふれた敵の攻撃ターンを3ターン増加させる 26+4ターン",
+      "rarity": 6,
+      "hp": 20916,
+      "attack": 22550,
+      "speed": 296.47
+    },
+    {
+      "id": "1739",
+      "name": "イザナミ零",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1738/#f1739",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "神"
+    },
+    {
       "id": "1749",
       "name": "デイジー",
       "attribute": "火",
@@ -2242,39 +2294,6 @@
       "source": "https://game.technophere.com/monst/char/2393/#f2394",
       "evolution": "進化",
       "type": "貫通",
-      "style": "スピード",
-      "race": "サムライ"
-    },
-    {
-      "id": "2396",
-      "name": "コッコ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2395/#f2396",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "鳥"
-    },
-    {
-      "id": "2417",
-      "name": "鍋奉行",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2416/#f2417",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "2419",
-      "name": "荒獅子丸",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2418/#f2419",
-      "evolution": "進化",
-      "type": "反射",
       "style": "スピード",
       "race": "サムライ"
     }

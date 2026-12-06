@@ -2,6 +2,61 @@
   "version": 1,
   "characters": [
     {
+      "id": "4114",
+      "name": "鬼龍院皐月",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4113/#f4114",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "4116",
+      "name": "ヴァルカン",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4115/#f4116",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "亜人"
+    },
+    {
+      "id": "4118",
+      "name": "ナオヒ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4117/#f4118",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔人"
+    },
+    {
+      "id": "4120",
+      "name": "アントニオ猪木",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4119/#f4120",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "4129",
+      "name": "イナバ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4128/#f4129",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "幻獣"
+    },
+    {
       "id": "4131",
       "name": "イワナガヒメ",
       "attribute": "水",
@@ -2327,75 +2382,6 @@
       "type": "貫通",
       "style": "スピード",
       "race": "サムライ"
-    },
-    {
-      "id": "4739",
-      "name": "アガルタ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4738/#f4739",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "4740",
-      "name": "巡り逢う想いのチカラ Two for all",
-      "attribute": "闇",
-      "abilities": [
-        "マインスイーパーEL",
-        "光属性耐性 友情ブースト"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4740.webp",
-      "source": "https://game.technophere.com/monst/char/2749/",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人",
-      "friendship": "スクランブルレーザーL （闇） 副友情 超強爆発 （無）",
-      "ss": "スピードとパワーがアップ＆触れた敵の攻撃ターンを増加させる 24+4ターン",
-      "rarity": 6,
-      "hp": 20319,
-      "attack": 23298,
-      "speed": 324.37,
-      "gaugeAbilities": [
-        "アンチブロック",
-        "SSターン短縮"
-      ]
-    },
-    {
-      "id": "4744",
-      "name": "アスカ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1286/#f4744",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超スピード",
-      "race": "エヴァパイロット"
-    },
-    {
-      "id": "4746",
-      "name": "カヲル＆シンジ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1288/#f4746",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "エヴァパイロット"
-    },
-    {
-      "id": "4747",
-      "name": "レイ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1294/#f4747",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "エヴァパイロット"
     }
   ]
 }
