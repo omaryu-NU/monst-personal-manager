@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "4748",
+      "name": "レイ天草",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1667/#f4748",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "エヴァパイロット"
+    },
+    {
+      "id": "4749",
+      "name": "アスウリ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1671/#f4749",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "エヴァパイロット"
+    },
+    {
+      "id": "4750",
+      "name": "カヲルシ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1673/#f4750",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "エヴァパイロット"
+    },
+    {
       "id": "4752",
       "name": "シンジ＆レイ",
       "attribute": "火",
@@ -3015,77 +3048,6 @@
       "speed": 242.33,
       "gaugeAbilities": [
         "アンチワープ"
-      ]
-    },
-    {
-      "id": "5191",
-      "name": "ドロール",
-      "attribute": "木",
-      "abilities": [
-        "マインスイーパーM"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5191.webp",
-      "source": "https://game.technophere.com/monst/char/5191/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "巨人",
-      "friendship": "反射衝撃波12 （木）",
-      "ss": "スピードとパワーがアップ＆ 18ターン",
-      "rarity": 6,
-      "hp": 18366,
-      "attack": 22010,
-      "speed": 194.97,
-      "gaugeAbilities": [
-        "アンチ重力バリア"
-      ]
-    },
-    {
-      "id": "5192",
-      "name": "グロキシニア",
-      "attribute": "木",
-      "abilities": [
-        "飛行",
-        "回復"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5192.webp",
-      "source": "https://game.technophere.com/monst/char/5192/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "妖精",
-      "friendship": "オールレンジバレット （木）",
-      "ss": "スピードとパワーがアップ＆仲間のHPを回復する 16ターン",
-      "rarity": 6,
-      "hp": 16706,
-      "attack": 17329,
-      "speed": 280,
-      "gaugeAbilities": [
-        "アンチダメージウォール"
-      ]
-    },
-    {
-      "id": "5193",
-      "name": "モンスピート",
-      "attribute": "火",
-      "abilities": [
-        "アンチダメージウォール",
-        "レーザーストップ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5193.webp",
-      "source": "https://game.technophere.com/monst/char/5193/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "神",
-      "friendship": "シャイニングピラー （無）",
-      "ss": "狙った方向に”獄炎鳥”を放つ 12ターン",
-      "rarity": 6,
-      "hp": 18780,
-      "attack": 17368,
-      "speed": 282.8,
-      "gaugeAbilities": [
-        "アンチ減速壁"
       ]
     }
   ]

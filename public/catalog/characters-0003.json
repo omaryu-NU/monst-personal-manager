@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "1087",
+      "name": "リシュリュー",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1085/#f1087",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔族"
+    },
+    {
       "id": "1089",
       "name": "バッキンガム",
       "attribute": "闇",
@@ -2352,17 +2363,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "神"
-    },
-    {
-      "id": "1749",
-      "name": "デイジー",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1748/#f1749",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "獣"
     }
   ]
 }

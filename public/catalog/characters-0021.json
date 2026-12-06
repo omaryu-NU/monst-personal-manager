@@ -2,6 +2,62 @@
   "version": 1,
   "characters": [
     {
+      "id": "9041",
+      "name": "東方萌萌美人",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/9040/#f9041",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "9042",
+      "name": "鍾馗",
+      "attribute": "光",
+      "abilities": [],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9042.webp",
+      "source": "https://game.technophere.com/monst/char/6806/#f9042",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超バランス",
+      "race": "サムライ"
+    },
+    {
+      "id": "9044",
+      "name": "ジョカ＆フッキ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/9043/#f9044",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "神"
+    },
+    {
+      "id": "9045",
+      "name": "大千鳥",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5999/#f9045",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超パワー",
+      "race": "サムライ"
+    },
+    {
+      "id": "9047",
+      "name": "コーフィ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/9046/#f9047",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
       "id": "9049",
       "name": "カード",
       "attribute": "闇",
@@ -2260,76 +2316,6 @@
       "type": "貫通",
       "style": "超砲撃",
       "race": "妖精"
-    },
-    {
-      "id": "9340",
-      "name": "ムーα",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4248/#f9340",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超パワー",
-      "race": "コスモ"
-    },
-    {
-      "id": "9341",
-      "name": "メタトロンα",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4250/#f9341",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "妖精"
-    },
-    {
-      "id": "9342",
-      "name": "ランスロットX",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/374/#f9342",
-      "evolution": "真獣神化",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "聖騎士"
-    },
-    {
-      "id": "9343",
-      "name": "ランスロットX",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2830/#f9343",
-      "evolution": "真獣神化",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "聖騎士"
-    },
-    {
-      "id": "9344",
-      "name": "ランスロット",
-      "attribute": "水",
-      "abilities": [
-        "超アンチダメージウォール",
-        "マインスイーパーM",
-        "聖精封じL 火属性耐性 超友情底力"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9344.webp",
-      "source": "https://game.technophere.com/monst/char/284/",
-      "evolution": "真獣神化",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "聖騎士",
-      "friendship": "超絶スパークバレット （水） 副友情 超絶貫通ホーミング18 （水）",
-      "ss": "貫通タイプになり、敵を貫く＆ブロックを無効化する 4+12ターン",
-      "rarity": 6,
-      "hp": 22095,
-      "attack": 21975,
-      "speed": 374.4,
-      "gaugeAbilities": [
-        "超アンチワープ",
-        "アンチ減速壁"
-      ]
     }
   ]
 }

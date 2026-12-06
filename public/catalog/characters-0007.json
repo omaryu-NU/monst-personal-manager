@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "3420",
+      "name": "ドラギロス",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3419/#f3420",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔族"
+    },
+    {
+      "id": "3434",
+      "name": "ファーブル",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3433/#f3434",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "3437",
+      "name": "ダーウィン",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3435/#f3437",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "神"
+    },
+    {
       "id": "3439",
       "name": "杉田玄白",
       "attribute": "光",
@@ -2227,39 +2260,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "幻獣"
-    },
-    {
-      "id": "4131",
-      "name": "イワナガヒメ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4130/#f4131",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "亜人"
-    },
-    {
-      "id": "4133",
-      "name": "ヤトノカミ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4132/#f4133",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "幻獣"
-    },
-    {
-      "id": "4136",
-      "name": "アマツミカボシ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4134/#f4136",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "神"
     }
   ]
 }

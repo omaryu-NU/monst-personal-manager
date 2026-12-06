@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "4131",
+      "name": "イワナガヒメ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4130/#f4131",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "亜人"
+    },
+    {
+      "id": "4133",
+      "name": "ヤトノカミ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4132/#f4133",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "幻獣"
+    },
+    {
+      "id": "4136",
+      "name": "アマツミカボシ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4134/#f4136",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "神"
+    },
+    {
       "id": "4138",
       "name": "ツバサ",
       "attribute": "木",
@@ -2362,39 +2395,6 @@
       "evolution": "獣神化・改",
       "type": "反射",
       "style": "超バランス",
-      "race": "エヴァパイロット"
-    },
-    {
-      "id": "4748",
-      "name": "レイ天草",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1667/#f4748",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "エヴァパイロット"
-    },
-    {
-      "id": "4749",
-      "name": "アスウリ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1671/#f4749",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "エヴァパイロット"
-    },
-    {
-      "id": "4750",
-      "name": "カヲルシ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1673/#f4750",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
       "race": "エヴァパイロット"
     }
   ]

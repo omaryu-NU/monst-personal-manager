@@ -3604,15 +3604,43 @@
       "speed": 254.5
     },
     {
+      "id": "362",
+      "name": "UボートⅦ型",
+      "attribute": "闇",
+      "abilities": [
+        "魔王キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/362.webp",
+      "source": "https://game.technophere.com/monst/char/362/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "friendship": "大爆発 （無）",
+      "ss": "戦闘態勢で加速し、スピードが大アップ 12ターン",
+      "rarity": 4,
+      "hp": 6624,
+      "attack": 7779,
+      "speed": 241.7
+    },
+    {
       "id": "363",
       "name": "Uボート",
       "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/362/#f363",
+      "abilities": [
+        "魔王キラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/363.webp",
+      "source": "https://game.technophere.com/monst/char/362/",
       "evolution": "進化",
       "type": "貫通",
       "style": "スピード",
-      "race": "アクシス"
+      "race": "アクシス",
+      "friendship": "大々爆発 （無）",
+      "ss": "海軍の力で加速し、スピードが特大アップ 12ターン",
+      "rarity": 5,
+      "hp": 11591,
+      "attack": 13615,
+      "speed": 282.37
     },
     {
       "id": "367",
@@ -3722,17 +3750,6 @@
       "evolution": "進化",
       "type": "反射",
       "style": "パワー",
-      "race": "ドラゴン"
-    },
-    {
-      "id": "404",
-      "name": "サンダーバード",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/403/#f404",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
       "race": "ドラゴン"
     }
   ]

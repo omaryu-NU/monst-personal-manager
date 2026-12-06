@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "1749",
+      "name": "デイジー",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1748/#f1749",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "獣"
+    },
+    {
       "id": "1751",
       "name": "葵愛用フォックスメタル",
       "attribute": "水",
@@ -2266,17 +2277,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "サムライ"
-    },
-    {
-      "id": "2421",
-      "name": "フクワラさん",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2420/#f2421",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "魔人"
     }
   ]
 }

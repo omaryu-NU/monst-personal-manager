@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "404",
+      "name": "サンダーバード",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/403/#f404",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ドラゴン"
+    },
+    {
       "id": "407",
       "name": "ダークドラゴン",
       "attribute": "闇",
@@ -2309,17 +2320,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "妖精"
-    },
-    {
-      "id": "1087",
-      "name": "リシュリュー",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1085/#f1087",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔族"
     }
   ]
 }

@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "5644",
+      "name": "ハドラー",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5643/#f5644",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "魔王"
+    },
+    {
+      "id": "5646",
+      "name": "フレイザード",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5645/#f5646",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔人"
+    },
+    {
+      "id": "5648",
+      "name": "ヒュンケル",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5647/#f5648",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "5649",
+      "name": "アバン",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5649/#f5649",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
       "id": "5650",
       "name": "少年ダイ",
       "attribute": "水",
@@ -2281,50 +2325,6 @@
       "evolution": "進化",
       "type": "反射",
       "style": "スピード",
-      "race": "ボーダー隊員"
-    },
-    {
-      "id": "6092",
-      "name": "鈴鳴第一",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6091/#f6092",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "ボーダー隊員"
-    },
-    {
-      "id": "6094",
-      "name": "那須隊",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6093/#f6094",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "ボーダー隊員"
-    },
-    {
-      "id": "6096",
-      "name": "影浦隊",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6095/#f6096",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ボーダー隊員"
-    },
-    {
-      "id": "6098",
-      "name": "二宮隊",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6097/#f6098",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
       "race": "ボーダー隊員"
     }
   ]

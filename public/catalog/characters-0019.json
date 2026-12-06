@@ -2,6 +2,61 @@
   "version": 1,
   "characters": [
     {
+      "id": "8434",
+      "name": "コナン＆キッド",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8433/#f8434",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "8435",
+      "name": "コナン＆灰原",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8435/#f8435",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "8437",
+      "name": "ライ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8436/#f8437",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "8439",
+      "name": "バーボン＆ベルモット",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8438/#f8439",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
+      "id": "8441",
+      "name": "メアリー＆世良真純",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8440/#f8441",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
       "id": "8443",
       "name": "紅葉＆伊織",
       "attribute": "光",
@@ -2025,12 +2080,27 @@
       "id": "8706",
       "name": "千石撫子",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2828/#f8706",
+      "abilities": [
+        "超アンチ重力バリア",
+        "超マインスイーパーM",
+        "友情ブースト"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8706.webp",
+      "source": "https://game.technophere.com/monst/char/2828/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "神"
+      "race": "神",
+      "friendship": "超強クロス分身弾 （火）",
+      "ss": "スピードとパワーがアップ＆停止後にすべての敵をクチナワが攻撃 20ターン",
+      "rarity": 6,
+      "hp": 21563,
+      "attack": 18771,
+      "speed": 258.83,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "バイタルキラー"
+      ]
     },
     {
       "id": "8707",
@@ -2360,61 +2430,6 @@
         "超アンチ重力バリア",
         "バリア付与 条件: ロボット以外が2体以上／反射が1体以上"
       ]
-    },
-    {
-      "id": "8735",
-      "name": "オニキス",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2990/#f8735",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超スピード",
-      "race": "聖騎士"
-    },
-    {
-      "id": "8736",
-      "name": "ロビンフッド",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1936/#f8736",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "聖騎士"
-    },
-    {
-      "id": "8737",
-      "name": "ゼウス",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/389/#f8737",
-      "evolution": "真獣神化",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "神"
-    },
-    {
-      "id": "8739",
-      "name": "オカルン",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8738/#f8739",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "8741",
-      "name": "アイラ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8740/#f8741",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
     }
   ]
 }
