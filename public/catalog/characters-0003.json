@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "1063",
+      "name": "董卓",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1061/#f1063",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔王"
+    },
+    {
+      "id": "1067",
+      "name": "エールソレイユX",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1066/#f1067",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ロボット"
+    },
+    {
+      "id": "1079",
+      "name": "ミレディ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1078/#f1079",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
       "id": "1082",
       "name": "ルイ13世",
       "attribute": "水",
@@ -1129,6 +1162,26 @@
       "gaugeAbilities": [
         "アンチダメージウォール"
       ]
+    },
+    {
+      "id": "1386",
+      "name": "再臨天魔王 ノブナガX",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1386.webp",
+      "source": "https://game.technophere.com/monst/char/368/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "サムライ",
+      "friendship": "超爆発 （無） 副友情 エナジーサークルS （光）",
+      "ss": "天下一のカリスマで、味方を動かし敵へ撃ちこむ 24ターン",
+      "rarity": 6,
+      "hp": 18359,
+      "attack": 25412,
+      "speed": 291.97
     },
     {
       "id": "1391",
@@ -2309,50 +2362,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "妖精"
-    },
-    {
-      "id": "1725",
-      "name": "南極兄弟",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1724/#f1725",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "鳥"
-    },
-    {
-      "id": "1728",
-      "name": "スノーマン",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1726/#f1728",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "妖精"
-    },
-    {
-      "id": "1730",
-      "name": "冬将軍",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1729/#f1730",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "1732",
-      "name": "こたつむり",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1731/#f1732",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "幻獣"
     }
   ]
 }

@@ -3683,15 +3683,84 @@
       "speed": 287.33
     },
     {
+      "id": "366",
+      "name": "ベイビードールFⅡ",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/366.webp",
+      "source": "https://game.technophere.com/monst/char/366/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "race": "神",
+      "friendship": "大爆発 （無）",
+      "ss": "ふれた最初の敵を乱打し、拡散魔法弾で追い討ち 14ターン",
+      "rarity": 4,
+      "hp": 6802,
+      "attack": 13764,
+      "speed": 131.33
+    },
+    {
       "id": "367",
       "name": "ベイビードールFⅡ",
       "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/366/#f367",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/367.webp",
+      "source": "https://game.technophere.com/monst/char/366/",
       "evolution": "進化",
       "type": "反射",
       "style": "パワー",
-      "race": "神"
+      "race": "神",
+      "friendship": "大々爆発 （無）",
+      "ss": "ふれた最初の敵を乱打し、拡散弾で追い討ち 15ターン",
+      "rarity": 5,
+      "hp": 11651,
+      "attack": 24362,
+      "speed": 144.93
+    },
+    {
+      "id": "368",
+      "name": "織田信長X",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/368.webp",
+      "source": "https://game.technophere.com/monst/char/368/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "サムライ",
+      "friendship": "大々爆発 （無）",
+      "ss": "自らの舞によって、仲間を弾いて敵へ撃ちこむ 24ターン",
+      "rarity": 5,
+      "hp": 11358,
+      "attack": 16168,
+      "speed": 240.1
+    },
+    {
+      "id": "369",
+      "name": "第六天魔王 ノブナガX",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/369.webp",
+      "source": "https://game.technophere.com/monst/char/368/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "サムライ",
+      "friendship": "超爆発 （無）",
+      "ss": "天下一のカリスマで、仲間を導いて敵へ撃ちこむ 26ターン",
+      "rarity": 6,
+      "hp": 17964,
+      "attack": 25696,
+      "speed": 273.67
     },
     {
       "id": "371",
@@ -3736,39 +3805,6 @@
       "type": "反射",
       "style": "砲撃",
       "race": "妖精"
-    },
-    {
-      "id": "382",
-      "name": "アマテラス",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/380/#f382",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "神"
-    },
-    {
-      "id": "395",
-      "name": "シヴァ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/393/#f395",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "神"
-    },
-    {
-      "id": "398",
-      "name": "ファイアードラゴン",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/396/#f398",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ドラゴン"
     }
   ]
 }

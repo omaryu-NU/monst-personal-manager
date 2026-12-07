@@ -2,6 +2,123 @@
   "version": 1,
   "characters": [
     {
+      "id": "5177",
+      "name": "キング",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2886/#f5177",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "妖精"
+    },
+    {
+      "id": "5178",
+      "name": "メリオダス",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2890/#f5178",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔神"
+    },
+    {
+      "id": "5180",
+      "name": "エスカノール",
+      "attribute": "火",
+      "abilities": [
+        "超アンチワープ",
+        "無属性耐性 全属性キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5180.webp",
+      "source": "https://game.technophere.com/monst/char/5179/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "亜人",
+      "friendship": "グリッターボール （火） 副友情 白爆発EL （無）",
+      "ss": "スピードとパワーがアップ＆近くの敵に”無慈悲な太陽”を投げつける 19+8ターン",
+      "rarity": 6,
+      "hp": 18449,
+      "attack": 28691,
+      "speed": 241.33,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "アンチ減速壁",
+        "ダッシュ"
+      ]
+    },
+    {
+      "id": "5182",
+      "name": "マーリン",
+      "attribute": "水",
+      "abilities": [
+        "超アンチ重力バリア",
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5182.webp",
+      "source": "https://game.technophere.com/monst/char/5181/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "スクランブルレーザーL （水） 副友情 状態異常回復ブラスト （無）",
+      "ss": "スピードとパワーがアップ＆近くの敵に”終わりなき渦”を発生させ攻撃 12+8ターン",
+      "rarity": 6,
+      "hp": 16708,
+      "attack": 21345,
+      "speed": 332.6,
+      "gaugeAbilities": [
+        "アンチ減速壁"
+      ]
+    },
+    {
+      "id": "5183",
+      "name": "エレイン",
+      "attribute": "木",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5183.webp",
+      "source": "https://game.technophere.com/monst/char/5183/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "妖精",
+      "friendship": "超絶ホーミング6 （木）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 8071,
+      "attack": 8258,
+      "speed": 282.1
+    },
+    {
+      "id": "5184",
+      "name": "エレイン",
+      "attribute": "木",
+      "abilities": [
+        "超アンチダメージウォール",
+        "超レーザーストップ リジェネ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5184.webp",
+      "source": "https://game.technophere.com/monst/char/5183/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "妖精",
+      "friendship": "超絶ホーミング6 （木）",
+      "ss": "スピードとパワーがアップ＆停止後に”嵐瀑布”を発生させ攻撃 18ターン",
+      "rarity": 5,
+      "hp": 13984,
+      "attack": 12280,
+      "speed": 330.83,
+      "gaugeAbilities": [
+        "飛行",
+        "アンチブロック"
+      ]
+    },
+    {
       "id": "5186",
       "name": "エリザベス",
       "attribute": "光",
@@ -2015,6 +2132,31 @@
       ]
     },
     {
+      "id": "5314",
+      "name": "異世界からの来訪者 空閑遊真",
+      "attribute": "闇",
+      "abilities": [
+        "超アンチダメージウォール",
+        "アンチ魔法陣",
+        "友情ブースト"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5314.webp",
+      "source": "https://game.technophere.com/monst/char/5313/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "スピード",
+      "friendship": "コピー （無） 副友情 スピードアップ （無）",
+      "ss": "スピードとパワーがアップ＆停止後に黒トリガーで攻撃 18+4ターン",
+      "rarity": 6,
+      "hp": 17006,
+      "attack": 20549,
+      "speed": 403.1,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "カウンターキラー"
+      ]
+    },
+    {
       "id": "5316",
       "name": "ランバネイン",
       "attribute": "火",
@@ -3178,98 +3320,6 @@
       "evolution": "進化",
       "type": "反射",
       "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "5607",
-      "name": "終末運命共同隊",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5606/#f5607",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "5618",
-      "name": "追憶なる花ノ国の精 紫苑",
-      "attribute": "火",
-      "abilities": [
-        "アンチダメージウォール",
-        "飛行",
-        "ユニバキラーL 木属性耐性"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5618.webp",
-      "source": "https://game.technophere.com/monst/char/2726/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "妖精",
-      "friendship": "放電 （無） 副友情 電撃弾 （無）",
-      "ss": "スピードとパワーがアップ＆ふれた味方のSSターンを一定ターン短縮する 12+8ターン",
-      "rarity": 6,
-      "hp": 19466,
-      "attack": 22258,
-      "speed": 333.73,
-      "gaugeAbilities": [
-        "超アンチワープ",
-        "回復"
-      ]
-    },
-    {
-      "id": "5619",
-      "name": "服部半蔵",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/660/#f5619",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "5620",
-      "name": "服部半蔵MV",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3644/#f5620",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "5624",
-      "name": "デッドラビッツ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1683/#f5624",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "妖精"
-    },
-    {
-      "id": "5626",
-      "name": "デッドラビッツMCG",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3975/#f5626",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "妖精"
-    },
-    {
-      "id": "5628",
-      "name": "マァム",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5627/#f5628",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "パワー",
       "race": "亜人"
     }
   ]

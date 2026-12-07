@@ -2,6 +2,72 @@
   "version": 1,
   "characters": [
     {
+      "id": "4712",
+      "name": "デーヴァダッタ廻",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2856/#f4712",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔人"
+    },
+    {
+      "id": "4727",
+      "name": "スイハンガール",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4726/#f4727",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "聖騎士"
+    },
+    {
+      "id": "4730",
+      "name": "光の姫君",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4728/#f4730",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "4732",
+      "name": "ミスサンクチュアリ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4731/#f4732",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ドラゴン"
+    },
+    {
+      "id": "4734",
+      "name": "スラッシュレディ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4733/#f4734",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔族"
+    },
+    {
+      "id": "4736",
+      "name": "真伊達政宗",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4735/#f4736",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "サムライ"
+    },
+    {
       "id": "4739",
       "name": "アガルタ",
       "attribute": "闇",
@@ -2896,123 +2962,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "亜人"
-    },
-    {
-      "id": "5177",
-      "name": "キング",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2886/#f5177",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "妖精"
-    },
-    {
-      "id": "5178",
-      "name": "メリオダス",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2890/#f5178",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔神"
-    },
-    {
-      "id": "5180",
-      "name": "エスカノール",
-      "attribute": "火",
-      "abilities": [
-        "超アンチワープ",
-        "無属性耐性 全属性キラー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5180.webp",
-      "source": "https://game.technophere.com/monst/char/5179/",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "亜人",
-      "friendship": "グリッターボール （火） 副友情 白爆発EL （無）",
-      "ss": "スピードとパワーがアップ＆近くの敵に”無慈悲な太陽”を投げつける 19+8ターン",
-      "rarity": 6,
-      "hp": 18449,
-      "attack": 28691,
-      "speed": 241.33,
-      "gaugeAbilities": [
-        "アンチブロック",
-        "アンチ減速壁",
-        "ダッシュ"
-      ]
-    },
-    {
-      "id": "5182",
-      "name": "マーリン",
-      "attribute": "水",
-      "abilities": [
-        "超アンチ重力バリア",
-        "アンチダメージウォール"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5182.webp",
-      "source": "https://game.technophere.com/monst/char/5181/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人",
-      "friendship": "スクランブルレーザーL （水） 副友情 状態異常回復ブラスト （無）",
-      "ss": "スピードとパワーがアップ＆近くの敵に”終わりなき渦”を発生させ攻撃 12+8ターン",
-      "rarity": 6,
-      "hp": 16708,
-      "attack": 21345,
-      "speed": 332.6,
-      "gaugeAbilities": [
-        "アンチ減速壁"
-      ]
-    },
-    {
-      "id": "5183",
-      "name": "エレイン",
-      "attribute": "木",
-      "abilities": [
-        "アンチダメージウォール"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5183.webp",
-      "source": "https://game.technophere.com/monst/char/5183/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "妖精",
-      "friendship": "超絶ホーミング6 （木）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 4,
-      "hp": 8071,
-      "attack": 8258,
-      "speed": 282.1
-    },
-    {
-      "id": "5184",
-      "name": "エレイン",
-      "attribute": "木",
-      "abilities": [
-        "超アンチダメージウォール",
-        "超レーザーストップ リジェネ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5184.webp",
-      "source": "https://game.technophere.com/monst/char/5183/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "妖精",
-      "friendship": "超絶ホーミング6 （木）",
-      "ss": "スピードとパワーがアップ＆停止後に”嵐瀑布”を発生させ攻撃 18ターン",
-      "rarity": 5,
-      "hp": 13984,
-      "attack": 12280,
-      "speed": 330.83,
-      "gaugeAbilities": [
-        "飛行",
-        "アンチブロック"
-      ]
     }
   ]
 }

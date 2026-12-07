@@ -2,6 +2,72 @@
   "version": 1,
   "characters": [
     {
+      "id": "4102",
+      "name": "ヨーコ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4101/#f4102",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "4104",
+      "name": "満艦飾マコ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4103/#f4104",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "4106",
+      "name": "ゲーラ＆メイス",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4105/#f4106",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "バーニッシュ"
+    },
+    {
+      "id": "4108",
+      "name": "リオ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4107/#f4108",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "バーニッシュ"
+    },
+    {
+      "id": "4110",
+      "name": "クレイ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4109/#f4110",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "4112",
+      "name": "ヴィラルエンキ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4111/#f4112",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "獣"
+    },
+    {
       "id": "4114",
       "name": "鬼龍院皐月",
       "attribute": "光",
@@ -2316,72 +2382,6 @@
       "type": "貫通",
       "style": "砲撃",
       "race": "妖精"
-    },
-    {
-      "id": "4712",
-      "name": "デーヴァダッタ廻",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2856/#f4712",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔人"
-    },
-    {
-      "id": "4727",
-      "name": "スイハンガール",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4726/#f4727",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "聖騎士"
-    },
-    {
-      "id": "4730",
-      "name": "光の姫君",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4728/#f4730",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "4732",
-      "name": "ミスサンクチュアリ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4731/#f4732",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ドラゴン"
-    },
-    {
-      "id": "4734",
-      "name": "スラッシュレディ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4733/#f4734",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔族"
-    },
-    {
-      "id": "4736",
-      "name": "真伊達政宗",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4735/#f4736",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "サムライ"
     }
   ]
 }

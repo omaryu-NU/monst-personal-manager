@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "1725",
+      "name": "南極兄弟",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1724/#f1725",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "鳥"
+    },
+    {
+      "id": "1728",
+      "name": "スノーマン",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1726/#f1728",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "妖精"
+    },
+    {
+      "id": "1730",
+      "name": "冬将軍",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1729/#f1730",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "1732",
+      "name": "こたつむり",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1731/#f1732",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "幻獣"
+    },
+    {
       "id": "1736",
       "name": "天降荒神スサノオノミコト",
       "attribute": "水",
@@ -2240,62 +2284,6 @@
       "type": "貫通",
       "style": "砲撃",
       "race": "神"
-    },
-    {
-      "id": "2382",
-      "name": "宇多河原せん子",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2381/#f2382",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "ロボット"
-    },
-    {
-      "id": "2384",
-      "name": "オオソウジャー",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2383/#f2384",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "ロボット"
-    },
-    {
-      "id": "2386",
-      "name": "決せし裏切りの騎士 ランスロット",
-      "attribute": "水",
-      "abilities": [
-        "超アンチダメージウォール"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2386.webp",
-      "source": "https://game.technophere.com/monst/char/284/",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "聖騎士",
-      "friendship": "スパークバレット （水） 副友情 超強貫通ホーミング8 （光）",
-      "ss": "貫通タイプになり、敵を貫く＆ブロックを無効化する 4+16ターン",
-      "rarity": 6,
-      "hp": 20175,
-      "attack": 20480,
-      "speed": 352,
-      "gaugeAbilities": [
-        "アンチワープ"
-      ]
-    },
-    {
-      "id": "2394",
-      "name": "ミヤビ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2393/#f2394",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "サムライ"
     }
   ]
 }

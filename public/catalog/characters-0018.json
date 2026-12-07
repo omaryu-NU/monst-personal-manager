@@ -2,6 +2,105 @@
   "version": 1,
   "characters": [
     {
+      "id": "8084",
+      "name": "サワロ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8083/#f8084",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "妖精"
+    },
+    {
+      "id": "8086",
+      "name": "マリーゴールド",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8085/#f8086",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "妖精"
+    },
+    {
+      "id": "8088",
+      "name": "ルピナス",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8087/#f8088",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "妖精"
+    },
+    {
+      "id": "8090",
+      "name": "ダンディマット",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8089/#f8090",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "8092",
+      "name": "キカンボCSL",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8091/#f8092",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "ロボット"
+    },
+    {
+      "id": "8095",
+      "name": "ギルデッタ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8093/#f8095",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "8096",
+      "name": "アトランティス",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1539/#f8096",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超砲撃",
+      "race": "コスモ"
+    },
+    {
+      "id": "8098",
+      "name": "ツヴァイ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8097/#f8098",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "ロボット"
+    },
+    {
+      "id": "8099",
+      "name": "ミリアーデ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8099/#f8099",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "ロボット"
+    },
+    {
       "id": "8101",
       "name": "ディアボロス",
       "attribute": "火",
@@ -2243,119 +2342,6 @@
       "type": "反射",
       "style": "超スピード",
       "race": "聖騎士"
-    },
-    {
-      "id": "8411",
-      "name": "メリア",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8411/#f8411",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "8412",
-      "name": "柳生十兵衛",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1863/#f8412",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超パワー",
-      "race": "サムライ"
-    },
-    {
-      "id": "8413",
-      "name": "天使空挺隊",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8410/#f8413",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "8415",
-      "name": "ビッグクランチ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8414/#f8415",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔王"
-    },
-    {
-      "id": "8416",
-      "name": "オシリス",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/589/#f8416",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超パワー",
-      "race": "神"
-    },
-    {
-      "id": "8417",
-      "name": "トライデント",
-      "attribute": "木",
-      "abilities": [
-        "超アンチワープ",
-        "アンチ転送壁",
-        "ドレイン"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8417.webp",
-      "source": "https://game.technophere.com/monst/char/5268/",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超スピード",
-      "race": "妖精",
-      "friendship": "トライデントレーザーEL （木） 副友情 超強ウォールセットトライデントレーザー （水）",
-      "ss": "スピードとパワーがアップ＆壁にふれる毎にトライデントレーザーで敵を攻撃 8+8ターン",
-      "rarity": 6,
-      "hp": 19003,
-      "attack": 25328,
-      "speed": 420.53,
-      "connectAbilities": [
-        "ロボットキラーL 亜人キラーL 魔封じL 条件: 妖精以外が2体以上／神が1体以上"
-      ]
-    },
-    {
-      "id": "8418",
-      "name": "クレオパトラ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/871/#f8418",
-      "evolution": "真獣神化",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "8419",
-      "name": "クレオパトラ（クリスマス）",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3082/#f8419",
-      "evolution": "真獣神化",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "8420",
-      "name": "十文字雷葉",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5344/#f8420",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超砲撃",
-      "race": "サムライ"
     }
   ]
 }

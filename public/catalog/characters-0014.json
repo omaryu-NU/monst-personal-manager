@@ -2,6 +2,108 @@
   "version": 1,
   "characters": [
     {
+      "id": "6813",
+      "name": "リンヤオ",
+      "attribute": "闇",
+      "abilities": [
+        "超マインスイーパー",
+        "アンチ魔法陣",
+        "アンチ転送壁"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6813.webp",
+      "source": "https://game.technophere.com/monst/char/2773/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "ホムンクルス",
+      "friendship": "超絶スパークバレット （闇） 副友情 超絶分裂貫通衝撃波3 （闇）",
+      "ss": "グリードの力で、スピードとパワーと防御力が一定期間アップし自身の減速率を一定期間緩和する 18+8ターン",
+      "rarity": 6,
+      "hp": 18891,
+      "attack": 21023,
+      "speed": 404.87,
+      "gaugeAbilities": [
+        "連撃キラー 回復 SSターン短縮"
+      ]
+    },
+    {
+      "id": "6815",
+      "name": "ホーエンハイム",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/6814/#f6815",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "6817",
+      "name": "オリヴィエ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/6816/#f6817",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "6819",
+      "name": "ヒューズ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/6818/#f6819",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
+      "id": "6821",
+      "name": "リザ＆ロイ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/6820/#f6821",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "6823",
+      "name": "イズミ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/6822/#f6823",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "6824",
+      "name": "エド＆ウィンリィ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/6824/#f6824",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
+      "id": "6826",
+      "name": "バリー",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/6825/#f6826",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
       "id": "6828",
       "name": "プライド",
       "attribute": "水",
@@ -464,12 +566,27 @@
       "id": "6900",
       "name": "織田信長X",
       "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/368/#f6900",
+      "abilities": [
+        "アンチダメージウォール",
+        "超マインスイーパーL",
+        "リジェネM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6900.webp",
+      "source": "https://game.technophere.com/monst/char/368/",
       "evolution": "獣神化・改",
       "type": "反射",
       "style": "超バランス",
-      "race": "サムライ"
+      "race": "サムライ",
+      "friendship": "超絶ソリッドバレット （水） 副友情 超強分身弾 （水）",
+      "ss": "天下一のカリスマで味方を動かし敵へ撃ちこむ＆ふれた壁すべてに、ヒーリングウォールを張る 16+8ターン",
+      "rarity": 6,
+      "hp": 20880,
+      "attack": 27834,
+      "speed": 324.33,
+      "connectAbilities": [
+        "超アンチ重力バリア",
+        "パワーオーラ 条件: サムライ以外が2体以上／バランス型以外が2体以上"
+      ]
     },
     {
       "id": "6901",
@@ -2157,94 +2274,6 @@
       "type": "貫通",
       "style": "超バランス",
       "race": "亜人"
-    },
-    {
-      "id": "7144",
-      "name": "禰豆子",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6152/#f7144",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超スピード",
-      "race": "魔族"
-    },
-    {
-      "id": "7145",
-      "name": "宇髄天元",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6154/#f7145",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "7147",
-      "name": "神崎アオイ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7146/#f7147",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "7155",
-      "name": "不死川玄弥",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7154/#f7155",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔人"
-    },
-    {
-      "id": "7156",
-      "name": "炭治郎＆玄弥",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7156/#f7156",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "7158",
-      "name": "積怒",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7157/#f7158",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "魔族"
-    },
-    {
-      "id": "7160",
-      "name": "可楽",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7159/#f7160",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "7162",
-      "name": "空喜",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7161/#f7162",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "魔族"
     }
   ]
 }
