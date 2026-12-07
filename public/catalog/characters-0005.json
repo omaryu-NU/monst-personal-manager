@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "2380",
+      "name": "ジョヤベルン",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2378/#f2380",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "神"
+    },
+    {
       "id": "2382",
       "name": "宇多河原せん子",
       "attribute": "光",
@@ -3711,26 +3722,6 @@
       "gaugeAbilities": [
         "アンチダメージウォール"
       ]
-    },
-    {
-      "id": "2766",
-      "name": "ランファン",
-      "attribute": "水",
-      "abilities": [
-        "アンチワープ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2766.webp",
-      "source": "https://game.technophere.com/monst/char/2766/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人",
-      "friendship": "クナイ （無）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 4,
-      "hp": 7241,
-      "attack": 9790,
-      "speed": 299.4
     }
   ]
 }

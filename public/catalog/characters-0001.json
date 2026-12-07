@@ -3763,15 +3763,42 @@
       "speed": 273.67
     },
     {
-      "id": "371",
+      "id": "370",
       "name": "スザクS",
       "attribute": "光",
       "abilities": [],
-      "source": "https://game.technophere.com/monst/char/370/#f371",
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/370.webp",
+      "source": "https://game.technophere.com/monst/char/370/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "race": "亜人",
+      "friendship": "大爆発 （無）",
+      "ss": "光の力で、自身のパワーが大アップ 13ターン",
+      "rarity": 4,
+      "hp": 6873,
+      "attack": 12122,
+      "speed": 153.2
+    },
+    {
+      "id": "371",
+      "name": "スザクS",
+      "attribute": "光",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/371.webp",
+      "source": "https://game.technophere.com/monst/char/370/",
       "evolution": "進化",
       "type": "反射",
       "style": "パワー",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "大々爆発 （無）",
+      "ss": "敵にバウンドする毎に、光の刃を周囲に放つ 20ターン",
+      "rarity": 5,
+      "hp": 11774,
+      "attack": 21456,
+      "speed": 169.1
     },
     {
       "id": "373",
@@ -3794,17 +3821,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "亜人"
-    },
-    {
-      "id": "379",
-      "name": "コダマS",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/378/#f379",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "妖精"
     }
   ]
 }

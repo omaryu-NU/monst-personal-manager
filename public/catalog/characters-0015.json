@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "7141",
+      "name": "ノンノα",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1485/#f7141",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "7142",
+      "name": "サタンα",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1488/#f7142",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超バランス",
+      "race": "魔王"
+    },
+    {
+      "id": "7143",
+      "name": "煉獄杏寿郎",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/6148/#f7143",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超バランス",
+      "race": "亜人"
+    },
+    {
       "id": "7144",
       "name": "禰豆子",
       "attribute": "木",
@@ -2539,48 +2572,6 @@
         "超アンチ重力バリア",
         "重力バリアキラー 連撃キラーM 条件: 聖騎士以外が2体以上／パワー型以外が2体以上"
       ]
-    },
-    {
-      "id": "7468",
-      "name": "ミロク",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2941/#f7468",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "神"
-    },
-    {
-      "id": "7469",
-      "name": "ミロク（クリスマス）",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3772/#f7469",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "神"
-    },
-    {
-      "id": "7470",
-      "name": "江間宮まよい",
-      "attribute": "水",
-      "abilities": [
-        "回復"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7470.webp",
-      "source": "https://game.technophere.com/monst/char/7470/",
-      "evolution": "進化前",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔族",
-      "friendship": "超強中距離拡散弾9 （水）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 17575,
-      "attack": 14053,
-      "speed": 253.6
     }
   ]
 }

@@ -2,6 +2,52 @@
   "version": 1,
   "characters": [
     {
+      "id": "5599",
+      "name": "ドットテレシー＆パレシー",
+      "attribute": "光",
+      "abilities": [
+        "アンチブロック",
+        "リジェネ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5599.webp",
+      "source": "https://game.technophere.com/monst/char/5293/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔人",
+      "friendship": "十字炸裂弾 （光） 副友情 超メテオ （無）",
+      "ss": "スピードとパワーがアップ＆シールドンとビットンに大ダメージ 18ターン",
+      "rarity": 6,
+      "hp": 15291,
+      "attack": 17185,
+      "speed": 282.93,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
+    },
+    {
+      "id": "5600",
+      "name": "ドットツクヨミ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/972/#f5600",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "神"
+    },
+    {
+      "id": "5603",
+      "name": "フラッグユニティル",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5602/#f5603",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
       "id": "5607",
       "name": "終末運命共同隊",
       "attribute": "闇",
@@ -2291,39 +2337,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "神"
-    },
-    {
-      "id": "6047",
-      "name": "モンストローズ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/512/#f6047",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超スピード",
-      "race": "聖騎士"
-    },
-    {
-      "id": "6048",
-      "name": "モンストローズMCG",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3973/#f6048",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超スピード",
-      "race": "聖騎士"
-    },
-    {
-      "id": "6052",
-      "name": "キェルケゴール",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6051/#f6052",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔王"
     }
   ]
 }

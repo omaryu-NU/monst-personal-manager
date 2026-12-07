@@ -2,6 +2,58 @@
   "version": 1,
   "characters": [
     {
+      "id": "8079",
+      "name": "楊セン",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2036/#f8079",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超バランス",
+      "race": "神"
+    },
+    {
+      "id": "8080",
+      "name": "ティターニア",
+      "attribute": "光",
+      "abilities": [
+        "超アンチウィンド",
+        "アンチ転送壁",
+        "闇属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8080.webp",
+      "source": "https://game.technophere.com/monst/char/2636/",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超砲撃",
+      "race": "妖精",
+      "friendship": "爆絶ブレス （光） 副友情 防友アップ （無）",
+      "ss": "ふれた最初の敵を乱打＆一定期間、反撃モードになる 8+8ターン",
+      "rarity": 6,
+      "hp": 22547,
+      "attack": 21598,
+      "speed": 311.27,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "SSターンチャージ"
+      ],
+      "connectAbilities": [
+        "超アンチワープ",
+        "カウンターキラーM 条件: 砲撃型以外が2体以上／貫通が2体以上"
+      ]
+    },
+    {
+      "id": "8082",
+      "name": "ビリミスク",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8081/#f8082",
+      "evolution": "真獣神化",
+      "type": "反射",
+      "style": "超バランス",
+      "race": "幻妖"
+    },
+    {
       "id": "8084",
       "name": "サワロ",
       "attribute": "木",
@@ -2309,39 +2361,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "亜人"
-    },
-    {
-      "id": "8407",
-      "name": "リリエル",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8407/#f8407",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "8408",
-      "name": "ハンニバル",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2911/#f8408",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "聖騎士"
-    },
-    {
-      "id": "8409",
-      "name": "怪傑ゾロ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1315/#f8409",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超スピード",
-      "race": "聖騎士"
     }
   ]
 }

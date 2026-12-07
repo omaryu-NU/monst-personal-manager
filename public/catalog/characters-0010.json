@@ -2,6 +2,28 @@
   "version": 1,
   "characters": [
     {
+      "id": "5175",
+      "name": "ウルルミス",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4837/#f5175",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "神"
+    },
+    {
+      "id": "5176",
+      "name": "バン",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2882/#f5176",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
       "id": "5177",
       "name": "キング",
       "attribute": "木",
@@ -2157,15 +2179,47 @@
       ]
     },
     {
+      "id": "5315",
+      "name": "ランバネイン",
+      "attribute": "火",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5315.webp",
+      "source": "https://game.technophere.com/monst/char/5315/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "friendship": "リワインドブラスター （火）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 7652,
+      "attack": 9592,
+      "speed": 248.7
+    },
+    {
       "id": "5316",
       "name": "ランバネイン",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5315/#f5316",
+      "abilities": [
+        "マインスイーパー",
+        "レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5316.webp",
+      "source": "https://game.technophere.com/monst/char/5315/",
       "evolution": "進化",
       "type": "反射",
       "style": "砲撃",
-      "race": "近界民"
+      "race": "近界民",
+      "friendship": "超強リワインドブラスター （火）",
+      "ss": "スピードとパワーがアップ＆すべての敵に「雷の羽」で攻撃 20ターン",
+      "rarity": 5,
+      "hp": 13262,
+      "attack": 11829,
+      "speed": 248.57,
+      "gaugeAbilities": [
+        "魔人キラー レーザーバリアキラー"
+      ]
     },
     {
       "id": "5318",
@@ -3273,52 +3327,6 @@
       "source": "https://game.technophere.com/monst/char/3877/#f5598",
       "evolution": "神化",
       "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "5599",
-      "name": "ドットテレシー＆パレシー",
-      "attribute": "光",
-      "abilities": [
-        "アンチブロック",
-        "リジェネ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5599.webp",
-      "source": "https://game.technophere.com/monst/char/5293/",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔人",
-      "friendship": "十字炸裂弾 （光） 副友情 超メテオ （無）",
-      "ss": "スピードとパワーがアップ＆シールドンとビットンに大ダメージ 18ターン",
-      "rarity": 6,
-      "hp": 15291,
-      "attack": 17185,
-      "speed": 282.93,
-      "gaugeAbilities": [
-        "アンチダメージウォール"
-      ]
-    },
-    {
-      "id": "5600",
-      "name": "ドットツクヨミ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/972/#f5600",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "神"
-    },
-    {
-      "id": "5603",
-      "name": "フラッグユニティル",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5602/#f5603",
-      "evolution": "進化",
-      "type": "反射",
       "style": "砲撃",
       "race": "亜人"
     }

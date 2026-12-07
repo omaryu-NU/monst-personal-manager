@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "379",
+      "name": "コダマS",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/378/#f379",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "妖精"
+    },
+    {
       "id": "382",
       "name": "アマテラス",
       "attribute": "火",
@@ -2309,17 +2320,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "魔人"
-    },
-    {
-      "id": "1060",
-      "name": "虎舞流明華",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1059/#f1060",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "獣"
     }
   ]
 }
