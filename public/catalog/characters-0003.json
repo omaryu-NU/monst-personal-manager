@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "1058",
+      "name": "張角",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1056/#f1058",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔人"
+    },
+    {
       "id": "1060",
       "name": "虎舞流明華",
       "attribute": "光",
@@ -2349,17 +2360,6 @@
       "source": "https://game.technophere.com/monst/char/1711/#f1713",
       "evolution": "神化",
       "type": "反射",
-      "style": "バランス",
-      "race": "妖精"
-    },
-    {
-      "id": "1715",
-      "name": "木ノエル",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1714/#f1715",
-      "evolution": "進化",
-      "type": "貫通",
       "style": "バランス",
       "race": "妖精"
     }

@@ -2,6 +2,100 @@
   "version": 1,
   "characters": [
     {
+      "id": "5167",
+      "name": "世話焼きお姉さん系オペレーティングAI オペコ MV",
+      "attribute": "闇",
+      "abilities": [
+        "超アンチ重力バリア",
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5167.webp",
+      "source": "https://game.technophere.com/monst/char/5167/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "ロボット",
+      "friendship": "超強プラズマ （闇） 副友情 超強爆発 （無）",
+      "ss": "ふれた仲間のパワーを一定期間アップ 12+4ターン",
+      "rarity": 6,
+      "hp": 18197,
+      "attack": 20345,
+      "speed": 367,
+      "gaugeAbilities": [
+        "SSターンチャージ"
+      ]
+    },
+    {
+      "id": "5168",
+      "name": "ルシファー＆カエサルMV",
+      "attribute": "闇",
+      "abilities": [
+        "マインスイーパー",
+        "バリア 弱点キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5168.webp",
+      "source": "https://game.technophere.com/monst/char/5168/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "妖精",
+      "friendship": "クロス炸裂弾 （闇） 副友情 超強防御ダウンブラスト （無）",
+      "ss": "悪魔の歌で味方を動かし敵へ撃ちこむ＆ヒットした敵の弱点を全て出現させる 16+8ターン",
+      "rarity": 6,
+      "hp": 19437,
+      "attack": 22470,
+      "speed": 386.07,
+      "gaugeAbilities": [
+        "アンチワープ",
+        "アンチ魔法陣",
+        "状態異常回復"
+      ]
+    },
+    {
+      "id": "5171",
+      "name": "蔵王権現",
+      "attribute": "水",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5171.webp",
+      "source": "https://game.technophere.com/monst/char/5171/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "神",
+      "friendship": "反射衝撃波6 （水）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 13980,
+      "attack": 18165,
+      "speed": 179.5
+    },
+    {
+      "id": "5172",
+      "name": "蔵王権現",
+      "attribute": "水",
+      "abilities": [
+        "マインスイーパーM",
+        "レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5172.webp",
+      "source": "https://game.technophere.com/monst/char/5171/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "神",
+      "friendship": "反射衝撃波12 （水）",
+      "ss": "ふれた敵を激しくふっとばす 24ターン",
+      "rarity": 6,
+      "hp": 19197,
+      "attack": 24011,
+      "speed": 147.4,
+      "gaugeAbilities": [
+        "アンチ重力バリア"
+      ]
+    },
+    {
       "id": "5175",
       "name": "ウルルミス",
       "attribute": "水",
@@ -2222,15 +2316,48 @@
       ]
     },
     {
+      "id": "5317",
+      "name": "ハイレイン",
+      "attribute": "水",
+      "abilities": [
+        "アンチ魔法陣"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5317.webp",
+      "source": "https://game.technophere.com/monst/char/5317/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "friendship": "反射クロスレーザーM （水）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15476,
+      "attack": 16065,
+      "speed": 266.27
+    },
+    {
       "id": "5318",
       "name": "ハイレイン",
       "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5317/#f5318",
+      "abilities": [
+        "アンチ魔法陣",
+        "魔族キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5318.webp",
+      "source": "https://game.technophere.com/monst/char/5317/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "近界民"
+      "race": "近界民",
+      "friendship": "反射クロスレーザーEL （水）",
+      "ss": "スピードとパワガーアップ＆すべての敵に「卵の冠」で攻撃 20ターン",
+      "rarity": 6,
+      "hp": 18866,
+      "attack": 17670,
+      "speed": 268.53,
+      "gaugeAbilities": [
+        "アンチワープ",
+        "アンチブロック"
+      ]
     },
     {
       "id": "5320",
@@ -3274,61 +3401,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "魔王"
-    },
-    {
-      "id": "5592",
-      "name": "ロンカ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5591/#f5592",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "聖騎士"
-    },
-    {
-      "id": "5594",
-      "name": "ザグマス",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5593/#f5594",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "魔族"
-    },
-    {
-      "id": "5596",
-      "name": "ドットシュリンガーラ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3462/#f5596",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "幻妖"
-    },
-    {
-      "id": "5597",
-      "name": "ドットニライカナイ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1740/#f5597",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ドラゴン"
-    },
-    {
-      "id": "5598",
-      "name": "ドット風魔小太郎",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3877/#f5598",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人"
     }
   ]
 }

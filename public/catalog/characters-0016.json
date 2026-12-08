@@ -2,6 +2,139 @@
   "version": 1,
   "characters": [
     {
+      "id": "7463",
+      "name": "水戸光圀",
+      "attribute": "闇",
+      "abilities": [
+        "超アンチダメージウォール",
+        "超アンチワープ",
+        "状態異常レジスト パワーオーラ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7463.webp",
+      "source": "https://game.technophere.com/monst/char/7462/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "サムライ",
+      "friendship": "攻スピアップ （無） 副友情 全敵超強毒メテオ （無）",
+      "ss": "スピードがアップ＆最初にふれた敵にパワーフィールドを展開するユニットをセットする 8+8ターン",
+      "rarity": 6,
+      "hp": 17361,
+      "attack": 29313,
+      "speed": 260.17,
+      "gaugeAbilities": [
+        "アンチ転送壁",
+        "ドレインM"
+      ]
+    },
+    {
+      "id": "7464",
+      "name": "ユーリ",
+      "attribute": "水",
+      "abilities": [
+        "アンチワープ",
+        "超マインスイーパー",
+        "カウンターキラー（ラック） SSターン短縮"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7464.webp",
+      "source": "https://game.technophere.com/monst/char/7464/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "ラウンドバースト （無）",
+      "ss": "スピードとパワーがアップ＆停止後にすべての敵を攻撃 22ターン",
+      "rarity": 6,
+      "hp": 20546,
+      "attack": 19168,
+      "speed": 264.13,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "7465",
+      "name": "カメハメハα",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア",
+        "アンチブロック",
+        "亜人耐性M サムライ耐性M"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7465.webp",
+      "source": "https://game.technophere.com/monst/char/5229/",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超砲撃",
+      "race": "亜人",
+      "friendship": "エナジーボール （水） 副友情 全敵超強落雷 （無）",
+      "ss": "スピードとパワーがアップ＆反撃モードになる 6+12ターン",
+      "rarity": 6,
+      "hp": 15278,
+      "attack": 27830,
+      "speed": 350.07,
+      "connectAbilities": [
+        "超アンチ減速壁",
+        "亜侍封じEL SSターン短縮 条件: 亜人以外が2体以上／砲撃型以外が2体以上"
+      ]
+    },
+    {
+      "id": "7466",
+      "name": "フォーミュラα",
+      "attribute": "光",
+      "abilities": [
+        "アンチ魔法陣",
+        "アンチ減速壁",
+        "ロングスピードモード"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7466.webp",
+      "source": "https://game.technophere.com/monst/char/5231/",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超スピード",
+      "race": "聖騎士",
+      "friendship": "ヒーリングボムスロー （無） 副友情 バブリーギフト （無）",
+      "ss": "スピードとパワーがアップ＆シールドンとビットンに大ダメージ 8+8ターン",
+      "rarity": 6,
+      "hp": 18590,
+      "attack": 25128,
+      "speed": 426.17,
+      "connectAbilities": [
+        "アンチ重力バリア",
+        "アンチワープ",
+        "幻竜封じL 条件: 聖騎士以外が2体以上／スピード型以外が2体以上"
+      ]
+    },
+    {
+      "id": "7467",
+      "name": "アロンズロッドα",
+      "attribute": "闇",
+      "abilities": [
+        "アンチ魔法陣",
+        "アンチ転送壁",
+        "ゲージ倍率保持"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7467.webp",
+      "source": "https://game.technophere.com/monst/char/5233/",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超パワー",
+      "race": "聖騎士",
+      "friendship": "超絶毒フレア （無） 副友情 爆絶爆発 （無）",
+      "ss": "貫通タイプになり、スピードがアップ＆壁にふれると反射タイプに戻る 8+8ターン",
+      "rarity": 6,
+      "hp": 21961,
+      "attack": 27838,
+      "speed": 293.7,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ],
+      "connectAbilities": [
+        "超アンチ重力バリア",
+        "重力バリアキラー 連撃キラーM 条件: 聖騎士以外が2体以上／パワー型以外が2体以上"
+      ]
+    },
+    {
       "id": "7468",
       "name": "ミロク",
       "attribute": "水",
@@ -3157,12 +3290,28 @@
       "id": "7672",
       "name": "メモリーα",
       "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7671/#f7672",
+      "abilities": [
+        "超アンチ重力バリア",
+        "超アンチダメージウォール",
+        "アンチウィンド",
+        "重力バリアキラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7672.webp",
+      "source": "https://game.technophere.com/monst/char/7671/",
       "evolution": "獣神化",
       "type": "反射",
       "style": "スピード",
-      "race": "ロボット"
+      "race": "ロボット",
+      "friendship": "タッチ貫通弾 （水） 副友情 超強睡眠弾 （無）",
+      "ss": "パワーがアップ＆ふれた敵の数に応じて毒の威力が増すメテオで追い討ち 20+8ターン",
+      "rarity": 6,
+      "hp": 19179,
+      "attack": 19879,
+      "speed": 446.93,
+      "gaugeAbilities": [
+        "アンチ減速壁",
+        "ドレイン"
+      ]
     },
     {
       "id": "7674",
@@ -3580,61 +3729,6 @@
       "evolution": "獣神化・改",
       "type": "反射",
       "style": "超バランス",
-      "race": "魔王"
-    },
-    {
-      "id": "7738",
-      "name": "劉邦",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6064/#f7738",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "7740",
-      "name": "火セイレーン",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7739/#f7740",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "鳥"
-    },
-    {
-      "id": "7742",
-      "name": "兵馬俑坑",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7741/#f7742",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "サムライ"
-    },
-    {
-      "id": "7744",
-      "name": "蝉丸",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7743/#f7744",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "亜人"
-    },
-    {
-      "id": "7746",
-      "name": "水エレボス",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7745/#f7746",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
       "race": "魔王"
     }
   ]

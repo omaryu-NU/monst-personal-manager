@@ -2,6 +2,61 @@
   "version": 1,
   "characters": [
     {
+      "id": "8401",
+      "name": "クーリア",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8401/#f8401",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "8402",
+      "name": "オギノ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8402/#f8402",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "亜人"
+    },
+    {
+      "id": "8403",
+      "name": "シロ＆クロ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8403/#f8403",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
+      "id": "8404",
+      "name": "リリエル＆ミリエラ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8404/#f8404",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "8406",
+      "name": "753",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8405/#f8406",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
       "id": "8407",
       "name": "リリエル",
       "attribute": "闇",
@@ -1985,12 +2040,30 @@
       "id": "8650",
       "name": "レンブラント(夏限定)",
       "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2833/#f8650",
+      "abilities": [
+        "アンチ魔法陣",
+        "全属性耐性 ゲージ倍率保持"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8650.webp",
+      "source": "https://game.technophere.com/monst/char/2833/",
       "evolution": "獣神化・改",
       "type": "貫通",
       "style": "超スピード",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "友スピアップ （無） 副友情 爆絶爆発 （無）",
+      "ss": "スピードがアップ＆最初にふれた敵種族に大ダメージ 8+9ターン",
+      "rarity": 6,
+      "hp": 20690,
+      "attack": 20860,
+      "speed": 481.43,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ],
+      "connectAbilities": [
+        "超アンチ重力バリア",
+        "超アンチダメージウォール",
+        "パワーオーラ 条件: スピード型以外が2体以上／合計ラック100以上"
+      ]
     },
     {
       "id": "8651",
@@ -2324,94 +2397,6 @@
       "type": "反射",
       "style": "砲撃",
       "race": "亜人"
-    },
-    {
-      "id": "8706",
-      "name": "千石撫子",
-      "attribute": "火",
-      "abilities": [
-        "超アンチ重力バリア",
-        "超マインスイーパーM",
-        "友情ブースト"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8706.webp",
-      "source": "https://game.technophere.com/monst/char/2828/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "神",
-      "friendship": "超強クロス分身弾 （火）",
-      "ss": "スピードとパワーがアップ＆停止後にすべての敵をクチナワが攻撃 20ターン",
-      "rarity": 6,
-      "hp": 21563,
-      "attack": 18771,
-      "speed": 258.83,
-      "gaugeAbilities": [
-        "アンチブロック",
-        "バイタルキラー"
-      ]
-    },
-    {
-      "id": "8707",
-      "name": "阿良々木暦",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8707/#f8707",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "8708",
-      "name": "イソップ",
-      "attribute": "水",
-      "abilities": [
-        "超アンチウィンド",
-        "アンチ減速床"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8708.webp",
-      "source": "https://game.technophere.com/monst/char/2688/",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "亜人",
-      "friendship": "超絶拡大爆破弾 （無） 副友情 超絶毒フレア （無）",
-      "ss": "スピードとパワーがアップ＆停止後に多数のホーミング弾を放つ 12+8ターン",
-      "rarity": 6,
-      "hp": 21286,
-      "attack": 21855,
-      "speed": 376.4,
-      "gaugeAbilities": [
-        "ダッシュ"
-      ],
-      "connectAbilities": [
-        "アンチワープ",
-        "超マインスイーパーM",
-        "友情ブースト 条件: バランス型以外が2体以上／貫通が2体以上"
-      ]
-    },
-    {
-      "id": "8709",
-      "name": "王翦",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5675/#f8709",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超スピード",
-      "race": "サムライ"
-    },
-    {
-      "id": "8710",
-      "name": "死屍累生死郎",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8710/#f8710",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "怪異"
     }
   ]
 }

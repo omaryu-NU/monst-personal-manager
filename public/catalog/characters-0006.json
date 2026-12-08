@@ -2,6 +2,29 @@
   "version": 1,
   "characters": [
     {
+      "id": "2765",
+      "name": "焔の錬金術師 ロイ・マスタング",
+      "attribute": "火",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2765.webp",
+      "source": "https://game.technophere.com/monst/char/2764/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "超爆発 （無）",
+      "ss": "狙った方向に焰の錬金術で攻撃 24ターン",
+      "rarity": 6,
+      "hp": 19429,
+      "attack": 21175,
+      "speed": 310.53,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
+    },
+    {
       "id": "2766",
       "name": "ランファン",
       "attribute": "水",
@@ -1278,6 +1301,52 @@
       "speed": 262.3,
       "gaugeAbilities": [
         "回復"
+      ]
+    },
+    {
+      "id": "2833",
+      "name": "ビーチの魔法少女 レンブラント",
+      "attribute": "光",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2833.webp",
+      "source": "https://game.technophere.com/monst/char/2833/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "スピードアップ （無）",
+      "ss": "スピードとパワーがUP、最初に触れた敵種族に大ダメージ 20ターン",
+      "rarity": 6,
+      "hp": 19370,
+      "attack": 18185,
+      "speed": 412,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
+    },
+    {
+      "id": "2834",
+      "name": "ビーチの夜警隊長 レンブラント",
+      "attribute": "光",
+      "abilities": [
+        "魔人キラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2834.webp",
+      "source": "https://game.technophere.com/monst/char/2833/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "斬撃 （無） 副友情 スピードアップS （無）",
+      "ss": "仲間たちを率いて敵へ撃ちこむ 12ターン",
+      "rarity": 6,
+      "hp": 19015,
+      "attack": 18270,
+      "speed": 399.2,
+      "gaugeAbilities": [
+        "アンチ重力バリア"
       ]
     },
     {
@@ -2854,39 +2923,6 @@
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "3351",
-      "name": "土方十四郎",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3350/#f3351",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "3353",
-      "name": "近藤勲",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3352/#f3353",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "サムライ"
-    },
-    {
-      "id": "3355",
-      "name": "月詠",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3354/#f3355",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
       "race": "亜人"
     }
   ]

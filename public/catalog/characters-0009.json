@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "4694",
+      "name": "パンニ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4693/#f4694",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "聖域の狩人"
+    },
+    {
+      "id": "4704",
+      "name": "ザッハトルテ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4702/#f4704",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "4706",
+      "name": "ストロベリーナイツ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4705/#f4706",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "妖精"
+    },
+    {
       "id": "4708",
       "name": "アズキ",
       "attribute": "光",
@@ -974,6 +1007,28 @@
       "type": "貫通",
       "style": "バランス",
       "race": "獣"
+    },
+    {
+      "id": "4966",
+      "name": "夏の海の大魔法少女 レンブラント",
+      "attribute": "光",
+      "abilities": [
+        "アンチ重力バリア",
+        "アンチダメージウォール",
+        "全属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4966.webp",
+      "source": "https://game.technophere.com/monst/char/2833/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "超絶斬撃 （無） 副友情 スピードアップ （無）",
+      "ss": "スピードがアップ＆最初にふれた敵種族に大ダメージ 8+8ターン",
+      "rarity": 6,
+      "hp": 19224,
+      "attack": 22838,
+      "speed": 460.27
     },
     {
       "id": "4968",
@@ -2884,100 +2939,6 @@
       "speed": 311.17,
       "gaugeAbilities": [
         "アンチワープ"
-      ]
-    },
-    {
-      "id": "5167",
-      "name": "世話焼きお姉さん系オペレーティングAI オペコ MV",
-      "attribute": "闇",
-      "abilities": [
-        "超アンチ重力バリア",
-        "アンチダメージウォール"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5167.webp",
-      "source": "https://game.technophere.com/monst/char/5167/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "ロボット",
-      "friendship": "超強プラズマ （闇） 副友情 超強爆発 （無）",
-      "ss": "ふれた仲間のパワーを一定期間アップ 12+4ターン",
-      "rarity": 6,
-      "hp": 18197,
-      "attack": 20345,
-      "speed": 367,
-      "gaugeAbilities": [
-        "SSターンチャージ"
-      ]
-    },
-    {
-      "id": "5168",
-      "name": "ルシファー＆カエサルMV",
-      "attribute": "闇",
-      "abilities": [
-        "マインスイーパー",
-        "バリア 弱点キラー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5168.webp",
-      "source": "https://game.technophere.com/monst/char/5168/",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "妖精",
-      "friendship": "クロス炸裂弾 （闇） 副友情 超強防御ダウンブラスト （無）",
-      "ss": "悪魔の歌で味方を動かし敵へ撃ちこむ＆ヒットした敵の弱点を全て出現させる 16+8ターン",
-      "rarity": 6,
-      "hp": 19437,
-      "attack": 22470,
-      "speed": 386.07,
-      "gaugeAbilities": [
-        "アンチワープ",
-        "アンチ魔法陣",
-        "状態異常回復"
-      ]
-    },
-    {
-      "id": "5171",
-      "name": "蔵王権現",
-      "attribute": "水",
-      "abilities": [
-        "マインスイーパー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5171.webp",
-      "source": "https://game.technophere.com/monst/char/5171/",
-      "evolution": "進化前",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "神",
-      "friendship": "反射衝撃波6 （水）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 13980,
-      "attack": 18165,
-      "speed": 179.5
-    },
-    {
-      "id": "5172",
-      "name": "蔵王権現",
-      "attribute": "水",
-      "abilities": [
-        "マインスイーパーM",
-        "レーザーストップ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5172.webp",
-      "source": "https://game.technophere.com/monst/char/5171/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "神",
-      "friendship": "反射衝撃波12 （水）",
-      "ss": "ふれた敵を激しくふっとばす 24ターン",
-      "rarity": 6,
-      "hp": 19197,
-      "attack": 24011,
-      "speed": 147.4,
-      "gaugeAbilities": [
-        "アンチ重力バリア"
       ]
     }
   ]

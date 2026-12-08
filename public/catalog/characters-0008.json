@@ -2,6 +2,48 @@
   "version": 1,
   "characters": [
     {
+      "id": "4090",
+      "name": "モラル",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4089/#f4090",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "幻妖"
+    },
+    {
+      "id": "4093",
+      "name": "快撃の亜音速少女 コルセアⅡ",
+      "attribute": "木",
+      "abilities": [
+        "飛行",
+        "超アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4093.webp",
+      "source": "https://game.technophere.com/monst/char/348/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "スピード",
+      "friendship": "超強貫通ホーミング18 （木） 副友情 スピードアップ （無）",
+      "ss": "亜音速の快進撃で仲間を率いて敵へ撃ちこむ 16+12ターン",
+      "rarity": 6,
+      "hp": 17192,
+      "attack": 21803,
+      "speed": 421.97
+    },
+    {
+      "id": "4096",
+      "name": "纏流子",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4095/#f4096",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
       "id": "4098",
       "name": "ガロ",
       "attribute": "水",
@@ -2349,39 +2391,6 @@
       "type": "貫通",
       "style": "砲撃",
       "race": "聖域の狩人"
-    },
-    {
-      "id": "4694",
-      "name": "パンニ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4693/#f4694",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "聖域の狩人"
-    },
-    {
-      "id": "4704",
-      "name": "ザッハトルテ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4702/#f4704",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "4706",
-      "name": "ストロベリーナイツ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4705/#f4706",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "妖精"
     }
   ]
 }

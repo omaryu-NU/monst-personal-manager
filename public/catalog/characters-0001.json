@@ -3801,26 +3801,42 @@
       "speed": 169.1
     },
     {
-      "id": "373",
+      "id": "372",
       "name": "朱鬼S",
       "attribute": "光",
       "abilities": [],
-      "source": "https://game.technophere.com/monst/char/372/#f373",
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/372.webp",
+      "source": "https://game.technophere.com/monst/char/372/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔族",
+      "friendship": "大爆発 （無）",
+      "ss": "ふれた最初の敵を打撃し、鬼の力で敵をふっとばす 13ターン",
+      "rarity": 4,
+      "hp": 7171,
+      "attack": 13890,
+      "speed": 131.33
+    },
+    {
+      "id": "373",
+      "name": "朱鬼S",
+      "attribute": "光",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/373.webp",
+      "source": "https://game.technophere.com/monst/char/372/",
       "evolution": "進化",
       "type": "反射",
       "style": "パワー",
-      "race": "魔族"
-    },
-    {
-      "id": "377",
-      "name": "ビャッコS",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/376/#f377",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
+      "race": "魔族",
+      "friendship": "大々爆発 （無）",
+      "ss": "ふれた最初の敵を乱打し、鬼の怪力で敵をふっとばす 13ターン",
+      "rarity": 5,
+      "hp": 12285,
+      "attack": 24586,
+      "speed": 144.93
     }
   ]
 }
