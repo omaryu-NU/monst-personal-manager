@@ -2,6 +2,61 @@
   "version": 1,
   "characters": [
     {
+      "id": "4683",
+      "name": "光ゼレフ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4678/#f4683",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "4686",
+      "name": "ツァイロン",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4685/#f4686",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神獣"
+    },
+    {
+      "id": "4688",
+      "name": "ロシーダ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4687/#f4688",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "聖域の狩人"
+    },
+    {
+      "id": "4690",
+      "name": "リルディ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4689/#f4690",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "聖域の狩人"
+    },
+    {
+      "id": "4692",
+      "name": "アスト",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4691/#f4692",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "聖域の狩人"
+    },
+    {
       "id": "4694",
       "name": "パンニ",
       "attribute": "闇",
@@ -2825,121 +2880,6 @@
       "hp": 16111,
       "attack": 18899,
       "speed": 274.47
-    },
-    {
-      "id": "5160",
-      "name": "エウリュアレ",
-      "attribute": "水",
-      "abilities": [
-        "アンチダメージウォール",
-        "回復S"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5160.webp",
-      "source": "https://game.technophere.com/monst/char/5159/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "神",
-      "friendship": "反射衝撃波6 （水）",
-      "ss": "ふれた敵に毒メテオで追い討ち 30ターン",
-      "rarity": 6,
-      "hp": 19519,
-      "attack": 16844,
-      "speed": 252,
-      "gaugeAbilities": [
-        "アンチワープ",
-        "SSターン短縮"
-      ]
-    },
-    {
-      "id": "5161",
-      "name": "タラスク",
-      "attribute": "闇",
-      "abilities": [],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5161.webp",
-      "source": "https://game.technophere.com/monst/char/5161/",
-      "evolution": "進化前",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "鉱物",
-      "friendship": "ブレス （闇）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 15985,
-      "attack": 26764,
-      "speed": 150.83
-    },
-    {
-      "id": "5162",
-      "name": "暴怒の巨竜 タラスク",
-      "attribute": "闇",
-      "abilities": [
-        "アンチウィンド",
-        "友情ブースト"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5162.webp",
-      "source": "https://game.technophere.com/monst/char/5161/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "鉱物",
-      "friendship": "超強ブレス （闇）",
-      "ss": "ふれた最初の敵を乱打し、白爆発を放つ 12ターン",
-      "rarity": 6,
-      "hp": 17112,
-      "attack": 21690,
-      "speed": 171.83,
-      "gaugeAbilities": [
-        "アンチブロック",
-        "魔法陣ブースト"
-      ]
-    },
-    {
-      "id": "5163",
-      "name": "タラスク",
-      "attribute": "闇",
-      "abilities": [
-        "マインスイーパーM"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5163.webp",
-      "source": "https://game.technophere.com/monst/char/5161/",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "ロボット",
-      "friendship": "超強反射拡散弾EL5 （闇） 副友情 スピードアップS （無）",
-      "ss": "ふれた敵にHIT数に応じて威力が増すメテオで追い討ち 24ターン",
-      "rarity": 6,
-      "hp": 19055,
-      "attack": 17147,
-      "speed": 236.6,
-      "gaugeAbilities": [
-        "アンチ重力バリア"
-      ]
-    },
-    {
-      "id": "5166",
-      "name": "希望と創造の救世神 ノア MV",
-      "attribute": "水",
-      "abilities": [
-        "飛行",
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5166.webp",
-      "source": "https://game.technophere.com/monst/char/5166/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "超強プラズマ （水） 副友情 スピードアップ （無）",
-      "ss": "スピードとパワーがアップ＆ふれた順に応じて威力が上がるメテオで追い討ち 16+8ターン",
-      "rarity": 6,
-      "hp": 20368,
-      "attack": 17558,
-      "speed": 311.17,
-      "gaugeAbilities": [
-        "アンチワープ"
-      ]
     }
   ]
 }

@@ -2,6 +2,61 @@
   "version": 1,
   "characters": [
     {
+      "id": "4076",
+      "name": "船虫",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4075/#f4076",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔族"
+    },
+    {
+      "id": "4078",
+      "name": "馬加大記",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4077/#f4078",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔人"
+    },
+    {
+      "id": "4081",
+      "name": "玉梓",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4079/#f4081",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "魔人"
+    },
+    {
+      "id": "4083",
+      "name": "網乾左母二郎",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4082/#f4083",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "サムライ"
+    },
+    {
+      "id": "4088",
+      "name": "アイナ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4087/#f4088",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
       "id": "4090",
       "name": "モラル",
       "attribute": "火",
@@ -2336,61 +2391,6 @@
       "gaugeAbilities": [
         "アンチブロック"
       ]
-    },
-    {
-      "id": "4683",
-      "name": "光ゼレフ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4678/#f4683",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "4686",
-      "name": "ツァイロン",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4685/#f4686",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "神獣"
-    },
-    {
-      "id": "4688",
-      "name": "ロシーダ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4687/#f4688",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "聖域の狩人"
-    },
-    {
-      "id": "4690",
-      "name": "リルディ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4689/#f4690",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "聖域の狩人"
-    },
-    {
-      "id": "4692",
-      "name": "アスト",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4691/#f4692",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "聖域の狩人"
     }
   ]
 }

@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "1707",
+      "name": "イヴァン雷帝",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1706/#f1707",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "亜人"
+    },
+    {
+      "id": "1710",
+      "name": "ジルドレ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1708/#f1710",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "聖騎士"
+    },
+    {
+      "id": "1713",
+      "name": "火ノエル",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1711/#f1713",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "妖精"
+    },
+    {
       "id": "1715",
       "name": "木ノエル",
       "attribute": "木",
@@ -2251,39 +2284,6 @@
       "type": "貫通",
       "style": "スピード",
       "race": "亜人"
-    },
-    {
-      "id": "2362",
-      "name": "メリィ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2361/#f2362",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "サムライ"
-    },
-    {
-      "id": "2364",
-      "name": "トナコ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2363/#f2364",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "アクシス"
-    },
-    {
-      "id": "2366",
-      "name": "ゲノム",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2365/#f2366",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "魔族"
     }
   ]
 }

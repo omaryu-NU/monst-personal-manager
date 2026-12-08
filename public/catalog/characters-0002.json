@@ -2,6 +2,46 @@
   "version": 1,
   "characters": [
     {
+      "id": "374",
+      "name": "ランスロットX",
+      "attribute": "火",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/374.webp",
+      "source": "https://game.technophere.com/monst/char/374/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "聖騎士",
+      "friendship": "バーティカルレーザーL （火）",
+      "ss": "貫通タイプになり、敵を貫く 16ターン",
+      "rarity": 5,
+      "hp": 10854,
+      "attack": 15785,
+      "speed": 292.97
+    },
+    {
+      "id": "375",
+      "name": "湖の騎士ランスロットX",
+      "attribute": "火",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/375.webp",
+      "source": "https://game.technophere.com/monst/char/374/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "聖騎士",
+      "friendship": "ワンウェイレーザーEL （火）",
+      "ss": "貫通タイプになり、魔剣の力で、敵を貫く 18ターン",
+      "rarity": 6,
+      "hp": 17964,
+      "attack": 23360,
+      "speed": 301.03
+    },
+    {
       "id": "377",
       "name": "ビャッコS",
       "attribute": "水",
@@ -1992,6 +2032,29 @@
       ]
     },
     {
+      "id": "950",
+      "name": "円卓の騎士ランスロットX",
+      "attribute": "火",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/950.webp",
+      "source": "https://game.technophere.com/monst/char/374/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "聖騎士",
+      "friendship": "ワンウェイレーザーEL （火） 副友情 拡散弾L2 （光）",
+      "ss": "貫通タイプになり、敵を貫く 18ターン",
+      "rarity": 6,
+      "hp": 16958,
+      "attack": 19446,
+      "speed": 319.97,
+      "gaugeAbilities": [
+        "回復"
+      ]
+    },
+    {
       "id": "953",
       "name": "火ムラサメ",
       "attribute": "火",
@@ -2287,39 +2350,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "サムライ"
-    },
-    {
-      "id": "1051",
-      "name": "黄忠",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1050/#f1051",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "サムライ"
-    },
-    {
-      "id": "1053",
-      "name": "タートウトウ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1052/#f1053",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "1055",
-      "name": "デスパンダ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1054/#f1055",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "獣"
     }
   ]
 }
