@@ -42,15 +42,42 @@
       "speed": 301.03
     },
     {
-      "id": "377",
+      "id": "376",
       "name": "ビャッコS",
       "attribute": "水",
       "abilities": [],
-      "source": "https://game.technophere.com/monst/char/376/#f377",
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/376.webp",
+      "source": "https://game.technophere.com/monst/char/376/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "拡散弾L2 （水）",
+      "ss": "水の力で、自身のスピードが大アップ 12ターン",
+      "rarity": 4,
+      "hp": 6624,
+      "attack": 9685,
+      "speed": 284
+    },
+    {
+      "id": "377",
+      "name": "ビャッコS",
+      "attribute": "水",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/377.webp",
+      "source": "https://game.technophere.com/monst/char/376/",
       "evolution": "進化",
       "type": "反射",
       "style": "スピード",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "超強バラージショットガン （水）",
+      "ss": "貫通タイプになり、敵を貫く 16ターン",
+      "rarity": 5,
+      "hp": 13166,
+      "attack": 16072,
+      "speed": 366.87
     },
     {
       "id": "379",
@@ -2335,17 +2362,6 @@
       "attribute": "火",
       "abilities": [],
       "source": "https://game.technophere.com/monst/char/1035/#f1036",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "1046",
-      "name": "馬超",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1045/#f1046",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",

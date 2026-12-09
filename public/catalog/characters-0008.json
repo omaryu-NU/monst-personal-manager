@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "4055",
+      "name": "朽木白哉",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4053/#f4055",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "死神"
+    },
+    {
+      "id": "4057",
+      "name": "東仙要",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4056/#f4057",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "死神"
+    },
+    {
+      "id": "4059",
+      "name": "砕蜂",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4058/#f4059",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "死神"
+    },
+    {
+      "id": "4063",
+      "name": "涅マユリ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4062/#f4063",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "死神"
+    },
+    {
       "id": "4076",
       "name": "船虫",
       "attribute": "火",
@@ -2333,64 +2377,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "亜人"
-    },
-    {
-      "id": "4675",
-      "name": "ラーケイド",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4674/#f4675",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "4677",
-      "name": "オーガスト",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4676/#f4677",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔人"
-    },
-    {
-      "id": "4681",
-      "name": "アクノロギア",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4680/#f4681",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "ドラゴン"
-    },
-    {
-      "id": "4682",
-      "name": "夢幻なる芳情の妖精王妃 ティターニア",
-      "attribute": "光",
-      "abilities": [
-        "アンチワープ",
-        "アンチウィンド",
-        "カウンターキラー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4682.webp",
-      "source": "https://game.technophere.com/monst/char/2636/",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "妖精",
-      "friendship": "超強ブレス （光） 副友情 防御アップ （無）",
-      "ss": "ふれた最初の敵を乱打し、反撃モードになる 8+8ターン",
-      "rarity": 6,
-      "hp": 20710,
-      "attack": 20529,
-      "speed": 288.5,
-      "gaugeAbilities": [
-        "アンチブロック"
-      ]
     }
   ]
 }

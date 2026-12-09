@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "3320",
+      "name": "マンティコア",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3319/#f3320",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "幻獣"
+    },
+    {
+      "id": "3322",
+      "name": "カトブレパス",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3321/#f3322",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔族"
+    },
+    {
+      "id": "3324",
+      "name": "シャイターン",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3323/#f3324",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "魔王"
+    },
+    {
+      "id": "3327",
+      "name": "アジダハーカ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3325/#f3327",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "ドラゴン"
+    },
+    {
       "id": "3328",
       "name": "不動明王廻",
       "attribute": "闇",
@@ -2206,50 +2250,6 @@
       "evolution": "進化",
       "type": "反射",
       "style": "パワー",
-      "race": "死神"
-    },
-    {
-      "id": "4055",
-      "name": "朽木白哉",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4053/#f4055",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "死神"
-    },
-    {
-      "id": "4057",
-      "name": "東仙要",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4056/#f4057",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "死神"
-    },
-    {
-      "id": "4059",
-      "name": "砕蜂",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4058/#f4059",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "死神"
-    },
-    {
-      "id": "4063",
-      "name": "涅マユリ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4062/#f4063",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
       "race": "死神"
     }
   ]

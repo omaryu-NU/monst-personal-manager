@@ -2,6 +2,27 @@
   "version": 1,
   "characters": [
     {
+      "id": "2757",
+      "name": "フラパスキュラ",
+      "attribute": "光",
+      "abilities": [
+        "アンチワープ",
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2757.webp",
+      "source": "https://game.technophere.com/monst/char/2757/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "魔族",
+      "friendship": "ツインダンクレーザーEL （光） 副友情 インボリュートスフィア （水）",
+      "ss": "自身のスピード＆パワーがアップ＆反撃モードになる 21ターン",
+      "rarity": 6,
+      "hp": 21020,
+      "attack": 30206,
+      "speed": 151.13
+    },
+    {
       "id": "2758",
       "name": "フラパかまいたち",
       "attribute": "闇",
@@ -1505,6 +1526,70 @@
       ]
     },
     {
+      "id": "2838",
+      "name": "バーソロミュー・ロバーツ",
+      "attribute": "火",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2838.webp",
+      "source": "https://game.technophere.com/monst/char/2838/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "拡大爆破弾 （無）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 13356,
+      "attack": 18588,
+      "speed": 240.37
+    },
+    {
+      "id": "2839",
+      "name": "黒き準男爵 バーソロミュー・ロバーツ",
+      "attribute": "火",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2839.webp",
+      "source": "https://game.technophere.com/monst/char/2838/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "拡大爆破弾 （無）",
+      "ss": "ヒットしたボスの弱点を全て出現させる 24ターン",
+      "rarity": 6,
+      "hp": 19291,
+      "attack": 20680,
+      "speed": 306.2,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
+    },
+    {
+      "id": "2840",
+      "name": "海賊王者 バーソロミュー・ロバーツ",
+      "attribute": "火",
+      "abilities": [
+        "マインスイーパーM",
+        "妖精キラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2840.webp",
+      "source": "https://game.technophere.com/monst/char/2838/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "次元斬 （無） 副友情 大爆発 （無）",
+      "ss": "ふれた敵にメテオで追い討ち 16ターン",
+      "rarity": 6,
+      "hp": 17952,
+      "attack": 26055,
+      "speed": 286.5
+    },
+    {
       "id": "2848",
       "name": "サンカモメーノ",
       "attribute": "火",
@@ -2933,50 +3018,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "亜人"
-    },
-    {
-      "id": "3320",
-      "name": "マンティコア",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3319/#f3320",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "幻獣"
-    },
-    {
-      "id": "3322",
-      "name": "カトブレパス",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3321/#f3322",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔族"
-    },
-    {
-      "id": "3324",
-      "name": "シャイターン",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3323/#f3324",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "魔王"
-    },
-    {
-      "id": "3327",
-      "name": "アジダハーカ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3325/#f3327",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "ドラゴン"
     }
   ]
 }
