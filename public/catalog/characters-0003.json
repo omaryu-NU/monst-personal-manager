@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "1036",
+      "name": "徳川吉宗",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1035/#f1036",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "サムライ"
+    },
+    {
       "id": "1046",
       "name": "馬超",
       "attribute": "木",
@@ -2351,17 +2362,6 @@
       "type": "反射",
       "style": "砲撃",
       "race": "鉱物"
-    },
-    {
-      "id": "1703",
-      "name": "始皇帝",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1701/#f1703",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔人"
     }
   ]
 }

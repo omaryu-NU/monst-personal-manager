@@ -80,15 +80,42 @@
       "speed": 366.87
     },
     {
-      "id": "379",
+      "id": "378",
       "name": "コダマS",
       "attribute": "水",
       "abilities": [],
-      "source": "https://game.technophere.com/monst/char/378/#f379",
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/378.webp",
+      "source": "https://game.technophere.com/monst/char/378/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "妖精",
+      "friendship": "ロックオン衝撃波3 （無）",
+      "ss": "ハモンの力で、自身のスピードが大アップ 12ターン",
+      "rarity": 4,
+      "hp": 6091,
+      "attack": 8153,
+      "speed": 154.2
+    },
+    {
+      "id": "379",
+      "name": "コダマS",
+      "attribute": "水",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/379.webp",
+      "source": "https://game.technophere.com/monst/char/378/",
       "evolution": "進化",
       "type": "反射",
       "style": "砲撃",
-      "race": "妖精"
+      "race": "妖精",
+      "friendship": "ロックオン衝撃波6 （無）",
+      "ss": "ふれた最初の敵で爆発し、周囲の敵を巻き込み大ダメージ 20ターン",
+      "rarity": 5,
+      "hp": 10659,
+      "attack": 14270,
+      "speed": 180.13
     },
     {
       "id": "382",
@@ -2355,17 +2382,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "妖精"
-    },
-    {
-      "id": "1036",
-      "name": "徳川吉宗",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1035/#f1036",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "サムライ"
     }
   ]
 }

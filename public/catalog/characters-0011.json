@@ -2,6 +2,61 @@
   "version": 1,
   "characters": [
     {
+      "id": "5509",
+      "name": "モスマン",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5508/#f5509",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ユニバース"
+    },
+    {
+      "id": "5512",
+      "name": "チュパカブラ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5510/#f5512",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "ユニバース"
+    },
+    {
+      "id": "5514",
+      "name": "ニャミニャミ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5513/#f5514",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "ユニバース"
+    },
+    {
+      "id": "5517",
+      "name": "月麗",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4323/#f5517",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超砲撃",
+      "race": "ロボット"
+    },
+    {
+      "id": "5523",
+      "name": "降三世明王",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5522/#f5523",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "神"
+    },
+    {
       "id": "5528",
       "name": "コクウ",
       "attribute": "闇",
@@ -955,6 +1010,31 @@
       "type": "反射",
       "style": "砲撃",
       "race": "亜人"
+    },
+    {
+      "id": "5726",
+      "name": "欲望尽きぬ呪いの大海賊 エドワード・ティーチ",
+      "attribute": "水",
+      "abilities": [
+        "アンチ魔法陣",
+        "魔封じM 魔人耐性M 魔族耐性M"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5726.webp",
+      "source": "https://game.technophere.com/monst/char/2841/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "魔族",
+      "friendship": "ダブルエナジーサークルL （水） 副友情 超強拡大貫通ロックオン衝撃波 （無）",
+      "ss": "フィールド上にあるアイテムを1段階成長させ吸収する＆スピードとパワーがアップ 12+8ターン",
+      "rarity": 6,
+      "hp": 18516,
+      "attack": 20905,
+      "speed": 318.7,
+      "gaugeAbilities": [
+        "超アンチワープ",
+        "回復"
+      ]
     },
     {
       "id": "5735",
@@ -2253,72 +2333,6 @@
       "type": "貫通",
       "style": "砲撃",
       "race": "獣"
-    },
-    {
-      "id": "5995",
-      "name": "モモン",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5995/#f5995",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "獣"
-    },
-    {
-      "id": "5996",
-      "name": "スノーレ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5996/#f5996",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "獣"
-    },
-    {
-      "id": "5998",
-      "name": "アビニベーシャ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5997/#f5998",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "幻妖"
-    },
-    {
-      "id": "6004",
-      "name": "カドゥケウス",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6003/#f6004",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "幻獣"
-    },
-    {
-      "id": "6006",
-      "name": "大瀬エル",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6005/#f6006",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "6009",
-      "name": "御門シメナ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6007/#f6009",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
     }
   ]
 }

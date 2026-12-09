@@ -2,6 +2,64 @@
   "version": 1,
   "characters": [
     {
+      "id": "4040",
+      "name": "ドジっ娘スタッフ ラブリードリィ",
+      "attribute": "光",
+      "abilities": [
+        "アンチダメージウォール",
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4040.webp",
+      "source": "https://game.technophere.com/monst/char/2648/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "ロボット",
+      "friendship": "超絶貫通拡散弾EL3 （光）",
+      "ss": "ふれた最初の敵を乱打し、ふっとばす 13ターン",
+      "rarity": 6,
+      "hp": 19406,
+      "attack": 17669,
+      "speed": 248.8,
+      "gaugeAbilities": [
+        "アンチ重力バリア",
+        "底力"
+      ]
+    },
+    {
+      "id": "4042",
+      "name": "阿散井恋次",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4041/#f4042",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "死神"
+    },
+    {
+      "id": "4046",
+      "name": "四楓院夜一",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4045/#f4046",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "死神"
+    },
+    {
+      "id": "4052",
+      "name": "更木剣八",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4051/#f4052",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "死神"
+    },
+    {
       "id": "4055",
       "name": "朽木白哉",
       "attribute": "火",
@@ -2332,50 +2390,6 @@
       "evolution": "進化",
       "type": "反射",
       "style": "パワー",
-      "race": "亜人"
-    },
-    {
-      "id": "4667",
-      "name": "ルーシィ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4666/#f4667",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "4669",
-      "name": "アイリーン",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4668/#f4669",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "ドラゴン"
-    },
-    {
-      "id": "4671",
-      "name": "ディマリア",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4670/#f4671",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "神"
-    },
-    {
-      "id": "4673",
-      "name": "ブランディッシュ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4672/#f4673",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
       "race": "亜人"
     }
   ]

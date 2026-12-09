@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "1703",
+      "name": "始皇帝",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1701/#f1703",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔人"
+    },
+    {
       "id": "1705",
       "name": "サロメ",
       "attribute": "木",
@@ -2273,17 +2284,6 @@
       "gaugeAbilities": [
         "アンチブロック"
       ]
-    },
-    {
-      "id": "2354",
-      "name": "オルタナティブドラゴン",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2354/#f2354",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "ドラゴン"
     }
   ]
 }
