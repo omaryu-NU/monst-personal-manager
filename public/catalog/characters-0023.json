@@ -2,6 +2,184 @@
   "version": 1,
   "characters": [
     {
+      "id": "9514",
+      "name": "ユル",
+      "attribute": "闇",
+      "abilities": [
+        "超アンチワープ",
+        "超アンチ転送壁",
+        "アンチ減速床",
+        "光属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9514.webp",
+      "source": "https://game.technophere.com/monst/char/9513/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "5方向追撃貫通弾 （闇） 副友情 爆絶爆発 （無）",
+      "ss": "スピードとパワーがアップ＆停止後にユルが弓矢で攻撃し、さらに左右様が追撃 16+8ターン",
+      "rarity": 6,
+      "hp": 20278,
+      "attack": 24374,
+      "speed": 341,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "光属性キラー ウォールブースト"
+      ]
+    },
+    {
+      "id": "9515",
+      "name": "ジン",
+      "attribute": "木",
+      "abilities": [
+        "超マインスイーパーM",
+        "アンチ減速床",
+        "バイタルキラー 水属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9515.webp",
+      "source": "https://game.technophere.com/monst/char/9515/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "バーストスピナー （木） 副友情 超絶攻撃ダウンブラスト （無）",
+      "ss": "スピードとパワーがアップ＆停止後にすべての敵を愛ちゃんで攻撃 16+8ターン",
+      "rarity": 6,
+      "hp": 20680,
+      "attack": 22946,
+      "speed": 346.67,
+      "gaugeAbilities": [
+        "超アンチ減速壁",
+        "アンチ転送壁"
+      ]
+    },
+    {
+      "id": "9516",
+      "name": "ハルオ",
+      "attribute": "火",
+      "abilities": [
+        "アンチ重力バリア",
+        "マインスイーパーM",
+        "重力バリアキラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9516.webp",
+      "source": "https://game.technophere.com/monst/char/9516/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "爆絶バラージショットガン （火）",
+      "ss": "スピードとパワーがアップ＆停止後に最初にふれた敵をカメちゃんで攻撃 16ターン",
+      "rarity": 6,
+      "hp": 20164,
+      "attack": 17924,
+      "speed": 336.83,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
+    },
+    {
+      "id": "9517",
+      "name": "手長足長",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア",
+        "アンチ魔法陣",
+        "アウトポジションキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9517.webp",
+      "source": "https://game.technophere.com/monst/char/9517/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔族",
+      "friendship": "超強ツインワンウェイレーザーEL （水）",
+      "ss": "スピードとパワーがアップ＆停止後に一番遠くにいる敵を手を伸ばして攻撃 15ターン",
+      "rarity": 6,
+      "hp": 21975,
+      "attack": 25157,
+      "speed": 223.6,
+      "gaugeAbilities": [
+        "アンチ減速床"
+      ]
+    },
+    {
+      "id": "9518",
+      "name": "アスマ",
+      "attribute": "木",
+      "abilities": [
+        "アンチダメージウォール",
+        "アンチ転送壁"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9518.webp",
+      "source": "https://game.technophere.com/monst/char/9518/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "ツインインボリュートスフィア （木）",
+      "ss": "スピードとパワーがアップ＆停止後に最初にふれた敵を金烏玉兎で攻撃 14ターン",
+      "rarity": 6,
+      "hp": 16849,
+      "attack": 18506,
+      "speed": 285.1,
+      "gaugeAbilities": [
+        "アンチ減速床",
+        "アンチマルチレイヤ"
+      ]
+    },
+    {
+      "id": "9519",
+      "name": "立川マコト",
+      "attribute": "光",
+      "abilities": [
+        "マインスイーパーM",
+        "アンチ減速壁"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9519.webp",
+      "source": "https://game.technophere.com/monst/char/9519/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "超絶拡大爆破弾 （無）",
+      "ss": "ふれた敵の攻撃ターンを増加させる 20ターン",
+      "rarity": 5,
+      "hp": 13250,
+      "attack": 11335,
+      "speed": 242.77,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "SSターン短縮"
+      ]
+    },
+    {
+      "id": "9520",
+      "name": "羽村ケンイチ",
+      "attribute": "闇",
+      "abilities": [
+        "アンチ重力バリア",
+        "アンチ魔法陣"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9520.webp",
+      "source": "https://game.technophere.com/monst/char/9520/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "亜人",
+      "friendship": "爆絶乱気弾 （闇）",
+      "ss": "ふれた最初の敵を乱打し、ふっとばす 8ターン",
+      "rarity": 5,
+      "hp": 15935,
+      "attack": 18959,
+      "speed": 175.93,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "アンチ転送壁"
+      ]
+    },
+    {
       "id": "9521",
       "name": "新郷ハヤト",
       "attribute": "光",

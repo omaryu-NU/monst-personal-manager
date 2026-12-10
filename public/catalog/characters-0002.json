@@ -118,15 +118,72 @@
       "speed": 180.13
     },
     {
+      "id": "380",
+      "name": "アマテラス",
+      "attribute": "火",
+      "abilities": [
+        "シールドブレイカー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/380.webp",
+      "source": "https://game.technophere.com/monst/char/380/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "神",
+      "friendship": "クロスレーザーS （火）",
+      "ss": "神の力を開放し、自身のパワーがアップ 13ターン",
+      "rarity": 4,
+      "hp": 10367,
+      "attack": 6494,
+      "speed": 149.2
+    },
+    {
+      "id": "381",
+      "name": "炎天神 アマテラス",
+      "attribute": "火",
+      "abilities": [
+        "超アンチ重力バリア",
+        "シールドブレイカー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/381.webp",
+      "source": "https://game.technophere.com/monst/char/380/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "コピー （無）",
+      "ss": "仲間にふれると、HPが特大回復 20ターン",
+      "rarity": 5,
+      "hp": 20243,
+      "attack": 16615,
+      "speed": 279.33,
+      "gaugeAbilities": [
+        "状態異常回復"
+      ]
+    },
+    {
       "id": "382",
       "name": "アマテラス",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/380/#f382",
+      "abilities": [
+        "超アンチダメージウォール",
+        "シールドブレイカー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/382.webp",
+      "source": "https://game.technophere.com/monst/char/380/",
       "evolution": "神化",
       "type": "反射",
       "style": "バランス",
-      "race": "神"
+      "race": "神",
+      "friendship": "コピー （無） 副友情 スピードアップS （無）",
+      "ss": "仲間にふれると、HPが特大回復 20ターン",
+      "rarity": 5,
+      "hp": 20424,
+      "attack": 16727,
+      "speed": 281.03,
+      "gaugeAbilities": [
+        "状態異常回復"
+      ]
     },
     {
       "id": "395",
@@ -2360,28 +2417,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "神"
-    },
-    {
-      "id": "1029",
-      "name": "クリスマスツリンデ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1029/#f1029",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "ドラゴン"
-    },
-    {
-      "id": "1034",
-      "name": "アリエス",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1033/#f1034",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "妖精"
     }
   ]
 }

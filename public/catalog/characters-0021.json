@@ -2,6 +2,101 @@
   "version": 1,
   "characters": [
     {
+      "id": "8957",
+      "name": "フリーレン",
+      "attribute": "光",
+      "abilities": [
+        "超アンチダメージウォール",
+        "アンチブロック",
+        "超アンチ転送壁",
+        "無属性耐性M"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8957.webp",
+      "source": "https://game.technophere.com/monst/char/7663/",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超バランス",
+      "race": "妖精",
+      "friendship": "クロススパイラルレイ （光） 副友情 全敵超絶落雷 （無）",
+      "ss": "スピードとパワーがアップ＆停止後に最初にふれた敵を地獄の業火を出す魔法＜ヴォルザンベル＞で攻撃 16+8ターン",
+      "rarity": 6,
+      "hp": 18927,
+      "attack": 24915,
+      "speed": 352.1,
+      "gaugeAbilities": [
+        "アンチ減速床"
+      ],
+      "connectAbilities": [
+        "壁SSターン短縮 ウォールブーストM 条件: 妖精以外が1体以上＆バランス型以外が1体以上"
+      ]
+    },
+    {
+      "id": "8959",
+      "name": "フリーレン＆フェルン",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8958/#f8959",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "8961",
+      "name": "フェルン＆シュタルク",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8960/#f8961",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "8963",
+      "name": "ラヴィーネ＆カンネ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8962/#f8963",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "8965",
+      "name": "ラオフェン",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8964/#f8965",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
+      "id": "8967",
+      "name": "フリーレン＆ヒンメル",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8966/#f8967",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "8968",
+      "name": "ゼーリエ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8968/#f8968",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "妖精"
+    },
+    {
       "id": "8970",
       "name": "エーレ",
       "attribute": "火",
@@ -2180,83 +2275,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "亜人"
-    },
-    {
-      "id": "9263",
-      "name": "アキレウス",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3218/#f9263",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超パワー",
-      "race": "亜人"
-    },
-    {
-      "id": "9264",
-      "name": "ペイン天道",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/9264/#f9264",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "9265",
-      "name": "第七班",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/9265/#f9265",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "9266",
-      "name": "エボリューション",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/9266/#f9266",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "サムライ"
-    },
-    {
-      "id": "9267",
-      "name": "椿",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3574/#f9267",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "妖精"
-    },
-    {
-      "id": "9269",
-      "name": "トゥールスチャ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/9268/#f9269",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "幻妖"
-    },
-    {
-      "id": "9271",
-      "name": "ルルイエテキスト",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/9270/#f9271",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "幻妖"
     }
   ]
 }

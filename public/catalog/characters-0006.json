@@ -2,6 +2,54 @@
   "version": 1,
   "characters": [
     {
+      "id": "2753",
+      "name": "フラッグエクスドラゴン",
+      "attribute": "火",
+      "abilities": [
+        "飛行",
+        "幻獣キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2753.webp",
+      "source": "https://game.technophere.com/monst/char/2752/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "ブレス （火）",
+      "ss": "敵の弱点にヒットした際に大ダメージを与える 21ターン",
+      "rarity": 6,
+      "hp": 16573,
+      "attack": 13673,
+      "speed": 197.9,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
+    },
+    {
+      "id": "2755",
+      "name": "フラパバアル",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア",
+        "レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2755.webp",
+      "source": "https://game.technophere.com/monst/char/2755/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔王",
+      "friendship": "ホーミング18 （水）",
+      "ss": "自身のスピードとパワーがアップ 18ターン",
+      "rarity": 6,
+      "hp": 17208,
+      "attack": 16725,
+      "speed": 260.23,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
       "id": "2756",
       "name": "フラパギガマンティス",
       "attribute": "木",
@@ -1677,6 +1725,72 @@
       ]
     },
     {
+      "id": "2844",
+      "name": "アルビダ",
+      "attribute": "闇",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2844.webp",
+      "source": "https://game.technophere.com/monst/char/2844/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "聖騎士",
+      "friendship": "貫通ホーミング6 （闇）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 12380,
+      "attack": 18071,
+      "speed": 211.93
+    },
+    {
+      "id": "2845",
+      "name": "伝説の女海賊 アルビダ",
+      "attribute": "闇",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2845.webp",
+      "source": "https://game.technophere.com/monst/char/2844/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "聖騎士",
+      "friendship": "超強貫通ホーミング8 （闇）",
+      "ss": "仲間たちを率いて敵へ撃ちこむ 24ターン",
+      "rarity": 6,
+      "hp": 18125,
+      "attack": 19308,
+      "speed": 282.77,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "2846",
+      "name": "気高き海賊王女 アルビダ",
+      "attribute": "闇",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2846.webp",
+      "source": "https://game.technophere.com/monst/char/2844/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "聖騎士",
+      "friendship": "バーティカルレーザーEL （闇） 副友情 貫通ホーミング4 （水）",
+      "ss": "自身のスピードとパワーがアップ、敵の弱点ヒット時に大ダメージを与える 20ターン",
+      "rarity": 6,
+      "hp": 16903,
+      "attack": 20784,
+      "speed": 289.03,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
+    },
+    {
       "id": "2848",
       "name": "サンカモメーノ",
       "attribute": "火",
@@ -3006,61 +3120,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "魔族"
-    },
-    {
-      "id": "3289",
-      "name": "ムルムル",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3288/#f3289",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "3291",
-      "name": "バフォメット",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3290/#f3291",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "魔族"
-    },
-    {
-      "id": "3303",
-      "name": "ポー",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3302/#f3303",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "3305",
-      "name": "レイ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3304/#f3305",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "3307",
-      "name": "ハンソロ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3306/#f3307",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
     }
   ]
 }

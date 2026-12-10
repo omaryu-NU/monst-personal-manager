@@ -2,6 +2,28 @@
   "version": 1,
   "characters": [
     {
+      "id": "1029",
+      "name": "クリスマスツリンデ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1029/#f1029",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "ドラゴン"
+    },
+    {
+      "id": "1034",
+      "name": "アリエス",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1033/#f1034",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "妖精"
+    },
+    {
       "id": "1036",
       "name": "徳川吉宗",
       "attribute": "火",
@@ -2340,28 +2362,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "亜人"
-    },
-    {
-      "id": "1698",
-      "name": "アメジスト",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1697/#f1698",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "鳥"
-    },
-    {
-      "id": "1700",
-      "name": "カラカラ帝",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1699/#f1700",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "鉱物"
     }
   ]
 }
