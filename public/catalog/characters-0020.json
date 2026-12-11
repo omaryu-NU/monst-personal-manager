@@ -2,6 +2,79 @@
   "version": 1,
   "characters": [
     {
+      "id": "8647",
+      "name": "ノワール",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8646/#f8647",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "8648",
+      "name": "ジュスティーヌ＆カロリーヌ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8648/#f8648",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "8649",
+      "name": "レンブラント",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2216/#f8649",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超スピード",
+      "race": "亜人"
+    },
+    {
+      "id": "8650",
+      "name": "レンブラント(夏限定)",
+      "attribute": "光",
+      "abilities": [
+        "アンチ魔法陣",
+        "全属性耐性 ゲージ倍率保持"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8650.webp",
+      "source": "https://game.technophere.com/monst/char/2833/",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超スピード",
+      "race": "亜人",
+      "friendship": "友スピアップ （無） 副友情 爆絶爆発 （無）",
+      "ss": "スピードがアップ＆最初にふれた敵種族に大ダメージ 8+9ターン",
+      "rarity": 6,
+      "hp": 20690,
+      "attack": 20860,
+      "speed": 481.43,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ],
+      "connectAbilities": [
+        "超アンチ重力バリア",
+        "超アンチダメージウォール",
+        "パワーオーラ 条件: スピード型以外が2体以上／合計ラック100以上"
+      ]
+    },
+    {
+      "id": "8651",
+      "name": "レイデル",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5586/#f8651",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超バランス",
+      "race": "聖騎士"
+    },
+    {
       "id": "8653",
       "name": "ヴァイオレット",
       "attribute": "光",
@@ -2297,117 +2370,6 @@
       "type": "反射",
       "style": "超バランス",
       "race": "サムライ"
-    },
-    {
-      "id": "8952",
-      "name": "水仙",
-      "attribute": "木",
-      "abilities": [
-        "マインスイーパー",
-        "超アンチウィンド",
-        "水属性耐性"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8952.webp",
-      "source": "https://game.technophere.com/monst/char/2729/",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "妖精",
-      "friendship": "ラピッドボムスロー （無） 副友情 攻防アップ （無）",
-      "ss": "反射タイプになり、スピードとパワーがアップ 8+8ターン",
-      "rarity": 6,
-      "hp": 20144,
-      "attack": 21777,
-      "speed": 341.1,
-      "gaugeAbilities": [
-        "アンチブロック"
-      ],
-      "connectAbilities": [
-        "超アンチダメージウォール",
-        "ロボットキラーEL 亜人キラーEL 条件: 妖精以外が1体以上＆バランス型以外が1体以上"
-      ]
-    },
-    {
-      "id": "8953",
-      "name": "ガウェイン",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2449/#f8953",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超パワー",
-      "race": "聖騎士"
-    },
-    {
-      "id": "8954",
-      "name": "韓非",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5671/#f8954",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "8955",
-      "name": "シュタルク",
-      "attribute": "火",
-      "abilities": [
-        "超アンチダメージウォール",
-        "超アンチワープ",
-        "超アンチ減速壁",
-        "ダウンポジションキラー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8955.webp",
-      "source": "https://game.technophere.com/monst/char/7659/",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超パワー",
-      "race": "亜人",
-      "friendship": "超強ラウンドスパーク （火） 副友情 フェロートライアングルボム （無）",
-      "ss": "スピードとパワーがアップ＆停止後に最初にふれた敵を閃天撃で攻撃 18+4ターン",
-      "rarity": 6,
-      "hp": 22476,
-      "attack": 32121,
-      "speed": 317.47,
-      "gaugeAbilities": [
-        "アンチブロック",
-        "ダッシュM"
-      ],
-      "connectAbilities": [
-        "魔族キラーM 無属性耐性M 条件: 亜人以外が2体以上／合計ラック100以上"
-      ]
-    },
-    {
-      "id": "8956",
-      "name": "フェルン",
-      "attribute": "木",
-      "abilities": [
-        "超アンチ重力バリア",
-        "超アンチダメージウォール",
-        "超レーザーストップ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8956.webp",
-      "source": "https://game.technophere.com/monst/char/7661/",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超砲撃",
-      "race": "亜人",
-      "friendship": "超強ツインワンウェイレーザーEL （木） 副友情 超強ランページウォールボム （無）",
-      "ss": "スピードとパワーがアップ＆停止後に最初にふれた敵に魔族を殺す魔法＜ゾルトラーク＞を放つ 12+8ターン",
-      "rarity": 6,
-      "hp": 18006,
-      "attack": 22573,
-      "speed": 406.3,
-      "gaugeAbilities": [
-        "アンチブロック",
-        "バリア付与"
-      ],
-      "connectAbilities": [
-        "超マインスイーパーL",
-        "防御力チャージ 条件: 砲撃型以外が1体以上／合計ラック100以上"
-      ]
     }
   ]
 }

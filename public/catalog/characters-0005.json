@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "2340",
+      "name": "黄蓋",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2339/#f2340",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "サムライ"
+    },
+    {
+      "id": "2345",
+      "name": "孟獲",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2344/#f2345",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "サムライ"
+    },
+    {
+      "id": "2347",
+      "name": "孫権",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2346/#f2347",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "サムライ"
+    },
+    {
+      "id": "2349",
+      "name": "ラビリンス",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2348/#f2349",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔王"
+    },
+    {
       "id": "2350",
       "name": "狂おしき死の薔薇 ハーレー",
       "attribute": "闇",
@@ -3572,98 +3616,6 @@
       "gaugeAbilities": [
         "アンチブロック",
         "底力"
-      ]
-    },
-    {
-      "id": "2749",
-      "name": "Two for all",
-      "attribute": "闇",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2749.webp",
-      "source": "https://game.technophere.com/monst/char/2749/",
-      "evolution": "進化前",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "追従型貫通弾 （闇）",
-      "ss": "自身のスピードがアップ＆ブロックを無効化する 12ターン",
-      "rarity": 5,
-      "hp": 12832,
-      "attack": 12657,
-      "speed": 267.53
-    },
-    {
-      "id": "2750",
-      "name": "全力アイドル Two for all",
-      "attribute": "闇",
-      "abilities": [
-        "アンチ重力バリア",
-        "光属性耐性"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2750.webp",
-      "source": "https://game.technophere.com/monst/char/2749/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人",
-      "friendship": "追従型貫通弾 （闇）",
-      "ss": "自身のスピードとパワーがアップ＆ブロックを無効化する 12ターン",
-      "rarity": 6,
-      "hp": 20297,
-      "attack": 21366,
-      "speed": 304.97,
-      "gaugeAbilities": [
-        "超アンチダメージウォール"
-      ]
-    },
-    {
-      "id": "2751",
-      "name": "二人のキズナ Two for all",
-      "attribute": "闇",
-      "abilities": [
-        "マインスイーパーL",
-        "光属性耐性"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2751.webp",
-      "source": "https://game.technophere.com/monst/char/2749/",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人",
-      "friendship": "スクランブルレーザーM （闇） 副友情 大爆発 （無）",
-      "ss": "ふれた敵の攻撃ターンを3ターン増加させる 30ターン",
-      "rarity": 6,
-      "hp": 19689,
-      "attack": 22008,
-      "speed": 278.23,
-      "gaugeAbilities": [
-        "アンチブロック",
-        "SSターン短縮"
-      ]
-    },
-    {
-      "id": "2752",
-      "name": "フラッグ&エクスドラゴン",
-      "attribute": "火",
-      "abilities": [
-        "幻獣キラー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2752.webp",
-      "source": "https://game.technophere.com/monst/char/2752/",
-      "evolution": "進化前",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "ブレス （火）",
-      "ss": "自身のスピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 13848,
-      "attack": 13053,
-      "speed": 238.3,
-      "gaugeAbilities": [
-        "アンチダメージウォール"
       ]
     }
   ]

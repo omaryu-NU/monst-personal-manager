@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "1023",
+      "name": "イエティ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1021/#f1023",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "幻獣"
+    },
+    {
+      "id": "1026",
+      "name": "オルガ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1024/#f1026",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔王"
+    },
+    {
+      "id": "1027",
+      "name": "サンタクロース",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1027/#f1027",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神"
+    },
+    {
       "id": "1029",
       "name": "クリスマスツリンデ",
       "attribute": "木",
@@ -2329,39 +2362,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "使徒"
-    },
-    {
-      "id": "1679",
-      "name": "デスアーク第9使徒",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1678/#f1679",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "使徒"
-    },
-    {
-      "id": "1681",
-      "name": "ダヴィンチ第10使徒",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1680/#f1681",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "使徒"
-    },
-    {
-      "id": "1690",
-      "name": "サファイヤ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1689/#f1690",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
     }
   ]
 }

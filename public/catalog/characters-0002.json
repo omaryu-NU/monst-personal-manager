@@ -186,6 +186,66 @@
       ]
     },
     {
+      "id": "383",
+      "name": "オーディン",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/383.webp",
+      "source": "https://game.technophere.com/monst/char/383/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "race": "神",
+      "friendship": "超強ホーミング2 （水）",
+      "ss": "ふれた最初の敵で爆発し、周囲の敵を巻き込み大ダメージ 20ターン",
+      "rarity": 5,
+      "hp": 12019,
+      "attack": 20562,
+      "speed": 166.07
+    },
+    {
+      "id": "384",
+      "name": "主神 オーディン",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/384.webp",
+      "source": "https://game.technophere.com/monst/char/383/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "神",
+      "friendship": "超強ホーミング4 （水）",
+      "ss": "ふれた最初の敵で爆発し、周囲の敵を巻き込み大ダメージ 20ターン",
+      "rarity": 6,
+      "hp": 20501,
+      "attack": 28762,
+      "speed": 158.97
+    },
+    {
+      "id": "385",
+      "name": "蒼紅神 フレアオーディン",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/385.webp",
+      "source": "https://game.technophere.com/monst/char/383/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "神",
+      "friendship": "超強ホーミング4 （水） 副友情 ホーミング8 （火）",
+      "ss": "ふれた最初の敵で爆発し、周囲の敵を巻き込み大ダメージ 20ターン",
+      "rarity": 6,
+      "hp": 22457,
+      "attack": 31390,
+      "speed": 160.53
+    },
+    {
       "id": "395",
       "name": "シヴァ",
       "attribute": "闇",
@@ -2384,39 +2444,6 @@
       "type": "貫通",
       "style": "スピード",
       "race": "ドラゴン"
-    },
-    {
-      "id": "1023",
-      "name": "イエティ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1021/#f1023",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "幻獣"
-    },
-    {
-      "id": "1026",
-      "name": "オルガ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1024/#f1026",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔王"
-    },
-    {
-      "id": "1027",
-      "name": "サンタクロース",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1027/#f1027",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "神"
     }
   ]
 }

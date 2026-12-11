@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "1679",
+      "name": "デスアーク第9使徒",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1678/#f1679",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "使徒"
+    },
+    {
+      "id": "1681",
+      "name": "ダヴィンチ第10使徒",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1680/#f1681",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "使徒"
+    },
+    {
+      "id": "1690",
+      "name": "サファイヤ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1689/#f1690",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
       "id": "1698",
       "name": "アメジスト",
       "attribute": "闇",
@@ -1200,6 +1233,29 @@
       "race": "ドラゴン"
     },
     {
+      "id": "2029",
+      "name": "目覚めたる戦神 オーディン",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2029.webp",
+      "source": "https://game.technophere.com/monst/char/383/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "神",
+      "friendship": "超絶ホーミング6 （水） 副友情 超絶ホーミング6 （火）",
+      "ss": "ふれた最初の敵で爆発し、周囲の敵を巻き込み大ダメージ 20+4ターン",
+      "rarity": 6,
+      "hp": 25607,
+      "attack": 34015,
+      "speed": 160.53,
+      "gaugeAbilities": [
+        "ダッシュ"
+      ]
+    },
+    {
       "id": "2041",
       "name": "申公豹",
       "attribute": "火",
@@ -2214,50 +2270,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "ユニバース"
-    },
-    {
-      "id": "2340",
-      "name": "黄蓋",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2339/#f2340",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "サムライ"
-    },
-    {
-      "id": "2345",
-      "name": "孟獲",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2344/#f2345",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "サムライ"
-    },
-    {
-      "id": "2347",
-      "name": "孫権",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2346/#f2347",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "2349",
-      "name": "ラビリンス",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2348/#f2349",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔王"
     }
   ]
 }

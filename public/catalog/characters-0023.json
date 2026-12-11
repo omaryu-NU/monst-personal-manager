@@ -2,6 +2,124 @@
   "version": 1,
   "characters": [
     {
+      "id": "9507",
+      "name": "ハナ",
+      "attribute": "水",
+      "abilities": [
+        "アンチ魔法陣"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9507.webp",
+      "source": "https://game.technophere.com/monst/char/9507/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "ラウンドバースト （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 8322,
+      "attack": 8865,
+      "speed": 270.33
+    },
+    {
+      "id": "9508",
+      "name": "ハナ",
+      "attribute": "水",
+      "abilities": [
+        "超アンチ重力バリア",
+        "超アンチダメージウォール",
+        "アンチ魔法陣",
+        "友情ブーストM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9508.webp",
+      "source": "https://game.technophere.com/monst/char/9507/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "ラウンドバースト （無）",
+      "ss": "スピードとパワーがアップ＆停止後にメリケンサックで攻撃 15ターン",
+      "rarity": 5,
+      "hp": 14873,
+      "attack": 14255,
+      "speed": 330.03,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
+    },
+    {
+      "id": "9509",
+      "name": "デラ",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9509.webp",
+      "source": "https://game.technophere.com/monst/char/9509/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "超強跳弾 （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 7218,
+      "attack": 7868,
+      "speed": 251.4
+    },
+    {
+      "id": "9510",
+      "name": "デラ",
+      "attribute": "木",
+      "abilities": [
+        "超アンチ重力バリア",
+        "ザコキラー 超レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9510.webp",
+      "source": "https://game.technophere.com/monst/char/9509/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "超絶跳弾 （無）",
+      "ss": "スピードとパワーがアップ＆停止後に最初にふれた敵を銃で攻撃 8ターン",
+      "rarity": 5,
+      "hp": 14605,
+      "attack": 14171,
+      "speed": 326.37,
+      "gaugeAbilities": [
+        "超アンチ減速壁",
+        "アンチ転送壁"
+      ]
+    },
+    {
+      "id": "9512",
+      "name": "アサ",
+      "attribute": "光",
+      "abilities": [
+        "アンチ重力バリア",
+        "超アンチワープ",
+        "超アンチウィンド",
+        "闇属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9512.webp",
+      "source": "https://game.technophere.com/monst/char/9511/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "超強クイックチャージショット （光） 副友情 超絶スパークバレット （光）",
+      "ss": "スピードとパワーがアップ＆ふれた味方の状態異常を回復し、魔法陣効果を解除/ふれた敵の一部の効果を無効化＆停止後に最初にふれた敵を解の力で攻撃 14+10ターン",
+      "rarity": 6,
+      "hp": 18972,
+      "attack": 23234,
+      "speed": 450.57,
+      "gaugeAbilities": [
+        "アンチ減速壁",
+        "闇属性キラー ウォールブースト"
+      ]
+    },
+    {
       "id": "9514",
       "name": "ユル",
       "attribute": "闇",
@@ -1055,12 +1173,25 @@
       "id": "9591",
       "name": "オーディン",
       "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/383/#f9591",
+      "abilities": [
+        "超アンチ重力バリア",
+        "アンチブロック",
+        "アンチ減速壁",
+        "アンチ転送壁",
+        "アウトポジションキラーL ロングスピードモード"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9591.webp",
+      "source": "https://game.technophere.com/monst/char/383/",
       "evolution": "真獣神化",
       "type": "反射",
       "style": "超パワー",
-      "race": "神"
+      "race": "神",
+      "friendship": "爆絶ホーミング18 （水） 副友情 白爆発EL （無）",
+      "ss": "ふれた最初の敵を打撃し、白爆発を放つ 12+8ターン",
+      "rarity": 6,
+      "hp": 26824,
+      "attack": 35431,
+      "speed": 175.73
     },
     {
       "id": "9592",
@@ -1094,6 +1225,28 @@
       "type": "反射",
       "style": "砲撃",
       "race": "幻妖"
+    },
+    {
+      "id": "9597",
+      "name": "無明",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/9597/#f9597",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "魔人"
+    },
+    {
+      "id": "9600",
+      "name": "スカーレット",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/9598/#f9600",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
     }
   ]
 }

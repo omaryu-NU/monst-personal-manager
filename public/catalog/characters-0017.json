@@ -2,6 +2,61 @@
   "version": 1,
   "characters": [
     {
+      "id": "7683",
+      "name": "成尾うみ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7682/#f7683",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "ロボット"
+    },
+    {
+      "id": "7684",
+      "name": "ベビーアーク",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2431/#f7684",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超砲撃",
+      "race": "魔族"
+    },
+    {
+      "id": "7685",
+      "name": "シンデレラ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1155/#f7685",
+      "evolution": "真獣神化",
+      "type": "貫通",
+      "style": "超スピード",
+      "race": "亜人"
+    },
+    {
+      "id": "7686",
+      "name": "鈴蘭",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1256/#f7686",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超バランス",
+      "race": "妖精"
+    },
+    {
+      "id": "7688",
+      "name": "カカゴセデク",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7687/#f7688",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "幻妖"
+    },
+    {
       "id": "7690",
       "name": "ナイチンゲール",
       "attribute": "木",
@@ -38,12 +93,27 @@
       "id": "7694",
       "name": "霧嶋董香",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7693/#f7694",
+      "abilities": [
+        "超マインスイーパーL",
+        "アンチ転送壁",
+        "レフトポジションキラー SSターンアクセル"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7694.webp",
+      "source": "https://game.technophere.com/monst/char/7693/",
       "evolution": "獣神化",
       "type": "貫通",
       "style": "砲撃",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "超絶オールレンジバレット （火） 副友情 エナジーポッド （火）",
+      "ss": "スピードとパワーがアップし、ふれた味方のパワーを一定期間アップ＆停止後に最初にふれた敵を羽赫で攻撃 14+10ターン",
+      "rarity": 6,
+      "hp": 16619,
+      "attack": 20620,
+      "speed": 335.3,
+      "gaugeAbilities": [
+        "アンチワープ",
+        "ソウルスティールM"
+      ]
     },
     {
       "id": "7696",
@@ -2243,61 +2313,6 @@
       "type": "反射",
       "style": "超バランス",
       "race": "神"
-    },
-    {
-      "id": "8013",
-      "name": "グングニルα",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4486/#f8013",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "妖精"
-    },
-    {
-      "id": "8014",
-      "name": "ハーメルン",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/469/#f8014",
-      "evolution": "真獣神化",
-      "type": "反射",
-      "style": "超砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "8015",
-      "name": "バナージ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6761/#f8015",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "ロボット"
-    },
-    {
-      "id": "8016",
-      "name": "キラ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6763/#f8016",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超スピード",
-      "race": "ロボット"
-    },
-    {
-      "id": "8017",
-      "name": "アムロ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6767/#f8017",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "ロボット"
     }
   ]
 }

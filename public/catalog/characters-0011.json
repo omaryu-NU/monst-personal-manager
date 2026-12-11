@@ -2,6 +2,61 @@
   "version": 1,
   "characters": [
     {
+      "id": "5477",
+      "name": "釘崎野薔薇",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5476/#f5477",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "5483",
+      "name": "漏瑚",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5482/#f5483",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "亜人"
+    },
+    {
+      "id": "5485",
+      "name": "禪院真依",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5484/#f5485",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "5487",
+      "name": "花御",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5486/#f5487",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
+      "id": "5489",
+      "name": "メカ丸",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5488/#f5489",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
       "id": "5493",
       "name": "東堂葵",
       "attribute": "闇",
@@ -1913,12 +1968,30 @@
       "id": "5885",
       "name": "オーディン",
       "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/383/#f5885",
+      "abilities": [
+        "アンチ魔法陣",
+        "友情ブーストM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5885.webp",
+      "source": "https://game.technophere.com/monst/char/383/",
       "evolution": "獣神化・改",
       "type": "反射",
       "style": "超パワー",
-      "race": "神"
+      "race": "神",
+      "friendship": "超絶ホーミング12 （水） 副友情 超絶ホーミング12 （火）",
+      "ss": "ふれた敵で爆発し、周囲の敵を巻き込み大ダメージ 12+8ターン",
+      "rarity": 6,
+      "hp": 26683,
+      "attack": 34414,
+      "speed": 174.93,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "ダッシュ"
+      ],
+      "connectAbilities": [
+        "超アンチ重力バリア",
+        "ダウンポジションキラー 条件: パワー型以外が2体以上／合計ラック100以上"
+      ]
     },
     {
       "id": "5887",
@@ -2293,61 +2366,6 @@
       "type": "反射",
       "style": "超バランス",
       "race": "魔族"
-    },
-    {
-      "id": "5963",
-      "name": "ムソルグスキー",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3430/#f5963",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔人"
-    },
-    {
-      "id": "5971",
-      "name": "ユキダルミャ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5970/#f5971",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "ユニバース"
-    },
-    {
-      "id": "5973",
-      "name": "リースルック",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5972/#f5973",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔人"
-    },
-    {
-      "id": "5976",
-      "name": "ブシェルノ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5974/#f5976",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔人"
-    },
-    {
-      "id": "5977",
-      "name": "宮本武蔵",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1860/#f5977",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "サムライ"
     }
   ]
 }

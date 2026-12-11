@@ -2,6 +2,61 @@
   "version": 1,
   "characters": [
     {
+      "id": "5135",
+      "name": "闇アマイモン",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5134/#f5135",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "魔族"
+    },
+    {
+      "id": "5137",
+      "name": "スオローン",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5136/#f5137",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "聖騎士"
+    },
+    {
+      "id": "5138",
+      "name": "トレノバ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5138/#f5138",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔人"
+    },
+    {
+      "id": "5139",
+      "name": "リッシュ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5139/#f5139",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "魔人"
+    },
+    {
+      "id": "5140",
+      "name": "アドリン",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5140/#f5140",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔人"
+    },
+    {
       "id": "5142",
       "name": "ウルミーラ",
       "attribute": "火",
@@ -2922,12 +2977,26 @@
       "id": "5327",
       "name": "木崎＆烏丸",
       "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5327/#f5327",
+      "abilities": [
+        "アンチダメージウォール",
+        "無属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5327.webp",
+      "source": "https://game.technophere.com/monst/char/5327/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "ボーダー隊員"
+      "race": "ボーダー隊員",
+      "friendship": "スナイプマシンガン （木）",
+      "ss": "「ガイスト」でスピードとパワーがアップ＆停止後に近くの敵に「全武装」を放つ 18ターン",
+      "rarity": 6,
+      "hp": 18383,
+      "attack": 17488,
+      "speed": 250.2,
+      "gaugeAbilities": [
+        "アンチ魔法陣",
+        "アンチ減速壁"
+      ]
     },
     {
       "id": "5329",
@@ -3632,61 +3701,6 @@
       "evolution": "進化",
       "type": "貫通",
       "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "5477",
-      "name": "釘崎野薔薇",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5476/#f5477",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "5483",
-      "name": "漏瑚",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5482/#f5483",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "亜人"
-    },
-    {
-      "id": "5485",
-      "name": "禪院真依",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5484/#f5485",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "5487",
-      "name": "花御",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5486/#f5487",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "5489",
-      "name": "メカ丸",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5488/#f5489",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
       "race": "亜人"
     }
   ]
