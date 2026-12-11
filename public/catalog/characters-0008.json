@@ -2,6 +2,61 @@
   "version": 1,
   "characters": [
     {
+      "id": "3986",
+      "name": "ロッコウ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3985/#f3986",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "聖域の狩人"
+    },
+    {
+      "id": "3988",
+      "name": "タオダオ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3987/#f3988",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "聖域の狩人"
+    },
+    {
+      "id": "3998",
+      "name": "ペンネ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3996/#f3998",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "亜人"
+    },
+    {
+      "id": "4000",
+      "name": "イレイザータンク",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3999/#f4000",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "ロボット"
+    },
+    {
+      "id": "4002",
+      "name": "クレヨニッツ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4001/#f4002",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "妖精"
+    },
+    {
       "id": "4004",
       "name": "ケズロイザー",
       "attribute": "闇",
@@ -2324,73 +2379,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "魔族"
-    },
-    {
-      "id": "4631",
-      "name": "劉禅",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4630/#f4631",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "4633",
-      "name": "ボクギュウ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4632/#f4633",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ロボット"
-    },
-    {
-      "id": "4636",
-      "name": "姜維",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4634/#f4636",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "4638",
-      "name": "ブルータス廻",
-      "attribute": "木",
-      "abilities": [
-        "アンチワープ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4638.webp",
-      "source": "https://game.technophere.com/monst/char/2686/",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "魔人",
-      "friendship": "超強分裂貫通衝撃波3 （木）",
-      "ss": "スピードで敵を幻惑し、一定ターン、敵の弾を無効化する 12ターン",
-      "rarity": 6,
-      "hp": 18488,
-      "attack": 15452,
-      "speed": 273,
-      "gaugeAbilities": [
-        "アンチ重力バリア"
-      ]
-    },
-    {
-      "id": "4640",
-      "name": "火ドラえもん2020",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4639/#f4640",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "ロボット"
     }
   ]
 }

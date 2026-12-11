@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "2322",
+      "name": "死々若丸",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2321/#f2322",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "魔族"
+    },
+    {
+      "id": "2324",
+      "name": "鴉",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2323/#f2324",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔族"
+    },
+    {
+      "id": "2325",
+      "name": "ぼたん",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2325/#f2325",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "魔族"
+    },
+    {
+      "id": "2328",
+      "name": "アルカディア",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2327/#f2328",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ユニバース"
+    },
+    {
       "id": "2340",
       "name": "黄蓋",
       "attribute": "火",
@@ -3525,98 +3569,6 @@
       "hp": 16114,
       "attack": 13965,
       "speed": 258.23
-    },
-    {
-      "id": "2745",
-      "name": "アップリケ",
-      "attribute": "闇",
-      "abilities": [
-        "ロボットキラーM"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2745.webp",
-      "source": "https://game.technophere.com/monst/char/2744/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "エナジーハート （闇）",
-      "ss": "4体のお供のぬいぐるみたちと共に駆け回る 21ターン",
-      "rarity": 6,
-      "hp": 16637,
-      "attack": 14065,
-      "speed": 251.33,
-      "gaugeAbilities": [
-        "アンチブロック"
-      ]
-    },
-    {
-      "id": "2746",
-      "name": "背徳ピストルズ",
-      "attribute": "火",
-      "abilities": [
-        "アンチダメージウォール"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2746.webp",
-      "source": "https://game.technophere.com/monst/char/2746/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "妖精",
-      "friendship": "貫通ホーミング6 （火）",
-      "ss": "熱い歌とサウンドで味方を動かし敵へ撃ちこむ 24ターン",
-      "rarity": 5,
-      "hp": 11713,
-      "attack": 13441,
-      "speed": 254.8
-    },
-    {
-      "id": "2747",
-      "name": "旋律の彼方 背徳ピストルズ",
-      "attribute": "火",
-      "abilities": [
-        "アンチダメージウォール",
-        "バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2747.webp",
-      "source": "https://game.technophere.com/monst/char/2746/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "妖精",
-      "friendship": "超強貫通ホーミング12 （火）",
-      "ss": "熱い歌とサウンドで味方を動かし敵へ撃ちこむ 24ターン",
-      "rarity": 6,
-      "hp": 19119,
-      "attack": 22428,
-      "speed": 300.8,
-      "gaugeAbilities": [
-        "回復 SSターン短縮"
-      ]
-    },
-    {
-      "id": "2748",
-      "name": "変わり出す世界 背徳ピストルズ",
-      "attribute": "火",
-      "abilities": [
-        "マインスイーパーM",
-        "リジェネ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2748.webp",
-      "source": "https://game.technophere.com/monst/char/2746/",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔王",
-      "friendship": "超強貫通ホーミング8 （火） 副友情 超強毒拡散16 （無）",
-      "ss": "ダメージウォール、バリア、ワープ、地雷を無効化する 8ターン",
-      "rarity": 6,
-      "hp": 20571,
-      "attack": 21007,
-      "speed": 325.8,
-      "gaugeAbilities": [
-        "アンチブロック",
-        "底力"
-      ]
     }
   ]
 }

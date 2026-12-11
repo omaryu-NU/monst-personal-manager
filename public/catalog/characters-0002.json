@@ -246,6 +246,69 @@
       "speed": 160.53
     },
     {
+      "id": "386",
+      "name": "ヴァルキリー",
+      "attribute": "木",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/386.webp",
+      "source": "https://game.technophere.com/monst/char/386/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "クロスレーザーM （木）",
+      "ss": "ふれた最初の敵を乱打し、女神の力で敵をふっとばす 15ターン",
+      "rarity": 5,
+      "hp": 12241,
+      "attack": 15433,
+      "speed": 235.3
+    },
+    {
+      "id": "387",
+      "name": "戦場の女神 ヴァルキリー",
+      "attribute": "木",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/387.webp",
+      "source": "https://game.technophere.com/monst/char/386/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "クロスレーザーL （木）",
+      "ss": "ふれた最初の敵を乱打し、女神の力で敵をふっとばす 16ターン",
+      "rarity": 6,
+      "hp": 19362,
+      "attack": 24528,
+      "speed": 268.17
+    },
+    {
+      "id": "388",
+      "name": "碧朱神 フレアヴァルキリー",
+      "attribute": "木",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/388.webp",
+      "source": "https://game.technophere.com/monst/char/386/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "クロスレーザーL （木） 副友情 クロスレーザーS （火）",
+      "ss": "ふれた最初の敵を乱打し、女神の力で敵をふっとばす 16ターン",
+      "rarity": 6,
+      "hp": 19554,
+      "attack": 20423,
+      "speed": 270.83,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
+    },
+    {
       "id": "395",
       "name": "シヴァ",
       "attribute": "闇",
@@ -2411,39 +2474,6 @@
       "type": "反射",
       "style": "パワー",
       "race": "ユニバース"
-    },
-    {
-      "id": "1016",
-      "name": "ネッシー",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1015/#f1016",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "ロボット"
-    },
-    {
-      "id": "1018",
-      "name": "ジャッカロープ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1017/#f1018",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "獣"
-    },
-    {
-      "id": "1020",
-      "name": "スカイフィッシュ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1019/#f1020",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "ドラゴン"
     }
   ]
 }

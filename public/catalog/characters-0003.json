@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "1016",
+      "name": "ネッシー",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1015/#f1016",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "ロボット"
+    },
+    {
+      "id": "1018",
+      "name": "ジャッカロープ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1017/#f1018",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "獣"
+    },
+    {
+      "id": "1020",
+      "name": "スカイフィッシュ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1019/#f1020",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "ドラゴン"
+    },
+    {
       "id": "1023",
       "name": "イエティ",
       "attribute": "闇",
@@ -2328,39 +2361,6 @@
       "evolution": "神化",
       "type": "反射",
       "style": "パワー",
-      "race": "使徒"
-    },
-    {
-      "id": "1666",
-      "name": "アトシン",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1665/#f1666",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "エヴァパイロット"
-    },
-    {
-      "id": "1670",
-      "name": "マリアポロ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1669/#f1670",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "エヴァパイロット"
-    },
-    {
-      "id": "1677",
-      "name": "ラー第6使徒",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1676/#f1677",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
       "race": "使徒"
     }
   ]

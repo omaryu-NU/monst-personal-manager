@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "1666",
+      "name": "アトシン",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1665/#f1666",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "エヴァパイロット"
+    },
+    {
+      "id": "1670",
+      "name": "マリアポロ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1669/#f1670",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "エヴァパイロット"
+    },
+    {
+      "id": "1677",
+      "name": "ラー第6使徒",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1676/#f1677",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "使徒"
+    },
+    {
       "id": "1679",
       "name": "デスアーク第9使徒",
       "attribute": "闇",
@@ -1311,6 +1344,29 @@
       "race": "魔族"
     },
     {
+      "id": "2051",
+      "name": "英魂の導き手 ヴァルキリー",
+      "attribute": "木",
+      "abilities": [
+        "超アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2051.webp",
+      "source": "https://game.technophere.com/monst/char/386/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "ツインダンクレーザーEL （木） 副友情 超強クロスウェーブ （無）",
+      "ss": "ふれた最初の敵を乱打＆ふれた仲間が多いほど大ダメージ 16+4ターン",
+      "rarity": 6,
+      "hp": 20079,
+      "attack": 18087,
+      "speed": 288.33,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
+    },
+    {
       "id": "2053",
       "name": "イザナギ零",
       "attribute": "光",
@@ -2226,50 +2282,6 @@
       "type": "反射",
       "style": "パワー",
       "race": "魔族"
-    },
-    {
-      "id": "2322",
-      "name": "死々若丸",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2321/#f2322",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "魔族"
-    },
-    {
-      "id": "2324",
-      "name": "鴉",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2323/#f2324",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "2325",
-      "name": "ぼたん",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2325/#f2325",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "魔族"
-    },
-    {
-      "id": "2328",
-      "name": "アルカディア",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2327/#f2328",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ユニバース"
     }
   ]
 }

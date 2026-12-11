@@ -2,6 +2,73 @@
   "version": 1,
   "characters": [
     {
+      "id": "4631",
+      "name": "劉禅",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4630/#f4631",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "4633",
+      "name": "ボクギュウ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4632/#f4633",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ロボット"
+    },
+    {
+      "id": "4636",
+      "name": "姜維",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4634/#f4636",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "サムライ"
+    },
+    {
+      "id": "4638",
+      "name": "ブルータス廻",
+      "attribute": "木",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4638.webp",
+      "source": "https://game.technophere.com/monst/char/2686/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "魔人",
+      "friendship": "超強分裂貫通衝撃波3 （木）",
+      "ss": "スピードで敵を幻惑し、一定ターン、敵の弾を無効化する 12ターン",
+      "rarity": 6,
+      "hp": 18488,
+      "attack": 15452,
+      "speed": 273,
+      "gaugeAbilities": [
+        "アンチ重力バリア"
+      ]
+    },
+    {
+      "id": "4640",
+      "name": "火ドラえもん2020",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4639/#f4640",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "ロボット"
+    },
+    {
       "id": "4642",
       "name": "水ジャイアン",
       "attribute": "水",
@@ -333,6 +400,34 @@
       "type": "貫通",
       "style": "バランス",
       "race": "魔人"
+    },
+    {
+      "id": "4714",
+      "name": "英魂を束ねし燦然の戦乙女 ヴァルキリー",
+      "attribute": "木",
+      "abilities": [
+        "超アンチダメージウォール",
+        "レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4714.webp",
+      "source": "https://game.technophere.com/monst/char/386/",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超バランス",
+      "race": "神",
+      "friendship": "ツインダンクレーザーEL （木） 副友情 超強クロスウェーブ （無）",
+      "ss": "ふれた最初の敵を乱打＆ふれた仲間が多いほど大ダメージ 12+8ターン",
+      "rarity": 6,
+      "hp": 21087,
+      "attack": 18618,
+      "speed": 300.37,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ],
+      "connectAbilities": [
+        "アンチワープ",
+        "弱点キラーM 条件: 貫通が2体以上／合計HP10.5万以上"
+      ]
     },
     {
       "id": "4727",
@@ -2627,137 +2722,6 @@
       "speed": 241.43,
       "gaugeAbilities": [
         "アンチ減速壁"
-      ]
-    },
-    {
-      "id": "5128",
-      "name": "異界の悪魔総帥 バアル",
-      "attribute": "光",
-      "abilities": [
-        "マインスイーパー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5128.webp",
-      "source": "https://game.technophere.com/monst/char/5128/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔王",
-      "friendship": "超強クロスウェーブ （無）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 13093,
-      "attack": 15277,
-      "speed": 139.23
-    },
-    {
-      "id": "5129",
-      "name": "光バアル",
-      "attribute": "光",
-      "abilities": [
-        "マインスイーパー",
-        "アンチウィンド"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5129.webp",
-      "source": "https://game.technophere.com/monst/char/5128/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔王",
-      "friendship": "超強クロスウェーブ （無）",
-      "ss": "スピードとパワーがアップ＆敵にふれる毎に溜めたパワーを放出する 20ターン",
-      "rarity": 6,
-      "hp": 20708,
-      "attack": 21008,
-      "speed": 177.97,
-      "gaugeAbilities": [
-        "底力 ダッシュ"
-      ]
-    },
-    {
-      "id": "5130",
-      "name": "ゲレグネ",
-      "attribute": "光",
-      "abilities": [
-        "マインスイーパー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5130.webp",
-      "source": "https://game.technophere.com/monst/char/5130/",
-      "evolution": "進化前",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔人",
-      "friendship": "反射クロスレーザーM （光）",
-      "ss": "ふれた最初の敵を乱打し、ふっとばす 12ターン",
-      "rarity": 5,
-      "hp": 17070,
-      "attack": 15126,
-      "speed": 280.67
-    },
-    {
-      "id": "5131",
-      "name": "ゲレグネ",
-      "attribute": "光",
-      "abilities": [
-        "マインスイーパーM"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5131.webp",
-      "source": "https://game.technophere.com/monst/char/5130/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔人",
-      "friendship": "反射クロスレーザーEL （光）",
-      "ss": "ふれた最初の敵を乱打し、ふれた仲間が多いほど威力が上がるレーザーで追い討ち 24ターン",
-      "rarity": 6,
-      "hp": 19611,
-      "attack": 17339,
-      "speed": 231.33,
-      "gaugeAbilities": [
-        "アンチブロック",
-        "底力"
-      ]
-    },
-    {
-      "id": "5132",
-      "name": "異界の女帝 クィーンバタフライ",
-      "attribute": "闇",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5132.webp",
-      "source": "https://game.technophere.com/monst/char/5132/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "スピード",
-      "race": "魔族",
-      "friendship": "反射クロスレーザーM （闇）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 14565,
-      "attack": 18488,
-      "speed": 313.8
-    },
-    {
-      "id": "5133",
-      "name": "闇クイバタ",
-      "attribute": "闇",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5133.webp",
-      "source": "https://game.technophere.com/monst/char/5132/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "魔族",
-      "friendship": "反射クロスレーザーEL （闇）",
-      "ss": "貫通タイプになり、敵を激しく貫く 20ターン",
-      "rarity": 6,
-      "hp": 17001,
-      "attack": 16272,
-      "speed": 329.83,
-      "gaugeAbilities": [
-        "アンチダメージウォール"
       ]
     }
   ]
