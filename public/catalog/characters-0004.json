@@ -2,6 +2,61 @@
   "version": 1,
   "characters": [
     {
+      "id": "1650",
+      "name": "クレーンスコルピー",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1649/#f1650",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ロボット"
+    },
+    {
+      "id": "1653",
+      "name": "セクシーローラー",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1651/#f1653",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ロボット"
+    },
+    {
+      "id": "1656",
+      "name": "ドリルマックス",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1654/#f1656",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "ロボット"
+    },
+    {
+      "id": "1659",
+      "name": "フォックスメタル",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1657/#f1659",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "亜人"
+    },
+    {
+      "id": "1664",
+      "name": "第10使徒",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1302/#f1664",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "使徒"
+    },
+    {
       "id": "1666",
       "name": "アトシン",
       "attribute": "火",
@@ -1675,6 +1730,31 @@
       "race": "妖精"
     },
     {
+      "id": "2145",
+      "name": "全知全能の最高神 ゼウス",
+      "attribute": "光",
+      "abilities": [
+        "飛行",
+        "全属性耐性M"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2145.webp",
+      "source": "https://game.technophere.com/monst/char/389/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "超絶爆発 （無） 副友情 反射クロスレーザーEL （闇）",
+      "ss": "ふれた敵すべてをHP吸収状態にする 24+4ターン",
+      "rarity": 6,
+      "hp": 22637,
+      "attack": 20357,
+      "speed": 305.53,
+      "gaugeAbilities": [
+        "超アンチダメージウォール",
+        "アンチ減速壁"
+      ]
+    },
+    {
       "id": "2147",
       "name": "ツクヨミ零",
       "attribute": "闇",
@@ -2216,72 +2296,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "亜人"
-    },
-    {
-      "id": "2309",
-      "name": "蔵馬",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2307/#f2309",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "魔族"
-    },
-    {
-      "id": "2311",
-      "name": "桑原和真",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2310/#f2311",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "2315",
-      "name": "陣",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2314/#f2315",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "魔族"
-    },
-    {
-      "id": "2317",
-      "name": "戸愚呂弟80%",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2316/#f2317",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔族"
-    },
-    {
-      "id": "2318",
-      "name": "戸愚呂弟100%",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2318/#f2318",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔族"
-    },
-    {
-      "id": "2320",
-      "name": "酎",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2319/#f2320",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔族"
     }
   ]
 }

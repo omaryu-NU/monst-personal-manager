@@ -2,6 +2,137 @@
   "version": 1,
   "characters": [
     {
+      "id": "2739",
+      "name": "九龍貴人",
+      "attribute": "水",
+      "abilities": [
+        "アンチウィンド",
+        "火属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2739.webp",
+      "source": "https://game.technophere.com/monst/char/2738/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔人",
+      "friendship": "超強貫通ホーミング8 （水）",
+      "ss": "ふれた最初の敵を乱打しふっとばす＆HPを回復 18ターン",
+      "rarity": 6,
+      "hp": 18206,
+      "attack": 13973,
+      "speed": 232.1,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
+    },
+    {
+      "id": "2740",
+      "name": "点心兵 ギョウ・ズィー",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2740.webp",
+      "source": "https://game.technophere.com/monst/char/2740/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔族",
+      "friendship": "毒霧 （無）",
+      "ss": "ふれた最初の敵を乱打し、ふっとばす 12ターン",
+      "rarity": 4,
+      "hp": 8889,
+      "attack": 11062,
+      "speed": 167.07
+    },
+    {
+      "id": "2741",
+      "name": "ギョウズィー",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア",
+        "毒キラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2741.webp",
+      "source": "https://game.technophere.com/monst/char/2740/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔族",
+      "friendship": "全敵超毒メテオ （無）",
+      "ss": "ふれた最初の敵を乱打し、ふっとばす 12ターン",
+      "rarity": 5,
+      "hp": 14163,
+      "attack": 16509,
+      "speed": 186.17,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "2742",
+      "name": "チンジャオ老師",
+      "attribute": "闇",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2742.webp",
+      "source": "https://game.technophere.com/monst/char/2742/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "反射レーザーM3 （闇）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15989,
+      "attack": 12649,
+      "speed": 315.83
+    },
+    {
+      "id": "2743",
+      "name": "チンジャオ老師",
+      "attribute": "闇",
+      "abilities": [
+        "魔封じ レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2743.webp",
+      "source": "https://game.technophere.com/monst/char/2742/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "ツイン反射レーザーEL4 （闇）",
+      "ss": "自身のスピード＆パワーがアップ 16ターン",
+      "rarity": 6,
+      "hp": 17271,
+      "attack": 16350,
+      "speed": 309.6,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
+    },
+    {
+      "id": "2744",
+      "name": "アップリケ",
+      "attribute": "闇",
+      "abilities": [
+        "アンチブロック"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2744.webp",
+      "source": "https://game.technophere.com/monst/char/2744/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "エナジーサークルS （闇）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 16114,
+      "attack": 13965,
+      "speed": 258.23
+    },
+    {
       "id": "2745",
       "name": "アップリケ",
       "attribute": "闇",
@@ -2059,15 +2190,71 @@
       "speed": 242.27
     },
     {
+      "id": "2851",
+      "name": "カレン・ネイヴィス",
+      "attribute": "光",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2851.webp",
+      "source": "https://game.technophere.com/monst/char/2851/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "聖騎士",
+      "friendship": "貫通ロックオン衝撃波6 （無）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 16425,
+      "attack": 17134,
+      "speed": 243.83
+    },
+    {
+      "id": "2852",
+      "name": "勇壮なる提督 カレン・ネイヴィス",
+      "attribute": "光",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2852.webp",
+      "source": "https://game.technophere.com/monst/char/2851/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "聖騎士",
+      "friendship": "貫通ロックオン衝撃波6 （無）",
+      "ss": "貫通タイプになり、壁に触れると反射タイプに戻る 16ターン",
+      "rarity": 6,
+      "hp": 19059,
+      "attack": 16897,
+      "speed": 237.93,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
+    },
+    {
       "id": "2853",
       "name": "カレン",
       "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2851/#f2853",
+      "abilities": [
+        "飛行"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2853.webp",
+      "source": "https://game.technophere.com/monst/char/2851/",
       "evolution": "神化",
       "type": "貫通",
       "style": "バランス",
-      "race": "聖騎士"
+      "race": "聖騎士",
+      "friendship": "貫通ホーミング8 （光） 副友情 ウェーブ （無）",
+      "ss": "ふれた最初の敵で爆発し、周囲の敵を巻き込み大ダメージ 21ターン",
+      "rarity": 6,
+      "hp": 17781,
+      "attack": 15937,
+      "speed": 266.63,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "聖騎士キラー"
+      ]
     },
     {
       "id": "2855",
@@ -3144,94 +3331,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "鉱物"
-    },
-    {
-      "id": "3231",
-      "name": "火のび太",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3230/#f3231",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "3233",
-      "name": "水スネ夫",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3232/#f3233",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "3235",
-      "name": "木ジャイアン",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3234/#f3235",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "亜人"
-    },
-    {
-      "id": "3237",
-      "name": "光しずか",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3236/#f3237",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "3240",
-      "name": "闇ドラえもん",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3238/#f3240",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "ロボット"
-    },
-    {
-      "id": "3246",
-      "name": "カタストロフィ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3245/#f3246",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔王"
-    },
-    {
-      "id": "3259",
-      "name": "ジャジャーン",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3258/#f3259",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "ロボット"
-    },
-    {
-      "id": "3262",
-      "name": "アーチェラ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3260/#f3262",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔人"
     }
   ]
 }

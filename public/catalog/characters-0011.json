@@ -2,6 +2,130 @@
   "version": 1,
   "characters": [
     {
+      "id": "5436",
+      "name": "ロイゼ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/415/#f5436",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超バランス",
+      "race": "聖騎士"
+    },
+    {
+      "id": "5437",
+      "name": "信と親眷を纏いし鬼若子 長宗我部元親",
+      "attribute": "闇",
+      "abilities": [
+        "超マインスイーパーM",
+        "アンチウィンド",
+        "カウンターキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5437.webp",
+      "source": "https://game.technophere.com/monst/char/2800/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "サムライ",
+      "friendship": "超強扇形拡散弾10 （闇） 副友情 攻防アップ （無）",
+      "ss": "敵の弱点ヒット時に大ダメージを与える 12+8ターン",
+      "rarity": 6,
+      "hp": 15265,
+      "attack": 23054,
+      "speed": 357.57,
+      "gaugeAbilities": [
+        "底力 SSターン短縮 ダッシュ"
+      ]
+    },
+    {
+      "id": "5441",
+      "name": "テラ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5440/#f5441",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "ロボット"
+    },
+    {
+      "id": "5442",
+      "name": "ヨツバ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5442/#f5442",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
+      "id": "5443",
+      "name": "はつね",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5443/#f5443",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "鳥"
+    },
+    {
+      "id": "5444",
+      "name": "春山爛太郎",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5444/#f5444",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "5453",
+      "name": "アヴァランチ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5451/#f5453",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "5455",
+      "name": "ウェットランド",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5454/#f5455",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "獣"
+    },
+    {
+      "id": "5457",
+      "name": "ビュー",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5456/#f5457",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔人"
+    },
+    {
+      "id": "5460",
+      "name": "アムリタ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5459/#f5460",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
       "id": "5461",
       "name": "奈落",
       "attribute": "闇",
@@ -176,6 +300,34 @@
       "type": "反射",
       "style": "バランス",
       "race": "亜人"
+    },
+    {
+      "id": "5499",
+      "name": "強烈無比なる全知全能の最高神 ゼウス",
+      "attribute": "光",
+      "abilities": [
+        "マインスイーパーM",
+        "全属性耐性M 友情ブースト"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5499.webp",
+      "source": "https://game.technophere.com/monst/char/389/",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超バランス",
+      "race": "神",
+      "friendship": "超絶爆発 （無） 副友情 全敵超落雷 （無）",
+      "ss": "ふれた敵をHP吸収状態にする 16+8ターン",
+      "rarity": 6,
+      "hp": 23630,
+      "attack": 20970,
+      "speed": 316.4,
+      "gaugeAbilities": [
+        "アンチ減速壁"
+      ],
+      "connectAbilities": [
+        "超アンチダメージウォール",
+        "ドレイン"
+      ]
     },
     {
       "id": "5501",
@@ -2245,127 +2397,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "亜人"
-    },
-    {
-      "id": "5925",
-      "name": "麻倉幹久",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5924/#f5925",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "5927",
-      "name": "シルバ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5926/#f5927",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "5929",
-      "name": "ジャンヌ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5928/#f5929",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "5931",
-      "name": "道円",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5930/#f5931",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "亜人"
-    },
-    {
-      "id": "5932",
-      "name": "道潤",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5932/#f5932",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "5933",
-      "name": "玉村たまお",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5933/#f5933",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "5934",
-      "name": "チョコラブ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5934/#f5934",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "5935",
-      "name": "リチャード1世",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2917/#f5935",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "聖騎士"
-    },
-    {
-      "id": "5936",
-      "name": "ハオ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5936/#f5936",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "5945",
-      "name": "カーム",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5944/#f5945",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "5950",
-      "name": "ウィロー",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5948/#f5950",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔人"
     }
   ]
 }

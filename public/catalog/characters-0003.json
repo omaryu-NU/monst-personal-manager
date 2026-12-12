@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "998",
+      "name": "マクベス",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/997/#f998",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "1000",
+      "name": "アンタレス",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/999/#f1000",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "1011",
+      "name": "カノープス",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1010/#f1011",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "亜人"
+    },
+    {
+      "id": "1014",
+      "name": "グレイ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1012/#f1014",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "ユニバース"
+    },
+    {
       "id": "1016",
       "name": "ネッシー",
       "attribute": "水",
@@ -66,6 +110,26 @@
       "type": "反射",
       "style": "バランス",
       "race": "神"
+    },
+    {
+      "id": "1028",
+      "name": "聖火神☆ゼウス",
+      "attribute": "火",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1028.webp",
+      "source": "https://game.technophere.com/monst/char/389/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "超爆発 （無） 副友情 十字レーザーS （光）",
+      "ss": "ふれた敵に聖なるイナズマで追い討ち 30ターン",
+      "rarity": 6,
+      "hp": 22298,
+      "attack": 19288,
+      "speed": 304.63
     },
     {
       "id": "1029",
@@ -2307,61 +2371,6 @@
       "type": "反射",
       "style": "パワー",
       "race": "ロボット"
-    },
-    {
-      "id": "1650",
-      "name": "クレーンスコルピー",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1649/#f1650",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ロボット"
-    },
-    {
-      "id": "1653",
-      "name": "セクシーローラー",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1651/#f1653",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ロボット"
-    },
-    {
-      "id": "1656",
-      "name": "ドリルマックス",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1654/#f1656",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "ロボット"
-    },
-    {
-      "id": "1659",
-      "name": "フォックスメタル",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1657/#f1659",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "亜人"
-    },
-    {
-      "id": "1664",
-      "name": "第10使徒",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1302/#f1664",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "使徒"
     }
   ]
 }

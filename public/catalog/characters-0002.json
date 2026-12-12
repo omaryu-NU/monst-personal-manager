@@ -309,6 +309,86 @@
       ]
     },
     {
+      "id": "389",
+      "name": "ゼウス",
+      "attribute": "光",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/389.webp",
+      "source": "https://game.technophere.com/monst/char/389/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "大々爆発 （無）",
+      "ss": "ふれた敵すべてに、雷メテオで追い討ち 26ターン",
+      "rarity": 5,
+      "hp": 13882,
+      "attack": 11758,
+      "speed": 264.1
+    },
+    {
+      "id": "390",
+      "name": "天空神 ゼウス",
+      "attribute": "光",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/390.webp",
+      "source": "https://game.technophere.com/monst/char/389/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "超爆発 （無）",
+      "ss": "ふれた敵すべてに、雷メテオで追い討ち 30ターン",
+      "rarity": 6,
+      "hp": 21957,
+      "attack": 18688,
+      "speed": 301.03
+    },
+    {
+      "id": "391",
+      "name": "光緋神 フレアゼウス",
+      "attribute": "光",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/391.webp",
+      "source": "https://game.technophere.com/monst/char/389/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "超爆発 （無） 副友情 クロスレーザーS （火）",
+      "ss": "ふれた敵すべてに、雷メテオで追い討ち 30ターン",
+      "rarity": 6,
+      "hp": 22395,
+      "attack": 18874,
+      "speed": 307.03
+    },
+    {
+      "id": "392",
+      "name": "天邪神 ダークゼウス",
+      "attribute": "光",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/392.webp",
+      "source": "https://game.technophere.com/monst/char/389/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "超爆発 （無） 副友情 クロスレーザーS （闇）",
+      "ss": "ふれた敵すべてに、雷メテオで追い討ち 30ターン",
+      "rarity": 6,
+      "hp": 22615,
+      "attack": 19061,
+      "speed": 301.03
+    },
+    {
       "id": "395",
       "name": "シヴァ",
       "attribute": "闇",
@@ -2430,50 +2510,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "魔人"
-    },
-    {
-      "id": "998",
-      "name": "マクベス",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/997/#f998",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "1000",
-      "name": "アンタレス",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/999/#f1000",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "1011",
-      "name": "カノープス",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1010/#f1011",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "亜人"
-    },
-    {
-      "id": "1014",
-      "name": "グレイ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1012/#f1014",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "ユニバース"
     }
   ]
 }

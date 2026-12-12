@@ -2,6 +2,207 @@
   "version": 1,
   "characters": [
     {
+      "id": "5119",
+      "name": "水メロード",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5119.webp",
+      "source": "https://game.technophere.com/monst/char/5118/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "ロボット",
+      "friendship": "超強ブレス （水）",
+      "ss": "ふれた最初の敵を乱打し、ふっとばす 16ターン",
+      "rarity": 6,
+      "hp": 18043,
+      "attack": 21887,
+      "speed": 166.77,
+      "gaugeAbilities": [
+        "魔法陣ブースト",
+        "ダッシュ"
+      ]
+    },
+    {
+      "id": "5120",
+      "name": "イクシャーベ",
+      "attribute": "水",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5120.webp",
+      "source": "https://game.technophere.com/monst/char/5120/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "獣",
+      "friendship": "追従型貫通弾 （水）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 17697,
+      "attack": 10483,
+      "speed": 252.3
+    },
+    {
+      "id": "5121",
+      "name": "イクシャーベ",
+      "attribute": "水",
+      "abilities": [
+        "マインスイーパー",
+        "レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5121.webp",
+      "source": "https://game.technophere.com/monst/char/5120/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "獣",
+      "friendship": "追従型貫通弾 （水）",
+      "ss": "スピードとパワーが一定期間アップ 20ターン",
+      "rarity": 6,
+      "hp": 18316,
+      "attack": 16794,
+      "speed": 327.5,
+      "gaugeAbilities": [
+        "アンチ魔法陣",
+        "SSターン短縮"
+      ]
+    },
+    {
+      "id": "5122",
+      "name": "異界の悪魔女王 アスタロト",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5122.webp",
+      "source": "https://game.technophere.com/monst/char/5122/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "魔族",
+      "friendship": "トライブパルス （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 16579,
+      "attack": 16132,
+      "speed": 265.1
+    },
+    {
+      "id": "5123",
+      "name": "木アスタロト",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア",
+        "レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5123.webp",
+      "source": "https://game.technophere.com/monst/char/5122/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "魔族",
+      "friendship": "トライブパルス （無）",
+      "ss": "スピードとパワーがアップ＆味方がふれるとスピードがアップする状態になる 20ターン",
+      "rarity": 6,
+      "hp": 17917,
+      "attack": 15887,
+      "speed": 316.37,
+      "gaugeAbilities": [
+        "アンチ減速壁"
+      ]
+    },
+    {
+      "id": "5124",
+      "name": "ヘンドラット",
+      "attribute": "木",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5124.webp",
+      "source": "https://game.technophere.com/monst/char/5124/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "ダブルエナジーサークルM （木）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 14732,
+      "attack": 13069,
+      "speed": 253.7
+    },
+    {
+      "id": "5125",
+      "name": "ヘンドラット",
+      "attribute": "木",
+      "abilities": [
+        "アンチワープ",
+        "状態異常回復"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5125.webp",
+      "source": "https://game.technophere.com/monst/char/5124/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "ダブルエナジーサークルL （木）",
+      "ss": "前方の広範囲に無数の爆発を起こす 20ターン",
+      "rarity": 6,
+      "hp": 19449,
+      "attack": 16897,
+      "speed": 255.23,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
+    },
+    {
+      "id": "5126",
+      "name": "異界の獣人少女 サクア",
+      "attribute": "光",
+      "abilities": [
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5126.webp",
+      "source": "https://game.technophere.com/monst/char/5126/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "獣",
+      "friendship": "エナジーサークルS （光）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 17001,
+      "attack": 16381,
+      "speed": 271.7
+    },
+    {
+      "id": "5127",
+      "name": "光サクア",
+      "attribute": "光",
+      "abilities": [
+        "アンチウィンド",
+        "ドラゴンキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5127.webp",
+      "source": "https://game.technophere.com/monst/char/5126/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "獣",
+      "friendship": "エナジーサークルL （光）",
+      "ss": "自身の状態異常を回復し、スピードとパワーがアップ 12ターン",
+      "rarity": 6,
+      "hp": 18856,
+      "attack": 16671,
+      "speed": 241.43,
+      "gaugeAbilities": [
+        "アンチ減速壁"
+      ]
+    },
+    {
       "id": "5128",
       "name": "異界の悪魔総帥 バアル",
       "attribute": "光",
@@ -3209,15 +3410,45 @@
       "race": "神"
     },
     {
+      "id": "5333",
+      "name": "真・浦島太郎",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5333.webp",
+      "source": "https://game.technophere.com/monst/char/5333/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "大々爆発 （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15164,
+      "attack": 15935,
+      "speed": 248.97
+    },
+    {
       "id": "5334",
       "name": "真浦島太郎",
       "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5333/#f5334",
+      "abilities": [
+        "超アンチ重力バリア",
+        "アンチ減速壁"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5334.webp",
+      "source": "https://game.technophere.com/monst/char/5333/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "超絶爆発 （無）",
+      "ss": "スピードとパワーがアップ＆シールドンとビットンに大ダメージ 12ターン",
+      "rarity": 6,
+      "hp": 19729,
+      "attack": 20205,
+      "speed": 257.03
     },
     {
       "id": "5342",
@@ -3665,130 +3896,6 @@
       "type": "反射",
       "style": "パワー",
       "race": "魔人"
-    },
-    {
-      "id": "5436",
-      "name": "ロイゼ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/415/#f5436",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "聖騎士"
-    },
-    {
-      "id": "5437",
-      "name": "信と親眷を纏いし鬼若子 長宗我部元親",
-      "attribute": "闇",
-      "abilities": [
-        "超マインスイーパーM",
-        "アンチウィンド",
-        "カウンターキラー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5437.webp",
-      "source": "https://game.technophere.com/monst/char/2800/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "サムライ",
-      "friendship": "超強扇形拡散弾10 （闇） 副友情 攻防アップ （無）",
-      "ss": "敵の弱点ヒット時に大ダメージを与える 12+8ターン",
-      "rarity": 6,
-      "hp": 15265,
-      "attack": 23054,
-      "speed": 357.57,
-      "gaugeAbilities": [
-        "底力 SSターン短縮 ダッシュ"
-      ]
-    },
-    {
-      "id": "5441",
-      "name": "テラ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5440/#f5441",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "ロボット"
-    },
-    {
-      "id": "5442",
-      "name": "ヨツバ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5442/#f5442",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "5443",
-      "name": "はつね",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5443/#f5443",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "鳥"
-    },
-    {
-      "id": "5444",
-      "name": "春山爛太郎",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5444/#f5444",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "5453",
-      "name": "アヴァランチ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5451/#f5453",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "5455",
-      "name": "ウェットランド",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5454/#f5455",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "獣"
-    },
-    {
-      "id": "5457",
-      "name": "ビュー",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5456/#f5457",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔人"
-    },
-    {
-      "id": "5460",
-      "name": "アムリタ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5459/#f5460",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
     }
   ]
 }
