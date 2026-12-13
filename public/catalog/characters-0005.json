@@ -2,6 +2,28 @@
   "version": 1,
   "characters": [
     {
+      "id": "2300",
+      "name": "からあげクィバタ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2300/#f2300",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "妖精"
+    },
+    {
+      "id": "2304",
+      "name": "幻海",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2303/#f2304",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
       "id": "2309",
       "name": "蔵馬",
       "attribute": "木",
@@ -3460,50 +3482,6 @@
       "hp": 19145,
       "attack": 19052,
       "speed": 244.2
-    },
-    {
-      "id": "2737",
-      "name": "フカヒレ",
-      "attribute": "火",
-      "abilities": [
-        "アンチダメージウォール",
-        "アンチ減速壁"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2737.webp",
-      "source": "https://game.technophere.com/monst/char/2735/",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔王",
-      "friendship": "リワインドブラスター （火） 副友情 大爆発 （無）",
-      "ss": "ふれた最初の敵を乱打し、ふっとばす 13ターン",
-      "rarity": 6,
-      "hp": 18908,
-      "attack": 19932,
-      "speed": 192.63,
-      "gaugeAbilities": [
-        "亜人キラーM"
-      ]
-    },
-    {
-      "id": "2738",
-      "name": "九龍貴人",
-      "attribute": "水",
-      "abilities": [
-        "火属性耐性"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2738.webp",
-      "source": "https://game.technophere.com/monst/char/2738/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔人",
-      "friendship": "貫通ホーミング6 （水）",
-      "ss": "ふれた最初の敵を乱打しふっとばす＆HPを回復 12ターン",
-      "rarity": 5,
-      "hp": 17252,
-      "attack": 14273,
-      "speed": 230.97
     }
   ]
 }

@@ -2,6 +2,28 @@
   "version": 1,
   "characters": [
     {
+      "id": "1646",
+      "name": "ショベルザウルス",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1645/#f1646",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ロボット"
+    },
+    {
+      "id": "1648",
+      "name": "ブルドーザーヘル",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1647/#f1648",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "ロボット"
+    },
+    {
       "id": "1650",
       "name": "クレーンスコルピー",
       "attribute": "木",
@@ -2273,28 +2295,6 @@
       "evolution": "神化",
       "type": "貫通",
       "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "2300",
-      "name": "からあげクィバタ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2300/#f2300",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "妖精"
-    },
-    {
-      "id": "2304",
-      "name": "幻海",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2303/#f2304",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
       "race": "亜人"
     }
   ]

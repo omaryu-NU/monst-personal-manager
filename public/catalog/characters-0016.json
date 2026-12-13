@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "7383",
+      "name": "エンプレス",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7381/#f7383",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "妖精"
+    },
+    {
+      "id": "7385",
+      "name": "フォーサー",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7384/#f7385",
+      "evolution": "真獣神化",
+      "type": "貫通",
+      "style": "超スピード",
+      "race": "幻妖"
+    },
+    {
+      "id": "7386",
+      "name": "グラバー",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4398/#f7386",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超パワー",
+      "race": "ロボット"
+    },
+    {
+      "id": "7388",
+      "name": "トヨタマヒメ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7387/#f7388",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "神"
+    },
+    {
       "id": "7390",
       "name": "クリムト",
       "attribute": "光",
@@ -3745,87 +3789,6 @@
       "hp": 20090,
       "attack": 21756,
       "speed": 205.97
-    },
-    {
-      "id": "7654",
-      "name": "江戸を騒がす浮世草子作家 井原西鶴",
-      "attribute": "闇",
-      "abilities": [
-        "マインスイーパー",
-        "アップポジションキラー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7654.webp",
-      "source": "https://game.technophere.com/monst/char/7653/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔人",
-      "friendship": "ヒーリングボムスロー （無）",
-      "ss": "ふれた味方のパワーとスピードを一定期間アップ 16ターン",
-      "rarity": 6,
-      "hp": 22279,
-      "attack": 24384,
-      "speed": 217.03,
-      "gaugeAbilities": [
-        "アンチ重力バリア",
-        "アンチブロック"
-      ]
-    },
-    {
-      "id": "7655",
-      "name": "井原西鶴",
-      "attribute": "闇",
-      "abilities": [
-        "マインスイーパー",
-        "アンチブロック",
-        "アンチ魔法陣"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7655.webp",
-      "source": "https://game.technophere.com/monst/char/7653/",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "魔人",
-      "friendship": "3方向追従型貫通弾 （闇） 副友情 スピードアップS （無）",
-      "ss": "スピードとパワーがアップ＆停止後に最初にふれた敵に貫通弾を放つ 16ターン",
-      "rarity": 6,
-      "hp": 19936,
-      "attack": 17372,
-      "speed": 334.37,
-      "gaugeAbilities": [
-        "ソウルスティール"
-      ]
-    },
-    {
-      "id": "7656",
-      "name": "ドローン",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4548/#f7656",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超砲撃",
-      "race": "聖騎士"
-    },
-    {
-      "id": "7657",
-      "name": "クラフト",
-      "attribute": "闇",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7657.webp",
-      "source": "https://game.technophere.com/monst/char/7657/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人",
-      "friendship": "エナジーソード （闇）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 19226,
-      "attack": 15618,
-      "speed": 301.33
     }
   ]
 }

@@ -389,15 +389,66 @@
       "speed": 301.03
     },
     {
+      "id": "393",
+      "name": "シヴァ",
+      "attribute": "闇",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/393.webp",
+      "source": "https://game.technophere.com/monst/char/393/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "race": "神",
+      "friendship": "バーティカルレーザーM （闇）",
+      "ss": "狙った方向に、破壊の砲撃を放つ 18ターン",
+      "rarity": 4,
+      "hp": 6911,
+      "attack": 9509,
+      "speed": 278.2
+    },
+    {
+      "id": "394",
+      "name": "黒天神 シヴァ",
+      "attribute": "闇",
+      "abilities": [
+        "超アンチダメージウォール",
+        "カウンターキラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/394.webp",
+      "source": "https://game.technophere.com/monst/char/393/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "神",
+      "friendship": "状態異常回復ブラスト （無）",
+      "ss": "ふれた敵をHP吸収状態にする 24ターン",
+      "rarity": 5,
+      "hp": 17345,
+      "attack": 16906,
+      "speed": 325.07
+    },
+    {
       "id": "395",
       "name": "シヴァ",
       "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/393/#f395",
+      "abilities": [
+        "超アンチワープ",
+        "弱点キラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/395.webp",
+      "source": "https://game.technophere.com/monst/char/393/",
       "evolution": "神化",
       "type": "反射",
       "style": "スピード",
-      "race": "神"
+      "race": "神",
+      "friendship": "状態異常回復ブラスト （無） 副友情 クロスレーザーS （水）",
+      "ss": "ふれた敵をHP吸収状態にする 24ターン",
+      "rarity": 5,
+      "hp": 17466,
+      "attack": 17022,
+      "speed": 328.3
     },
     {
       "id": "398",
@@ -2488,28 +2539,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "亜人"
-    },
-    {
-      "id": "993",
-      "name": "アッティラ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/992/#f993",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "獣"
-    },
-    {
-      "id": "996",
-      "name": "ネロ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/994/#f996",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔人"
     }
   ]
 }

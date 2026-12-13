@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "3222",
+      "name": "ミノタウロス",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3221/#f3222",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "獣"
+    },
+    {
+      "id": "3224",
+      "name": "オケアノス",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3223/#f3224",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "幻獣"
+    },
+    {
+      "id": "3229",
+      "name": "ヘカトンケイル",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3227/#f3229",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "鉱物"
+    },
+    {
       "id": "3231",
       "name": "火のび太",
       "attribute": "火",
@@ -2240,39 +2273,6 @@
       "type": "貫通",
       "style": "パワー",
       "race": "ドラゴン"
-    },
-    {
-      "id": "3938",
-      "name": "火ジャイアン",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3937/#f3938",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "亜人"
-    },
-    {
-      "id": "3940",
-      "name": "水しずか",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3939/#f3940",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "3942",
-      "name": "木ドラえもん",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3941/#f3942",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "ロボット"
     }
   ]
 }

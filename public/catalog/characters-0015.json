@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "7048",
+      "name": "陸奥宗光",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4396/#f7048",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超砲撃",
+      "race": "サムライ"
+    },
+    {
+      "id": "7051",
+      "name": "キリンジ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7049/#f7051",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "聖騎士"
+    },
+    {
+      "id": "7053",
+      "name": "小桐さくのα",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7052/#f7053",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "サムライ"
+    },
+    {
+      "id": "7055",
+      "name": "アルセーヌα",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7054/#f7055",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
       "id": "7057",
       "name": "ローレライα",
       "attribute": "闇",
@@ -2233,50 +2277,6 @@
       "type": "貫通",
       "style": "パワー",
       "race": "聖騎士"
-    },
-    {
-      "id": "7383",
-      "name": "エンプレス",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7381/#f7383",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "妖精"
-    },
-    {
-      "id": "7385",
-      "name": "フォーサー",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7384/#f7385",
-      "evolution": "真獣神化",
-      "type": "貫通",
-      "style": "超スピード",
-      "race": "幻妖"
-    },
-    {
-      "id": "7386",
-      "name": "グラバー",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4398/#f7386",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超パワー",
-      "race": "ロボット"
-    },
-    {
-      "id": "7388",
-      "name": "トヨタマヒメ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7387/#f7388",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "神"
     }
   ]
 }

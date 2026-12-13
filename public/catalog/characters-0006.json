@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "2737",
+      "name": "フカヒレ",
+      "attribute": "火",
+      "abilities": [
+        "アンチダメージウォール",
+        "アンチ減速壁"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2737.webp",
+      "source": "https://game.technophere.com/monst/char/2735/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔王",
+      "friendship": "リワインドブラスター （火） 副友情 大爆発 （無）",
+      "ss": "ふれた最初の敵を乱打し、ふっとばす 13ターン",
+      "rarity": 6,
+      "hp": 18908,
+      "attack": 19932,
+      "speed": 192.63,
+      "gaugeAbilities": [
+        "亜人キラーM"
+      ]
+    },
+    {
+      "id": "2738",
+      "name": "九龍貴人",
+      "attribute": "水",
+      "abilities": [
+        "火属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2738.webp",
+      "source": "https://game.technophere.com/monst/char/2738/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔人",
+      "friendship": "貫通ホーミング6 （水）",
+      "ss": "ふれた最初の敵を乱打しふっとばす＆HPを回復 12ターン",
+      "rarity": 5,
+      "hp": 17252,
+      "attack": 14273,
+      "speed": 230.97
+    },
+    {
       "id": "2739",
       "name": "九龍貴人",
       "attribute": "水",
@@ -2257,15 +2301,48 @@
       ]
     },
     {
+      "id": "2854",
+      "name": "キャリック",
+      "attribute": "闇",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2854.webp",
+      "source": "https://game.technophere.com/monst/char/2854/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "超強反射拡散弾EL3 （闇）",
+      "ss": "狙った方向に、波動砲を放つ 18ターン",
+      "rarity": 5,
+      "hp": 16731,
+      "attack": 14133,
+      "speed": 244.6
+    },
+    {
       "id": "2855",
       "name": "キャリック",
       "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2854/#f2855",
+      "abilities": [
+        "アンチ減速壁",
+        "魔族キラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2855.webp",
+      "source": "https://game.technophere.com/monst/char/2854/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "超強反射拡散弾EL3 （闇）",
+      "ss": "狙った方向にレーザーを放ち、ホーミング弾で追い討ち 21ターン",
+      "rarity": 6,
+      "hp": 18124,
+      "attack": 13639,
+      "speed": 258.43,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
     },
     {
       "id": "2858",
@@ -3298,39 +3375,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "神"
-    },
-    {
-      "id": "3222",
-      "name": "ミノタウロス",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3221/#f3222",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "獣"
-    },
-    {
-      "id": "3224",
-      "name": "オケアノス",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3223/#f3224",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "幻獣"
-    },
-    {
-      "id": "3229",
-      "name": "ヘカトンケイル",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3227/#f3229",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "鉱物"
     }
   ]
 }
