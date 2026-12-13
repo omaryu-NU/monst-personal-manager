@@ -2,6 +2,61 @@
   "version": 1,
   "characters": [
     {
+      "id": "4578",
+      "name": "東洲斎写楽",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4576/#f4578",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔人"
+    },
+    {
+      "id": "4580",
+      "name": "わび爺さび爺",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4579/#f4580",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔族"
+    },
+    {
+      "id": "4582",
+      "name": "TAMAYA",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4581/#f4582",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "ロボット"
+    },
+    {
+      "id": "4584",
+      "name": "薄雲太夫",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4583/#f4584",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
+      "id": "4586",
+      "name": "呂布廻",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2602/#f4586",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "サムライ"
+    },
+    {
       "id": "4589",
       "name": "アナザーワールド",
       "attribute": "闇",
@@ -540,12 +595,24 @@
       "id": "4712",
       "name": "デーヴァダッタ廻",
       "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2856/#f4712",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4712.webp",
+      "source": "https://game.technophere.com/monst/char/2856/",
       "evolution": "神化",
       "type": "貫通",
       "style": "バランス",
-      "race": "魔人"
+      "race": "魔人",
+      "friendship": "気弾 （光）",
+      "ss": "壁に反射する毎に威力が増す弾を放つ 22ターン",
+      "rarity": 6,
+      "hp": 18135,
+      "attack": 15255,
+      "speed": 227.03,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
     },
     {
       "id": "4714",
@@ -2493,116 +2560,6 @@
       "speed": 337.53,
       "gaugeAbilities": [
         "魔法陣ブースト"
-      ]
-    },
-    {
-      "id": "5109",
-      "name": "フォリー",
-      "attribute": "光",
-      "abilities": [
-        "アンチダメージウォール",
-        "SSターンアクセル"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5109.webp",
-      "source": "https://game.technophere.com/monst/char/5107/",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "ロボット",
-      "friendship": "全敵ロックオンレーザーL （光） 副友情 気弾 （闇）",
-      "ss": "仲間たちを率いて敵へ撃ちこむ 24ターン",
-      "rarity": 6,
-      "hp": 14160,
-      "attack": 17231,
-      "speed": 227.73
-    },
-    {
-      "id": "5112",
-      "name": "シーラ",
-      "attribute": "水",
-      "abilities": [
-        "マインスイーパーM"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5112.webp",
-      "source": "https://game.technophere.com/monst/char/5112/",
-      "evolution": "進化前",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "ドラゴン",
-      "friendship": "超強貫通ホーミング6 （水）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 14140,
-      "attack": 18007,
-      "speed": 202.57
-    },
-    {
-      "id": "5113",
-      "name": "シーラ",
-      "attribute": "水",
-      "abilities": [
-        "マインスイーパーM",
-        "友情ブースト（ラック）"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5113.webp",
-      "source": "https://game.technophere.com/monst/char/5112/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "ドラゴン",
-      "friendship": "超強貫通ホーミング18 （水）",
-      "ss": "反射タイプになり、ふれた敵に雷メテオで追い撃ち 30ターン",
-      "rarity": 6,
-      "hp": 18482,
-      "attack": 22350,
-      "speed": 209.63,
-      "gaugeAbilities": [
-        "アンチ減速壁",
-        "SSターン短縮"
-      ]
-    },
-    {
-      "id": "5114",
-      "name": "異界の総統 デスアーク",
-      "attribute": "火",
-      "abilities": [
-        "カウンターキラー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5114.webp",
-      "source": "https://game.technophere.com/monst/char/5114/",
-      "evolution": "進化前",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "魔族",
-      "friendship": "電撃 （無）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 15084,
-      "attack": 16038,
-      "speed": 285.63
-    },
-    {
-      "id": "5115",
-      "name": "火デスアーク",
-      "attribute": "火",
-      "abilities": [
-        "カウンターキラー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5115.webp",
-      "source": "https://game.technophere.com/monst/char/5114/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "魔族",
-      "friendship": "電撃 （無）",
-      "ss": "反射タイプになり、縦横無尽に駆けまわる 12ターン",
-      "rarity": 6,
-      "hp": 18801,
-      "attack": 16405,
-      "speed": 326.27,
-      "gaugeAbilities": [
-        "アンチダメージウォール",
-        "アンチ減速壁"
       ]
     }
   ]

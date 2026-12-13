@@ -451,15 +451,64 @@
       "speed": 328.3
     },
     {
+      "id": "396",
+      "name": "ファイアードラゴン",
+      "attribute": "火",
+      "abilities": [
+        "神キラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/396.webp",
+      "source": "https://game.technophere.com/monst/char/396/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ドラゴン",
+      "friendship": "拡散弾EL3 （火）",
+      "ss": "敵にバウンドする毎に、赤い炎を周囲に放つ 20ターン",
+      "rarity": 5,
+      "hp": 14572,
+      "attack": 15040,
+      "speed": 347.63
+    },
+    {
+      "id": "397",
+      "name": "インフェルノドラゴン",
+      "attribute": "火",
+      "abilities": [
+        "神キラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/397.webp",
+      "source": "https://game.technophere.com/monst/char/396/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ドラゴン",
+      "friendship": "拡散弾EL3 （火）",
+      "ss": "敵にバウンドする毎に、赤い炎を周囲に放つ 24ターン",
+      "rarity": 6,
+      "hp": 18962,
+      "attack": 19856,
+      "speed": 328.4
+    },
+    {
       "id": "398",
       "name": "ファイアードラゴン",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/396/#f398",
+      "abilities": [
+        "神キラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/398.webp",
+      "source": "https://game.technophere.com/monst/char/396/",
       "evolution": "神化",
       "type": "反射",
       "style": "バランス",
-      "race": "ドラゴン"
+      "race": "ドラゴン",
+      "friendship": "拡散弾EL3 （火） 副友情 クロスレーザーS （光）",
+      "ss": "敵にバウンドする毎に、赤い炎を周囲に放つ 24ターン",
+      "rarity": 6,
+      "hp": 19341,
+      "attack": 20252,
+      "speed": 331.67
     },
     {
       "id": "400",
@@ -2516,28 +2565,6 @@
       "evolution": "進化",
       "type": "貫通",
       "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "988",
-      "name": "ピサロ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/987/#f988",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "991",
-      "name": "マリーアントワネット",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/989/#f991",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
       "race": "亜人"
     }
   ]

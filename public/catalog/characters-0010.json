@@ -2,6 +2,116 @@
   "version": 1,
   "characters": [
     {
+      "id": "5109",
+      "name": "フォリー",
+      "attribute": "光",
+      "abilities": [
+        "アンチダメージウォール",
+        "SSターンアクセル"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5109.webp",
+      "source": "https://game.technophere.com/monst/char/5107/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "ロボット",
+      "friendship": "全敵ロックオンレーザーL （光） 副友情 気弾 （闇）",
+      "ss": "仲間たちを率いて敵へ撃ちこむ 24ターン",
+      "rarity": 6,
+      "hp": 14160,
+      "attack": 17231,
+      "speed": 227.73
+    },
+    {
+      "id": "5112",
+      "name": "シーラ",
+      "attribute": "水",
+      "abilities": [
+        "マインスイーパーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5112.webp",
+      "source": "https://game.technophere.com/monst/char/5112/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "ドラゴン",
+      "friendship": "超強貫通ホーミング6 （水）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 14140,
+      "attack": 18007,
+      "speed": 202.57
+    },
+    {
+      "id": "5113",
+      "name": "シーラ",
+      "attribute": "水",
+      "abilities": [
+        "マインスイーパーM",
+        "友情ブースト（ラック）"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5113.webp",
+      "source": "https://game.technophere.com/monst/char/5112/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "ドラゴン",
+      "friendship": "超強貫通ホーミング18 （水）",
+      "ss": "反射タイプになり、ふれた敵に雷メテオで追い撃ち 30ターン",
+      "rarity": 6,
+      "hp": 18482,
+      "attack": 22350,
+      "speed": 209.63,
+      "gaugeAbilities": [
+        "アンチ減速壁",
+        "SSターン短縮"
+      ]
+    },
+    {
+      "id": "5114",
+      "name": "異界の総統 デスアーク",
+      "attribute": "火",
+      "abilities": [
+        "カウンターキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5114.webp",
+      "source": "https://game.technophere.com/monst/char/5114/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "魔族",
+      "friendship": "電撃 （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15084,
+      "attack": 16038,
+      "speed": 285.63
+    },
+    {
+      "id": "5115",
+      "name": "火デスアーク",
+      "attribute": "火",
+      "abilities": [
+        "カウンターキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5115.webp",
+      "source": "https://game.technophere.com/monst/char/5114/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "魔族",
+      "friendship": "電撃 （無）",
+      "ss": "反射タイプになり、縦横無尽に駆けまわる 12ターン",
+      "rarity": 6,
+      "hp": 18801,
+      "attack": 16405,
+      "speed": 326.27,
+      "gaugeAbilities": [
+        "アンチダメージウォール",
+        "アンチ減速壁"
+      ]
+    },
+    {
       "id": "5116",
       "name": "異界の小悪魔 リリス",
       "attribute": "火",
@@ -3539,6 +3649,97 @@
       ]
     },
     {
+      "id": "5337",
+      "name": "西施",
+      "attribute": "木",
+      "abilities": [
+        "マインスイーパー",
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5337.webp",
+      "source": "https://game.technophere.com/monst/char/5337/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "分裂貫通衝撃波3 （木）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 11377,
+      "attack": 15576,
+      "speed": 312.37
+    },
+    {
+      "id": "5338",
+      "name": "呉王ハンター 西施",
+      "attribute": "木",
+      "abilities": [
+        "マインスイーパーM",
+        "弱点キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5338.webp",
+      "source": "https://game.technophere.com/monst/char/5337/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "分裂貫通衝撃波3 （木）",
+      "ss": "魅惑の力で味方を動かし敵へ撃ちこむ 24ターン",
+      "rarity": 6,
+      "hp": 19172,
+      "attack": 21633,
+      "speed": 318.73,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
+    },
+    {
+      "id": "5339",
+      "name": "呉国籠絡の美女 西施",
+      "attribute": "木",
+      "abilities": [
+        "マインスイーパー",
+        "アンチブロック"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5339.webp",
+      "source": "https://game.technophere.com/monst/char/5337/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "スピードアップ （無） 副友情 大爆発 （無）",
+      "ss": "ふれた最初の敵を乱打＆ふれた仲間が多いほど大ダメージ 16ターン",
+      "rarity": 6,
+      "hp": 18309,
+      "attack": 21133,
+      "speed": 324.7,
+      "gaugeAbilities": [
+        "回復 水属性キラー"
+      ]
+    },
+    {
+      "id": "5340",
+      "name": "天地を魅了せし美貌の仙女 西施",
+      "attribute": "木",
+      "abilities": [
+        "マインスイーパーM",
+        "アンチワープ",
+        "水属性キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5340.webp",
+      "source": "https://game.technophere.com/monst/char/5337/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "スピードアップ （無） 副友情 超絶爆発 （無）",
+      "ss": "仙女の力で味方を動かし敵へ撃ちこむ 16+8ターン",
+      "rarity": 6,
+      "hp": 19114,
+      "attack": 26825,
+      "speed": 336.27
+    },
+    {
       "id": "5342",
       "name": "弓虎姫",
       "attribute": "火",
@@ -3827,119 +4028,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "魔人"
-    },
-    {
-      "id": "5408",
-      "name": "ブラック",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5407/#f5408",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "ユニバース"
-    },
-    {
-      "id": "5410",
-      "name": "ジオウ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5409/#f5410",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "魔王"
-    },
-    {
-      "id": "5412",
-      "name": "ディケイド",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5411/#f5412",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "5414",
-      "name": "セイバー",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5413/#f5414",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "聖騎士"
-    },
-    {
-      "id": "5419",
-      "name": "軍荼利明王",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5418/#f5419",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "神"
-    },
-    {
-      "id": "5420",
-      "name": "自由を掲げし海賊王者 バーソロミュー・ロバーツ",
-      "attribute": "火",
-      "abilities": [
-        "マインスイーパーM",
-        "アンチダメージウォール",
-        "妖精キラーL"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5420.webp",
-      "source": "https://game.technophere.com/monst/char/2838/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "超強拡大爆破弾 （無） 副友情 超絶爆発 （無）",
-      "ss": "ヒットした敵の弱点を全て出現させる 16+8ターン",
-      "rarity": 6,
-      "hp": 19194,
-      "attack": 22516,
-      "speed": 332.2,
-      "gaugeAbilities": [
-        "アンチワープ"
-      ]
-    },
-    {
-      "id": "5422",
-      "name": "ゼフォンα",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5421/#f5422",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "妖精"
-    },
-    {
-      "id": "5424",
-      "name": "モーツァルトα",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5423/#f5424",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "5426",
-      "name": "アリスα",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5425/#f5426",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "妖精"
     }
   ]
 }

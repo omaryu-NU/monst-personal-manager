@@ -2,6 +2,47 @@
   "version": 1,
   "characters": [
     {
+      "id": "2735",
+      "name": "フカヒレ皇帝",
+      "attribute": "火",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2735.webp",
+      "source": "https://game.technophere.com/monst/char/2735/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔人",
+      "friendship": "白爆発M （無）",
+      "ss": "4人に分身して、駆け回る 21ターン",
+      "rarity": 5,
+      "hp": 16851,
+      "attack": 17926,
+      "speed": 235.87
+    },
+    {
+      "id": "2736",
+      "name": "獰猛なる征服者 フカヒレ皇帝",
+      "attribute": "火",
+      "abilities": [
+        "アンチダメージウォール",
+        "アンチ減速壁"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2736.webp",
+      "source": "https://game.technophere.com/monst/char/2735/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔人",
+      "friendship": "白爆発L （無）",
+      "ss": "4人に分身して、駆け回る 21ターン",
+      "rarity": 6,
+      "hp": 19145,
+      "attack": 19052,
+      "speed": 244.2
+    },
+    {
       "id": "2737",
       "name": "フカヒレ",
       "attribute": "火",
@@ -2345,6 +2386,49 @@
       ]
     },
     {
+      "id": "2856",
+      "name": "デーヴァダッタ",
+      "attribute": "光",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2856.webp",
+      "source": "https://game.technophere.com/monst/char/2856/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔人",
+      "friendship": "気弾 （光）",
+      "ss": "狙った方向に、波動砲を放つ 18ターン",
+      "rarity": 5,
+      "hp": 17930,
+      "attack": 15885,
+      "speed": 243.8
+    },
+    {
+      "id": "2857",
+      "name": "堕獄の悪心 デーヴァダッタ",
+      "attribute": "光",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2857.webp",
+      "source": "https://game.technophere.com/monst/char/2856/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔人",
+      "friendship": "気弾 （光）",
+      "ss": "壁に反射する毎に威力が増す弾を放つ 22ターン",
+      "rarity": 6,
+      "hp": 18135,
+      "attack": 15255,
+      "speed": 227.03,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
+    },
+    {
       "id": "2858",
       "name": "クシナダ廻",
       "attribute": "木",
@@ -2367,15 +2451,52 @@
       "race": "魔人"
     },
     {
+      "id": "2861",
+      "name": "ブルーベリー",
+      "attribute": "水",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2861.webp",
+      "source": "https://game.technophere.com/monst/char/2861/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "妖精",
+      "friendship": "全属性エナジーサークル （全）",
+      "ss": "ふれた最初の敵でフレアを放ち、周囲の敵を巻き込み大ダメージ 18ターン",
+      "rarity": 5,
+      "hp": 12820,
+      "attack": 12642,
+      "speed": 368.03,
+      "gaugeAbilities": [
+        "アンチ魔法陣"
+      ]
+    },
+    {
       "id": "2862",
       "name": "ブルーベリー",
       "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2861/#f2862",
+      "abilities": [
+        "マインスイーパーM",
+        "無属性耐性M"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2862.webp",
+      "source": "https://game.technophere.com/monst/char/2861/",
       "evolution": "進化",
       "type": "貫通",
       "style": "スピード",
-      "race": "妖精"
+      "race": "妖精",
+      "friendship": "超強全属性エナジーサークル （全）",
+      "ss": "ふれた最初の敵でフレアを放ち、周囲の敵を巻き込み大ダメージ 20ターン",
+      "rarity": 6,
+      "hp": 18989,
+      "attack": 17083,
+      "speed": 313.17,
+      "gaugeAbilities": [
+        "アンチ魔法陣",
+        "ドレインS"
+      ]
     },
     {
       "id": "2876",
@@ -3320,61 +3441,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "ユニバース"
-    },
-    {
-      "id": "3202",
-      "name": "バルジーロ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3201/#f3202",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ユニバース"
-    },
-    {
-      "id": "3204",
-      "name": "マター",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3203/#f3204",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "ユニバース"
-    },
-    {
-      "id": "3206",
-      "name": "赤穂浪士47",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1721/#f3206",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "3208",
-      "name": "アプリコット",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3207/#f3208",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "妖精"
-    },
-    {
-      "id": "3209",
-      "name": "摩利支天廻",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1282/#f3209",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "神"
     }
   ]
 }

@@ -2,6 +2,61 @@
   "version": 1,
   "characters": [
     {
+      "id": "3917",
+      "name": "エキドナ（ストア）",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3225/#f3917",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔族"
+    },
+    {
+      "id": "3928",
+      "name": "コソドロンパ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3927/#f3928",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "ユニバース"
+    },
+    {
+      "id": "3930",
+      "name": "ダスティル",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3929/#f3930",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ユニバース"
+    },
+    {
+      "id": "3932",
+      "name": "ノコギレックス",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3931/#f3932",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "ドラゴン"
+    },
+    {
+      "id": "3935",
+      "name": "ジュラザリナ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3933/#f3935",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "ドラゴン"
+    },
+    {
       "id": "3938",
       "name": "火ジャイアン",
       "attribute": "火",
@@ -2310,61 +2365,6 @@
       "type": "反射",
       "style": "砲撃",
       "race": "ユニバース"
-    },
-    {
-      "id": "4578",
-      "name": "東洲斎写楽",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4576/#f4578",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔人"
-    },
-    {
-      "id": "4580",
-      "name": "わび爺さび爺",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4579/#f4580",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "4582",
-      "name": "TAMAYA",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4581/#f4582",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "ロボット"
-    },
-    {
-      "id": "4584",
-      "name": "薄雲太夫",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4583/#f4584",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "4586",
-      "name": "呂布廻",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2602/#f4586",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "サムライ"
     }
   ]
 }
