@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "3907",
+      "name": "インセクター羽蛾",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3906/#f3907",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔族"
+    },
+    {
+      "id": "3910",
+      "name": "マリク",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3908/#f3910",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神"
+    },
+    {
+      "id": "3912",
+      "name": "バクラ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3911/#f3912",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔族"
+    },
+    {
+      "id": "3915",
+      "name": "フランボワーズ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3914/#f3915",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "魔族"
+    },
+    {
       "id": "3917",
       "name": "エキドナ（ストア）",
       "attribute": "木",
@@ -2307,64 +2351,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "ロボット"
-    },
-    {
-      "id": "4558",
-      "name": "ザーギン",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4557/#f4558",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "ロボット"
-    },
-    {
-      "id": "4560",
-      "name": "カイン廻",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2470/#f4560",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔人"
-    },
-    {
-      "id": "4568",
-      "name": "神秘なる花ノ国の精 水仙",
-      "attribute": "木",
-      "abilities": [
-        "アンチウィンド",
-        "水属性耐性 亜人キラーL"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4568.webp",
-      "source": "https://game.technophere.com/monst/char/2729/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "妖精",
-      "friendship": "ボムスロー （無） 副友情 防御アップ （無）",
-      "ss": "反射タイプになり、縦横無尽に駆けまわる 8+8ターン",
-      "rarity": 6,
-      "hp": 18655,
-      "attack": 20792,
-      "speed": 320.83,
-      "gaugeAbilities": [
-        "飛行",
-        "アンチダメージウォール"
-      ]
-    },
-    {
-      "id": "4569",
-      "name": "ケサランパサラン（ストア）",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2589/#f4569",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "ユニバース"
     }
   ]
 }

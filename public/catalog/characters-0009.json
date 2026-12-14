@@ -2,6 +2,64 @@
   "version": 1,
   "characters": [
     {
+      "id": "4558",
+      "name": "ザーギン",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4557/#f4558",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "ロボット"
+    },
+    {
+      "id": "4560",
+      "name": "カイン廻",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2470/#f4560",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔人"
+    },
+    {
+      "id": "4568",
+      "name": "神秘なる花ノ国の精 水仙",
+      "attribute": "木",
+      "abilities": [
+        "アンチウィンド",
+        "水属性耐性 亜人キラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4568.webp",
+      "source": "https://game.technophere.com/monst/char/2729/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "妖精",
+      "friendship": "ボムスロー （無） 副友情 防御アップ （無）",
+      "ss": "反射タイプになり、縦横無尽に駆けまわる 8+8ターン",
+      "rarity": 6,
+      "hp": 18655,
+      "attack": 20792,
+      "speed": 320.83,
+      "gaugeAbilities": [
+        "飛行",
+        "アンチダメージウォール"
+      ]
+    },
+    {
+      "id": "4569",
+      "name": "ケサランパサラン（ストア）",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2589/#f4569",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "ユニバース"
+    },
+    {
       "id": "4578",
       "name": "東洲斎写楽",
       "attribute": "火",
@@ -1223,6 +1281,31 @@
       "type": "反射",
       "style": "砲撃",
       "race": "神"
+    },
+    {
+      "id": "4863",
+      "name": "万物を魅了せし音楽の女神 サラスヴァティ",
+      "attribute": "水",
+      "abilities": [
+        "マインスイーパーL",
+        "超アンチウィンド",
+        "火属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4863.webp",
+      "source": "https://game.technophere.com/monst/char/2863/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "神",
+      "friendship": "超強スパークバレット （水） 副友情 ラウンドフラッシュ （無）",
+      "ss": "スピードとパワーがアップ＆最初にふれた敵の位置に移動 8+8ターン",
+      "rarity": 6,
+      "hp": 20374,
+      "attack": 20691,
+      "speed": 302.57,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
     },
     {
       "id": "4874",
@@ -2453,114 +2536,6 @@
       "hp": 17830,
       "attack": 15664,
       "speed": 235.33
-    },
-    {
-      "id": "5104",
-      "name": "アムールソワン",
-      "attribute": "水",
-      "abilities": [
-        "アンチダメージウォール",
-        "リジェネ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5104.webp",
-      "source": "https://game.technophere.com/monst/char/5103/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ロボット",
-      "friendship": "バラージショットガン （水）",
-      "ss": "スピードがアップ＆敵にふれる毎に固定砲台から攻撃 20ターン",
-      "rarity": 6,
-      "hp": 19624,
-      "attack": 16712,
-      "speed": 243.8,
-      "gaugeAbilities": [
-        "アンチブロック"
-      ]
-    },
-    {
-      "id": "5105",
-      "name": "ピキュール・ドラゴン",
-      "attribute": "木",
-      "abilities": [
-        "アンチワープ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5105.webp",
-      "source": "https://game.technophere.com/monst/char/5105/",
-      "evolution": "進化前",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "ロボット",
-      "friendship": "貫通毒ロックオン衝撃波6 （無）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 18171,
-      "attack": 21095,
-      "speed": 151.1
-    },
-    {
-      "id": "5106",
-      "name": "ピキュールドラゴン",
-      "attribute": "木",
-      "abilities": [
-        "アンチワープ",
-        "ロボットキラーM 魔族キラーM"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5106.webp",
-      "source": "https://game.technophere.com/monst/char/5105/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "ロボット",
-      "friendship": "貫通毒ロックオン衝撃波6 （無）",
-      "ss": "狙った方向に全ての敵に波動砲を放つ 20ターン",
-      "rarity": 6,
-      "hp": 21593,
-      "attack": 25879,
-      "speed": 152.67
-    },
-    {
-      "id": "5107",
-      "name": "フォリー",
-      "attribute": "光",
-      "abilities": [
-        "アンチダメージウォール"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5107.webp",
-      "source": "https://game.technophere.com/monst/char/5107/",
-      "evolution": "進化前",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "ロボット",
-      "friendship": "衛星弾4 （光）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 16807,
-      "attack": 17573,
-      "speed": 303.33
-    },
-    {
-      "id": "5108",
-      "name": "非道なる天才科学者 ドクトゥール・フォリー",
-      "attribute": "光",
-      "abilities": [
-        "アンチダメージウォール"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5108.webp",
-      "source": "https://game.technophere.com/monst/char/5107/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "ロボット",
-      "friendship": "衛星弾4 （光）",
-      "ss": "スピードがアップ＆敵の弱点ヒット時に大ダメージを与える 16ターン",
-      "rarity": 6,
-      "hp": 18200,
-      "attack": 16513,
-      "speed": 337.53,
-      "gaugeAbilities": [
-        "魔法陣ブースト"
-      ]
     }
   ]
 }

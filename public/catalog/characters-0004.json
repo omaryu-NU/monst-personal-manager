@@ -2,6 +2,30 @@
   "version": 1,
   "characters": [
     {
+      "id": "1631",
+      "name": "獣神 ゴッドストライク",
+      "attribute": "光",
+      "abilities": [
+        "飛行",
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1631.webp",
+      "source": "https://game.technophere.com/monst/char/197/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "8方向レーザーEL （光） 副友情 エナジーサークルM （光）",
+      "ss": "ふれた最初の敵を乱打し、レーザーで追い討ち 12+4ターン",
+      "rarity": 6,
+      "hp": 22798,
+      "attack": 23911,
+      "speed": 309.73,
+      "gaugeAbilities": [
+        "カウンターキラー"
+      ]
+    },
+    {
       "id": "1642",
       "name": "ボルタ",
       "attribute": "光",
@@ -2285,17 +2309,6 @@
       "type": "反射",
       "style": "砲撃",
       "race": "獣"
-    },
-    {
-      "id": "2292",
-      "name": "ホムミ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2291/#f2292",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "亜人"
     }
   ]
 }

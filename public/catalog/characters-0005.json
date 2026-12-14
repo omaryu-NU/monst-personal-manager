@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "2292",
+      "name": "ホムミ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2291/#f2292",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "亜人"
+    },
+    {
       "id": "2294",
       "name": "アルテ",
       "attribute": "光",
@@ -3438,30 +3449,6 @@
       "speed": 304.93,
       "gaugeAbilities": [
         "アンチワープ"
-      ]
-    },
-    {
-      "id": "2734",
-      "name": "花ノ国の精 芙蓉",
-      "attribute": "光",
-      "abilities": [
-        "飛行",
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2734.webp",
-      "source": "https://game.technophere.com/monst/char/2732/",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "妖精",
-      "friendship": "攻撃アップ （無） 副友情 大爆発 （無）",
-      "ss": "貫通タイプになり、壁に触れると反射タイプに戻る 8ターン",
-      "rarity": 6,
-      "hp": 20115,
-      "attack": 19023,
-      "speed": 295.23,
-      "gaugeAbilities": [
-        "状態異常回復"
       ]
     }
   ]

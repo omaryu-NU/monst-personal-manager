@@ -511,15 +511,44 @@
       "speed": 331.67
     },
     {
+      "id": "399",
+      "name": "アクアドラゴン",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/399.webp",
+      "source": "https://game.technophere.com/monst/char/399/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "ドラゴン",
+      "friendship": "クロスレーザーS （水）",
+      "ss": "蒼龍の力で、自身のスピードとパワーがアップ 13ターン",
+      "rarity": 4,
+      "hp": 6442,
+      "attack": 7590,
+      "speed": 300.1
+    },
+    {
       "id": "400",
       "name": "アクアドラゴン",
       "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/399/#f400",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/400.webp",
+      "source": "https://game.technophere.com/monst/char/399/",
       "evolution": "進化",
       "type": "貫通",
       "style": "スピード",
-      "race": "ドラゴン"
+      "race": "ドラゴン",
+      "friendship": "クロスレーザーM （水）",
+      "ss": "双宝玉の力で、自身のスピードとパワーが大アップ 18ターン",
+      "rarity": 5,
+      "hp": 11247,
+      "attack": 13105,
+      "speed": 331.97
     },
     {
       "id": "402",
@@ -2555,17 +2584,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "聖騎士"
-    },
-    {
-      "id": "983",
-      "name": "エンキドゥ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/982/#f983",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "亜人"
     }
   ]
 }

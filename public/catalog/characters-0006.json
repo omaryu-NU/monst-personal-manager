@@ -2,6 +2,30 @@
   "version": 1,
   "characters": [
     {
+      "id": "2734",
+      "name": "花ノ国の精 芙蓉",
+      "attribute": "光",
+      "abilities": [
+        "飛行",
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2734.webp",
+      "source": "https://game.technophere.com/monst/char/2732/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "妖精",
+      "friendship": "攻撃アップ （無） 副友情 大爆発 （無）",
+      "ss": "貫通タイプになり、壁に触れると反射タイプに戻る 8ターン",
+      "rarity": 6,
+      "hp": 20115,
+      "attack": 19023,
+      "speed": 295.23,
+      "gaugeAbilities": [
+        "状態異常回復"
+      ]
+    },
+    {
       "id": "2735",
       "name": "フカヒレ皇帝",
       "attribute": "火",
@@ -2499,6 +2523,75 @@
       ]
     },
     {
+      "id": "2863",
+      "name": "サラスヴァティ",
+      "attribute": "水",
+      "abilities": [
+        "アンチウィンド",
+        "火属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2863.webp",
+      "source": "https://game.technophere.com/monst/char/2863/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "神",
+      "friendship": "超強貫通拡散弾EL5 （水）",
+      "ss": "自身のスピードとパワーがアップ＆最初にふれた敵の位置に移動 12ターン",
+      "rarity": 5,
+      "hp": 14116,
+      "attack": 11949,
+      "speed": 248.53,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "2864",
+      "name": "音楽の女神 サラスヴァティ",
+      "attribute": "水",
+      "abilities": [
+        "アンチウィンド",
+        "火属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2864.webp",
+      "source": "https://game.technophere.com/monst/char/2863/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "神",
+      "friendship": "超強貫通拡散弾EL5 （水）",
+      "ss": "自身のスピードとパワーがアップ＆最初にふれた敵の位置に移動 12ターン",
+      "rarity": 6,
+      "hp": 19878,
+      "attack": 18783,
+      "speed": 247.6,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "2865",
+      "name": "水と豊穣の女神 サラスヴァティ",
+      "attribute": "水",
+      "abilities": [
+        "マインスイーパーM",
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2865.webp",
+      "source": "https://game.technophere.com/monst/char/2863/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "超強貫通拡散弾EL5 （水） 副友情 スピードアップS （無）",
+      "ss": "最初に触れた壁にヒーリングウォールを張る 19ターン",
+      "rarity": 6,
+      "hp": 19076,
+      "attack": 23780,
+      "speed": 309.93
+    },
+    {
       "id": "2876",
       "name": "ヴリトラ",
       "attribute": "木",
@@ -3397,50 +3490,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "幻獣"
-    },
-    {
-      "id": "3173",
-      "name": "サポテンダー",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3173/#f3173",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "race": "妖精"
-    },
-    {
-      "id": "3183",
-      "name": "ココア",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3182/#f3183",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "ユニバース"
-    },
-    {
-      "id": "3185",
-      "name": "ドルチェ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3184/#f3185",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "魔族"
-    },
-    {
-      "id": "3200",
-      "name": "ノヴァリオン",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3199/#f3200",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ユニバース"
     }
   ]
 }

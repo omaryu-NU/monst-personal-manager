@@ -2,6 +2,114 @@
   "version": 1,
   "characters": [
     {
+      "id": "5104",
+      "name": "アムールソワン",
+      "attribute": "水",
+      "abilities": [
+        "アンチダメージウォール",
+        "リジェネ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5104.webp",
+      "source": "https://game.technophere.com/monst/char/5103/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ロボット",
+      "friendship": "バラージショットガン （水）",
+      "ss": "スピードがアップ＆敵にふれる毎に固定砲台から攻撃 20ターン",
+      "rarity": 6,
+      "hp": 19624,
+      "attack": 16712,
+      "speed": 243.8,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "5105",
+      "name": "ピキュール・ドラゴン",
+      "attribute": "木",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5105.webp",
+      "source": "https://game.technophere.com/monst/char/5105/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "ロボット",
+      "friendship": "貫通毒ロックオン衝撃波6 （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 18171,
+      "attack": 21095,
+      "speed": 151.1
+    },
+    {
+      "id": "5106",
+      "name": "ピキュールドラゴン",
+      "attribute": "木",
+      "abilities": [
+        "アンチワープ",
+        "ロボットキラーM 魔族キラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5106.webp",
+      "source": "https://game.technophere.com/monst/char/5105/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "ロボット",
+      "friendship": "貫通毒ロックオン衝撃波6 （無）",
+      "ss": "狙った方向に全ての敵に波動砲を放つ 20ターン",
+      "rarity": 6,
+      "hp": 21593,
+      "attack": 25879,
+      "speed": 152.67
+    },
+    {
+      "id": "5107",
+      "name": "フォリー",
+      "attribute": "光",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5107.webp",
+      "source": "https://game.technophere.com/monst/char/5107/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "ロボット",
+      "friendship": "衛星弾4 （光）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 16807,
+      "attack": 17573,
+      "speed": 303.33
+    },
+    {
+      "id": "5108",
+      "name": "非道なる天才科学者 ドクトゥール・フォリー",
+      "attribute": "光",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5108.webp",
+      "source": "https://game.technophere.com/monst/char/5107/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "ロボット",
+      "friendship": "衛星弾4 （光）",
+      "ss": "スピードがアップ＆敵の弱点ヒット時に大ダメージを与える 16ターン",
+      "rarity": 6,
+      "hp": 18200,
+      "attack": 16513,
+      "speed": 337.53,
+      "gaugeAbilities": [
+        "魔法陣ブースト"
+      ]
+    },
+    {
       "id": "5109",
       "name": "フォリー",
       "attribute": "光",
@@ -3740,15 +3848,73 @@
       "speed": 336.27
     },
     {
+      "id": "5341",
+      "name": "弓虎姫",
+      "attribute": "火",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5341.webp",
+      "source": "https://game.technophere.com/monst/char/5341/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "race": "サムライ",
+      "friendship": "トライデントレーザーM （火）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15866,
+      "attack": 19568,
+      "speed": 173.8
+    },
+    {
       "id": "5342",
       "name": "弓虎姫",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5341/#f5342",
+      "abilities": [
+        "マインスイーパー",
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5342.webp",
+      "source": "https://game.technophere.com/monst/char/5341/",
       "evolution": "進化",
       "type": "反射",
       "style": "パワー",
-      "race": "サムライ"
+      "race": "サムライ",
+      "friendship": "トライデントレーザーEL （火）",
+      "ss": "スピードとパワーがアップ＆敵にふれる毎に溜めたパワーを放出する 20ターン",
+      "rarity": 6,
+      "hp": 19477,
+      "attack": 23780,
+      "speed": 200.13,
+      "gaugeAbilities": [
+        "ダッシュ ソウルスティール"
+      ]
+    },
+    {
+      "id": "5345",
+      "name": "閃巧廃鬼団の新米 十文字雷葉",
+      "attribute": "水",
+      "abilities": [
+        "アンチダメージウォール",
+        "幻妖キラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5345.webp",
+      "source": "https://game.technophere.com/monst/char/5344/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "サムライ",
+      "friendship": "スナイプバレット （水） 副友情 シャイニングピラー （無）",
+      "ss": "ヒットした敵の弱点を全て出現させる 16+8ターン",
+      "rarity": 6,
+      "hp": 18894,
+      "attack": 20544,
+      "speed": 302.43,
+      "gaugeAbilities": [
+        "アンチワープ",
+        "SSターン短縮"
+      ]
     },
     {
       "id": "5351",
@@ -3951,83 +4117,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "亜人"
-    },
-    {
-      "id": "5393",
-      "name": "電王",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5392/#f5393",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "妖精"
-    },
-    {
-      "id": "5395",
-      "name": "ビルド",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5394/#f5395",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "コスモ"
-    },
-    {
-      "id": "5397",
-      "name": "新1号",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5396/#f5397",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "5399",
-      "name": "ゼロツー",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5398/#f5399",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "5401",
-      "name": "クウガ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5400/#f5401",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "5403",
-      "name": "龍騎",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5402/#f5403",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "ドラゴン"
-    },
-    {
-      "id": "5406",
-      "name": "オーズ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5404/#f5406",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔人"
     }
   ]
 }
