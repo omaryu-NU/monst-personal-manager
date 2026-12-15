@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "2290",
+      "name": "フィグゼル",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2289/#f2290",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "獣"
+    },
+    {
       "id": "2292",
       "name": "ホムミ",
       "attribute": "木",
@@ -3426,30 +3437,6 @@
       "hp": 12349,
       "attack": 15095,
       "speed": 231.97
-    },
-    {
-      "id": "2733",
-      "name": "美しき武闘士 芙蓉",
-      "attribute": "光",
-      "abilities": [
-        "アンチ重力バリア",
-        "闇属性耐性"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2733.webp",
-      "source": "https://game.technophere.com/monst/char/2732/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "クロスレーザーEL （光）",
-      "ss": "貫通タイプになり、敵を貫く 4ターン",
-      "rarity": 6,
-      "hp": 18606,
-      "attack": 20554,
-      "speed": 304.93,
-      "gaugeAbilities": [
-        "アンチワープ"
-      ]
     }
   ]
 }

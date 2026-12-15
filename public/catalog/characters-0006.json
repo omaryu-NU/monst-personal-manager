@@ -2,6 +2,30 @@
   "version": 1,
   "characters": [
     {
+      "id": "2733",
+      "name": "美しき武闘士 芙蓉",
+      "attribute": "光",
+      "abilities": [
+        "アンチ重力バリア",
+        "闇属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2733.webp",
+      "source": "https://game.technophere.com/monst/char/2732/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "クロスレーザーEL （光）",
+      "ss": "貫通タイプになり、敵を貫く 4ターン",
+      "rarity": 6,
+      "hp": 18606,
+      "attack": 20554,
+      "speed": 304.93,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
+    },
+    {
       "id": "2734",
       "name": "花ノ国の精 芙蓉",
       "attribute": "光",
@@ -2592,6 +2616,76 @@
       "speed": 309.93
     },
     {
+      "id": "2866",
+      "name": "インドラ",
+      "attribute": "木",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2866.webp",
+      "source": "https://game.technophere.com/monst/char/2866/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "神",
+      "friendship": "超強貫通ホーミング6 （木）",
+      "ss": "ふれた敵すべてに、雷で追い討ち 16ターン",
+      "rarity": 5,
+      "hp": 13864,
+      "attack": 11963,
+      "speed": 237.33,
+      "gaugeAbilities": [
+        "鉱物キラーL"
+      ]
+    },
+    {
+      "id": "2867",
+      "name": "金剛の戦神 インドラ",
+      "attribute": "木",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2867.webp",
+      "source": "https://game.technophere.com/monst/char/2866/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "フレア （無）",
+      "ss": "貫通タイプになり、壁に触れると反射タイプに戻る 8ターン",
+      "rarity": 6,
+      "hp": 19738,
+      "attack": 20622,
+      "speed": 302.87,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "神キラーM"
+      ]
+    },
+    {
+      "id": "2868",
+      "name": "雷霆神 インドラ",
+      "attribute": "木",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2868.webp",
+      "source": "https://game.technophere.com/monst/char/2866/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "神",
+      "friendship": "超強貫通ホーミング12 （木） 副友情 気弾 （光）",
+      "ss": "ふれた敵すべてに、雷で追い討ち 16ターン",
+      "rarity": 6,
+      "hp": 18985,
+      "attack": 18919,
+      "speed": 242.6,
+      "gaugeAbilities": [
+        "鉱物キラーL"
+      ]
+    },
+    {
       "id": "2876",
       "name": "ヴリトラ",
       "attribute": "木",
@@ -3445,50 +3539,6 @@
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "幻獣"
-    },
-    {
-      "id": "3161",
-      "name": "クジャ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3160/#f3161",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "幻獣"
-    },
-    {
-      "id": "3163",
-      "name": "ゴルベーザ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3162/#f3163",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔人"
-    },
-    {
-      "id": "3167",
-      "name": "オニオンナイト",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3164/#f3167",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "3172",
-      "name": "チョコボ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3168/#f3172",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
       "race": "幻獣"
     }
   ]

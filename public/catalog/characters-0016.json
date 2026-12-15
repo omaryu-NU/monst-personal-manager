@@ -2,6 +2,72 @@
   "version": 1,
   "characters": [
     {
+      "id": "7347",
+      "name": "ペットショップ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7346/#f7347",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "鳥"
+    },
+    {
+      "id": "7349",
+      "name": "オインゴ＆ボインゴ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7348/#f7349",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "7351",
+      "name": "アヌビス神",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7350/#f7351",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
+      "id": "7353",
+      "name": "マライア",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7352/#f7353",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "7355",
+      "name": "ヴァニラアイス",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7354/#f7355",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "魔族"
+    },
+    {
+      "id": "7356",
+      "name": "承太郎＆イギー",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7356/#f7356",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
       "id": "7357",
       "name": "徳川家康",
       "attribute": "闇",
@@ -3535,132 +3601,6 @@
       "hp": 5619,
       "attack": 10873,
       "speed": 257.93
-    },
-    {
-      "id": "7627",
-      "name": "アロー",
-      "attribute": "水",
-      "abilities": [
-        "アンチ重力バリア",
-        "アンチダメージウォール",
-        "アップポジションキラー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7627.webp",
-      "source": "https://game.technophere.com/monst/char/7626/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人",
-      "friendship": "ウォールボム （無）",
-      "ss": "狙った方向に、炎の矢を放つ 12ターン",
-      "rarity": 5,
-      "hp": 9740,
-      "attack": 11530,
-      "speed": 257.83,
-      "gaugeAbilities": [
-        "アンチブロック"
-      ]
-    },
-    {
-      "id": "7628",
-      "name": "カロン",
-      "attribute": "木",
-      "abilities": [
-        "全属性耐性"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7628.webp",
-      "source": "https://game.technophere.com/monst/char/7628/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "パワー",
-      "race": "亜人",
-      "friendship": "エナジーボール （木）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 19058,
-      "attack": 17281,
-      "speed": 217.37
-    },
-    {
-      "id": "7629",
-      "name": "カロン",
-      "attribute": "木",
-      "abilities": [
-        "アンチダメージウォール",
-        "マインスイーパーM",
-        "全属性耐性 友情ブースト"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7629.webp",
-      "source": "https://game.technophere.com/monst/char/7628/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "亜人",
-      "friendship": "エナジーボール （木）",
-      "ss": "スピードとパワーがアップ＆停止後に一定期間、敵から攻撃を受けると近くの敵をCLAP!で攻撃 16ターン",
-      "rarity": 6,
-      "hp": 24722,
-      "attack": 23080,
-      "speed": 218.73,
-      "gaugeAbilities": [
-        "アンチ重力バリア"
-      ]
-    },
-    {
-      "id": "7630",
-      "name": "ハウメア",
-      "attribute": "光",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7630.webp",
-      "source": "https://game.technophere.com/monst/char/7630/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人",
-      "friendship": "剛落雷 （無）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 15512,
-      "attack": 16949,
-      "speed": 205.1
-    },
-    {
-      "id": "7631",
-      "name": "ハウメア",
-      "attribute": "光",
-      "abilities": [
-        "アンチ重力バリア",
-        "アンチワープ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7631.webp",
-      "source": "https://game.technophere.com/monst/char/7630/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人",
-      "friendship": "剛落雷 （無）",
-      "ss": "スピードとパワーがアップ＆停止後にふれた敵の数に応じて威力が増す電撃で追い討ち 16ターン",
-      "rarity": 6,
-      "hp": 19318,
-      "attack": 18114,
-      "speed": 262.17,
-      "gaugeAbilities": [
-        "アンチ転送壁",
-        "SSターンチャージ"
-      ]
-    },
-    {
-      "id": "7633",
-      "name": "優一郎黒野",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7632/#f7633",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
     }
   ]
 }

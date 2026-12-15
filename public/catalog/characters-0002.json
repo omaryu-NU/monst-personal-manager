@@ -551,15 +551,44 @@
       "speed": 331.97
     },
     {
+      "id": "401",
+      "name": "ドリアード",
+      "attribute": "木",
+      "abilities": [
+        "妖精キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/401.webp",
+      "source": "https://game.technophere.com/monst/char/401/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "race": "ドラゴン",
+      "friendship": "バーティカルレーザーM （木）",
+      "ss": "ふれた最初の敵を乱打し、バイオレーザーで追い討ち 12ターン",
+      "rarity": 4,
+      "hp": 6802,
+      "attack": 13259,
+      "speed": 136.8
+    },
+    {
       "id": "402",
       "name": "ドリアード",
       "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/401/#f402",
+      "abilities": [
+        "妖精キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/402.webp",
+      "source": "https://game.technophere.com/monst/char/401/",
       "evolution": "進化",
       "type": "反射",
       "style": "パワー",
-      "race": "ドラゴン"
+      "race": "ドラゴン",
+      "friendship": "バーティカルレーザーL （木）",
+      "ss": "ふれた最初の敵を乱打し、バイオレーザーで追い討ち 14ターン",
+      "rarity": 5,
+      "hp": 11651,
+      "attack": 23468,
+      "speed": 150.97
     },
     {
       "id": "404",
@@ -2573,17 +2602,6 @@
       "type": "反射",
       "style": "砲撃",
       "race": "亜人"
-    },
-    {
-      "id": "978",
-      "name": "ベオウルフ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/977/#f978",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "聖騎士"
     }
   ]
 }
