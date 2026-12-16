@@ -2,6 +2,108 @@
   "version": 1,
   "characters": [
     {
+      "id": "4494",
+      "name": "茂見ノ木かざり",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4493/#f4494",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "ユニバース"
+    },
+    {
+      "id": "4496",
+      "name": "ホイップ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4495/#f4496",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "獣"
+    },
+    {
+      "id": "4498",
+      "name": "エア",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4497/#f4498",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "4501",
+      "name": "ザナドゥ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4500/#f4501",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "獣"
+    },
+    {
+      "id": "4502",
+      "name": "淑やかなる花ノ国の精 芙蓉",
+      "attribute": "光",
+      "abilities": [
+        "飛行",
+        "レーザーバリアキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4502.webp",
+      "source": "https://game.technophere.com/monst/char/2732/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "妖精",
+      "friendship": "超強スパークバレット （光） 副友情 超強攻撃アップ （無）",
+      "ss": "貫通タイプになり、壁にふれると反射タイプに戻る 8+8ターン",
+      "rarity": 6,
+      "hp": 20355,
+      "attack": 22281,
+      "speed": 310.6,
+      "gaugeAbilities": [
+        "アンチ重力バリア",
+        "状態異常回復"
+      ]
+    },
+    {
+      "id": "4506",
+      "name": "ゴエンギドリームス",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4505/#f4506",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "サムライ"
+    },
+    {
+      "id": "4508",
+      "name": "ケラート",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4507/#f4508",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "ドラゴン"
+    },
+    {
+      "id": "4510",
+      "name": "チュミー",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4509/#f4510",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "獣"
+    },
+    {
       "id": "4522",
       "name": "イデア",
       "attribute": "闇",
@@ -2363,107 +2465,6 @@
       "type": "貫通",
       "style": "パワー",
       "race": "巨人"
-    },
-    {
-      "id": "5075",
-      "name": "ライナー",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5074/#f5075",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "巨人"
-    },
-    {
-      "id": "5077",
-      "name": "巨人ユミル",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5076/#f5077",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "巨人"
-    },
-    {
-      "id": "5079",
-      "name": "ジーク",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5078/#f5079",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "巨人"
-    },
-    {
-      "id": "5081",
-      "name": "アニ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5080/#f5081",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "巨人"
-    },
-    {
-      "id": "5083",
-      "name": "ケニー",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5082/#f5083",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "5084",
-      "name": "ヒストリア",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5084/#f5084",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "5085",
-      "name": "ハンジ",
-      "attribute": "闇",
-      "abilities": [
-        "アンチウィンド",
-        "アンチ減速壁"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5085.webp",
-      "source": "https://game.technophere.com/monst/char/5085/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "超強分裂貫通衝撃波3 （闇）",
-      "ss": "スピードとパワーがアップ＆最初にふれた敵に雷槍をセットし停止時に爆発させる 20ターン",
-      "rarity": 6,
-      "hp": 17298,
-      "attack": 17434,
-      "speed": 243.1,
-      "gaugeAbilities": [
-        "立体機動装置"
-      ]
-    },
-    {
-      "id": "5086",
-      "name": "坂本龍馬",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/484/#f5086",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "サムライ"
     }
   ]
 }

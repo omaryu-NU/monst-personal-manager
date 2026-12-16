@@ -2,6 +2,94 @@
   "version": 1,
   "characters": [
     {
+      "id": "2726",
+      "name": "紫苑",
+      "attribute": "火",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2726.webp",
+      "source": "https://game.technophere.com/monst/char/2726/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "電撃 （無）",
+      "ss": "自身のスピードがアップ＆ブロックを無効化する 12ターン",
+      "rarity": 5,
+      "hp": 13356,
+      "attack": 18428,
+      "speed": 240.37
+    },
+    {
+      "id": "2727",
+      "name": "戦場に舞う花姫 紫苑",
+      "attribute": "火",
+      "abilities": [
+        "アンチダメージウォール",
+        "木属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2727.webp",
+      "source": "https://game.technophere.com/monst/char/2726/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "電撃 （無）",
+      "ss": "自身のスピードとパワーがアップ＆ブロックを無効化する 12ターン",
+      "rarity": 6,
+      "hp": 18718,
+      "attack": 21215,
+      "speed": 306.2,
+      "gaugeAbilities": [
+        "ユニバキラー"
+      ]
+    },
+    {
+      "id": "2728",
+      "name": "花ノ国の精 紫苑",
+      "attribute": "火",
+      "abilities": [
+        "飛行",
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2728.webp",
+      "source": "https://game.technophere.com/monst/char/2726/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "妖精",
+      "friendship": "スクランブルレーザーM （火） 副友情 大爆発 （無）",
+      "ss": "仲間たちを率いて敵へ撃ちこむ 12ターン",
+      "rarity": 6,
+      "hp": 19832,
+      "attack": 19445,
+      "speed": 313.03,
+      "gaugeAbilities": [
+        "回復"
+      ]
+    },
+    {
+      "id": "2729",
+      "name": "水仙",
+      "attribute": "木",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2729.webp",
+      "source": "https://game.technophere.com/monst/char/2729/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "防御アップ （無）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 11661,
+      "attack": 13620,
+      "speed": 219.7
+    },
+    {
       "id": "2730",
       "name": "神秘の魔法士 水仙",
       "attribute": "木",
@@ -2823,15 +2911,114 @@
       ]
     },
     {
+      "id": "2872",
+      "name": "ヤクシニー",
+      "attribute": "火",
+      "abilities": [
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2872.webp",
+      "source": "https://game.technophere.com/monst/char/2872/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "斬撃 （無）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15990,
+      "attack": 12817,
+      "speed": 310.83
+    },
+    {
+      "id": "2873",
+      "name": "夜叉女 ヤクシニー",
+      "attribute": "火",
+      "abilities": [
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2873.webp",
+      "source": "https://game.technophere.com/monst/char/2872/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "斬撃 （無）",
+      "ss": "自身のスピード＆パワーがアップ＆反撃モードになる 21ターン",
+      "rarity": 6,
+      "hp": 19494,
+      "attack": 15569,
+      "speed": 262.9,
+      "gaugeAbilities": [
+        "アンチ重力バリア"
+      ]
+    },
+    {
+      "id": "2874",
+      "name": "ヴリトラ",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2874.webp",
+      "source": "https://game.technophere.com/monst/char/2874/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "貫通拡散弾EL3 （木）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 13327,
+      "attack": 11262,
+      "speed": 331.7
+    },
+    {
+      "id": "2875",
+      "name": "邪龍神 ヴリトラ",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2875.webp",
+      "source": "https://game.technophere.com/monst/char/2874/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "超強貫通拡散弾EL3 （木）",
+      "ss": "自身のスピード＆パワーがアップ 18ターン",
+      "rarity": 6,
+      "hp": 20141,
+      "attack": 15592,
+      "speed": 282.87,
+      "gaugeAbilities": [
+        "飛行"
+      ]
+    },
+    {
       "id": "2876",
       "name": "ヴリトラ",
       "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2874/#f2876",
+      "abilities": [
+        "飛行",
+        "魔王耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2876.webp",
+      "source": "https://game.technophere.com/monst/char/2874/",
       "evolution": "神化",
       "type": "反射",
       "style": "スピード",
-      "race": "神"
+      "race": "神",
+      "friendship": "超爆発 （無） 副友情 反射衝撃波6 （光）",
+      "ss": "ふれた最初の敵を乱打し、ふっとばす 16ターン",
+      "rarity": 6,
+      "hp": 18133,
+      "attack": 15636,
+      "speed": 331.7,
+      "gaugeAbilities": [
+        "魔王キラーM"
+      ]
     },
     {
       "id": "2878",
@@ -3526,94 +3713,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "ロボット"
-    },
-    {
-      "id": "3116",
-      "name": "宝船",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3115/#f3116",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "3129",
-      "name": "アサグ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3128/#f3129",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "3131",
-      "name": "フンババ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3130/#f3131",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "獣"
-    },
-    {
-      "id": "3133",
-      "name": "ズー",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3132/#f3133",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "獣"
-    },
-    {
-      "id": "3141",
-      "name": "スコール",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2476/#f3141",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "3142",
-      "name": "クラウド",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2485/#f3142",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "3144",
-      "name": "ティナ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3143/#f3144",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "幻獣"
-    },
-    {
-      "id": "3147",
-      "name": "ユウナ&ティーダ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3145/#f3147",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人"
     }
   ]
 }

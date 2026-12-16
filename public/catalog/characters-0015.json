@@ -2,6 +2,116 @@
   "version": 1,
   "characters": [
     {
+      "id": "6984",
+      "name": "幼馴染",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/6984/#f6984",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
+      "id": "6985",
+      "name": "オニャンコポン",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/6985/#f6985",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
+      "id": "6986",
+      "name": "ベルフェゴール",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/623/#f6986",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超バランス",
+      "race": "魔族"
+    },
+    {
+      "id": "6987",
+      "name": "ワタツミ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3950/#f6987",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "神"
+    },
+    {
+      "id": "6988",
+      "name": "カエサル",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4364/#f6988",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
+      "id": "6990",
+      "name": "ワルプルギス",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2572/#f6990",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超バランス",
+      "race": "魔族"
+    },
+    {
+      "id": "6991",
+      "name": "ベテルギウス",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3846/#f6991",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "6992",
+      "name": "アレス",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2154/#f6992",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超パワー",
+      "race": "神"
+    },
+    {
+      "id": "6993",
+      "name": "テラスミス",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/6705/#f6993",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神"
+    },
+    {
+      "id": "6994",
+      "name": "ルイスキャロル",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3990/#f6994",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超スピード",
+      "race": "亜人"
+    },
+    {
       "id": "6996",
       "name": "ブラダマンテ",
       "attribute": "木",
@@ -2105,178 +2215,6 @@
       "type": "反射",
       "style": "超スピード",
       "race": "神"
-    },
-    {
-      "id": "7316",
-      "name": "閻魔",
-      "attribute": "闇",
-      "abilities": [
-        "アンチ重力バリア",
-        "超マインスイーパーL",
-        "アンチ減速壁",
-        "超SSターンアクセル"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7316.webp",
-      "source": "https://game.technophere.com/monst/char/5093/",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔王",
-      "friendship": "超強グリッターボール （闇） 副友情 攻防アップ （無）",
-      "ss": "自身を一定期間バブリー状態にする 16+8ターン",
-      "rarity": 6,
-      "hp": 14546,
-      "attack": 36932,
-      "speed": 370.33,
-      "gaugeAbilities": [
-        "アンチブロック",
-        "ソウルスティールL ダッシュM"
-      ]
-    },
-    {
-      "id": "7317",
-      "name": "普賢＆文殊",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3956/#f7317",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "神"
-    },
-    {
-      "id": "7318",
-      "name": "モンタナ",
-      "attribute": "闇",
-      "abilities": [
-        "超マインスイーパー",
-        "カウンターキラー 魔人キラーM 魔王キラーM"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7318.webp",
-      "source": "https://game.technophere.com/monst/char/352/",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ユニオン",
-      "friendship": "超絶貫通ホーミング12 （闇） 副友情 ランページウォールボム （無）",
-      "ss": "狙った方向に、ふれた敵の数に応じて攻撃ターンを増加させる貫通弾を放つ 22+8ターン",
-      "rarity": 6,
-      "hp": 18789,
-      "attack": 22922,
-      "speed": 284.7,
-      "gaugeAbilities": [
-        "超アンチワープ",
-        "アンチブロック",
-        "SSターン短縮"
-      ]
-    },
-    {
-      "id": "7319",
-      "name": "柴大寿",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7319/#f7319",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "亜人"
-    },
-    {
-      "id": "7320",
-      "name": "柴八戒",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7320/#f7320",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "7321",
-      "name": "ナナミ",
-      "attribute": "水",
-      "abilities": [
-        "超アンチ重力バリア",
-        "飛行",
-        "ダブルブレイカー 超SSターンアクセル"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7321.webp",
-      "source": "https://game.technophere.com/monst/char/326/",
-      "evolution": "真獣神化",
-      "type": "貫通",
-      "style": "超スピード",
-      "race": "ロボット",
-      "friendship": "轟絶ブレス （水） 副友情 超絶中距離毒拡散弾9 （無）",
-      "ss": "スピードとパワーがアップ＆ふれた敵をふっとばす 16+8ターン",
-      "rarity": 6,
-      "hp": 20810,
-      "attack": 19467,
-      "speed": 422.17,
-      "gaugeAbilities": [
-        "アンチワープ",
-        "アンチ魔法陣",
-        "ファーストキラー"
-      ]
-    },
-    {
-      "id": "7322",
-      "name": "ストライク",
-      "attribute": "光",
-      "abilities": [
-        "超アンチダメージウォール",
-        "超マインスイーパーM",
-        "カウンターキラー 闇属性耐性 超レーザーストップ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7322.webp",
-      "source": "https://game.technophere.com/monst/char/197/",
-      "evolution": "真獣神化",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "神",
-      "friendship": "超強8方向レーザーEL （光） 副友情 ハイエナジーサークル （光）",
-      "ss": "スピードとパワーがアップ＆ブロックを無効化する 8+8ターン",
-      "rarity": 6,
-      "hp": 24076,
-      "attack": 24814,
-      "speed": 330.47,
-      "gaugeAbilities": [
-        "アンチワープ",
-        "アンチ減速壁"
-      ]
-    },
-    {
-      "id": "7323",
-      "name": "ロキ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/574/#f7323",
-      "evolution": "真獣神化",
-      "type": "反射",
-      "style": "超砲撃",
-      "race": "神"
-    },
-    {
-      "id": "7324",
-      "name": "アメノウズメ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1911/#f7324",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "神"
-    },
-    {
-      "id": "7326",
-      "name": "ロール",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7325/#f7326",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
     }
   ]
 }

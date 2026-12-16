@@ -693,6 +693,46 @@
       "speed": 375.37
     },
     {
+      "id": "409",
+      "name": "リン・ツー",
+      "attribute": "火",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/409.webp",
+      "source": "https://game.technophere.com/monst/char/409/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "race": "聖騎士",
+      "friendship": "大々爆発 （無）",
+      "ss": "ふれた最初の敵を乱打し、炎の左足で敵をふっとばす 15ターン",
+      "rarity": 5,
+      "hp": 10302,
+      "attack": 21456,
+      "speed": 181.17
+    },
+    {
+      "id": "410",
+      "name": "武闘家 リン・ツー",
+      "attribute": "火",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/410.webp",
+      "source": "https://game.technophere.com/monst/char/409/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "聖騎士",
+      "friendship": "超爆発 （無）",
+      "ss": "ふれた最初の敵を乱打し、灼熱の左足で敵をふっとばす 16ターン",
+      "rarity": 6,
+      "hp": 17572,
+      "attack": 30013,
+      "speed": 173.43
+    },
+    {
       "id": "412",
       "name": "レオニダルス",
       "attribute": "水",
@@ -779,6 +819,26 @@
       "type": "反射",
       "style": "スピード",
       "race": "亜人"
+    },
+    {
+      "id": "432",
+      "name": "マーティカル リン・ツー",
+      "attribute": "火",
+      "abilities": [
+        "幻獣キラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/432.webp",
+      "source": "https://game.technophere.com/monst/char/409/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "聖騎士",
+      "friendship": "超爆発 （無） 副友情 ワンウェイレーザーM （火）",
+      "ss": "ふれた最初の敵を乱打し、灼熱の左足で敵をふっとばす 16ターン",
+      "rarity": 6,
+      "hp": 15446,
+      "attack": 31243,
+      "speed": 195.97
     },
     {
       "id": "434",
@@ -2612,39 +2672,6 @@
       "attribute": "火",
       "abilities": [],
       "source": "https://game.technophere.com/monst/char/952/#f953",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "妖精"
-    },
-    {
-      "id": "955",
-      "name": "水ムラサメ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/954/#f955",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "妖精"
-    },
-    {
-      "id": "957",
-      "name": "木ムラサメ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/956/#f957",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "妖精"
-    },
-    {
-      "id": "962",
-      "name": "闇ムラサメ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/961/#f962",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",

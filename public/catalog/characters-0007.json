@@ -2,6 +2,94 @@
   "version": 1,
   "characters": [
     {
+      "id": "3116",
+      "name": "宝船",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3115/#f3116",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔族"
+    },
+    {
+      "id": "3129",
+      "name": "アサグ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3128/#f3129",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔族"
+    },
+    {
+      "id": "3131",
+      "name": "フンババ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3130/#f3131",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "獣"
+    },
+    {
+      "id": "3133",
+      "name": "ズー",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3132/#f3133",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "獣"
+    },
+    {
+      "id": "3141",
+      "name": "スコール",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2476/#f3141",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "3142",
+      "name": "クラウド",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2485/#f3142",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "3144",
+      "name": "ティナ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3143/#f3144",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "幻獣"
+    },
+    {
+      "id": "3147",
+      "name": "ユウナ&ティーダ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3145/#f3147",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
       "id": "3149",
       "name": "ジタン",
       "attribute": "木",
@@ -1316,12 +1404,24 @@
       "id": "3573",
       "name": "ヤクシニー（ストア）",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2872/#f3573",
+      "abilities": [
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3573.webp",
+      "source": "https://game.technophere.com/monst/char/2872/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "神"
+      "race": "神",
+      "friendship": "斬撃 （無）",
+      "ss": "自身のスピード＆パワーがアップ＆反撃モードになる 21ターン",
+      "rarity": 6,
+      "hp": 19494,
+      "attack": 15569,
+      "speed": 262.9,
+      "gaugeAbilities": [
+        "アンチ重力バリア"
+      ]
     },
     {
       "id": "3584",
@@ -2182,94 +2282,6 @@
       "type": "貫通",
       "style": "パワー",
       "race": "幻妖"
-    },
-    {
-      "id": "3834",
-      "name": "陸遜",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3832/#f3834",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "3836",
-      "name": "祝融",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3835/#f3836",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "3838",
-      "name": "孫堅",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3837/#f3838",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "3840",
-      "name": "クレイジーショーシャ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3839/#f3840",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "鉱物"
-    },
-    {
-      "id": "3853",
-      "name": "冴羽リョウ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3852/#f3853",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "3855",
-      "name": "野上冴子",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3854/#f3855",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "3857",
-      "name": "海坊主&美樹",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3856/#f3857",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "亜人"
-    },
-    {
-      "id": "3859",
-      "name": "槇村香",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3858/#f3859",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
     }
   ]
 }

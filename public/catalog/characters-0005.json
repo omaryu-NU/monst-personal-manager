@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "2250",
+      "name": "トーテムマスター",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2249/#f2250",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔人"
+    },
+    {
+      "id": "2261",
+      "name": "検非違使",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2260/#f2261",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔族"
+    },
+    {
+      "id": "2263",
+      "name": "ギガファイター",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2262/#f2263",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "獣"
+    },
+    {
+      "id": "2266",
+      "name": "光源氏",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2264/#f2266",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
       "id": "2268",
       "name": "六条御息所",
       "attribute": "闇",
@@ -3314,94 +3358,6 @@
       "gaugeAbilities": [
         "光属性キラー 闇属性キラー"
       ]
-    },
-    {
-      "id": "2726",
-      "name": "紫苑",
-      "attribute": "火",
-      "abilities": [
-        "アンチワープ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2726.webp",
-      "source": "https://game.technophere.com/monst/char/2726/",
-      "evolution": "進化前",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "電撃 （無）",
-      "ss": "自身のスピードがアップ＆ブロックを無効化する 12ターン",
-      "rarity": 5,
-      "hp": 13356,
-      "attack": 18428,
-      "speed": 240.37
-    },
-    {
-      "id": "2727",
-      "name": "戦場に舞う花姫 紫苑",
-      "attribute": "火",
-      "abilities": [
-        "アンチダメージウォール",
-        "木属性耐性"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2727.webp",
-      "source": "https://game.technophere.com/monst/char/2726/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "電撃 （無）",
-      "ss": "自身のスピードとパワーがアップ＆ブロックを無効化する 12ターン",
-      "rarity": 6,
-      "hp": 18718,
-      "attack": 21215,
-      "speed": 306.2,
-      "gaugeAbilities": [
-        "ユニバキラー"
-      ]
-    },
-    {
-      "id": "2728",
-      "name": "花ノ国の精 紫苑",
-      "attribute": "火",
-      "abilities": [
-        "飛行",
-        "アンチワープ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2728.webp",
-      "source": "https://game.technophere.com/monst/char/2726/",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "妖精",
-      "friendship": "スクランブルレーザーM （火） 副友情 大爆発 （無）",
-      "ss": "仲間たちを率いて敵へ撃ちこむ 12ターン",
-      "rarity": 6,
-      "hp": 19832,
-      "attack": 19445,
-      "speed": 313.03,
-      "gaugeAbilities": [
-        "回復"
-      ]
-    },
-    {
-      "id": "2729",
-      "name": "水仙",
-      "attribute": "木",
-      "abilities": [
-        "アンチダメージウォール"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2729.webp",
-      "source": "https://game.technophere.com/monst/char/2729/",
-      "evolution": "進化前",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "防御アップ （無）",
-      "ss": "自身のスピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 11661,
-      "attack": 13620,
-      "speed": 219.7
     }
   ]
 }

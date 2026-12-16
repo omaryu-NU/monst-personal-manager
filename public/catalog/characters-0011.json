@@ -2,6 +2,190 @@
   "version": 1,
   "characters": [
     {
+      "id": "5341",
+      "name": "弓虎姫",
+      "attribute": "火",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5341.webp",
+      "source": "https://game.technophere.com/monst/char/5341/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "race": "サムライ",
+      "friendship": "トライデントレーザーM （火）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15866,
+      "attack": 19568,
+      "speed": 173.8
+    },
+    {
+      "id": "5342",
+      "name": "弓虎姫",
+      "attribute": "火",
+      "abilities": [
+        "マインスイーパー",
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5342.webp",
+      "source": "https://game.technophere.com/monst/char/5341/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "サムライ",
+      "friendship": "トライデントレーザーEL （火）",
+      "ss": "スピードとパワーがアップ＆敵にふれる毎に溜めたパワーを放出する 20ターン",
+      "rarity": 6,
+      "hp": 19477,
+      "attack": 23780,
+      "speed": 200.13,
+      "gaugeAbilities": [
+        "ダッシュ ソウルスティール"
+      ]
+    },
+    {
+      "id": "5345",
+      "name": "閃巧廃鬼団の新米 十文字雷葉",
+      "attribute": "水",
+      "abilities": [
+        "アンチダメージウォール",
+        "幻妖キラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5345.webp",
+      "source": "https://game.technophere.com/monst/char/5344/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "サムライ",
+      "friendship": "スナイプバレット （水） 副友情 シャイニングピラー （無）",
+      "ss": "ヒットした敵の弱点を全て出現させる 16+8ターン",
+      "rarity": 6,
+      "hp": 18894,
+      "attack": 20544,
+      "speed": 302.43,
+      "gaugeAbilities": [
+        "アンチワープ",
+        "SSターン短縮"
+      ]
+    },
+    {
+      "id": "5347",
+      "name": "閃巧廃鬼団の教育係 梃子場亜流太",
+      "attribute": "木",
+      "abilities": [
+        "マインスイーパーL",
+        "超アンチウィンド",
+        "レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5347.webp",
+      "source": "https://game.technophere.com/monst/char/5346/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "サムライ",
+      "friendship": "衛星弾8 （木） 副友情 破裂斬撃弾 （光）",
+      "ss": "スピードとパワーがアップ＆ふれると回復するユニットを出現させる 12+8ターン",
+      "rarity": 6,
+      "hp": 18681,
+      "attack": 19897,
+      "speed": 408.83,
+      "gaugeAbilities": [
+        "アンチ減速壁"
+      ]
+    },
+    {
+      "id": "5349",
+      "name": "閃巧重鬼奉行 物乃具姫",
+      "attribute": "光",
+      "abilities": [
+        "飛行",
+        "アンチ魔法陣"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5349.webp",
+      "source": "https://game.technophere.com/monst/char/5348/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "超強プラズマ （光） 副友情 パワーフィールド （無）",
+      "ss": "ふれた仲間の減速率を一定期間緩和する 12+8ターン",
+      "rarity": 6,
+      "hp": 18519,
+      "attack": 21255,
+      "speed": 302.6,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "SSターンチャージ"
+      ]
+    },
+    {
+      "id": "5350",
+      "name": "混倶利蜘蛛",
+      "attribute": "火",
+      "abilities": [
+        "魔王キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5350.webp",
+      "source": "https://game.technophere.com/monst/char/5350/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "race": "ロボット",
+      "friendship": "中距離拡散弾9 （火）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15959,
+      "attack": 20077,
+      "speed": 161.7
+    },
+    {
+      "id": "5351",
+      "name": "混倶利蜘蛛",
+      "attribute": "火",
+      "abilities": [
+        "魔王キラーM サムライキラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5351.webp",
+      "source": "https://game.technophere.com/monst/char/5350/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "ロボット",
+      "friendship": "中距離拡散弾9 （火）",
+      "ss": "貫通タイプになり、壁にふれると反射タイプに戻る 12ターン",
+      "rarity": 6,
+      "hp": 20800,
+      "attack": 21459,
+      "speed": 178.6,
+      "gaugeAbilities": [
+        "アンチ重力バリア"
+      ]
+    },
+    {
+      "id": "5353",
+      "name": "紺辺屋もめん",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5352/#f5353",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "魔人"
+    },
+    {
+      "id": "5356",
+      "name": "掘朔",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5354/#f5356",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔人"
+    },
+    {
       "id": "5357",
       "name": "カイメイジュウ廻",
       "attribute": "光",
@@ -549,6 +733,35 @@
       "type": "貫通",
       "style": "バランス",
       "race": "魔王"
+    },
+    {
+      "id": "5465",
+      "name": "闇を超えし黒炎の真闘士 リン・ツー",
+      "attribute": "火",
+      "abilities": [
+        "アンチダメージウォール",
+        "幻獣キラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5465.webp",
+      "source": "https://game.technophere.com/monst/char/409/",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超パワー",
+      "race": "聖騎士",
+      "friendship": "サイドダブルエナジーサークルL （火） 副友情 超絶爆発 （無）",
+      "ss": "多数のホーミング弾を放つ 13+8ターン",
+      "rarity": 6,
+      "hp": 16979,
+      "attack": 27221,
+      "speed": 245.8,
+      "gaugeAbilities": [
+        "超アンチワープ",
+        "ダッシュM"
+      ],
+      "connectAbilities": [
+        "アンチ減速壁",
+        "友情底力 条件: パワー型以外が2体以上／合計ラック100以上"
+      ]
     },
     {
       "id": "5466",
@@ -2256,116 +2469,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "魔人"
-    },
-    {
-      "id": "5818",
-      "name": "モーセ（新春）",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4517/#f5818",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "魔人"
-    },
-    {
-      "id": "5824",
-      "name": "クルシュ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5823/#f5824",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "5828",
-      "name": "ベアトリス",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5827/#f5828",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "妖精"
-    },
-    {
-      "id": "5830",
-      "name": "メィリィ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5829/#f5830",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "5832",
-      "name": "エルザ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5831/#f5832",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "5834",
-      "name": "ガーフィール",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5833/#f5834",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "亜人"
-    },
-    {
-      "id": "5836",
-      "name": "ヴィルヘルム",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5835/#f5836",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "5838",
-      "name": "ペテルギウス",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5837/#f5838",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "5844",
-      "name": "スバル",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5839/#f5844",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "5845",
-      "name": "リカード",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5845/#f5845",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "亜人"
     }
   ]
 }

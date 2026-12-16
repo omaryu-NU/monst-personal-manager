@@ -2,6 +2,152 @@
   "version": 1,
   "characters": [
     {
+      "id": "7603",
+      "name": "シャルスタ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7601/#f7603",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "亜人"
+    },
+    {
+      "id": "7604",
+      "name": "アユタヤ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4930/#f7604",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超バランス",
+      "race": "コスモ"
+    },
+    {
+      "id": "7606",
+      "name": "アジテーター",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7605/#f7606",
+      "evolution": "真獣神化",
+      "type": "貫通",
+      "style": "超バランス",
+      "race": "幻妖"
+    },
+    {
+      "id": "7609",
+      "name": "ゲキリン",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7607/#f7609",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "ドラゴン"
+    },
+    {
+      "id": "7610",
+      "name": "ルビー",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1686/#f7610",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超砲撃",
+      "race": "聖騎士"
+    },
+    {
+      "id": "7611",
+      "name": "マモン",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1807/#f7611",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超パワー",
+      "race": "魔王"
+    },
+    {
+      "id": "7612",
+      "name": "クララミス",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7327/#f7612",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "神"
+    },
+    {
+      "id": "7614",
+      "name": "新門紅丸",
+      "attribute": "火",
+      "abilities": [
+        "超アンチワープ",
+        "超アンチ減速壁",
+        "アンチ転送壁",
+        "木属性キラー 毒無効 バブリーモード"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7614.webp",
+      "source": "https://game.technophere.com/monst/char/7613/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "クイックチャージショット （火） 副友情 ランページウォールボム （無）",
+      "ss": "スピードとパワーがアップ＆停止後に最初にふれた敵を纏で攻撃し、紅月で追撃 16+8ターン",
+      "rarity": 6,
+      "hp": 18372,
+      "attack": 31063,
+      "speed": 360.67
+    },
+    {
+      "id": "7615",
+      "name": "茉希尾瀬",
+      "attribute": "水",
+      "abilities": [
+        "アンチ魔法陣"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7615.webp",
+      "source": "https://game.technophere.com/monst/char/7615/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "race": "亜人",
+      "friendship": "超強シャイニングピラー （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 8639,
+      "attack": 17086,
+      "speed": 185.47
+    },
+    {
+      "id": "7616",
+      "name": "茉希尾瀬",
+      "attribute": "水",
+      "abilities": [
+        "アンチウィンド",
+        "アンチ魔法陣",
+        "バイタルキラー 友情ブースト"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7616.webp",
+      "source": "https://game.technophere.com/monst/char/7615/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "亜人",
+      "friendship": "超強シャイニングピラー （無）",
+      "ss": "スピードとパワーがアップ＆近くの敵に双式浮遊ユニット\"鉄梟\"が突撃 12ターン",
+      "rarity": 5,
+      "hp": 14974,
+      "attack": 21853,
+      "speed": 217.5,
+      "gaugeAbilities": [
+        "アンチワープ",
+        "超アンチ減速壁"
+      ]
+    },
+    {
       "id": "7617",
       "name": "環古達",
       "attribute": "木",
@@ -1554,15 +1700,47 @@
       ]
     },
     {
+      "id": "7710",
+      "name": "真戸呉緒",
+      "attribute": "光",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7710.webp",
+      "source": "https://game.technophere.com/monst/char/7710/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "スナイプマシンガン （光）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 8416,
+      "attack": 10175,
+      "speed": 258.87
+    },
+    {
       "id": "7711",
       "name": "真戸呉緒",
       "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7710/#f7711",
+      "abilities": [
+        "アンチダメージウォール",
+        "アンチ減速壁",
+        "アンチ転送壁",
+        "弱点キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7711.webp",
+      "source": "https://game.technophere.com/monst/char/7710/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "超強スナイプマシンガン （光）",
+      "ss": "スピードとパワーがアップ＆停止後に最初にふれた敵をクインケ「フエグチ壱」で攻撃 16ターン",
+      "rarity": 5,
+      "hp": 11777,
+      "attack": 14237,
+      "speed": 252.5
     },
     {
       "id": "7713",
@@ -2849,159 +3027,6 @@
       "type": "反射",
       "style": "超バランス",
       "race": "サムライ"
-    },
-    {
-      "id": "7903",
-      "name": "ゲキリンα",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7902/#f7903",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ドラゴン"
-    },
-    {
-      "id": "7905",
-      "name": "モールスα",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7904/#f7905",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "7907",
-      "name": "島左近α",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7906/#f7907",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "サムライ"
-    },
-    {
-      "id": "7910",
-      "name": "リップレー",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7908/#f7910",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "妖精"
-    },
-    {
-      "id": "7912",
-      "name": "ビビーQ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7911/#f7912",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "魔人"
-    },
-    {
-      "id": "7914",
-      "name": "カロニムヴァンス",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7913/#f7914",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔王"
-    },
-    {
-      "id": "7915",
-      "name": "ミソラ",
-      "attribute": "水",
-      "abilities": [
-        "マインスイーパーM",
-        "アンチ魔法陣",
-        "アンチ減速壁",
-        "SSターン短縮"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7915.webp",
-      "source": "https://game.technophere.com/monst/char/5099/",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "ロボット",
-      "friendship": "超強十字レーザーEL （水） 副友情 6方向爆撃 （無）",
-      "ss": "スピードとパワーがアップ＆敵を倒せば倒すほど、パワーがアップする 16+8ターン",
-      "rarity": 6,
-      "hp": 16064,
-      "attack": 31989,
-      "speed": 281.77,
-      "connectAbilities": [
-        "超アンチダメージウォール",
-        "カウンターキラー 条件: ロボット以外が2体以上／バランス型以外が2体以上"
-      ]
-    },
-    {
-      "id": "7917",
-      "name": "アイクモ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7916/#f7917",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "幻妖"
-    },
-    {
-      "id": "7918",
-      "name": "ハンターキング",
-      "attribute": "木",
-      "abilities": [
-        "アンチ重力バリア",
-        "アンチダメージウォール",
-        "超アンチウィンド",
-        "ロングシールドモード"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7918.webp",
-      "source": "https://game.technophere.com/monst/char/195/",
-      "evolution": "真獣神化",
-      "type": "反射",
-      "style": "超砲撃",
-      "race": "神",
-      "friendship": "超強バーティカルレーザーEL （木） 副友情 超絶中距離毒拡散弾9 （無）",
-      "ss": "壁にふれる毎にパワーがアップ 16+4ターン",
-      "rarity": 6,
-      "hp": 20118,
-      "attack": 19807,
-      "speed": 286.37,
-      "gaugeAbilities": [
-        "超アンチワープ",
-        "ダウンポジションキラーL"
-      ]
-    },
-    {
-      "id": "7919",
-      "name": "スピカ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1007/#f7919",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "7921",
-      "name": "鹿目まどかα",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7920/#f7921",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
     }
   ]
 }
