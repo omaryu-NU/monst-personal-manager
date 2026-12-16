@@ -591,26 +591,106 @@
       "speed": 150.97
     },
     {
+      "id": "403",
+      "name": "サンダーバード",
+      "attribute": "光",
+      "abilities": [
+        "飛行",
+        "魔封じ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/403.webp",
+      "source": "https://game.technophere.com/monst/char/403/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ドラゴン",
+      "friendship": "ロックオン衝撃波3 （無）",
+      "ss": "精霊の力で、自身のスピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 6960,
+      "attack": 8078,
+      "speed": 252.57
+    },
+    {
       "id": "404",
       "name": "サンダーバード",
       "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/403/#f404",
+      "abilities": [
+        "飛行",
+        "魔封じL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/404.webp",
+      "source": "https://game.technophere.com/monst/char/403/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "ドラゴン"
+      "race": "ドラゴン",
+      "friendship": "ロックオン衝撃波6 （無）",
+      "ss": "雷の力で、自身のスピードとパワーが大アップ 12ターン",
+      "rarity": 5,
+      "hp": 12060,
+      "attack": 14206,
+      "speed": 292.97
+    },
+    {
+      "id": "405",
+      "name": "ダークドラゴン",
+      "attribute": "闇",
+      "abilities": [
+        "魔王キラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/405.webp",
+      "source": "https://game.technophere.com/monst/char/405/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "race": "ドラゴン",
+      "friendship": "拡散弾EL3 （闇）",
+      "ss": "ふれた最初の敵を乱打し、ドラゴンレーザーで追い討ち 14ターン",
+      "rarity": 5,
+      "hp": 15110,
+      "attack": 13240,
+      "speed": 402.57
+    },
+    {
+      "id": "406",
+      "name": "デビルドラゴン",
+      "attribute": "闇",
+      "abilities": [
+        "魔王キラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/406.webp",
+      "source": "https://game.technophere.com/monst/char/405/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "ドラゴン",
+      "friendship": "拡散弾EL3 （闇）",
+      "ss": "ふれた最初の敵を乱打し、ドラゴンレーザーで追い討ち 15ターン",
+      "rarity": 6,
+      "hp": 19642,
+      "attack": 16753,
+      "speed": 369.83
     },
     {
       "id": "407",
       "name": "ダークドラゴン",
       "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/405/#f407",
+      "abilities": [
+        "魔王キラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/407.webp",
+      "source": "https://game.technophere.com/monst/char/405/",
       "evolution": "神化",
       "type": "反射",
       "style": "スピード",
-      "race": "ドラゴン"
+      "race": "ドラゴン",
+      "friendship": "拡散弾EL3 （闇） 副友情 バーティカルレーザーS （水）",
+      "ss": "ふれた最初の敵を乱打し、ドラゴンレーザーで追い討ち 15ターン",
+      "rarity": 6,
+      "hp": 19936,
+      "attack": 17087,
+      "speed": 375.37
     },
     {
       "id": "412",
@@ -2569,39 +2649,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "妖精"
-    },
-    {
-      "id": "964",
-      "name": "サンダーバードS",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/963/#f964",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ドラゴン"
-    },
-    {
-      "id": "966",
-      "name": "斉藤一S",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/965/#f966",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "968",
-      "name": "かぐや姫S",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/967/#f968",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人"
     }
   ]
 }

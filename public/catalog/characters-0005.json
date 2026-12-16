@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "2268",
+      "name": "六条御息所",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2267/#f2268",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔人"
+    },
+    {
+      "id": "2277",
+      "name": "パンプキーナ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2276/#f2277",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔族"
+    },
+    {
+      "id": "2279",
+      "name": "猫娘々",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2278/#f2279",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
       "id": "2290",
       "name": "フィグゼル",
       "attribute": "火",
@@ -3369,74 +3402,6 @@
       "hp": 11661,
       "attack": 13620,
       "speed": 219.7
-    },
-    {
-      "id": "2730",
-      "name": "神秘の魔法士 水仙",
-      "attribute": "木",
-      "abilities": [
-        "アンチダメージウォール",
-        "水属性耐性"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2730.webp",
-      "source": "https://game.technophere.com/monst/char/2729/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "防御アップ （無）",
-      "ss": "ヒットしたボスの弱点の効果をアップさせる 18ターン",
-      "rarity": 6,
-      "hp": 18655,
-      "attack": 19545,
-      "speed": 279,
-      "gaugeAbilities": [
-        "亜人キラーM"
-      ]
-    },
-    {
-      "id": "2731",
-      "name": "花ノ国の精 水仙",
-      "attribute": "木",
-      "abilities": [
-        "飛行",
-        "アンチウィンド"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2731.webp",
-      "source": "https://game.technophere.com/monst/char/2729/",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "妖精",
-      "friendship": "拡大爆破弾 （無） 副友情 短距離拡散弾9 （闇）",
-      "ss": "ヒットしたボスの弱点の効果をアップさせる 18ターン",
-      "rarity": 6,
-      "hp": 21383,
-      "attack": 16729,
-      "speed": 278.57,
-      "gaugeAbilities": [
-        "アンチダメージウォール"
-      ]
-    },
-    {
-      "id": "2732",
-      "name": "芙蓉",
-      "attribute": "光",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2732.webp",
-      "source": "https://game.technophere.com/monst/char/2732/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "クロスレーザーM （光）",
-      "ss": "自身のスピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 12349,
-      "attack": 15095,
-      "speed": 231.97
     }
   ]
 }

@@ -2,6 +2,65 @@
   "version": 1,
   "characters": [
     {
+      "id": "1622",
+      "name": "クトゥルフ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1621/#f1622",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔族"
+    },
+    {
+      "id": "1628",
+      "name": "聖炎の女神 アグナムート",
+      "attribute": "火",
+      "abilities": [
+        "ロボットキラーM 魔封じM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1628.webp",
+      "source": "https://game.technophere.com/monst/char/191/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "神",
+      "friendship": "超絶ホーミング6 （火） 副友情 白爆発L （無）",
+      "ss": "触れた敵に、炎の流星群で追撃 20+4ターン",
+      "rarity": 6,
+      "hp": 20583,
+      "attack": 24898,
+      "speed": 248.3,
+      "gaugeAbilities": [
+        "超アンチダメージウォール",
+        "ダッシュ"
+      ]
+    },
+    {
+      "id": "1629",
+      "name": "聖炎の女神 アグナムートX",
+      "attribute": "火",
+      "abilities": [
+        "マインスイーパーEL",
+        "木属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1629.webp",
+      "source": "https://game.technophere.com/monst/char/280/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "神",
+      "friendship": "超強貫通ホーミング12 （火） 副友情 白爆発EL （無）",
+      "ss": "ふれた敵すべてを、ふっとばす 16+4ターン",
+      "rarity": 6,
+      "hp": 18989,
+      "attack": 19458,
+      "speed": 416.4,
+      "gaugeAbilities": [
+        "アンチ重力バリア"
+      ]
+    },
+    {
       "id": "1630",
       "name": "霊獲神 ハンターキング",
       "attribute": "木",
@@ -2285,39 +2344,6 @@
       "source": "https://game.technophere.com/monst/char/2264/#f2266",
       "evolution": "神化",
       "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "2268",
-      "name": "六条御息所",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2267/#f2268",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔人"
-    },
-    {
-      "id": "2277",
-      "name": "パンプキーナ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2276/#f2277",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "2279",
-      "name": "猫娘々",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2278/#f2279",
-      "evolution": "進化",
-      "type": "貫通",
       "style": "バランス",
       "race": "亜人"
     }
