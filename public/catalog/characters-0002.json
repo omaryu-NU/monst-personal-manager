@@ -774,15 +774,45 @@
       "speed": 128.33
     },
     {
+      "id": "413",
+      "name": "ディル・ロッテ",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/413.webp",
+      "source": "https://game.technophere.com/monst/char/413/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "聖騎士",
+      "friendship": "白爆発S （無）",
+      "ss": "ふれた仲間のパワーを、一定期間アップ 16ターン",
+      "rarity": 4,
+      "hp": 6934,
+      "attack": 6133,
+      "speed": 179.07
+    },
+    {
       "id": "414",
       "name": "ディルロッテ",
       "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/413/#f414",
+      "abilities": [
+        "超アンチ重力バリア",
+        "アンチ減速壁"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/414.webp",
+      "source": "https://game.technophere.com/monst/char/413/",
       "evolution": "進化",
       "type": "貫通",
       "style": "砲撃",
-      "race": "聖騎士"
+      "race": "聖騎士",
+      "friendship": "白爆発M （無）",
+      "ss": "ふれた仲間のパワーを、一定期間大アップ 20ターン",
+      "rarity": 5,
+      "hp": 12133,
+      "attack": 12833,
+      "speed": 244.2
     },
     {
       "id": "418",
@@ -2671,29 +2701,6 @@
       "speed": 328.07,
       "gaugeAbilities": [
         "アンチワープ"
-      ]
-    },
-    {
-      "id": "950",
-      "name": "円卓の騎士ランスロットX",
-      "attribute": "火",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/950.webp",
-      "source": "https://game.technophere.com/monst/char/374/",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "聖騎士",
-      "friendship": "ワンウェイレーザーEL （火） 副友情 拡散弾L2 （光）",
-      "ss": "貫通タイプになり、敵を貫く 18ターン",
-      "rarity": 6,
-      "hp": 16958,
-      "attack": 19446,
-      "speed": 319.97,
-      "gaugeAbilities": [
-        "回復"
       ]
     }
   ]

@@ -2,6 +2,30 @@
   "version": 1,
   "characters": [
     {
+      "id": "2723",
+      "name": "大予言者 ノストラダムス",
+      "attribute": "水",
+      "abilities": [
+        "超アンチ重力バリア",
+        "レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2723.webp",
+      "source": "https://game.technophere.com/monst/char/2722/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "トライブパルス （無）",
+      "ss": "自身のスピードとパワーがアップ＆停止時にHPを範囲回復 25ターン",
+      "rarity": 6,
+      "hp": 19117,
+      "attack": 23333,
+      "speed": 295.57,
+      "gaugeAbilities": [
+        "火属性キラー SSターン短縮"
+      ]
+    },
+    {
       "id": "2724",
       "name": "終末の使者 ノストラダムス",
       "attribute": "水",
@@ -3086,15 +3110,48 @@
       "speed": 223.43
     },
     {
+      "id": "2879",
+      "name": "ピシャーチャ",
+      "attribute": "闇",
+      "abilities": [
+        "獣キラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2879.webp",
+      "source": "https://game.technophere.com/monst/char/2879/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔族",
+      "friendship": "ホーミング8 （闇）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 5611,
+      "attack": 6330,
+      "speed": 174.53
+    },
+    {
       "id": "2880",
       "name": "ピシャーチャ",
       "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2879/#f2880",
+      "abilities": [
+        "アンチ減速壁",
+        "獣キラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2880.webp",
+      "source": "https://game.technophere.com/monst/char/2879/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "魔族"
+      "race": "魔族",
+      "friendship": "ヨーヨー弾 （闇）",
+      "ss": "スピードとパワーがアップ 12ターン",
+      "rarity": 5,
+      "hp": 12972,
+      "attack": 9528,
+      "speed": 203.93,
+      "gaugeAbilities": [
+        "アンチ重力バリア"
+      ]
     },
     {
       "id": "2885",
@@ -3723,28 +3780,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "魔王"
-    },
-    {
-      "id": "3098",
-      "name": "ミスタイプ（ストア）",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1926/#f3098",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "アクシス"
-    },
-    {
-      "id": "3110",
-      "name": "おちせ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3108/#f3110",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "妖精"
     }
   ]
 }

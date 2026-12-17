@@ -2,6 +2,28 @@
   "version": 1,
   "characters": [
     {
+      "id": "5052",
+      "name": "コキュートス",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5051/#f5052",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔人"
+    },
+    {
+      "id": "5065",
+      "name": "サシャ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5064/#f5065",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
       "id": "5069",
       "name": "アルミン",
       "attribute": "光",
@@ -4116,51 +4138,6 @@
       "speed": 291.4,
       "gaugeAbilities": [
         "回復M 状態異常回復"
-      ]
-    },
-    {
-      "id": "5337",
-      "name": "西施",
-      "attribute": "木",
-      "abilities": [
-        "マインスイーパー",
-        "アンチワープ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5337.webp",
-      "source": "https://game.technophere.com/monst/char/5337/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "分裂貫通衝撃波3 （木）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 11377,
-      "attack": 15576,
-      "speed": 312.37
-    },
-    {
-      "id": "5338",
-      "name": "呉王ハンター 西施",
-      "attribute": "木",
-      "abilities": [
-        "マインスイーパーM",
-        "弱点キラー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5338.webp",
-      "source": "https://game.technophere.com/monst/char/5337/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "分裂貫通衝撃波3 （木）",
-      "ss": "魅惑の力で味方を動かし敵へ撃ちこむ 24ターン",
-      "rarity": 6,
-      "hp": 19172,
-      "attack": 21633,
-      "speed": 318.73,
-      "gaugeAbilities": [
-        "アンチワープ"
       ]
     }
   ]

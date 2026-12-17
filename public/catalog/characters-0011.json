@@ -2,6 +2,51 @@
   "version": 1,
   "characters": [
     {
+      "id": "5337",
+      "name": "西施",
+      "attribute": "木",
+      "abilities": [
+        "マインスイーパー",
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5337.webp",
+      "source": "https://game.technophere.com/monst/char/5337/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "分裂貫通衝撃波3 （木）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 11377,
+      "attack": 15576,
+      "speed": 312.37
+    },
+    {
+      "id": "5338",
+      "name": "呉王ハンター 西施",
+      "attribute": "木",
+      "abilities": [
+        "マインスイーパーM",
+        "弱点キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5338.webp",
+      "source": "https://game.technophere.com/monst/char/5337/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "分裂貫通衝撃波3 （木）",
+      "ss": "魅惑の力で味方を動かし敵へ撃ちこむ 24ターン",
+      "rarity": 6,
+      "hp": 19172,
+      "attack": 21633,
+      "speed": 318.73,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
+    },
+    {
       "id": "5339",
       "name": "呉国籠絡の美女 西施",
       "attribute": "木",
@@ -333,12 +378,26 @@
       "id": "5359",
       "name": "モノノケ少女",
       "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5358/#f5359",
+      "abilities": [
+        "超アンチワープ",
+        "超レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5359.webp",
+      "source": "https://game.technophere.com/monst/char/5358/",
       "evolution": "獣神化",
       "type": "貫通",
       "style": "砲撃",
-      "race": "魔人"
+      "race": "魔人",
+      "friendship": "超強爆破拡散弾 （光） 副友情 超強スパークバレット",
+      "ss": "ふれた最初の敵を乱打し、ふっとばす 8+8ターン",
+      "rarity": 6,
+      "hp": 17855,
+      "attack": 19919,
+      "speed": 299.53,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "ソウルスティール"
+      ]
     },
     {
       "id": "5360",
@@ -2525,28 +2584,6 @@
       "type": "貫通",
       "style": "スピード",
       "race": "幻妖"
-    },
-    {
-      "id": "5803",
-      "name": "エーテル",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5802/#f5803",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ユニバース"
-    },
-    {
-      "id": "5805",
-      "name": "葛飾北斎",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2213/#f5805",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "魔人"
     }
   ]
 }
