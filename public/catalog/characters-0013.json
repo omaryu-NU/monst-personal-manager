@@ -2,6 +2,72 @@
   "version": 1,
   "characters": [
     {
+      "id": "6217",
+      "name": "伊波美代",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/6215/#f6217",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "神"
+    },
+    {
+      "id": "6218",
+      "name": "モンストブライト",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/520/#f6218",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超スピード",
+      "race": "聖騎士"
+    },
+    {
+      "id": "6221",
+      "name": "祢々切丸",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/6219/#f6221",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "サムライ"
+    },
+    {
+      "id": "6222",
+      "name": "武田信玄",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/788/#f6222",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超砲撃",
+      "race": "サムライ"
+    },
+    {
+      "id": "6223",
+      "name": "アルテミス",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3212/#f6223",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "神"
+    },
+    {
+      "id": "6224",
+      "name": "ジャンヌダルク",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/969/#f6224",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超スピード",
+      "race": "聖騎士"
+    },
+    {
       "id": "6225",
       "name": "ジャンヌダルク（夏限定）",
       "attribute": "闇",
@@ -2198,119 +2264,6 @@
       "connectAbilities": [
         "超アンチダメージウォール",
         "聖精封じM 条件: 亜人が2体以上／砲撃型が2体以上"
-      ]
-    },
-    {
-      "id": "6591",
-      "name": "海辺を堪能せし湖の騎士 ランスロット",
-      "attribute": "水",
-      "abilities": [
-        "アンチワープ",
-        "マインスイーパーM",
-        "火属性耐性 友情底力"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6591.webp",
-      "source": "https://game.technophere.com/monst/char/2831/",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "聖騎士",
-      "friendship": "超強スパークバレット （水） 副友情 超絶貫通ホーミング8 （光）",
-      "ss": "貫通タイプになり、敵を貫く＆ブロックを無効化する 4+16ターン",
-      "rarity": 6,
-      "hp": 21682,
-      "attack": 26648,
-      "speed": 370.83,
-      "connectAbilities": [
-        "超アンチダメージウォール",
-        "聖精封じM 条件: 亜人が2体以上／砲撃型が2体以上"
-      ]
-    },
-    {
-      "id": "6593",
-      "name": "ツタンカーメン",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4239/#f6593",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "6594",
-      "name": "ルー",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3522/#f6594",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "神"
-    },
-    {
-      "id": "6595",
-      "name": "アーサー",
-      "attribute": "光",
-      "abilities": [
-        "超アンチ重力バリア",
-        "超アンチワープ",
-        "超マインスイーパー",
-        "超SSターン短縮"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6595.webp",
-      "source": "https://game.technophere.com/monst/char/288/",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "聖騎士",
-      "friendship": "スクランブルレーザーEL （光） 副友情 オートジャベリン （光）",
-      "ss": "狙った方向に反射十字砲を放ち、すべての敵に剣で追い討ち 25+5ターン",
-      "rarity": 6,
-      "hp": 20785,
-      "attack": 26936,
-      "speed": 342.5,
-      "connectAbilities": [
-        "超アンチダメージウォール",
-        "重力バリアキラー 条件: 火属性が1体以上／合計ラック100以上"
-      ]
-    },
-    {
-      "id": "6596",
-      "name": "アーサーMV",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2359/#f6596",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "聖騎士"
-    },
-    {
-      "id": "6597",
-      "name": "オベロン",
-      "attribute": "闇",
-      "abilities": [
-        "超アンチワープ",
-        "アンチウィンド",
-        "アンチ魔法陣",
-        "機鉱封じM"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6597.webp",
-      "source": "https://game.technophere.com/monst/char/2639/",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "妖精",
-      "friendship": "反射衝撃波18 （闇） 副友情 超強バウンドボム （無）",
-      "ss": "スピードとパワーがアップ＆反撃モードになる 16+8ターン",
-      "rarity": 6,
-      "hp": 20710,
-      "attack": 19558,
-      "speed": 329.23,
-      "gaugeAbilities": [
-        "アンチブロック",
-        "SSターン短縮"
       ]
     }
   ]

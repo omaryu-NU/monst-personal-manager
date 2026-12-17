@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "2716",
+      "name": "ジャックスパロウ",
+      "attribute": "光",
+      "abilities": [
+        "マインスイーパー",
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2716.webp",
+      "source": "https://game.technophere.com/monst/char/2713/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "反射クロスレーザーL （光）",
+      "ss": "自身のスピードがUP＆SS時のみ有効なアイテムが出現 18ターン",
+      "rarity": 6,
+      "hp": 20675,
+      "attack": 17505,
+      "speed": 236.8,
+      "gaugeAbilities": [
+        "SSターン短縮"
+      ]
+    },
+    {
+      "id": "2717",
+      "name": "バルボッサ",
+      "attribute": "闇",
+      "abilities": [
+        "光属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2717.webp",
+      "source": "https://game.technophere.com/monst/char/2717/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "大々爆発 （無）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 14607,
+      "attack": 11513,
+      "speed": 238.93
+    },
+    {
       "id": "2718",
       "name": "バルボッサ",
       "attribute": "闇",
@@ -3327,15 +3371,113 @@
       "race": "人形"
     },
     {
+      "id": "2890",
+      "name": "メリオダス",
+      "attribute": "闇",
+      "abilities": [
+        "アンチワープ",
+        "アンチブロック"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2890.webp",
+      "source": "https://game.technophere.com/monst/char/2890/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "ホライゾンレーザーL （闇）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 11222,
+      "attack": 19940,
+      "speed": 260.97
+    },
+    {
+      "id": "2891",
+      "name": "〈憤怒の罪〉 メリオダス",
+      "attribute": "闇",
+      "abilities": [
+        "アンチワープ",
+        "アンチブロック"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2891.webp",
+      "source": "https://game.technophere.com/monst/char/2890/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "ツインホライゾンレーザーEL （闇）",
+      "ss": "自身のスピードとパワーがアップ＆リベンジ・カウンターモードになる 23ターン",
+      "rarity": 6,
+      "hp": 17800,
+      "attack": 26328,
+      "speed": 333.97
+    },
+    {
+      "id": "2892",
+      "name": "魔神化 メリオダス",
+      "attribute": "闇",
+      "abilities": [
+        "マインスイーパーM",
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2892.webp",
+      "source": "https://game.technophere.com/monst/char/2890/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "全敵ロックオン衝撃波3 （闇） 副友情 弱点ロックオン衝撃波5 （闇）",
+      "ss": "自身のスピードとパワーがアップ＆魔神の力で攻撃 20ターン",
+      "rarity": 6,
+      "hp": 19135,
+      "attack": 23814,
+      "speed": 278.93,
+      "gaugeAbilities": [
+        "カウンターキラー"
+      ]
+    },
+    {
+      "id": "2893",
+      "name": "ギーラ",
+      "attribute": "火",
+      "abilities": [
+        "亜人キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2893.webp",
+      "source": "https://game.technophere.com/monst/char/2893/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "聖騎士",
+      "friendship": "白爆発S （無）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 6881,
+      "attack": 9374,
+      "speed": 242.53
+    },
+    {
       "id": "2894",
       "name": "ギーラ",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2893/#f2894",
+      "abilities": [
+        "亜人キラー 聖騎士キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2894.webp",
+      "source": "https://game.technophere.com/monst/char/2893/",
       "evolution": "進化",
       "type": "貫通",
       "style": "バランス",
-      "race": "聖騎士"
+      "race": "聖騎士",
+      "friendship": "白爆発M （無）",
+      "ss": "狙った方向にチェイン・エクスプロージョンで攻撃 18ターン",
+      "rarity": 5,
+      "hp": 11925,
+      "attack": 11562,
+      "speed": 242.4,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
     },
     {
       "id": "2896",
@@ -3788,72 +3930,6 @@
       "type": "反射",
       "style": "パワー",
       "race": "魔族"
-    },
-    {
-      "id": "3043",
-      "name": "ターキー",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3042/#f3043",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "鳥"
-    },
-    {
-      "id": "3046",
-      "name": "ゴッサム",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3044/#f3046",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔人"
-    },
-    {
-      "id": "3054",
-      "name": "栗栖マミ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3053/#f3054",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "聖騎士"
-    },
-    {
-      "id": "3056",
-      "name": "キャロル",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3055/#f3056",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "妖精"
-    },
-    {
-      "id": "3058",
-      "name": "銀だこオラゴン",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3057/#f3058",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ドラゴン"
-    },
-    {
-      "id": "3069",
-      "name": "原田左之助",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3068/#f3069",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "サムライ"
     }
   ]
 }

@@ -2,6 +2,133 @@
   "version": 1,
   "characters": [
     {
+      "id": "5322",
+      "name": "アフトクラトル ヒュース",
+      "attribute": "光",
+      "abilities": [
+        "アンチダメージウォール",
+        "レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5322.webp",
+      "source": "https://game.technophere.com/monst/char/5321/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "friendship": "クロススティンガー （光）",
+      "ss": "「蝶の楯」をまとってスピードとパワーがアップし無敵状態になる＆停止後に近くの敵を攻撃 19ターン",
+      "rarity": 6,
+      "hp": 18155,
+      "attack": 17902,
+      "speed": 246.6,
+      "gaugeAbilities": [
+        "アンチ減速壁",
+        "SSターン短縮"
+      ]
+    },
+    {
+      "id": "5323",
+      "name": "エネドラ",
+      "attribute": "闇",
+      "abilities": [
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5323.webp",
+      "source": "https://game.technophere.com/monst/char/5323/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "friendship": "中距離毒拡散弾9 （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 9729,
+      "attack": 10687,
+      "speed": 281.1
+    },
+    {
+      "id": "5324",
+      "name": "エネドラ",
+      "attribute": "闇",
+      "abilities": [
+        "アンチウィンド",
+        "光属性キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5324.webp",
+      "source": "https://game.technophere.com/monst/char/5323/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "近界民",
+      "friendship": "中距離毒拡散弾9 （無）",
+      "ss": "狙った方向にいるすべての敵に、「泥の王」で攻撃 17ターン",
+      "rarity": 5,
+      "hp": 11942,
+      "attack": 10241,
+      "speed": 291.13,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "5325",
+      "name": "嵐山隊",
+      "attribute": "火",
+      "abilities": [
+        "マインスイーパー",
+        "回復"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5325.webp",
+      "source": "https://game.technophere.com/monst/char/5325/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "ボーダー隊員",
+      "friendship": "超強ショットガン （火）",
+      "ss": "嵐山、木虎、時枝が駆け回り、停止後に近くの敵に佐鳥が攻撃 20ターン",
+      "rarity": 6,
+      "hp": 16788,
+      "attack": 16291,
+      "speed": 316.6,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "5326",
+      "name": "風間隊",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5326/#f5326",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ボーダー隊員"
+    },
+    {
+      "id": "5327",
+      "name": "木崎＆烏丸",
+      "attribute": "木",
+      "abilities": [
+        "アンチダメージウォール",
+        "無属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5327.webp",
+      "source": "https://game.technophere.com/monst/char/5327/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ボーダー隊員",
+      "friendship": "スナイプマシンガン （木）",
+      "ss": "「ガイスト」でスピードとパワーがアップ＆停止後に近くの敵に「全武装」を放つ 18ターン",
+      "rarity": 6,
+      "hp": 18383,
+      "attack": 17488,
+      "speed": 250.2,
+      "gaugeAbilities": [
+        "アンチ魔法陣",
+        "アンチ減速壁"
+      ]
+    },
+    {
       "id": "5328",
       "name": "太刀川慶",
       "attribute": "闇",
@@ -694,12 +821,26 @@
       "id": "5376",
       "name": "音無響子",
       "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5376/#f5376",
+      "abilities": [
+        "アンチウィンド",
+        "ハートバリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5376.webp",
+      "source": "https://game.technophere.com/monst/char/5376/",
       "evolution": "進化",
       "type": "貫通",
       "style": "スピード",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "状態異常回復ブラスト （無）",
+      "ss": "スピードとパワーがアップ＆周りに回復フィールドを展開する 20ターン",
+      "rarity": 6,
+      "hp": 15271,
+      "attack": 15031,
+      "speed": 296.43,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "バリア付与"
+      ]
     },
     {
       "id": "5377",
@@ -2613,72 +2754,6 @@
       "type": "反射",
       "style": "パワー",
       "race": "亜人"
-    },
-    {
-      "id": "5770",
-      "name": "ザエルアポロ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5769/#f5770",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "十刃"
-    },
-    {
-      "id": "5772",
-      "name": "ハリベル",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5771/#f5772",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "十刃"
-    },
-    {
-      "id": "5774",
-      "name": "スターク",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5773/#f5774",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "十刃"
-    },
-    {
-      "id": "5776",
-      "name": "グリムジョー",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5775/#f5776",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "十刃"
-    },
-    {
-      "id": "5777",
-      "name": "市丸ギン",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4060/#f5777",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "死神"
-    },
-    {
-      "id": "5779",
-      "name": "ウルキオラ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5778/#f5779",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "十刃"
     }
   ]
 }

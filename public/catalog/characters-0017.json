@@ -2,6 +2,155 @@
   "version": 1,
   "characters": [
     {
+      "id": "7575",
+      "name": "シュラ",
+      "attribute": "火",
+      "abilities": [
+        "アンチダメージウォール",
+        "アンチ魔法陣",
+        "レフトポジションキラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7575.webp",
+      "source": "https://game.technophere.com/monst/char/7575/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "ロボット",
+      "friendship": "超強反射増殖弾 （火）",
+      "ss": "スピードとパワーがアップ＆停止後に近くの敵をヒート剣で攻撃 17ターン",
+      "rarity": 6,
+      "hp": 18575,
+      "attack": 17578,
+      "speed": 304.33,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "7576",
+      "name": "ダニエル",
+      "attribute": "水",
+      "abilities": [
+        "アンチダメージウォール",
+        "レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7576.webp",
+      "source": "https://game.technophere.com/monst/char/7576/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "ロボット",
+      "friendship": "超強ヨーヨー弾 （水）",
+      "ss": "スピードとパワーがアップし、敵にふれる毎に剣で攻撃 12ターン",
+      "rarity": 6,
+      "hp": 18440,
+      "attack": 17988,
+      "speed": 252,
+      "gaugeAbilities": [
+        "アンチ重力バリア",
+        "アンチ減速壁",
+        "SSターン短縮"
+      ]
+    },
+    {
+      "id": "7577",
+      "name": "グリフィン",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア",
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7577.webp",
+      "source": "https://game.technophere.com/monst/char/7577/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "ロボット",
+      "friendship": "インボリュートスフィア （木）",
+      "ss": "ふれた最初の敵を剣で攻撃 16ターン",
+      "rarity": 6,
+      "hp": 17685,
+      "attack": 17455,
+      "speed": 310.33,
+      "gaugeAbilities": [
+        "アンチ転送壁",
+        "底力"
+      ]
+    },
+    {
+      "id": "7578",
+      "name": "リデラード",
+      "attribute": "光",
+      "abilities": [
+        "アンチワープ",
+        "マインスイーパーM",
+        "アンチウィンド",
+        "シールドブレイカー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7578.webp",
+      "source": "https://game.technophere.com/monst/char/7578/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "ロボット",
+      "friendship": "鋭角3方向追従型貫通弾 （光）",
+      "ss": "スピードとパワーがアップ＆停止後に一番遠くにいる敵にビームライフルを放つ 18ターン",
+      "rarity": 5,
+      "hp": 13583,
+      "attack": 13485,
+      "speed": 245.7
+    },
+    {
+      "id": "7579",
+      "name": "オルフェ",
+      "attribute": "光",
+      "abilities": [
+        "超アンチ重力バリア",
+        "アンチダメージウォール",
+        "アンチブロック"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7579.webp",
+      "source": "https://game.technophere.com/monst/char/7579/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ロボット",
+      "friendship": "ユナイトブリッツ （無）",
+      "ss": "スピードとパワーがアップ＆敵にふれる毎にドラグーンで攻撃 21ターン",
+      "rarity": 6,
+      "hp": 20029,
+      "attack": 18762,
+      "speed": 271.97,
+      "gaugeAbilities": [
+        "ライトポジションキラー 状態異常底力"
+      ]
+    },
+    {
+      "id": "7580",
+      "name": "リュー",
+      "attribute": "闇",
+      "abilities": [
+        "アンチ重力バリア",
+        "アンチブロック",
+        "状態異常回復"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7580.webp",
+      "source": "https://game.technophere.com/monst/char/7580/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "ロボット",
+      "friendship": "超強ウォールムービングバレット （闇）",
+      "ss": "スピードとパワーがアップ＆停止後に周囲の敵に3発のビームライフルを放つ 18ターン",
+      "rarity": 5,
+      "hp": 14545,
+      "attack": 11324,
+      "speed": 252.93,
+      "gaugeAbilities": [
+        "アンチ転送壁"
+      ]
+    },
+    {
       "id": "7581",
       "name": "ディアッカ",
       "attribute": "木",
@@ -2302,12 +2451,26 @@
       "id": "7736",
       "name": "星霜",
       "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7735/#f7736",
+      "abilities": [
+        "超アンチワープ",
+        "バイタルキラーEL リジェネM ノーダメヒール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7736.webp",
+      "source": "https://game.technophere.com/monst/char/7735/",
       "evolution": "獣神化",
       "type": "反射",
       "style": "スピード",
-      "race": "コスモ"
+      "race": "コスモ",
+      "friendship": "超強ダンクレーザーEL （闇） 副友情 超強リバースダンクレーザーEL （闇）",
+      "ss": "パワーがアップ＆停止後に一定期間、自身の防御力をダウンし、超反撃モードになる 8+8ターン",
+      "rarity": 6,
+      "hp": 15160,
+      "attack": 19802,
+      "speed": 378.7,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "超アンチ転送壁"
+      ]
     },
     {
       "id": "7737",
@@ -3176,72 +3339,6 @@
       "type": "反射",
       "style": "超砲撃",
       "race": "聖騎士"
-    },
-    {
-      "id": "7868",
-      "name": "黒川あかね",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7867/#f7868",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "7872",
-      "name": "MEMちょ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7871/#f7872",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "7875",
-      "name": "アイ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7875/#f7875",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "7877",
-      "name": "有馬かな",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7876/#f7877",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "7879",
-      "name": "MEMちょ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7878/#f7879",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "7881",
-      "name": "アクア",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7880/#f7881",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人"
     }
   ]
 }

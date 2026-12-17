@@ -2,6 +2,28 @@
   "version": 1,
   "characters": [
     {
+      "id": "2224",
+      "name": "滝廉太郎",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2222/#f2224",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "2227",
+      "name": "シューベルト",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2225/#f2227",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "魔族"
+    },
+    {
       "id": "2229",
       "name": "ポコアポコ",
       "attribute": "木",
@@ -3236,50 +3258,6 @@
       "gaugeAbilities": [
         "SSターン短縮"
       ]
-    },
-    {
-      "id": "2716",
-      "name": "ジャックスパロウ",
-      "attribute": "光",
-      "abilities": [
-        "マインスイーパー",
-        "アンチウィンド"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2716.webp",
-      "source": "https://game.technophere.com/monst/char/2713/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "反射クロスレーザーL （光）",
-      "ss": "自身のスピードがUP＆SS時のみ有効なアイテムが出現 18ターン",
-      "rarity": 6,
-      "hp": 20675,
-      "attack": 17505,
-      "speed": 236.8,
-      "gaugeAbilities": [
-        "SSターン短縮"
-      ]
-    },
-    {
-      "id": "2717",
-      "name": "バルボッサ",
-      "attribute": "闇",
-      "abilities": [
-        "光属性耐性"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2717.webp",
-      "source": "https://game.technophere.com/monst/char/2717/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "大々爆発 （無）",
-      "ss": "自身のスピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 14607,
-      "attack": 11513,
-      "speed": 238.93
     }
   ]
 }

@@ -2,6 +2,28 @@
   "version": 1,
   "characters": [
     {
+      "id": "943",
+      "name": "ゴーレム",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/942/#f943",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "鉱物"
+    },
+    {
+      "id": "944",
+      "name": "からあげクンレギュラー",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/944/#f944",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "妖精"
+    },
+    {
       "id": "946",
       "name": "ミギー",
       "attribute": "闇",
@@ -2335,28 +2357,6 @@
       "type": "反射",
       "style": "パワー",
       "race": "幻獣"
-    },
-    {
-      "id": "1584",
-      "name": "エナ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1584/#f1584",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "1586",
-      "name": "キュベレー",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1585/#f1586",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "魔族"
     }
   ]
 }

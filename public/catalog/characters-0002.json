@@ -897,6 +897,46 @@
       "speed": 386.07
     },
     {
+      "id": "419",
+      "name": "バクーレン",
+      "attribute": "火",
+      "abilities": [
+        "妖精キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/419.webp",
+      "source": "https://game.technophere.com/monst/char/419/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔族",
+      "friendship": "ロックオン衝撃波3 （無）",
+      "ss": "一気に加速して、自身のスピードが大アップ 12ターン",
+      "rarity": 4,
+      "hp": 6264,
+      "attack": 9424,
+      "speed": 241.1
+    },
+    {
+      "id": "420",
+      "name": "熊掌魔王 バクーレン",
+      "attribute": "火",
+      "abilities": [
+        "妖精キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/420.webp",
+      "source": "https://game.technophere.com/monst/char/419/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔族",
+      "friendship": "ロックオン衝撃波6 （無）",
+      "ss": "貫通タイプになり、斧をぶん回しながら、敵を貫く 16ターン",
+      "rarity": 5,
+      "hp": 10854,
+      "attack": 16574,
+      "speed": 279.67
+    },
+    {
       "id": "422",
       "name": "ドガフィール",
       "attribute": "水",
@@ -995,12 +1035,21 @@
       "id": "434",
       "name": "バクーレン",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/419/#f434",
+      "abilities": [
+        "妖精キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/434.webp",
+      "source": "https://game.technophere.com/monst/char/419/",
       "evolution": "神化",
       "type": "反射",
       "style": "バランス",
-      "race": "魔族"
+      "race": "魔族",
+      "friendship": "ロックオン衝撃波6 （無） 副友情 爆発 （無）",
+      "ss": "貫通タイプになり、斧をぶん回しながら、敵を貫く 16ターン",
+      "rarity": 5,
+      "hp": 13133,
+      "attack": 15082,
+      "speed": 254.5
     },
     {
       "id": "436",
@@ -2703,28 +2752,6 @@
       "type": "反射",
       "style": "パワー",
       "race": "幻獣"
-    },
-    {
-      "id": "943",
-      "name": "ゴーレム",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/942/#f943",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "鉱物"
-    },
-    {
-      "id": "944",
-      "name": "からあげクンレギュラー",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/944/#f944",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "妖精"
     }
   ]
 }
