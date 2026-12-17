@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "953",
+      "name": "火ムラサメ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/952/#f953",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "妖精"
+    },
+    {
       "id": "955",
       "name": "水ムラサメ",
       "attribute": "水",
@@ -2310,17 +2321,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "亜人"
-    },
-    {
-      "id": "1613",
-      "name": "クレイジーダック",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1612/#f1613",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "獣"
     }
   ]
 }

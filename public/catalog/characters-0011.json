@@ -2,6 +2,52 @@
   "version": 1,
   "characters": [
     {
+      "id": "5339",
+      "name": "呉国籠絡の美女 西施",
+      "attribute": "木",
+      "abilities": [
+        "マインスイーパー",
+        "アンチブロック"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5339.webp",
+      "source": "https://game.technophere.com/monst/char/5337/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "スピードアップ （無） 副友情 大爆発 （無）",
+      "ss": "ふれた最初の敵を乱打＆ふれた仲間が多いほど大ダメージ 16ターン",
+      "rarity": 6,
+      "hp": 18309,
+      "attack": 21133,
+      "speed": 324.7,
+      "gaugeAbilities": [
+        "回復 水属性キラー"
+      ]
+    },
+    {
+      "id": "5340",
+      "name": "天地を魅了せし美貌の仙女 西施",
+      "attribute": "木",
+      "abilities": [
+        "マインスイーパーM",
+        "アンチワープ",
+        "水属性キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5340.webp",
+      "source": "https://game.technophere.com/monst/char/5337/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "スピードアップ （無） 副友情 超絶爆発 （無）",
+      "ss": "仙女の力で味方を動かし敵へ撃ちこむ 16+8ターン",
+      "rarity": 6,
+      "hp": 19114,
+      "attack": 26825,
+      "speed": 336.27
+    },
+    {
       "id": "5341",
       "name": "弓虎姫",
       "attribute": "火",
@@ -164,26 +210,113 @@
       ]
     },
     {
+      "id": "5352",
+      "name": "紺辺屋もめん",
+      "attribute": "水",
+      "abilities": [
+        "飛行"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5352.webp",
+      "source": "https://game.technophere.com/monst/char/5352/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "魔人",
+      "friendship": "バウンドボム （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15597,
+      "attack": 15344,
+      "speed": 301.07
+    },
+    {
       "id": "5353",
       "name": "紺辺屋もめん",
       "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5352/#f5353",
+      "abilities": [
+        "飛行",
+        "アンチ減速床",
+        "無属性耐性 ダブルブレイカー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5353.webp",
+      "source": "https://game.technophere.com/monst/char/5352/",
       "evolution": "進化",
       "type": "貫通",
       "style": "スピード",
-      "race": "魔人"
+      "race": "魔人",
+      "friendship": "超強バウンドボム （無）",
+      "ss": "スピードとパワーがアップ＆味方がふれるとスピードがアップする状態になる 20ターン",
+      "rarity": 6,
+      "hp": 19239,
+      "attack": 15692,
+      "speed": 307.83,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
+    },
+    {
+      "id": "5354",
+      "name": "掘朔＆油切",
+      "attribute": "闇",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5354.webp",
+      "source": "https://game.technophere.com/monst/char/5354/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "race": "ロボット",
+      "friendship": "チップソー （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15099,
+      "attack": 20296,
+      "speed": 198.17
+    },
+    {
+      "id": "5355",
+      "name": "豪掘之重鬼 掘朔",
+      "attribute": "闇",
+      "abilities": [
+        "アンチワープ",
+        "友情コンボ×2"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5355.webp",
+      "source": "https://game.technophere.com/monst/char/5354/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "ロボット",
+      "friendship": "チップソー （無）",
+      "ss": "ふれた最初の敵を乱打＆敵の数が多いほど大ダメージ 24ターン",
+      "rarity": 6,
+      "hp": 19235,
+      "attack": 26284,
+      "speed": 182.73
     },
     {
       "id": "5356",
       "name": "掘朔",
       "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5354/#f5356",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5356.webp",
+      "source": "https://game.technophere.com/monst/char/5354/",
       "evolution": "神化",
       "type": "貫通",
       "style": "バランス",
-      "race": "魔人"
+      "race": "魔人",
+      "friendship": "超強毒拡散16 （無） 副友情 白爆発S （無）",
+      "ss": "スピードとパワーがアップ＆ふれた敵のレーザーバリアを一定期間消滅させる 12ターン",
+      "rarity": 6,
+      "hp": 17789,
+      "attack": 16743,
+      "speed": 267.67,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
     },
     {
       "id": "5357",
@@ -2413,61 +2546,6 @@
       "evolution": "獣神化",
       "type": "貫通",
       "style": "砲撃",
-      "race": "魔人"
-    },
-    {
-      "id": "5808",
-      "name": "カノン",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5806/#f5808",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "妖精"
-    },
-    {
-      "id": "5810",
-      "name": "フェルシア",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5809/#f5810",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "妖精"
-    },
-    {
-      "id": "5812",
-      "name": "ヤトセ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5811/#f5812",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "5814",
-      "name": "カンデラ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5813/#f5814",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "ユニバース"
-    },
-    {
-      "id": "5816",
-      "name": "モーセ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3570/#f5816",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "スピード",
       "race": "魔人"
     }
   ]

@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "2248",
+      "name": "ブルーマンデー",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2247/#f2248",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔族"
+    },
+    {
       "id": "2250",
       "name": "トーテムマスター",
       "attribute": "木",
@@ -3333,30 +3344,6 @@
       "speed": 295.57,
       "gaugeAbilities": [
         "火属性キラー SSターン短縮"
-      ]
-    },
-    {
-      "id": "2724",
-      "name": "終末の使者 ノストラダムス",
-      "attribute": "水",
-      "abilities": [
-        "マインスイーパーM",
-        "アンチブロック"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2724.webp",
-      "source": "https://game.technophere.com/monst/char/2722/",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "スピードアップ （無） 副友情 拡大爆破弾 （無）",
-      "ss": "ふれた敵すべてに向かって、アンゴルモアが攻撃 20ターン",
-      "rarity": 6,
-      "hp": 20740,
-      "attack": 23106,
-      "speed": 328.53,
-      "gaugeAbilities": [
-        "光属性キラー 闇属性キラー"
       ]
     }
   ]

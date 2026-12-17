@@ -733,15 +733,45 @@
       "speed": 173.43
     },
     {
+      "id": "411",
+      "name": "レオニダルス",
+      "attribute": "水",
+      "abilities": [
+        "魔族キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/411.webp",
+      "source": "https://game.technophere.com/monst/char/411/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "race": "聖騎士",
+      "friendship": "拡散弾L2 （水）",
+      "ss": "野生の力を開放し、自身のパワーが大アップ 13ターン",
+      "rarity": 4,
+      "hp": 8234,
+      "attack": 12628,
+      "speed": 116.27
+    },
+    {
       "id": "412",
       "name": "レオニダルス",
       "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/411/#f412",
+      "abilities": [
+        "マインスイーパーL",
+        "魔族キラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/412.webp",
+      "source": "https://game.technophere.com/monst/char/411/",
       "evolution": "進化",
       "type": "反射",
       "style": "パワー",
-      "race": "聖騎士"
+      "race": "聖騎士",
+      "friendship": "超絶ホーミング6 （水）",
+      "ss": "仲間のHPが少ないほど、強力な攻撃 36ターン",
+      "rarity": 5,
+      "hp": 14104,
+      "attack": 22351,
+      "speed": 128.33
     },
     {
       "id": "414",
@@ -2665,17 +2695,6 @@
       "gaugeAbilities": [
         "回復"
       ]
-    },
-    {
-      "id": "953",
-      "name": "火ムラサメ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/952/#f953",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "妖精"
     }
   ]
 }
