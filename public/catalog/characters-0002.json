@@ -815,15 +815,86 @@
       "speed": 244.2
     },
     {
+      "id": "415",
+      "name": "ロイゼ",
+      "attribute": "光",
+      "abilities": [
+        "幻獣キラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/415.webp",
+      "source": "https://game.technophere.com/monst/char/415/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "聖騎士",
+      "friendship": "クロスレーザーM （光）",
+      "ss": "敵にバウンドする毎に、光の刃を周囲に放つ 20ターン",
+      "rarity": 5,
+      "hp": 12620,
+      "attack": 16168,
+      "speed": 216.1
+    },
+    {
+      "id": "416",
+      "name": "勇者 ロイゼ",
+      "attribute": "光",
+      "abilities": [
+        "幻獣キラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/416.webp",
+      "source": "https://game.technophere.com/monst/char/415/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "聖騎士",
+      "friendship": "クロスレーザーL （光）",
+      "ss": "敵にバウンドする毎に、光輝く刃を周囲に放つ 24ターン",
+      "rarity": 6,
+      "hp": 19961,
+      "attack": 25696,
+      "speed": 246.3
+    },
+    {
+      "id": "417",
+      "name": "エヴァン",
+      "attribute": "闇",
+      "abilities": [
+        "飛行",
+        "シールドブレイカー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/417.webp",
+      "source": "https://game.technophere.com/monst/char/417/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "race": "聖騎士",
+      "friendship": "ホーミング8 （闇）",
+      "ss": "ほうきにまたがって、自身のスピードが大アップ 12ターン",
+      "rarity": 4,
+      "hp": 6624,
+      "attack": 8277,
+      "speed": 330.37
+    },
+    {
       "id": "418",
       "name": "エヴァン",
       "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/417/#f418",
+      "abilities": [
+        "飛行",
+        "シールドブレイカー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/418.webp",
+      "source": "https://game.technophere.com/monst/char/417/",
       "evolution": "進化",
       "type": "反射",
       "style": "スピード",
-      "race": "聖騎士"
+      "race": "聖騎士",
+      "friendship": "ホーミング12 （闇）",
+      "ss": "自身に魔法をかけて、自身のスピードとパワーが大アップ 12ターン",
+      "rarity": 5,
+      "hp": 11591,
+      "attack": 10145,
+      "speed": 386.07
     },
     {
       "id": "422",
@@ -899,6 +970,26 @@
       "hp": 15446,
       "attack": 31243,
       "speed": 195.97
+    },
+    {
+      "id": "433",
+      "name": "ブレイヴ ロイゼ",
+      "attribute": "光",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/433.webp",
+      "source": "https://game.technophere.com/monst/char/415/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "聖騎士",
+      "friendship": "クロスレーザーL （光） 副友情 バーティカルレーザーM （木）",
+      "ss": "敵にバウンドする毎に、光輝く刃を周囲に放つ 24ターン",
+      "rarity": 6,
+      "hp": 21558,
+      "attack": 23897,
+      "speed": 256.13
     },
     {
       "id": "434",
@@ -2634,74 +2725,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "妖精"
-    },
-    {
-      "id": "946",
-      "name": "ミギー",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/946/#f946",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "魔族"
-    },
-    {
-      "id": "947",
-      "name": "ストライクJr.",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/537/#f947",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "神"
-    },
-    {
-      "id": "948",
-      "name": "黄金の魔術師 マーリン",
-      "attribute": "木",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/948.webp",
-      "source": "https://game.technophere.com/monst/char/286/",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "魔王",
-      "friendship": "十字レーザーL （木） 副友情 貫通ホーミング4 （光）",
-      "ss": "ヒットしたボスの弱点を全て出現させる 25ターン",
-      "rarity": 6,
-      "hp": 18035,
-      "attack": 16822,
-      "speed": 259.23,
-      "gaugeAbilities": [
-        "回復"
-      ]
-    },
-    {
-      "id": "949",
-      "name": "円卓の騎士ランスロット",
-      "attribute": "水",
-      "abilities": [
-        "アンチダメージウォール"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/949.webp",
-      "source": "https://game.technophere.com/monst/char/284/",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "聖騎士",
-      "friendship": "貫通拡散弾EL3 （水） 副友情 ワンウェイレーザーM （光）",
-      "ss": "貫通タイプになり、敵を貫く 18ターン",
-      "rarity": 6,
-      "hp": 20155,
-      "attack": 19928,
-      "speed": 328.07,
-      "gaugeAbilities": [
-        "アンチワープ"
-      ]
     }
   ]
 }

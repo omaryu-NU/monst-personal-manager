@@ -2,6 +2,150 @@
   "version": 1,
   "characters": [
     {
+      "id": "5328",
+      "name": "太刀川慶",
+      "attribute": "闇",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5328.webp",
+      "source": "https://game.technophere.com/monst/char/5328/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "friendship": "超強次元斬 （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 16906,
+      "attack": 15078,
+      "speed": 292.4
+    },
+    {
+      "id": "5329",
+      "name": "太刀川慶",
+      "attribute": "闇",
+      "abilities": [
+        "アンチダメージウォール",
+        "弱点キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5329.webp",
+      "source": "https://game.technophere.com/monst/char/5328/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "ボーダー隊員",
+      "friendship": "超強次元斬 （無）",
+      "ss": "スピードとパワーがアップ＆停止後に近くにいる敵2体に旋空孤月で攻撃 17ターン",
+      "rarity": 6,
+      "hp": 18648,
+      "attack": 17111,
+      "speed": 282.9,
+      "gaugeAbilities": [
+        "アンチ魔法陣",
+        "アンチ減速壁"
+      ]
+    },
+    {
+      "id": "5330",
+      "name": "最終決戦型駆逐娘 ヤークトパンター",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア",
+        "超アンチウィンド",
+        "水属性キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5330.webp",
+      "source": "https://game.technophere.com/monst/char/2669/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "パワー",
+      "friendship": "トライデントレーザーEL （木） 副友情 超絶爆発 （無）",
+      "ss": "スピードとパワーがアップ＆敵を倒せば倒すほど、パワーがアップする 20+8ターン",
+      "rarity": 6,
+      "hp": 20133,
+      "attack": 24871,
+      "speed": 254.07,
+      "gaugeAbilities": [
+        "状態異常回復 SSターン短縮 ダッシュM"
+      ]
+    },
+    {
+      "id": "5332",
+      "name": "アテナ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/724/#f5332",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超バランス",
+      "race": "神"
+    },
+    {
+      "id": "5333",
+      "name": "真・浦島太郎",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5333.webp",
+      "source": "https://game.technophere.com/monst/char/5333/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "大々爆発 （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15164,
+      "attack": 15935,
+      "speed": 248.97
+    },
+    {
+      "id": "5334",
+      "name": "真浦島太郎",
+      "attribute": "水",
+      "abilities": [
+        "超アンチ重力バリア",
+        "アンチ減速壁"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5334.webp",
+      "source": "https://game.technophere.com/monst/char/5333/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "超絶爆発 （無）",
+      "ss": "スピードとパワーがアップ＆シールドンとビットンに大ダメージ 12ターン",
+      "rarity": 6,
+      "hp": 19729,
+      "attack": 20205,
+      "speed": 257.03
+    },
+    {
+      "id": "5336",
+      "name": "五穀仙帝 神農",
+      "attribute": "水",
+      "abilities": [
+        "マインスイーパーL",
+        "超アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5336.webp",
+      "source": "https://game.technophere.com/monst/char/5335/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "神",
+      "friendship": "放電 （無） 副友情 SS短縮弾 （無）",
+      "ss": "ふれた仲間のパワーを一定期間アップ 16+4ターン",
+      "rarity": 6,
+      "hp": 18257,
+      "attack": 19505,
+      "speed": 291.4,
+      "gaugeAbilities": [
+        "回復M 状態異常回復"
+      ]
+    },
+    {
       "id": "5337",
       "name": "西施",
       "attribute": "木",
@@ -426,15 +570,48 @@
       ]
     },
     {
+      "id": "5363",
+      "name": "プルーン",
+      "attribute": "闇",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5363.webp",
+      "source": "https://game.technophere.com/monst/char/5363/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "獣",
+      "friendship": "ワンウェイレーザーL （闇）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15657,
+      "attack": 14969,
+      "speed": 269.77
+    },
+    {
       "id": "5364",
       "name": "プルーン",
       "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5363/#f5364",
+      "abilities": [
+        "アンチ重力バリア",
+        "回復"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5364.webp",
+      "source": "https://game.technophere.com/monst/char/5363/",
       "evolution": "進化",
       "type": "貫通",
       "style": "バランス",
-      "race": "獣"
+      "race": "獣",
+      "friendship": "ツインワンウェイレーザーEL （闇）",
+      "ss": "ふれた仲間の友情コンボ威力を一定期間アップ 16ターン",
+      "rarity": 6,
+      "hp": 18349,
+      "attack": 17294,
+      "speed": 258.93,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
     },
     {
       "id": "5366",
@@ -784,12 +961,29 @@
       "id": "5436",
       "name": "ロイゼ",
       "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/415/#f5436",
+      "abilities": [
+        "飛行",
+        "超レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5436.webp",
+      "source": "https://game.technophere.com/monst/char/415/",
       "evolution": "獣神化・改",
       "type": "反射",
       "style": "超バランス",
-      "race": "聖騎士"
+      "race": "聖騎士",
+      "friendship": "ツイン反射レーザーEL4 （光） 副友情 四反射分裂弾 （木）",
+      "ss": "敵にふれる毎に光輝く刃を周囲に放つ 12+12ターン",
+      "rarity": 6,
+      "hp": 23197,
+      "attack": 21070,
+      "speed": 300.3,
+      "gaugeAbilities": [
+        "アンチ減速壁"
+      ],
+      "connectAbilities": [
+        "超アンチワープ",
+        "幻獣キラーL 条件: 聖騎士以外が2体以上／合計ラック100以上"
+      ]
     },
     {
       "id": "5437",
@@ -2485,105 +2679,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "十刃"
-    },
-    {
-      "id": "5780",
-      "name": "平子真子",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5780/#f5780",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "仮面の軍勢"
-    },
-    {
-      "id": "5782",
-      "name": "藍染惣右介",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4064/#f5782",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "死神"
-    },
-    {
-      "id": "5783",
-      "name": "フレアミス",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5438/#f5783",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "神"
-    },
-    {
-      "id": "5785",
-      "name": "香り立つ幸福の妄想乙女 紫式部",
-      "attribute": "闇",
-      "abilities": [
-        "アンチダメージウォール",
-        "超マインスイーパーM",
-        "光属性キラー 光属性耐性"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5785.webp",
-      "source": "https://game.technophere.com/monst/char/2694/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "魔人",
-      "friendship": "攻スピアップ （無） 副友情 超強エナジーバースト6 （無）",
-      "ss": "スピードとパワーがアップ＆ふれた敵の攻撃ターンを増加させる 24+4ターン",
-      "rarity": 6,
-      "hp": 21172,
-      "attack": 36128,
-      "speed": 257
-    },
-    {
-      "id": "5793",
-      "name": "アルパキャーノ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5792/#f5793",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "獣"
-    },
-    {
-      "id": "5795",
-      "name": "ワラビッカ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5794/#f5795",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "獣"
-    },
-    {
-      "id": "5798",
-      "name": "ヌビルベックス",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5796/#f5798",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "魔族"
-    },
-    {
-      "id": "5800",
-      "name": "ダウト",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5799/#f5800",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "幻妖"
     }
   ]
 }

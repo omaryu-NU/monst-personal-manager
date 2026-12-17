@@ -2,6 +2,61 @@
   "version": 1,
   "characters": [
     {
+      "id": "2229",
+      "name": "ポコアポコ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2228/#f2229",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
+      "id": "2231",
+      "name": "ドヴォルザーク",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2230/#f2231",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ロボット"
+    },
+    {
+      "id": "2233",
+      "name": "コンブリオ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2232/#f2233",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "獣"
+    },
+    {
+      "id": "2238",
+      "name": "バースデー",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2237/#f2238",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "妖精"
+    },
+    {
+      "id": "2244",
+      "name": "カースルーム",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2244/#f2244",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔族"
+    },
+    {
       "id": "2246",
       "name": "風鈴",
       "attribute": "火",
@@ -3225,113 +3280,6 @@
       "hp": 14607,
       "attack": 11513,
       "speed": 238.93
-    },
-    {
-      "id": "2718",
-      "name": "バルボッサ",
-      "attribute": "闇",
-      "abilities": [
-        "光属性耐性"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2718.webp",
-      "source": "https://game.technophere.com/monst/char/2717/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "超爆発 （無）",
-      "ss": "ふれた敵にメテオで追い討ち 30ターン",
-      "rarity": 6,
-      "hp": 17840,
-      "attack": 14918,
-      "speed": 215.73,
-      "gaugeAbilities": [
-        "アンチ重力バリア"
-      ]
-    },
-    {
-      "id": "2719",
-      "name": "ゴーストシャーク",
-      "attribute": "水",
-      "abilities": [
-        "アンチダメージウォール",
-        "アンチウィンド"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2719.webp",
-      "source": "https://game.technophere.com/monst/char/2719/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族",
-      "friendship": "超強ロックオン衝撃波6 （無）",
-      "ss": "自身のスピードとパワーがアップ 16ターン",
-      "rarity": 5,
-      "hp": 10267,
-      "attack": 10889,
-      "speed": 216.67
-    },
-    {
-      "id": "2720",
-      "name": "サラザール",
-      "attribute": "闇",
-      "abilities": [
-        "アンチワープ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2720.webp",
-      "source": "https://game.technophere.com/monst/char/2720/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "超強反射拡散弾EL3 （闇）",
-      "ss": "自身のスピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 14915,
-      "attack": 13633,
-      "speed": 305.57
-    },
-    {
-      "id": "2721",
-      "name": "サラザール",
-      "attribute": "闇",
-      "abilities": [
-        "アンチワープ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2721.webp",
-      "source": "https://game.technophere.com/monst/char/2720/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族",
-      "friendship": "超強反射拡散弾EL3 （闇）",
-      "ss": "ふれた最初の敵で爆発し、周囲の敵を巻き込み大ダメージ 20ターン",
-      "rarity": 6,
-      "hp": 18387,
-      "attack": 15429,
-      "speed": 250.9,
-      "gaugeAbilities": [
-        "アンチブロック"
-      ]
-    },
-    {
-      "id": "2722",
-      "name": "ノストラダムス",
-      "attribute": "水",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2722.webp",
-      "source": "https://game.technophere.com/monst/char/2722/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "トライブパルス （無）",
-      "ss": "自身のスピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 13612,
-      "attack": 17337,
-      "speed": 238.7
     }
   ]
 }

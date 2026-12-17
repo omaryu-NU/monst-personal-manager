@@ -2,6 +2,74 @@
   "version": 1,
   "characters": [
     {
+      "id": "946",
+      "name": "ミギー",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/946/#f946",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "魔族"
+    },
+    {
+      "id": "947",
+      "name": "ストライクJr.",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/537/#f947",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神"
+    },
+    {
+      "id": "948",
+      "name": "黄金の魔術師 マーリン",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/948.webp",
+      "source": "https://game.technophere.com/monst/char/286/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "魔王",
+      "friendship": "十字レーザーL （木） 副友情 貫通ホーミング4 （光）",
+      "ss": "ヒットしたボスの弱点を全て出現させる 25ターン",
+      "rarity": 6,
+      "hp": 18035,
+      "attack": 16822,
+      "speed": 259.23,
+      "gaugeAbilities": [
+        "回復"
+      ]
+    },
+    {
+      "id": "949",
+      "name": "円卓の騎士ランスロット",
+      "attribute": "水",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/949.webp",
+      "source": "https://game.technophere.com/monst/char/284/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "聖騎士",
+      "friendship": "貫通拡散弾EL3 （水） 副友情 ワンウェイレーザーM （光）",
+      "ss": "貫通タイプになり、敵を貫く 18ターン",
+      "rarity": 6,
+      "hp": 20155,
+      "attack": 19928,
+      "speed": 328.07,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
+    },
+    {
       "id": "950",
       "name": "円卓の騎士ランスロットX",
       "attribute": "火",
@@ -2289,50 +2357,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "魔族"
-    },
-    {
-      "id": "1589",
-      "name": "フェンリルX",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1588/#f1589",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "幻獣"
-    },
-    {
-      "id": "1604",
-      "name": "ヴァンパイニャ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1602/#f1604",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "神"
-    },
-    {
-      "id": "1606",
-      "name": "ミスターホラー",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1605/#f1606",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "1609",
-      "name": "腐乱犬ビリー",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1607/#f1609",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "ロボット"
     }
   ]
 }

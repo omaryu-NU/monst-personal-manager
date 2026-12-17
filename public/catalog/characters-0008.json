@@ -2,6 +2,83 @@
   "version": 1,
   "characters": [
     {
+      "id": "3778",
+      "name": "アラミタマ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3777/#f3778",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "魔人"
+    },
+    {
+      "id": "3780",
+      "name": "銀だこオラゴン18",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3779/#f3780",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "ドラゴン"
+    },
+    {
+      "id": "3791",
+      "name": "デイモス",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3790/#f3791",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "ロボット"
+    },
+    {
+      "id": "3793",
+      "name": "エロース",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3792/#f3793",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "神"
+    },
+    {
+      "id": "3796",
+      "name": "エレボス",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3794/#f3796",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔王"
+    },
+    {
+      "id": "3798",
+      "name": "フォボス",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3797/#f3798",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "神"
+    },
+    {
+      "id": "3800",
+      "name": "才飛",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3799/#f3800",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
       "id": "3810",
       "name": "タコタコブラザーズ",
       "attribute": "火",
@@ -2221,83 +2298,6 @@
       "type": "貫通",
       "style": "スピード",
       "race": "キメラアント"
-    },
-    {
-      "id": "4451",
-      "name": "レイザー",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4450/#f4451",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "亜人"
-    },
-    {
-      "id": "4452",
-      "name": "メルエム",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3020/#f4452",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "キメラアント"
-    },
-    {
-      "id": "4453",
-      "name": "ゴン＆キルア",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4453/#f4453",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "4465",
-      "name": "銀ぺん組",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4464/#f4465",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "鳥"
-    },
-    {
-      "id": "4467",
-      "name": "カマクライアン",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4466/#f4467",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "ロボット"
-    },
-    {
-      "id": "4469",
-      "name": "うどん狸",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4468/#f4469",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "獣"
-    },
-    {
-      "id": "4475",
-      "name": "真アマテラス",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4474/#f4475",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "神"
     }
   ]
 }

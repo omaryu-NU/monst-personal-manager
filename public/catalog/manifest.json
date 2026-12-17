@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-17T05:53:29.939793+00:00",
+  "generatedAt": "2026-12-17T13:05:36.005205+00:00",
   "source": "https://game.technophere.com/monst/characters/",
-  "count": 4546,
+  "count": 4554,
   "chunks": [
     {
       "path": "characters-0001.json",
@@ -94,16 +94,16 @@
     },
     {
       "path": "characters-0023.json",
-      "count": 146
+      "count": 154
     }
   ],
   "scan": {
     "pages": [
       1,
-      17,
-      18,
-      19,
-      20
+      21,
+      22,
+      23,
+      24
     ],
     "warnings": []
   },
@@ -164,10 +164,10 @@
     "listingPagesVisited": 50,
     "listingPagesRemaining": 0,
     "profileVerifiedThisRun": 5,
-    "formsExtractedThisRun": 8,
+    "formsExtractedThisRun": 13,
     "familiesDiscovered": 3943,
-    "familiesVerified": 512,
-    "familiesRemaining": 3431,
+    "familiesVerified": 517,
+    "familiesRemaining": 3426,
     "profilesAttemptedThisRun": 5,
     "detailRefreshSelectedThisRun": 0,
     "detailRefreshAttemptedThisRun": 0,
@@ -177,9 +177,9 @@
     "unmatchedRepresentativeProfilesThisRun": 0,
     "incompleteFormSectionsThisRun": 0,
     "rateLimited": false,
-    "imagesPresent": 1154,
-    "abilitiesPresent": 1099,
-    "representativeRecords": 4546,
+    "imagesPresent": 1167,
+    "abilitiesPresent": 1112,
+    "representativeRecords": 4554,
     "complete": false
   }
 }
