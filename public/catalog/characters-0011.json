@@ -2,6 +2,51 @@
   "version": 1,
   "characters": [
     {
+      "id": "5320",
+      "name": "ヴィザ",
+      "attribute": "木",
+      "abilities": [
+        "アンチ減速壁",
+        "リジェネ（ラック）"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5320.webp",
+      "source": "https://game.technophere.com/monst/char/5319/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "近界民",
+      "friendship": "長薙ぎ払い （木）",
+      "ss": "スピードとパワーがアップ＆停止後に周囲の敵を「星の杖」で攻撃 18ターン",
+      "rarity": 6,
+      "hp": 18630,
+      "attack": 18661,
+      "speed": 245.93,
+      "gaugeAbilities": [
+        "超アンチワープ（ラック）",
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "5321",
+      "name": "ヒュース",
+      "attribute": "光",
+      "abilities": [
+        "アンチダメージウォール",
+        "レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5321.webp",
+      "source": "https://game.technophere.com/monst/char/5321/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "friendship": "クロススティンガー （光）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 13887,
+      "attack": 17405,
+      "speed": 229.87
+    },
+    {
       "id": "5322",
       "name": "アフトクラトル ヒュース",
       "attribute": "光",
@@ -846,23 +891,50 @@
       "id": "5377",
       "name": "六道りんね",
       "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5377/#f5377",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5377.webp",
+      "source": "https://game.technophere.com/monst/char/5377/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "衛星弾4 （光）",
+      "ss": "スピードとパワーがアップ＆アイテムが1段階成長 20ターン",
+      "rarity": 6,
+      "hp": 18238,
+      "attack": 16543,
+      "speed": 258.83,
+      "gaugeAbilities": [
+        "アンチワープ",
+        "連撃キラー"
+      ]
     },
     {
       "id": "5378",
       "name": "殺生丸",
       "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5378/#f5378",
+      "abilities": [
+        "マインスイーパー",
+        "亜人キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5378.webp",
+      "source": "https://game.technophere.com/monst/char/5378/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "長薙ぎ払い （闇）",
+      "ss": "貫通タイプになり、ふれた敵で爆発し、周囲の敵を巻き込み大ダメージ 24ターン",
+      "rarity": 6,
+      "hp": 17890,
+      "attack": 17685,
+      "speed": 257.1,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "SSターン短縮"
+      ]
     },
     {
       "id": "5393",
@@ -2731,28 +2803,6 @@
       "evolution": "獣神化",
       "type": "貫通",
       "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "5766",
-      "name": "石田雨竜",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5765/#f5766",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "5768",
-      "name": "茶渡泰虎",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5767/#f5768",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
       "race": "亜人"
     }
   ]

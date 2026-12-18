@@ -2,6 +2,30 @@
   "version": 1,
   "characters": [
     {
+      "id": "2715",
+      "name": "金のジャックスパロウ",
+      "attribute": "光",
+      "abilities": [
+        "マインスイーパー",
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2715.webp",
+      "source": "https://game.technophere.com/monst/char/2713/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "反射クロスレーザーL （光）",
+      "ss": "自身のスピードがUP＆SS時のみ有効なアイテムが出現 18ターン",
+      "rarity": 6,
+      "hp": 20675,
+      "attack": 17505,
+      "speed": 236.8,
+      "gaugeAbilities": [
+        "SSターン短縮"
+      ]
+    },
+    {
       "id": "2716",
       "name": "ジャックスパロウ",
       "attribute": "光",
@@ -3480,15 +3504,47 @@
       ]
     },
     {
+      "id": "2895",
+      "name": "ジェリコ",
+      "attribute": "水",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2895.webp",
+      "source": "https://game.technophere.com/monst/char/2895/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "race": "聖騎士",
+      "friendship": "斬撃 （無）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 7318,
+      "attack": 8645,
+      "speed": 266.13
+    },
+    {
       "id": "2896",
       "name": "ジェリコ",
       "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2895/#f2896",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2896.webp",
+      "source": "https://game.technophere.com/monst/char/2895/",
       "evolution": "進化",
       "type": "反射",
       "style": "スピード",
-      "race": "聖騎士"
+      "race": "聖騎士",
+      "friendship": "斬撃 （無）",
+      "ss": "ふれた最初の敵に神速之十閃を放つ 22ターン",
+      "rarity": 5,
+      "hp": 12809,
+      "attack": 9113,
+      "speed": 311.03,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
     },
     {
       "id": "2898",
@@ -3908,28 +3964,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "亜人"
-    },
-    {
-      "id": "3027",
-      "name": "クロロ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3026/#f3027",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "3041",
-      "name": "グラフィティG",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3040/#f3041",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔族"
     }
   ]
 }

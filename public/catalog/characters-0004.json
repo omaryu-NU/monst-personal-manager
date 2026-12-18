@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "1580",
+      "name": "月兎",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1579/#f1580",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "幻獣"
+    },
+    {
       "id": "1584",
       "name": "エナ",
       "attribute": "火",
@@ -2348,30 +2359,6 @@
       "speed": 374,
       "gaugeAbilities": [
         "光属性キラー"
-      ]
-    },
-    {
-      "id": "2210",
-      "name": "漆黒の蝕 トータル・エクリプス",
-      "attribute": "闇",
-      "abilities": [
-        "アンチダメージウォール",
-        "光属性耐性"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2210.webp",
-      "source": "https://game.technophere.com/monst/char/268/",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "コスモ",
-      "friendship": "全敵ロックオン衝撃波3 （闇） 副友情 スピードアップ （無）",
-      "ss": "DWにふれる度に自身のパワーがアップ 18+4ターン",
-      "rarity": 6,
-      "hp": 19035,
-      "attack": 26898,
-      "speed": 169.3,
-      "gaugeAbilities": [
-        "アンチワープ"
       ]
     }
   ]

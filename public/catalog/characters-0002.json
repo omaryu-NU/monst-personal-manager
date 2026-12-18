@@ -937,15 +937,44 @@
       "speed": 279.67
     },
     {
+      "id": "421",
+      "name": "ドガフィール",
+      "attribute": "水",
+      "abilities": [
+        "魔族キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/421.webp",
+      "source": "https://game.technophere.com/monst/char/421/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "race": "幻獣",
+      "friendship": "白爆発S （無）",
+      "ss": "ふれた最初の敵で爆発し、周囲の敵を巻き込み大ダメージ 18ターン",
+      "rarity": 4,
+      "hp": 8950,
+      "attack": 12628,
+      "speed": 102.6
+    },
+    {
       "id": "422",
       "name": "ドガフィール",
       "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/421/#f422",
+      "abilities": [
+        "魔族キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/422.webp",
+      "source": "https://game.technophere.com/monst/char/421/",
       "evolution": "進化",
       "type": "反射",
       "style": "パワー",
-      "race": "幻獣"
+      "race": "幻獣",
+      "friendship": "白爆発M （無）",
+      "ss": "ふれた最初の敵で爆発し、周囲の敵を巻き込み大ダメージ 20ターン",
+      "rarity": 5,
+      "hp": 15331,
+      "attack": 22351,
+      "speed": 113.23
     },
     {
       "id": "424",
@@ -2741,17 +2770,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "魔族"
-    },
-    {
-      "id": "941",
-      "name": "ベヒーモス",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/939/#f941",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "幻獣"
     }
   ]
 }

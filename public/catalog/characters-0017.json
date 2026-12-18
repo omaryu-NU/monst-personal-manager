@@ -2,6 +2,58 @@
   "version": 1,
   "characters": [
     {
+      "id": "7573",
+      "name": "シン",
+      "attribute": "闇",
+      "abilities": [
+        "超マインスイーパーM",
+        "アンチ転送壁",
+        "全属性耐性 無属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7573.webp",
+      "source": "https://game.technophere.com/monst/char/7572/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ロボット",
+      "friendship": "ツインインボリュートスフィア （闇） 副友情 防スピアップ （無）",
+      "ss": "分身して駆け回る＆停止後に近くの敵を攻撃 16+8ターン",
+      "rarity": 6,
+      "hp": 16481,
+      "attack": 23772,
+      "speed": 360.1,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "全属性キラー SSターン短縮"
+      ]
+    },
+    {
+      "id": "7574",
+      "name": "ムウ",
+      "attribute": "光",
+      "abilities": [
+        "超マインスイーパーL",
+        "アンチ魔法陣",
+        "超レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7574.webp",
+      "source": "https://game.technophere.com/monst/char/7574/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ロボット",
+      "friendship": "超強ラウンドスパーク （光） 副友情 超強グロウスフィア （無）",
+      "ss": "スピードとパワーがアップ＆一定期間、味方をかばう 16+8ターン",
+      "rarity": 6,
+      "hp": 20894,
+      "attack": 22652,
+      "speed": 279.73,
+      "gaugeAbilities": [
+        "超アンチ減速壁",
+        "カウンターキラー"
+      ]
+    },
+    {
       "id": "7575",
       "name": "シュラ",
       "attribute": "火",
@@ -2495,15 +2547,49 @@
       "race": "サムライ"
     },
     {
+      "id": "7739",
+      "name": "異界の鳥人 セイレーン",
+      "attribute": "火",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7739.webp",
+      "source": "https://game.technophere.com/monst/char/7739/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "鳥",
+      "friendship": "超強拡大爆破弾 （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 22621,
+      "attack": 25507,
+      "speed": 398.03
+    },
+    {
       "id": "7740",
       "name": "火セイレーン",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7739/#f7740",
+      "abilities": [
+        "アンチダメージウォール",
+        "マインスイーパーM",
+        "木属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7740.webp",
+      "source": "https://game.technophere.com/monst/char/7739/",
       "evolution": "進化",
       "type": "貫通",
       "style": "スピード",
-      "race": "鳥"
+      "race": "鳥",
+      "friendship": "超強拡大爆破弾 （無）",
+      "ss": "スピードとパワーがアップ＆停止後に一定期間、友情ビットを展開 16ターン",
+      "rarity": 6,
+      "hp": 20551,
+      "attack": 17687,
+      "speed": 367.17,
+      "gaugeAbilities": [
+        "アンチ減速壁"
+      ]
     },
     {
       "id": "7742",
@@ -3306,39 +3392,6 @@
       "type": "反射",
       "style": "超砲撃",
       "race": "亜人"
-    },
-    {
-      "id": "7861",
-      "name": "マナ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3086/#f7861",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "聖騎士"
-    },
-    {
-      "id": "7863",
-      "name": "マナ（新春）",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3814/#f7863",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "聖騎士"
-    },
-    {
-      "id": "7864",
-      "name": "マナMV",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3645/#f7864",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超砲撃",
-      "race": "聖騎士"
     }
   ]
 }

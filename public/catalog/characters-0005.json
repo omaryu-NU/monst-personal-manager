@@ -2,6 +2,30 @@
   "version": 1,
   "characters": [
     {
+      "id": "2210",
+      "name": "漆黒の蝕 トータル・エクリプス",
+      "attribute": "闇",
+      "abilities": [
+        "アンチダメージウォール",
+        "光属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2210.webp",
+      "source": "https://game.technophere.com/monst/char/268/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "コスモ",
+      "friendship": "全敵ロックオン衝撃波3 （闇） 副友情 スピードアップ （無）",
+      "ss": "DWにふれる度に自身のパワーがアップ 18+4ターン",
+      "rarity": 6,
+      "hp": 19035,
+      "attack": 26898,
+      "speed": 169.3,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
+    },
+    {
       "id": "2224",
       "name": "滝廉太郎",
       "attribute": "火",
@@ -3220,30 +3244,6 @@
         "アンチウィンド"
       ],
       "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2714.webp",
-      "source": "https://game.technophere.com/monst/char/2713/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "反射クロスレーザーL （光）",
-      "ss": "自身のスピードがUP＆SS時のみ有効なアイテムが出現 18ターン",
-      "rarity": 6,
-      "hp": 20675,
-      "attack": 17505,
-      "speed": 236.8,
-      "gaugeAbilities": [
-        "SSターン短縮"
-      ]
-    },
-    {
-      "id": "2715",
-      "name": "金のジャックスパロウ",
-      "attribute": "光",
-      "abilities": [
-        "マインスイーパー",
-        "アンチウィンド"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2715.webp",
       "source": "https://game.technophere.com/monst/char/2713/",
       "evolution": "進化",
       "type": "反射",

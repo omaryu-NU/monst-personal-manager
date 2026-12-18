@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "941",
+      "name": "ベヒーモス",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/939/#f941",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "幻獣"
+    },
+    {
       "id": "943",
       "name": "ゴーレム",
       "attribute": "闇",
@@ -2346,17 +2357,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "妖精"
-    },
-    {
-      "id": "1580",
-      "name": "月兎",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1579/#f1580",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "幻獣"
     }
   ]
 }
