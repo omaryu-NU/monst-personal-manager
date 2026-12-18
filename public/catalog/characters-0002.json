@@ -1199,15 +1199,44 @@
       "speed": 254.5
     },
     {
+      "id": "435",
+      "name": "キリンAS",
+      "attribute": "木",
+      "abilities": [
+        "魔王キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/435.webp",
+      "source": "https://game.technophere.com/monst/char/435/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "race": "ドラゴン",
+      "friendship": "白爆発S （無）",
+      "ss": "ふれた敵に雷で追い討ち 25ターン",
+      "rarity": 4,
+      "hp": 7732,
+      "attack": 10354,
+      "speed": 138.17
+    },
+    {
       "id": "436",
       "name": "キリンAS",
       "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/435/#f436",
+      "abilities": [
+        "魔王キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/436.webp",
+      "source": "https://game.technophere.com/monst/char/435/",
       "evolution": "進化",
       "type": "反射",
       "style": "パワー",
-      "race": "ドラゴン"
+      "race": "ドラゴン",
+      "friendship": "白爆発M （無）",
+      "ss": "ふれた敵に雷で追い討ち 28ターン",
+      "rarity": 5,
+      "hp": 13246,
+      "attack": 18327,
+      "speed": 152.47
     },
     {
       "id": "446",
@@ -2830,17 +2859,6 @@
       "abilities": [],
       "source": "https://game.technophere.com/monst/char/648/#f924",
       "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "怪獣"
-    },
-    {
-      "id": "926",
-      "name": "ビオランテ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/925/#f926",
-      "evolution": "進化",
       "type": "反射",
       "style": "バランス",
       "race": "怪獣"

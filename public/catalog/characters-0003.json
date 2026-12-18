@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "926",
+      "name": "ビオランテ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/925/#f926",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "怪獣"
+    },
+    {
       "id": "928",
       "name": "バトラ",
       "attribute": "闇",
@@ -2346,17 +2357,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "神"
-    },
-    {
-      "id": "1565",
-      "name": "ファフニール",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1564/#f1565",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔族"
     }
   ]
 }

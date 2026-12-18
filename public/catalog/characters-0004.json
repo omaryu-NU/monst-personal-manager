@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "1565",
+      "name": "ファフニール",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1564/#f1565",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔族"
+    },
+    {
       "id": "1570",
       "name": "ドラゴンフライ",
       "attribute": "火",
@@ -2336,17 +2347,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "魔族"
-    },
-    {
-      "id": "2198",
-      "name": "祭ぬらりひょん",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2198/#f2198",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔王"
     }
   ]
 }

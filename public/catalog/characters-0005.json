@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "2198",
+      "name": "祭ぬらりひょん",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2198/#f2198",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔王"
+    },
+    {
       "id": "2199",
       "name": "祭天狗",
       "attribute": "木",
@@ -3206,27 +3217,6 @@
       "hp": 9748,
       "attack": 9045,
       "speed": 208.6
-    },
-    {
-      "id": "2710",
-      "name": "カリーナスミス",
-      "attribute": "水",
-      "abilities": [
-        "アンチワープ",
-        "幻獣キラー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2710.webp",
-      "source": "https://game.technophere.com/monst/char/2709/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人",
-      "friendship": "三反射分裂弾 （水）",
-      "ss": "自身のスピードがアップ 18ターン",
-      "rarity": 5,
-      "hp": 5568,
-      "attack": 6122,
-      "speed": 178.53
     }
   ]
 }
