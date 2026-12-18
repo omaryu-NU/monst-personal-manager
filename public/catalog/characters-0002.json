@@ -977,15 +977,44 @@
       "speed": 113.23
     },
     {
+      "id": "423",
+      "name": "ガッチェス",
+      "attribute": "木",
+      "abilities": [
+        "亜人キラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/423.webp",
+      "source": "https://game.technophere.com/monst/char/423/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "幻獣",
+      "friendship": "拡散弾EL3 （木）",
+      "ss": "ふれた最初の敵を乱打し、咆哮レーザーで追い討ち 12ターン",
+      "rarity": 5,
+      "hp": 15834,
+      "attack": 18226,
+      "speed": 254.47
+    },
+    {
       "id": "424",
       "name": "ガッチェス",
       "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/423/#f424",
+      "abilities": [
+        "亜人キラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/424.webp",
+      "source": "https://game.technophere.com/monst/char/423/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "幻獣"
+      "race": "幻獣",
+      "friendship": "拡散弾EL3 （木）",
+      "ss": "ふれた最初の敵を乱打し、咆哮レーザーで追い討ち 14ターン",
+      "rarity": 6,
+      "hp": 20959,
+      "attack": 25696,
+      "speed": 232.6
     },
     {
       "id": "426",
@@ -2759,17 +2788,6 @@
       "type": "貫通",
       "style": "パワー",
       "race": "魔人"
-    },
-    {
-      "id": "938",
-      "name": "メデューサ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/936/#f938",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
     }
   ]
 }

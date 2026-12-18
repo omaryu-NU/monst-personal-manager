@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "5318",
+      "name": "ハイレイン",
+      "attribute": "水",
+      "abilities": [
+        "アンチ魔法陣",
+        "魔族キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5318.webp",
+      "source": "https://game.technophere.com/monst/char/5317/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "近界民",
+      "friendship": "反射クロスレーザーEL （水）",
+      "ss": "スピードとパワガーアップ＆すべての敵に「卵の冠」で攻撃 20ターン",
+      "rarity": 6,
+      "hp": 18866,
+      "attack": 17670,
+      "speed": 268.53,
+      "gaugeAbilities": [
+        "アンチワープ",
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "5319",
+      "name": "ヴィザ",
+      "attribute": "木",
+      "abilities": [
+        "アンチ減速壁"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5319.webp",
+      "source": "https://game.technophere.com/monst/char/5319/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "friendship": "長薙ぎ払い （木）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15444,
+      "attack": 11487,
+      "speed": 262.97
+    },
+    {
       "id": "5320",
       "name": "ヴィザ",
       "attribute": "木",
@@ -934,6 +978,31 @@
       "gaugeAbilities": [
         "アンチブロック",
         "SSターン短縮"
+      ]
+    },
+    {
+      "id": "5380",
+      "name": "運命の車輪を司る女神 フォルトゥナ",
+      "attribute": "火",
+      "abilities": [
+        "マインスイーパーL",
+        "SSターンアクセル"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5380.webp",
+      "source": "https://game.technophere.com/monst/char/5379/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "神",
+      "friendship": "超絶斬撃 （無） 副友情 ウォールボム （無）",
+      "ss": "最初にふれた壁にスピードアップウォールを張る 16+8ターン",
+      "rarity": 6,
+      "hp": 17464,
+      "attack": 19214,
+      "speed": 431.7,
+      "gaugeAbilities": [
+        "アンチ減速壁",
+        "SSターンチャージ"
       ]
     },
     {
@@ -2771,39 +2840,6 @@
       "type": "反射",
       "style": "超バランス",
       "race": "死神"
-    },
-    {
-      "id": "5760",
-      "name": "浦原喜助",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5759/#f5760",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "死神"
-    },
-    {
-      "id": "5762",
-      "name": "松本乱菊",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5761/#f5762",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "死神"
-    },
-    {
-      "id": "5764",
-      "name": "井上織姫",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5763/#f5764",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
     }
   ]
 }

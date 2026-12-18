@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "938",
+      "name": "メデューサ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/936/#f938",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔族"
+    },
+    {
       "id": "941",
       "name": "ベヒーモス",
       "attribute": "光",
@@ -2343,17 +2354,6 @@
       "abilities": [],
       "source": "https://game.technophere.com/monst/char/1574/#f1575",
       "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "妖精"
-    },
-    {
-      "id": "1578",
-      "name": "ノッコ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1576/#f1578",
-      "evolution": "神化",
       "type": "反射",
       "style": "バランス",
       "race": "妖精"

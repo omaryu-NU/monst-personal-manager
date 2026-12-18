@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "1578",
+      "name": "ノッコ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1576/#f1578",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "妖精"
+    },
+    {
       "id": "1580",
       "name": "月兎",
       "attribute": "闇",
@@ -2336,30 +2347,6 @@
       "type": "貫通",
       "style": "スピード",
       "race": "魔人"
-    },
-    {
-      "id": "2209",
-      "name": "星海の機巧戦姫 ナナミ",
-      "attribute": "水",
-      "abilities": [
-        "アンチ重力バリア",
-        "SSターンアクセル"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2209.webp",
-      "source": "https://game.technophere.com/monst/char/326/",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "ロボット",
-      "friendship": "超強ブレス （水） 副友情 中距離拡散弾9 （闇）",
-      "ss": "ふれた敵すべてを、ふっとばす 16+4ターン",
-      "rarity": 6,
-      "hp": 18873,
-      "attack": 17904,
-      "speed": 374,
-      "gaugeAbilities": [
-        "光属性キラー"
-      ]
     }
   ]
 }

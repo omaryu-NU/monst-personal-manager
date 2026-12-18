@@ -2,6 +2,28 @@
   "version": 1,
   "characters": [
     {
+      "id": "3023",
+      "name": "ヒソカ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3022/#f3023",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "3025",
+      "name": "フェイタン",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3024/#f3025",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
       "id": "3027",
       "name": "クロロ",
       "attribute": "闇",
@@ -2250,28 +2272,6 @@
       "evolution": "進化",
       "type": "貫通",
       "style": "バランス",
-      "race": "鉱物"
-    },
-    {
-      "id": "3734",
-      "name": "クンツァイト",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3733/#f3734",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "鉱物"
-    },
-    {
-      "id": "3736",
-      "name": "クインベリル",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3735/#f3736",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
       "race": "鉱物"
     }
   ]
