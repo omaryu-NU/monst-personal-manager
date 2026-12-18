@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "2712",
+      "name": "ウィルターナー",
+      "attribute": "木",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2712.webp",
+      "source": "https://game.technophere.com/monst/char/2711/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "魔族",
+      "friendship": "十字レーザーL （木）",
+      "ss": "自身のスピードとパワーがアップ＆ブロックを無効化する 16ターン",
+      "rarity": 6,
+      "hp": 16635,
+      "attack": 14390,
+      "speed": 278.87,
+      "gaugeAbilities": [
+        "回復S"
+      ]
+    },
+    {
+      "id": "2713",
+      "name": "ジャックスパロウ",
+      "attribute": "光",
+      "abilities": [
+        "マインスイーパー",
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2713.webp",
+      "source": "https://game.technophere.com/monst/char/2713/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "反射クロスレーザーM （光）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15802,
+      "attack": 16824,
+      "speed": 254.2
+    },
+    {
       "id": "2714",
       "name": "孤高の海賊 ジャックスパロウ",
       "attribute": "光",
@@ -3617,15 +3661,50 @@
       ]
     },
     {
+      "id": "2899",
+      "name": "ギルサンダー",
+      "attribute": "光",
+      "abilities": [
+        "アンチウィンド",
+        "魔族キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2899.webp",
+      "source": "https://game.technophere.com/monst/char/2899/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "race": "聖騎士",
+      "friendship": "落雷 （無）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 13418,
+      "attack": 14152,
+      "speed": 305.4
+    },
+    {
       "id": "2900",
       "name": "ギルサンダー",
       "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2899/#f2900",
+      "abilities": [
+        "アンチウィンド",
+        "魔族キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2900.webp",
+      "source": "https://game.technophere.com/monst/char/2899/",
       "evolution": "進化",
       "type": "反射",
       "style": "スピード",
-      "race": "聖騎士"
+      "race": "聖騎士",
+      "friendship": "超強落雷 （無）",
+      "ss": "貫通タイプになり、ふれた最初の敵に雷鳴斬を放ち敵を貫 24ターン",
+      "rarity": 6,
+      "hp": 17672,
+      "attack": 15435,
+      "speed": 300.7,
+      "gaugeAbilities": [
+        "アンチワープ",
+        "SSターン短縮"
+      ]
     },
     {
       "id": "2903",
@@ -3968,39 +4047,6 @@
       "type": "貫通",
       "style": "スピード",
       "race": "亜人"
-    },
-    {
-      "id": "3008",
-      "name": "レオリオ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3007/#f3008",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "3017",
-      "name": "マチ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3016/#f3017",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "3019",
-      "name": "ネフェルピトー",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3018/#f3019",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "キメラアント"
     }
   ]
 }

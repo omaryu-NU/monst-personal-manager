@@ -1017,26 +1017,86 @@
       "speed": 232.6
     },
     {
+      "id": "425",
+      "name": "アーバネルゼ",
+      "attribute": "光",
+      "abilities": [
+        "飛行",
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/425.webp",
+      "source": "https://game.technophere.com/monst/char/425/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "魔族",
+      "friendship": "拡散弾L2 （光）",
+      "ss": "ふれた最初の敵を乱打し、金色の羽弾で追い討ち 14ターン",
+      "rarity": 4,
+      "hp": 6551,
+      "attack": 6648,
+      "speed": 283.63
+    },
+    {
       "id": "426",
       "name": "アーバネルゼ",
       "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/425/#f426",
+      "abilities": [
+        "飛行",
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/426.webp",
+      "source": "https://game.technophere.com/monst/char/425/",
       "evolution": "進化",
       "type": "貫通",
       "style": "スピード",
-      "race": "魔族"
+      "race": "魔族",
+      "friendship": "拡散弾EL3 （光）",
+      "ss": "ふれた最初の敵を乱打し、金色の羽弾で追い討ち 15ターン",
+      "rarity": 5,
+      "hp": 11465,
+      "attack": 11634,
+      "speed": 331.33
+    },
+    {
+      "id": "427",
+      "name": "ビゼラー",
+      "attribute": "闇",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/427.webp",
+      "source": "https://game.technophere.com/monst/char/427/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "幻獣",
+      "friendship": "ホーミング12 （闇）",
+      "ss": "ふれた最初の敵を乱打し、噛み付いて敵をふっとばす 15ターン",
+      "rarity": 5,
+      "hp": 14950,
+      "attack": 17932,
+      "speed": 276.1
     },
     {
       "id": "428",
       "name": "ビゼラー",
       "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/427/#f428",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/428.webp",
+      "source": "https://game.technophere.com/monst/char/427/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "幻獣"
+      "race": "幻獣",
+      "friendship": "ホーミング18 （闇）",
+      "ss": "ふれた最初の敵を乱打し、噛み付いて敵をふっとばす 16ターン",
+      "rarity": 6,
+      "hp": 19562,
+      "attack": 25229,
+      "speed": 257.23
     },
     {
       "id": "431",
@@ -2766,28 +2826,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "怪獣"
-    },
-    {
-      "id": "933",
-      "name": "ゴブリン",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/932/#f933",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "妖精"
-    },
-    {
-      "id": "935",
-      "name": "シャークマン",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/934/#f935",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "魔人"
     }
   ]
 }

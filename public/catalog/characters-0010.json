@@ -2,6 +2,56 @@
   "version": 1,
   "characters": [
     {
+      "id": "5004",
+      "name": "天喰環",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5004/#f5004",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "5006",
+      "name": "増長天",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5005/#f5006",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神"
+    },
+    {
+      "id": "5007",
+      "name": "マーリン",
+      "attribute": "木",
+      "abilities": [
+        "アンチ減速壁",
+        "回復"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5007.webp",
+      "source": "https://game.technophere.com/monst/char/286/",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超砲撃",
+      "race": "魔王",
+      "friendship": "ツイン反射レーザーEL4 （木） 副友情 クロススティンガー （光）",
+      "ss": "ヒットした敵の弱点を全て出現させる 16+8ターン",
+      "rarity": 6,
+      "hp": 19226,
+      "attack": 17673,
+      "speed": 275.27,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ],
+      "connectAbilities": [
+        "アンチ重力バリア",
+        "SSターン短縮 条件: 攻撃力2.7万以上が2体以上／合計ラック100以上"
+      ]
+    },
+    {
       "id": "5008",
       "name": "マーリン（夏限定）",
       "attribute": "木",
@@ -3975,68 +4025,6 @@
         "アンチブロック",
         "カウンターキラー"
       ]
-    },
-    {
-      "id": "5315",
-      "name": "ランバネイン",
-      "attribute": "火",
-      "abilities": [
-        "マインスイーパー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5315.webp",
-      "source": "https://game.technophere.com/monst/char/5315/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "砲撃",
-      "friendship": "リワインドブラスター （火）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 4,
-      "hp": 7652,
-      "attack": 9592,
-      "speed": 248.7
-    },
-    {
-      "id": "5316",
-      "name": "ランバネイン",
-      "attribute": "火",
-      "abilities": [
-        "マインスイーパー",
-        "レーザーストップ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5316.webp",
-      "source": "https://game.technophere.com/monst/char/5315/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "近界民",
-      "friendship": "超強リワインドブラスター （火）",
-      "ss": "スピードとパワーがアップ＆すべての敵に「雷の羽」で攻撃 20ターン",
-      "rarity": 5,
-      "hp": 13262,
-      "attack": 11829,
-      "speed": 248.57,
-      "gaugeAbilities": [
-        "魔人キラー レーザーバリアキラー"
-      ]
-    },
-    {
-      "id": "5317",
-      "name": "ハイレイン",
-      "attribute": "水",
-      "abilities": [
-        "アンチ魔法陣"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5317.webp",
-      "source": "https://game.technophere.com/monst/char/5317/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "friendship": "反射クロスレーザーM （水）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 15476,
-      "attack": 16065,
-      "speed": 266.27
     }
   ]
 }

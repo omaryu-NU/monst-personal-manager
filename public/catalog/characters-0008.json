@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "3728",
+      "name": "ジェダイト",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3727/#f3728",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "鉱物"
+    },
+    {
+      "id": "3730",
+      "name": "ゾイサイト",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3729/#f3730",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "鉱物"
+    },
+    {
+      "id": "3732",
+      "name": "ネフライト",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3731/#f3732",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "鉱物"
+    },
+    {
       "id": "3734",
       "name": "クンツァイト",
       "attribute": "光",
@@ -2265,39 +2298,6 @@
       "connectAbilities": [
         "超アンチダメージウォール"
       ]
-    },
-    {
-      "id": "4428",
-      "name": "アンチテーゼ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4427/#f4428",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "幻妖"
-    },
-    {
-      "id": "4430",
-      "name": "ジン",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4429/#f4430",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "4432",
-      "name": "カイト",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4431/#f4432",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
     }
   ]
 }

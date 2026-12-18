@@ -2,6 +2,28 @@
   "version": 1,
   "characters": [
     {
+      "id": "933",
+      "name": "ゴブリン",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/932/#f933",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "妖精"
+    },
+    {
+      "id": "935",
+      "name": "シャークマン",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/934/#f935",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "魔人"
+    },
+    {
       "id": "938",
       "name": "メデューサ",
       "attribute": "木",
@@ -2335,28 +2357,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "ロボット"
-    },
-    {
-      "id": "1573",
-      "name": "秋刀竜",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1571/#f1573",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "ロボット"
-    },
-    {
-      "id": "1575",
-      "name": "伊賀栗之助",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1574/#f1575",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "妖精"
     }
   ]
 }
