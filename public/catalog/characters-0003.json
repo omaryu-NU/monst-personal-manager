@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "928",
+      "name": "バトラ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/927/#f928",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "怪獣"
+    },
+    {
       "id": "933",
       "name": "ゴブリン",
       "attribute": "火",
@@ -2346,17 +2357,6 @@
       "type": "反射",
       "style": "パワー",
       "race": "魔族"
-    },
-    {
-      "id": "1570",
-      "name": "ドラゴンフライ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1569/#f1570",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ロボット"
     }
   ]
 }

@@ -2,6 +2,26 @@
   "version": 1,
   "characters": [
     {
+      "id": "2711",
+      "name": "ウィルターナー",
+      "attribute": "木",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2711.webp",
+      "source": "https://game.technophere.com/monst/char/2711/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "十字レーザーM （木）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15287,
+      "attack": 11407,
+      "speed": 230.4
+    },
+    {
       "id": "2712",
       "name": "ウィルターナー",
       "attribute": "木",
@@ -3707,15 +3727,112 @@
       ]
     },
     {
+      "id": "2901",
+      "name": "ヘンドリクセン",
+      "attribute": "闇",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2901.webp",
+      "source": "https://game.technophere.com/monst/char/2901/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "聖騎士",
+      "friendship": "反射クロスレーザーM （闇）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 14166,
+      "attack": 15288,
+      "speed": 282.67
+    },
+    {
+      "id": "2902",
+      "name": "聖騎士長 ヘンドリクセン",
+      "attribute": "闇",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2902.webp",
+      "source": "https://game.technophere.com/monst/char/2901/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "反射クロスレーザーL （闇）",
+      "ss": "敵にバウンドする毎に、レーザーを放つ 24ターン",
+      "rarity": 6,
+      "hp": 18260,
+      "attack": 16689,
+      "speed": 247.83,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
+    },
+    {
       "id": "2903",
       "name": "ヘンドリクセン",
       "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2901/#f2903",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2903.webp",
+      "source": "https://game.technophere.com/monst/char/2901/",
       "evolution": "進化",
       "type": "貫通",
       "style": "バランス",
-      "race": "魔神"
+      "race": "神",
+      "friendship": "スターレーザーL （闇）",
+      "ss": "狙った方向に黒死を放ち、敵のHPに応じたダメージを与える 24ターン",
+      "rarity": 6,
+      "hp": 17813,
+      "attack": 16178,
+      "speed": 262.83,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
+    },
+    {
+      "id": "2904",
+      "name": "エリザベス&ホーク",
+      "attribute": "光",
+      "abilities": [],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2904.webp",
+      "source": "https://game.technophere.com/monst/char/2904/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "ウェーブ （無）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 13484,
+      "attack": 12328,
+      "speed": 247.27
+    },
+    {
+      "id": "2905",
+      "name": "王女エリザベス&喋る豚ホーク",
+      "attribute": "光",
+      "abilities": [
+        "アンチウィンド",
+        "回復S"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2905.webp",
+      "source": "https://game.technophere.com/monst/char/2904/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "ウェーブ （無）",
+      "ss": "自身のスピードとパワーがアップ＆停止時にHPを範囲回復 25ターン",
+      "rarity": 6,
+      "hp": 15179,
+      "attack": 12900,
+      "speed": 196.3,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
     },
     {
       "id": "2906",
@@ -3992,61 +4109,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "聖域の狩人"
-    },
-    {
-      "id": "2995",
-      "name": "マティーニ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2993/#f2995",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "2997",
-      "name": "バーボン軍曹",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2996/#f2997",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "亜人"
-    },
-    {
-      "id": "2999",
-      "name": "ソルティドッグ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2998/#f2999",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "獣"
-    },
-    {
-      "id": "3001",
-      "name": "ロゼ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3000/#f3001",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "3006",
-      "name": "ビスケ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3005/#f3006",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "亜人"
     }
   ]
 }

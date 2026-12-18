@@ -2,6 +2,83 @@
   "version": 1,
   "characters": [
     {
+      "id": "8166",
+      "name": "上条当麻",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8166/#f8166",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
+      "id": "8168",
+      "name": "フレンダ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8167/#f8168",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "8170",
+      "name": "木山春生",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8169/#f8170",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "8172",
+      "name": "ドッペルゲンガー",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8171/#f8172",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "ロボット"
+    },
+    {
+      "id": "8173",
+      "name": "麦野沈利",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8173/#f8173",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "8175",
+      "name": "警策看取",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8174/#f8175",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
+      "id": "8177",
+      "name": "絹旗最愛",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8176/#f8177",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
       "id": "8178",
       "name": "ミサカ妹",
       "attribute": "木",
@@ -516,12 +593,30 @@
       "id": "8246",
       "name": "ユノー",
       "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5383/#f8246",
+      "abilities": [
+        "超アンチウィンド",
+        "アンチ魔法陣",
+        "弱点キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8246.webp",
+      "source": "https://game.technophere.com/monst/char/5383/",
       "evolution": "獣神化・改",
       "type": "反射",
       "style": "超砲撃",
-      "race": "神"
+      "race": "神",
+      "friendship": "超絶分裂貫通衝撃波3 （光） 副友情 超絶拡大貫通ロックオン衝撃波 （無）",
+      "ss": "貫通タイプになり、スピードとパワーがアップ＆ショット前にアイテムが1段階成長 8+12ターン",
+      "rarity": 6,
+      "hp": 21605,
+      "attack": 21677,
+      "speed": 315.27,
+      "gaugeAbilities": [
+        "ダッシュ"
+      ],
+      "connectAbilities": [
+        "マインスイーパーL",
+        "魔族キラーL 幻妖キラーL 条件: 神以外が1体以上／砲撃型以外が1体以上"
+      ]
     },
     {
       "id": "8247",
@@ -2373,117 +2468,6 @@
       "evolution": "獣神化",
       "type": "貫通",
       "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "8485",
-      "name": "廣井きくり",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8484/#f8485",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "8486",
-      "name": "結束バンド",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8486/#f8486",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "8487",
-      "name": "スサノオ",
-      "attribute": "水",
-      "abilities": [
-        "超アンチダメージウォール",
-        "超アンチワープ",
-        "アンチ魔法陣",
-        "リジェネM"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8487.webp",
-      "source": "https://game.technophere.com/monst/char/193/",
-      "evolution": "真獣神化",
-      "type": "反射",
-      "style": "超スピード",
-      "race": "神",
-      "friendship": "超強トライデントレーザーEL （水） 副友情 乱回復弾 （無）",
-      "ss": "スピードとパワーがアップ＆敵にふれる毎に貫通する天叢雲の刃を周囲に放つ 12+8ターン",
-      "rarity": 6,
-      "hp": 21991,
-      "attack": 20194,
-      "speed": 417.13,
-      "gaugeAbilities": [
-        "アンチ減速壁",
-        "防御力チャージ"
-      ]
-    },
-    {
-      "id": "8488",
-      "name": "梃子場亜流太",
-      "attribute": "木",
-      "abilities": [
-        "超アンチウィンド",
-        "アンチ転送壁"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8488.webp",
-      "source": "https://game.technophere.com/monst/char/5346/",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超スピード",
-      "race": "サムライ",
-      "friendship": "超強衛星弾8 （木） 副友情 超強アタッチボム6 （無）",
-      "ss": "スピードとパワーがアップ＆ふれると回復するユニットを一定期間、出現させる 8+8ターン",
-      "rarity": 6,
-      "hp": 20265,
-      "attack": 20842,
-      "speed": 423.8,
-      "gaugeAbilities": [
-        "超アンチ減速壁",
-        "連撃キラーM"
-      ],
-      "connectAbilities": [
-        "マインスイーパーL",
-        "超レーザーストップ 条件: サムライ以外が2体以上／スピード型以外が2体以上"
-      ]
-    },
-    {
-      "id": "8490",
-      "name": "三途α",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8489/#f8490",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "8492",
-      "name": "物干し竿α",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8491/#f8492",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "8494",
-      "name": "チヨα",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8493/#f8494",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "パワー",
       "race": "亜人"
     }
   ]

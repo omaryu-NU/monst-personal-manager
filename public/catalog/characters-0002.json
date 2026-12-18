@@ -1099,15 +1099,44 @@
       "speed": 257.23
     },
     {
+      "id": "430",
+      "name": "ロリポップ",
+      "attribute": "火",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/430.webp",
+      "source": "https://game.technophere.com/monst/char/430/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "白爆発S （無）",
+      "ss": "ふれた最初の敵を乱打し、レーザーで追い討ち 12ターン",
+      "rarity": 4,
+      "hp": 6911,
+      "attack": 7484,
+      "speed": 318.77
+    },
+    {
       "id": "431",
       "name": "ロリポップ",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/430/#f431",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/431.webp",
+      "source": "https://game.technophere.com/monst/char/430/",
       "evolution": "進化",
       "type": "反射",
       "style": "スピード",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "白爆発M （無）",
+      "ss": "ふれた最初の敵を乱打し、レーザーで追い討ち 14ターン",
+      "rarity": 5,
+      "hp": 12095,
+      "attack": 9175,
+      "speed": 372.5
     },
     {
       "id": "432",
@@ -2814,17 +2843,6 @@
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "怪獣"
-    },
-    {
-      "id": "928",
-      "name": "バトラ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/927/#f928",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
       "race": "怪獣"
     }
   ]

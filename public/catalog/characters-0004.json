@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "1570",
+      "name": "ドラゴンフライ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1569/#f1570",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ロボット"
+    },
+    {
       "id": "1573",
       "name": "秋刀竜",
       "attribute": "水",
@@ -2336,17 +2347,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "魔王"
-    },
-    {
-      "id": "2199",
-      "name": "祭天狗",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2199/#f2199",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔人"
     }
   ]
 }
