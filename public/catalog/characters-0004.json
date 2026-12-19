@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "1530",
+      "name": "クローバージャック",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1529/#f1530",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "妖精"
+    },
+    {
+      "id": "1532",
+      "name": "ダイヤのキング",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1531/#f1532",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "妖精"
+    },
+    {
+      "id": "1534",
+      "name": "スペードエース",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1533/#f1534",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "妖精"
+    },
+    {
+      "id": "1546",
+      "name": "銭形警部",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1545/#f1546",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "亜人"
+    },
+    {
       "id": "1548",
       "name": "ルパン三世",
       "attribute": "水",
@@ -2299,50 +2343,6 @@
       "attribute": "木",
       "abilities": [],
       "source": "https://game.technophere.com/monst/char/2176/#f2177",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "マベツム"
-    },
-    {
-      "id": "2179",
-      "name": "アイアンマン",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2178/#f2179",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "マベツム"
-    },
-    {
-      "id": "2181",
-      "name": "ブラックウィドウ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2180/#f2181",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "マベツム"
-    },
-    {
-      "id": "2183",
-      "name": "ハルク",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2182/#f2183",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "マベツム"
-    },
-    {
-      "id": "2185",
-      "name": "ウィンターソルジャー",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2184/#f2185",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",

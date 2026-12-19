@@ -2,6 +2,132 @@
   "version": 1,
   "characters": [
     {
+      "id": "2918",
+      "name": "獅子心王 リチャード1世",
+      "attribute": "闇",
+      "abilities": [
+        "アンチワープ",
+        "リジェネ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2918.webp",
+      "source": "https://game.technophere.com/monst/char/2917/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "聖騎士",
+      "friendship": "三反射分裂弾 （闇）",
+      "ss": "ヒットしたボスの弱点の効果をアップさせる 18ターン",
+      "rarity": 6,
+      "hp": 18174,
+      "attack": 21391,
+      "speed": 270.47,
+      "gaugeAbilities": [
+        "回復"
+      ]
+    },
+    {
+      "id": "2919",
+      "name": "虜囚アイドル リチャード1世",
+      "attribute": "闇",
+      "abilities": [
+        "アンチワープ",
+        "光属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2919.webp",
+      "source": "https://game.technophere.com/monst/char/2917/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "聖騎士",
+      "friendship": "スピードアップ （無） 副友情 貫通拡散弾L2 （木）",
+      "ss": "反射タイプになり、ブロックを無効化する 12ターン",
+      "rarity": 6,
+      "hp": 19040,
+      "attack": 20031,
+      "speed": 294.97,
+      "gaugeAbilities": [
+        "アンチ魔法陣"
+      ]
+    },
+    {
+      "id": "2921",
+      "name": "バートリー",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2920/#f2921",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "2923",
+      "name": "コンモドゥス",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2922/#f2923",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "ロボット"
+    },
+    {
+      "id": "2925",
+      "name": "ヴラド",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2924/#f2925",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
+      "id": "2928",
+      "name": "徳川綱吉",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2926/#f2928",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "サムライ"
+    },
+    {
+      "id": "2930",
+      "name": "西武ティーガー",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2930.webp",
+      "source": "https://game.technophere.com/monst/char/356/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "アクシス",
+      "friendship": "超爆発 （無）",
+      "ss": "狙った方向に、高射砲の総攻撃 18ターン",
+      "rarity": 6,
+      "hp": 22127,
+      "attack": 15110,
+      "speed": 360.53,
+      "gaugeAbilities": [
+        "魔法陣ブースト"
+      ]
+    },
+    {
+      "id": "2931",
+      "name": "西武ティーガーX",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1064/#f2931",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "アクシス"
+    },
+    {
       "id": "2933",
       "name": "ヨトセ",
       "attribute": "水",
@@ -2172,106 +2298,6 @@
       "evolution": "神化",
       "type": "貫通",
       "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "3636",
-      "name": "ウバリ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3635/#f3636",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔族"
-    },
-    {
-      "id": "3639",
-      "name": "センジュ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3637/#f3639",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔人"
-    },
-    {
-      "id": "3641",
-      "name": "ラゴラ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3640/#f3641",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "ロボット"
-    },
-    {
-      "id": "3643",
-      "name": "ネクロハウンド",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3642/#f3643",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "魔族"
-    },
-    {
-      "id": "3651",
-      "name": "ニギミタマ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3650/#f3651",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "3655",
-      "name": "Mオラゴン",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3654/#f3655",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "ドラゴン"
-    },
-    {
-      "id": "3657",
-      "name": "美味なる提督 カレン・ネイヴィス",
-      "attribute": "光",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3657.webp",
-      "source": "https://game.technophere.com/monst/char/2851/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "聖騎士",
-      "friendship": "貫通ロックオン衝撃波6 （無）",
-      "ss": "貫通タイプになり、壁に触れると反射タイプに戻る 16ターン",
-      "rarity": 6,
-      "hp": 19059,
-      "attack": 16897,
-      "speed": 237.93,
-      "gaugeAbilities": [
-        "アンチワープ"
-      ]
-    },
-    {
-      "id": "3658",
-      "name": "Mあんこ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2544/#f3658",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
       "race": "亜人"
     }
   ]

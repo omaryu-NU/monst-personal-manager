@@ -2,6 +2,115 @@
   "version": 1,
   "characters": [
     {
+      "id": "2695",
+      "name": "妄想炸裂少女 紫式部",
+      "attribute": "闇",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2695.webp",
+      "source": "https://game.technophere.com/monst/char/2694/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "魔人",
+      "friendship": "エナジーバースト4 （無）",
+      "ss": "スピードがアップ＆触れた味方との間にプラズマを出す 24ターン",
+      "rarity": 6,
+      "hp": 19277,
+      "attack": 18252,
+      "speed": 301.57,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
+    },
+    {
+      "id": "2696",
+      "name": "恋する妄想乙女 紫式部",
+      "attribute": "闇",
+      "abilities": [
+        "マインスイーパーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2696.webp",
+      "source": "https://game.technophere.com/monst/char/2694/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "魔人",
+      "friendship": "攻撃アップ （無） 副友情 スピードアップS （無）",
+      "ss": "ふれた敵に毒メテオで追い討ち 30ターン",
+      "rarity": 6,
+      "hp": 20963,
+      "attack": 27164,
+      "speed": 230.53,
+      "gaugeAbilities": [
+        "光属性キラー"
+      ]
+    },
+    {
+      "id": "2697",
+      "name": "ミスターテルテル",
+      "attribute": "水",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2697.webp",
+      "source": "https://game.technophere.com/monst/char/2697/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "妖精",
+      "friendship": "超強ロックオン衝撃波6 （無）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15990,
+      "attack": 12817,
+      "speed": 310.83
+    },
+    {
+      "id": "2698",
+      "name": "ミスターテルテル",
+      "attribute": "水",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2698.webp",
+      "source": "https://game.technophere.com/monst/char/2697/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "妖精",
+      "friendship": "超強ロックオン衝撃波6 （無）",
+      "ss": "ふれた敵すべてに、雷で追い討ち 30ターン",
+      "rarity": 6,
+      "hp": 19529,
+      "attack": 14281,
+      "speed": 252.17,
+      "gaugeAbilities": [
+        "神キラー"
+      ]
+    },
+    {
+      "id": "2699",
+      "name": "雨中人",
+      "attribute": "木",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2699.webp",
+      "source": "https://game.technophere.com/monst/char/2699/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "妖精",
+      "friendship": "フレイム （無）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 16018,
+      "attack": 14729,
+      "speed": 234.87
+    },
+    {
       "id": "2700",
       "name": "雨中人",
       "attribute": "木",
@@ -4196,82 +4305,24 @@
       ]
     },
     {
-      "id": "2921",
-      "name": "バートリー",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2920/#f2921",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "2923",
-      "name": "コンモドゥス",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2922/#f2923",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "ロボット"
-    },
-    {
-      "id": "2925",
-      "name": "ヴラド",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2924/#f2925",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "2928",
-      "name": "徳川綱吉",
+      "id": "2917",
+      "name": "リチャード1世",
       "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2926/#f2928",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "2930",
-      "name": "西武ティーガー",
-      "attribute": "水",
       "abilities": [
-        "アンチ重力バリア"
+        "アンチワープ"
       ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2930.webp",
-      "source": "https://game.technophere.com/monst/char/356/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "アクシス",
-      "friendship": "超爆発 （無）",
-      "ss": "狙った方向に、高射砲の総攻撃 18ターン",
-      "rarity": 6,
-      "hp": 22127,
-      "attack": 15110,
-      "speed": 360.53,
-      "gaugeAbilities": [
-        "魔法陣ブースト"
-      ]
-    },
-    {
-      "id": "2931",
-      "name": "西武ティーガーX",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1064/#f2931",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "アクシス"
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2917.webp",
+      "source": "https://game.technophere.com/monst/char/2917/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "聖騎士",
+      "friendship": "三反射分裂弾 （闇）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 11859,
+      "attack": 18125,
+      "speed": 202.97
     }
   ]
 }

@@ -1340,15 +1340,106 @@
       "speed": 225.77
     },
     {
+      "id": "442",
+      "name": "妖精王子 ギムレット",
+      "attribute": "木",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/442.webp",
+      "source": "https://game.technophere.com/monst/char/442/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "妖精",
+      "friendship": "貫通ホーミング6 （木）",
+      "ss": "妖精の力で、自身のスピードとパワーがアップ 12ターン",
+      "rarity": 5,
+      "hp": 8857,
+      "attack": 12185,
+      "speed": 335.23
+    },
+    {
+      "id": "443",
+      "name": "妖精王 ギムレット",
+      "attribute": "木",
+      "abilities": [
+        "飛行",
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/443.webp",
+      "source": "https://game.technophere.com/monst/char/442/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "妖精",
+      "friendship": "貫通ホーミング8 （木）",
+      "ss": "精霊のエネルギー波を撃ったあと、妖精たちが追撃 20ターン",
+      "rarity": 6,
+      "hp": 13888,
+      "attack": 22071,
+      "speed": 371.8
+    },
+    {
+      "id": "444",
+      "name": "妖精皇 ダークギムレット",
+      "attribute": "木",
+      "abilities": [
+        "飛行",
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/444.webp",
+      "source": "https://game.technophere.com/monst/char/442/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "妖精",
+      "friendship": "貫通ホーミング8 （木） 副友情 拡散弾L2 （闇）",
+      "ss": "暗黒精霊波を撃ったあと、妖精たちが追撃 20ターン",
+      "rarity": 6,
+      "hp": 14027,
+      "attack": 20415,
+      "speed": 399.7
+    },
+    {
+      "id": "445",
+      "name": "バカルディ",
+      "attribute": "光",
+      "abilities": [
+        "シールドブレイカー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/445.webp",
+      "source": "https://game.technophere.com/monst/char/445/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "幻獣",
+      "friendship": "ロックオン衝撃波3 （無）",
+      "ss": "光獣の霊力で、自身のスピードが大アップ 12ターン",
+      "rarity": 4,
+      "hp": 6264,
+      "attack": 8437,
+      "speed": 266.33
+    },
+    {
       "id": "446",
       "name": "バカルディ",
       "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/445/#f446",
+      "abilities": [
+        "シールドブレイカー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/446.webp",
+      "source": "https://game.technophere.com/monst/char/445/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "幻獣"
+      "race": "幻獣",
+      "friendship": "ロックオン衝撃波6 （無）",
+      "ss": "光獣の霊力で、味方のHPが少ないほど、強力な攻撃 36ターン",
+      "rarity": 5,
+      "hp": 10854,
+      "attack": 14837,
+      "speed": 308.93
     },
     {
       "id": "449",
@@ -2864,50 +2955,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "魔族"
-    },
-    {
-      "id": "898",
-      "name": "コノハナサクヤヒメ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/897/#f898",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "906",
-      "name": "ネトロヴィッチ森山",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/905/#f906",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "聖騎士"
-    },
-    {
-      "id": "911",
-      "name": "カトリーヌ影澤",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/910/#f911",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "聖騎士"
-    },
-    {
-      "id": "913",
-      "name": "クワガスター",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/912/#f913",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "ロボット"
     }
   ]
 }

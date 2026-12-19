@@ -2,6 +2,94 @@
   "version": 1,
   "characters": [
     {
+      "id": "4921",
+      "name": "ユージオ＆キリト",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2962/#f4921",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "4934",
+      "name": "キャスケイト",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4932/#f4934",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "4936",
+      "name": "チューストン",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4935/#f4936",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "鉱物"
+    },
+    {
+      "id": "4938",
+      "name": "トレザード",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4937/#f4938",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "魔人"
+    },
+    {
+      "id": "4939",
+      "name": "はじめしゃちょー",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4939/#f4939",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "4940",
+      "name": "クキータ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4940/#f4940",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "妖精"
+    },
+    {
+      "id": "4946",
+      "name": "真シヴァ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4945/#f4946",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神"
+    },
+    {
+      "id": "4960",
+      "name": "煙花",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4958/#f4960",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
       "id": "4962",
       "name": "ペンペンファイターズ",
       "attribute": "木",
@@ -2885,6 +2973,32 @@
       ]
     },
     {
+      "id": "5222",
+      "name": "大地を守りし妖精の創造主 ギムレット",
+      "attribute": "木",
+      "abilities": [
+        "超アンチダメージウォール",
+        "魔法陣ブーストM",
+        "全属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5222.webp",
+      "source": "https://game.technophere.com/monst/char/442/",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超スピード",
+      "race": "妖精",
+      "friendship": "超絶貫通ホーミング8 （木） 副友情 超絶貫通ホーミング8 （闇）",
+      "ss": "創造なる命の波動を撃ったあと、新生した妖精たちが追撃 12+8ターン",
+      "rarity": 6,
+      "hp": 18734,
+      "attack": 23740,
+      "speed": 455.17,
+      "connectAbilities": [
+        "飛行",
+        "無属性耐性 スピードモード 条件: スピード型以外が1体以上／合計ラック100以上"
+      ]
+    },
+    {
       "id": "5223",
       "name": "真・ガラハッド",
       "attribute": "火",
@@ -3632,212 +3746,6 @@
       "speed": 321.73,
       "gaugeAbilities": [
         "アンチブロック"
-      ]
-    },
-    {
-      "id": "5272",
-      "name": "餅永ウスゴロー",
-      "attribute": "火",
-      "abilities": [
-        "アンチワープ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5272.webp",
-      "source": "https://game.technophere.com/monst/char/5272/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "パワー",
-      "race": "サムライ",
-      "friendship": "エナジーバースト6 （無）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 15123,
-      "attack": 21582,
-      "speed": 107.23
-    },
-    {
-      "id": "5273",
-      "name": "ウスゴロー",
-      "attribute": "火",
-      "abilities": [
-        "アンチワープ",
-        "亜人耐性"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5273.webp",
-      "source": "https://game.technophere.com/monst/char/5272/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "サムライ",
-      "friendship": "エナジーバースト6 （無）",
-      "ss": "ふれた最初の敵を乱打し、ふっとばす 8ターン",
-      "rarity": 6,
-      "hp": 19909,
-      "attack": 21888,
-      "speed": 191.7,
-      "gaugeAbilities": [
-        "アンチブロック"
-      ]
-    },
-    {
-      "id": "5274",
-      "name": "えまり",
-      "attribute": "木",
-      "abilities": [
-        "亜人キラー 魔族キラー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5274.webp",
-      "source": "https://game.technophere.com/monst/char/5274/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "パワー",
-      "race": "神",
-      "friendship": "エナジーサークルS （木）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 14221,
-      "attack": 19815,
-      "speed": 166.57
-    },
-    {
-      "id": "5275",
-      "name": "祈願ノ巫女 えまり",
-      "attribute": "木",
-      "abilities": [
-        "亜人キラーM 魔族キラーM"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5275.webp",
-      "source": "https://game.technophere.com/monst/char/5274/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "神",
-      "friendship": "ランページウォールボム （無）",
-      "ss": "自身の状態異常を回復し、スピードとパワーがアップ 12ターン",
-      "rarity": 6,
-      "hp": 19736,
-      "attack": 21528,
-      "speed": 177.33,
-      "gaugeAbilities": [
-        "アンチワープ",
-        "ダッシュ"
-      ]
-    },
-    {
-      "id": "5276",
-      "name": "えまり",
-      "attribute": "木",
-      "abilities": [
-        "アンチ重力バリア",
-        "回復M"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5276.webp",
-      "source": "https://game.technophere.com/monst/char/5274/",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "神",
-      "friendship": "全敵貫通ロックオン衝撃波3 （木） 副友情 超絶トライブパルス （無）",
-      "ss": "スピードとパワーがアップ＆停止後にふれた敵に貫通弾で追い討ち 20ターン",
-      "rarity": 6,
-      "hp": 18759,
-      "attack": 16370,
-      "speed": 262,
-      "gaugeAbilities": [
-        "アンチ減速壁"
-      ]
-    },
-    {
-      "id": "5277",
-      "name": "ヤッコ",
-      "attribute": "闇",
-      "abilities": [
-        "回復S"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5277.webp",
-      "source": "https://game.technophere.com/monst/char/5277/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人",
-      "friendship": "拡大貫通ロックオン衝撃波 （無）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 16947,
-      "attack": 14714,
-      "speed": 199.5
-    },
-    {
-      "id": "5278",
-      "name": "ヤッコ",
-      "attribute": "闇",
-      "abilities": [
-        "アンチウィンド",
-        "回復"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5278.webp",
-      "source": "https://game.technophere.com/monst/char/5277/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人",
-      "friendship": "拡大貫通ロックオン衝撃波 （無）",
-      "ss": "貫通タイプになり、敵を貫く＆ブロックを無効化する 12ターン",
-      "rarity": 6,
-      "hp": 19416,
-      "attack": 14766,
-      "speed": 308.1,
-      "gaugeAbilities": [
-        "飛行"
-      ]
-    },
-    {
-      "id": "5286",
-      "name": "パスカル",
-      "attribute": "木",
-      "abilities": [
-        "超アンチダメージウォール",
-        "超アンチウィンド",
-        "友情ブーストL"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5286.webp",
-      "source": "https://game.technophere.com/monst/char/5285/",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "亜人",
-      "friendship": "超絶ホーミング12 （木） 副友情 スピードアップ （無）",
-      "ss": "DWにふれる毎にパワーがアップ 12+8ターン",
-      "rarity": 6,
-      "hp": 20263,
-      "attack": 29654,
-      "speed": 259.93,
-      "gaugeAbilities": [
-        "アンチ重力バリア"
-      ]
-    },
-    {
-      "id": "5288",
-      "name": "サイエンス☆プリンセスの電撃個性 フランクリン",
-      "attribute": "闇",
-      "abilities": [
-        "マインスイーパーL",
-        "友情コンボ×2"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5288.webp",
-      "source": "https://game.technophere.com/monst/char/5287/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "亜人",
-      "friendship": "超強電撃 （無） 副友情 超落雷 （無）",
-      "ss": "スピードがアップ＆周りに電気攻撃 8+20ターン",
-      "rarity": 6,
-      "hp": 17404,
-      "attack": 20481,
-      "speed": 425.03,
-      "gaugeAbilities": [
-        "アンチ減速壁",
-        "ダッシュ"
       ]
     }
   ]

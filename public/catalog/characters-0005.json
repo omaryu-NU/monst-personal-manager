@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "2179",
+      "name": "アイアンマン",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2178/#f2179",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "マベツム"
+    },
+    {
+      "id": "2181",
+      "name": "ブラックウィドウ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2180/#f2181",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "マベツム"
+    },
+    {
+      "id": "2183",
+      "name": "ハルク",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2182/#f2183",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "マベツム"
+    },
+    {
+      "id": "2185",
+      "name": "ウィンターソルジャー",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2184/#f2185",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "マベツム"
+    },
+    {
       "id": "2187",
       "name": "ロナン",
       "attribute": "水",
@@ -312,6 +356,28 @@
       "type": "反射",
       "style": "バランス",
       "race": "魔人"
+    },
+    {
+      "id": "2270",
+      "name": "新生せし妖精帝 ギムレット",
+      "attribute": "木",
+      "abilities": [
+        "飛行",
+        "超アンチダメージウォール",
+        "全属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2270.webp",
+      "source": "https://game.technophere.com/monst/char/442/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "妖精",
+      "friendship": "超強貫通ホーミング12 （木） 副友情 超強貫通ホーミング8 （闇）",
+      "ss": "清麗なる風の波動を撃ったあと、妖精たちが追撃 20+4ターン",
+      "rarity": 6,
+      "hp": 17683,
+      "attack": 23147,
+      "speed": 444.83
     },
     {
       "id": "2277",
@@ -3058,115 +3124,6 @@
       "gaugeAbilities": [
         "アンチダメージウォール"
       ]
-    },
-    {
-      "id": "2695",
-      "name": "妄想炸裂少女 紫式部",
-      "attribute": "闇",
-      "abilities": [
-        "マインスイーパー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2695.webp",
-      "source": "https://game.technophere.com/monst/char/2694/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "魔人",
-      "friendship": "エナジーバースト4 （無）",
-      "ss": "スピードがアップ＆触れた味方との間にプラズマを出す 24ターン",
-      "rarity": 6,
-      "hp": 19277,
-      "attack": 18252,
-      "speed": 301.57,
-      "gaugeAbilities": [
-        "アンチダメージウォール"
-      ]
-    },
-    {
-      "id": "2696",
-      "name": "恋する妄想乙女 紫式部",
-      "attribute": "闇",
-      "abilities": [
-        "マインスイーパーM"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2696.webp",
-      "source": "https://game.technophere.com/monst/char/2694/",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "魔人",
-      "friendship": "攻撃アップ （無） 副友情 スピードアップS （無）",
-      "ss": "ふれた敵に毒メテオで追い討ち 30ターン",
-      "rarity": 6,
-      "hp": 20963,
-      "attack": 27164,
-      "speed": 230.53,
-      "gaugeAbilities": [
-        "光属性キラー"
-      ]
-    },
-    {
-      "id": "2697",
-      "name": "ミスターテルテル",
-      "attribute": "水",
-      "abilities": [
-        "アンチダメージウォール"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2697.webp",
-      "source": "https://game.technophere.com/monst/char/2697/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "race": "妖精",
-      "friendship": "超強ロックオン衝撃波6 （無）",
-      "ss": "自身のスピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 15990,
-      "attack": 12817,
-      "speed": 310.83
-    },
-    {
-      "id": "2698",
-      "name": "ミスターテルテル",
-      "attribute": "水",
-      "abilities": [
-        "アンチダメージウォール"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2698.webp",
-      "source": "https://game.technophere.com/monst/char/2697/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "妖精",
-      "friendship": "超強ロックオン衝撃波6 （無）",
-      "ss": "ふれた敵すべてに、雷で追い討ち 30ターン",
-      "rarity": 6,
-      "hp": 19529,
-      "attack": 14281,
-      "speed": 252.17,
-      "gaugeAbilities": [
-        "神キラー"
-      ]
-    },
-    {
-      "id": "2699",
-      "name": "雨中人",
-      "attribute": "木",
-      "abilities": [
-        "アンチダメージウォール"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2699.webp",
-      "source": "https://game.technophere.com/monst/char/2699/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "妖精",
-      "friendship": "フレイム （無）",
-      "ss": "自身のスピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 16018,
-      "attack": 14729,
-      "speed": 234.87
     }
   ]
 }
