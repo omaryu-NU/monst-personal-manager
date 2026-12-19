@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "4915",
+      "name": "イスカーン",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4914/#f4915",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "4917",
+      "name": "アドミニストレータ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4916/#f4917",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "4919",
+      "name": "ベクタ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4918/#f4919",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "4920",
+      "name": "テラリア",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4920/#f4920",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "神"
+    },
+    {
       "id": "4921",
       "name": "ユージオ＆キリト",
       "attribute": "光",
@@ -3650,102 +3694,6 @@
       "gaugeAbilities": [
         "アンチ魔法陣",
         "SSターン短縮"
-      ]
-    },
-    {
-      "id": "5265",
-      "name": "世界を切り取る者 ディヴィジョン",
-      "attribute": "火",
-      "abilities": [
-        "超アンチ重力バリア",
-        "超アンチウィンド"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5265.webp",
-      "source": "https://game.technophere.com/monst/char/5264/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "幻妖",
-      "friendship": "クロススティンガー （火） 副友情 アタッチボム6 （無）",
-      "ss": "狙った方向に、ふれた敵の数に応じて攻撃ターン数を増加させる貫通弾を放つ 22+8ターン",
-      "rarity": 6,
-      "hp": 20660,
-      "attack": 21307,
-      "speed": 200.1,
-      "gaugeAbilities": [
-        "アンチ減速壁",
-        "弱点キラー"
-      ]
-    },
-    {
-      "id": "5267",
-      "name": "豊穣と破壊の宝物 打出の小槌",
-      "attribute": "火",
-      "abilities": [
-        "アンチダメージウォール",
-        "アンチウィンド",
-        "ロボットキラーM"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5267.webp",
-      "source": "https://game.technophere.com/monst/char/5266/",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "神",
-      "friendship": "超強貫通ホーミング18 （火） 副友情 超メテオ （無）",
-      "ss": "ふれた敵の攻撃ターンを増加させる 20+4ターン",
-      "rarity": 6,
-      "hp": 15388,
-      "attack": 20493,
-      "speed": 296.73,
-      "gaugeAbilities": [
-        "アンチブロック"
-      ]
-    },
-    {
-      "id": "5269",
-      "name": "嵐をノセる大海の神器 トライデント",
-      "attribute": "木",
-      "abilities": [
-        "超アンチワープ",
-        "魔封じL ドレイン"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5269.webp",
-      "source": "https://game.technophere.com/monst/char/5268/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "妖精",
-      "friendship": "トライデントレーザーEL （木） 副友情 ウォールセットトライデントレーザー （水）",
-      "ss": "壁にふれる毎にトライデントレーザーで敵を攻撃 8+8ターン",
-      "rarity": 6,
-      "hp": 17433,
-      "attack": 23858,
-      "speed": 393.83
-    },
-    {
-      "id": "5271",
-      "name": "不思議の国の絶対王剣 ヴォーパルソード",
-      "attribute": "光",
-      "abilities": [
-        "アンチダメージウォール",
-        "アンチワープ",
-        "ゲージ倍率保持"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5271.webp",
-      "source": "https://game.technophere.com/monst/char/5270/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "聖騎士",
-      "friendship": "ランページレーザーEL （光） 副友情 超絶斬撃 （無）",
-      "ss": "ふれた敵の攻撃アップ、防御アップ、反撃モード、怒りを打ち消す 8+16ターン",
-      "rarity": 6,
-      "hp": 20317,
-      "attack": 21330,
-      "speed": 321.73,
-      "gaugeAbilities": [
-        "アンチブロック"
       ]
     }
   ]

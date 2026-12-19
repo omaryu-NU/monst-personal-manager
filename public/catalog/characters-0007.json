@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "2916",
+      "name": "南の島の統一者 カメハメハ",
+      "attribute": "光",
+      "abilities": [
+        "アンチウィンド",
+        "レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2916.webp",
+      "source": "https://game.technophere.com/monst/char/2914/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "爆破拡散弾 （光） 副友情 ロックオン毒衝撃波3 （無）",
+      "ss": "4人に分身して、駆け回る 21ターン",
+      "rarity": 6,
+      "hp": 16803,
+      "attack": 20372,
+      "speed": 247,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
+    },
+    {
+      "id": "2917",
+      "name": "リチャード1世",
+      "attribute": "闇",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2917.webp",
+      "source": "https://game.technophere.com/monst/char/2917/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "聖騎士",
+      "friendship": "三反射分裂弾 （闇）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 11859,
+      "attack": 18125,
+      "speed": 202.97
+    },
+    {
       "id": "2918",
       "name": "獅子心王 リチャード1世",
       "attribute": "闇",
@@ -50,26 +94,94 @@
       ]
     },
     {
+      "id": "2920",
+      "name": "バートリー",
+      "attribute": "火",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2920.webp",
+      "source": "https://game.technophere.com/monst/char/2920/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "8方向レーザーM （火）",
+      "ss": "ふれた最初の敵を乱打し、拡散弾で追い討ち 12ターン",
+      "rarity": 5,
+      "hp": 15749,
+      "attack": 13296,
+      "speed": 206.23
+    },
+    {
       "id": "2921",
       "name": "バートリー",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2920/#f2921",
+      "abilities": [
+        "アンチワープ",
+        "ドラゴンキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2921.webp",
+      "source": "https://game.technophere.com/monst/char/2920/",
       "evolution": "進化",
       "type": "貫通",
       "style": "バランス",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "8方向レーザーL （火）",
+      "ss": "ふれた最初の敵を乱打し、拡散弾で追い討ち 16ターン",
+      "rarity": 6,
+      "hp": 20047,
+      "attack": 17501,
+      "speed": 267.93,
+      "gaugeAbilities": [
+        "アンチ重力バリア",
+        "SSターン短縮"
+      ]
+    },
+    {
+      "id": "2922",
+      "name": "コンモドゥス",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2922.webp",
+      "source": "https://game.technophere.com/monst/char/2922/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "ロボット",
+      "friendship": "貫通ロックオン衝撃波3 （無）",
+      "ss": "スピードがアップ＆反撃モードになる 16ターン",
+      "rarity": 4,
+      "hp": 9151,
+      "attack": 11534,
+      "speed": 127.8
     },
     {
       "id": "2923",
       "name": "コンモドゥス",
       "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2922/#f2923",
+      "abilities": [
+        "アンチウィンド",
+        "回復S"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2923.webp",
+      "source": "https://game.technophere.com/monst/char/2922/",
       "evolution": "進化",
       "type": "貫通",
       "style": "パワー",
-      "race": "ロボット"
+      "race": "ロボット",
+      "friendship": "超強貫通ロックオン衝撃波6 （無）",
+      "ss": "スピードとパワーがアップ＆反撃モードになる 16ターン",
+      "rarity": 5,
+      "hp": 15675,
+      "attack": 15879,
+      "speed": 141.03,
+      "gaugeAbilities": [
+        "アンチ重力バリア",
+        "ダッシュ"
+      ]
     },
     {
       "id": "2925",
@@ -2254,50 +2366,6 @@
       "evolution": "進化",
       "type": "貫通",
       "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "3628",
-      "name": "カナタ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3627/#f3628",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "聖騎士"
-    },
-    {
-      "id": "3630",
-      "name": "ソラ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3629/#f3630",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "3632",
-      "name": "ユウナ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3631/#f3632",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "3634",
-      "name": "トウヤ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3633/#f3634",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "砲撃",
       "race": "亜人"
     }
   ]

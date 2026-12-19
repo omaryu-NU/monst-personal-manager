@@ -2,6 +2,28 @@
   "version": 1,
   "characters": [
     {
+      "id": "2175",
+      "name": "キャプテンアメリカ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2174/#f2175",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "マベツム"
+    },
+    {
+      "id": "2177",
+      "name": "ロケットラクーン",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2176/#f2177",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "マベツム"
+    },
+    {
       "id": "2179",
       "name": "アイアンマン",
       "attribute": "光",
@@ -3077,52 +3099,6 @@
       "gaugeAbilities": [
         "アンチ魔法陣",
         "SSターン短縮"
-      ]
-    },
-    {
-      "id": "2693",
-      "name": "悪魔と融け合いし者 ゲーテ",
-      "attribute": "光",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2693.webp",
-      "source": "https://game.technophere.com/monst/char/2691/",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "魔人",
-      "friendship": "超強貫通拡散弾EL3 （光） 副友情 ウェーブ （無）",
-      "ss": "自身のパワーがアップ＆味方を集める 12ターン",
-      "rarity": 6,
-      "hp": 21281,
-      "attack": 18252,
-      "speed": 259.63,
-      "gaugeAbilities": [
-        "アンチブロック"
-      ]
-    },
-    {
-      "id": "2694",
-      "name": "紫式部",
-      "attribute": "闇",
-      "abilities": [
-        "マインスイーパー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2694.webp",
-      "source": "https://game.technophere.com/monst/char/2694/",
-      "evolution": "進化前",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人",
-      "friendship": "エナジーバースト4 （無）",
-      "ss": "スピードがアップ＆触れた味方との間にプラズマを出す 20ターン",
-      "rarity": 5,
-      "hp": 14037,
-      "attack": 12614,
-      "speed": 266.2,
-      "gaugeAbilities": [
-        "アンチダメージウォール"
       ]
     }
   ]

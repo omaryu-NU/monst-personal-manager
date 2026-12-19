@@ -1442,15 +1442,67 @@
       "speed": 308.93
     },
     {
+      "id": "447",
+      "name": "スプリッツァー",
+      "attribute": "闇",
+      "abilities": [
+        "獣キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/447.webp",
+      "source": "https://game.technophere.com/monst/char/447/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "幻獣",
+      "friendship": "ホーミング8 （闇）",
+      "ss": "古の霊力で自身のスピードが大アップ 12ターン",
+      "rarity": 4,
+      "hp": 7795,
+      "attack": 6821,
+      "speed": 257.13
+    },
+    {
+      "id": "448",
+      "name": "八蛇神 スプリッツァー",
+      "attribute": "闇",
+      "abilities": [
+        "マインスイーパーM",
+        "回復 獣キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/448.webp",
+      "source": "https://game.technophere.com/monst/char/447/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "幻獣",
+      "friendship": "超強スパークバレット （闇）",
+      "ss": "暗黒の霊力でスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 13507,
+      "attack": 17246,
+      "speed": 298.27
+    },
+    {
       "id": "449",
       "name": "スプリッツァー",
       "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/447/#f449",
+      "abilities": [
+        "アンチ重力バリア",
+        "アンチダメージウォール",
+        "獣キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/449.webp",
+      "source": "https://game.technophere.com/monst/char/447/",
       "evolution": "神化",
       "type": "反射",
       "style": "バランス",
-      "race": "幻獣"
+      "race": "幻獣",
+      "friendship": "超強プラズマ （闇） 副友情 爆発 （無）",
+      "ss": "貫通タイプになり、蛇神の牙で敵を貫く 16ターン",
+      "rarity": 5,
+      "hp": 13642,
+      "attack": 17366,
+      "speed": 301.27
     },
     {
       "id": "453",
@@ -2933,28 +2985,6 @@
       "type": "貫通",
       "style": "スピード",
       "race": "亜人"
-    },
-    {
-      "id": "883",
-      "name": "ジャック",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/881/#f883",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "妖精"
-    },
-    {
-      "id": "885",
-      "name": "マミー",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/884/#f885",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
     }
   ]
 }

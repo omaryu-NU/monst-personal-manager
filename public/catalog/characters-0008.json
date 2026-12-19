@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "3628",
+      "name": "カナタ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3627/#f3628",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "聖騎士"
+    },
+    {
+      "id": "3630",
+      "name": "ソラ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3629/#f3630",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "3632",
+      "name": "ユウナ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3631/#f3632",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "3634",
+      "name": "トウヤ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3633/#f3634",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
       "id": "3636",
       "name": "ウバリ",
       "attribute": "火",
@@ -2213,63 +2257,6 @@
       "type": "貫通",
       "style": "スピード",
       "race": "魔人"
-    },
-    {
-      "id": "4339",
-      "name": "ジュジュアロメロ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4337/#f4339",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "亜人"
-    },
-    {
-      "id": "4341",
-      "name": "ルーチー",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4340/#f4341",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "魔人"
-    },
-    {
-      "id": "4342",
-      "name": "メメントモリ廻",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2298/#f4342",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "闘神"
-    },
-    {
-      "id": "4343",
-      "name": "絶対無敵の恐怖の大王 ノストラダムス",
-      "attribute": "水",
-      "abilities": [
-        "超マインスイーパーM",
-        "アンチブロック"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4343.webp",
-      "source": "https://game.technophere.com/monst/char/2722/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "スピードアップ （無） 副友情 拡大爆破弾 （無）",
-      "ss": "マーキングした敵に星を放つ＆ふれた敵に向かってアンゴルモアが攻撃 16+8ターン",
-      "rarity": 6,
-      "hp": 20242,
-      "attack": 23249,
-      "speed": 369.57,
-      "gaugeAbilities": [
-        "光属性キラー 闇属性キラー"
-      ]
     }
   ]
 }

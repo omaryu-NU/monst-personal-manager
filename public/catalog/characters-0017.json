@@ -2,6 +2,103 @@
   "version": 1,
   "characters": [
     {
+      "id": "7506",
+      "name": "メイ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2404/#f7506",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "7516",
+      "name": "日下部篤也",
+      "attribute": "光",
+      "abilities": [
+        "アンチブロック"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7516.webp",
+      "source": "https://game.technophere.com/monst/char/7516/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "3方向追撃貫通弾 （光）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 8009,
+      "attack": 10121,
+      "speed": 297.23
+    },
+    {
+      "id": "7517",
+      "name": "日下部篤也",
+      "attribute": "光",
+      "abilities": [
+        "超アンチダメージウォール",
+        "超マインスイーパーM",
+        "アンチブロック",
+        "友情ブースト"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7517.webp",
+      "source": "https://game.technophere.com/monst/char/7516/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "3方向追撃貫通弾 （光）",
+      "ss": "スピードとパワーがアップ＆停止後に近くの敵に「抜刀」で攻撃 18ターン",
+      "rarity": 5,
+      "hp": 13883,
+      "attack": 17503,
+      "speed": 348.67
+    },
+    {
+      "id": "7518",
+      "name": "猪野琢真",
+      "attribute": "闇",
+      "abilities": [
+        "アンチ減速壁"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7518.webp",
+      "source": "https://game.technophere.com/monst/char/7518/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "フェロー拡大爆破弾 （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 8067,
+      "attack": 11126,
+      "speed": 162.23
+    },
+    {
+      "id": "7519",
+      "name": "猪野琢真",
+      "attribute": "闇",
+      "abilities": [
+        "超アンチワープ",
+        "超マインスイーパーM",
+        "アンチ減速壁",
+        "弱点キラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7519.webp",
+      "source": "https://game.technophere.com/monst/char/7518/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "フェロー拡大爆破弾 （無）",
+      "ss": "スピードとパワーがアップ＆停止後に「獬豸」で攻撃 18ターン",
+      "rarity": 5,
+      "hp": 13100,
+      "attack": 17216,
+      "speed": 309.27
+    },
+    {
       "id": "7520",
       "name": "五条＆夏油",
       "attribute": "光",
@@ -3967,15 +4064,49 @@
       ]
     },
     {
+      "id": "7759",
+      "name": "異界を彷徨う者 エウリュアレ",
+      "attribute": "闇",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7759.webp",
+      "source": "https://game.technophere.com/monst/char/7759/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "race": "神",
+      "friendship": "超強毒フレア （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 20507,
+      "attack": 21581,
+      "speed": 331.6
+    },
+    {
       "id": "7760",
       "name": "闇エウリュアレ",
       "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7759/#f7760",
+      "abilities": [
+        "アンチワープ",
+        "アンチ減速壁",
+        "光属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7760.webp",
+      "source": "https://game.technophere.com/monst/char/7759/",
       "evolution": "進化",
       "type": "反射",
       "style": "スピード",
-      "race": "神"
+      "race": "神",
+      "friendship": "超強毒フレア （無）",
+      "ss": "スピードがアップ＆ふれた壁すべてに加速壁を張る 16ターン",
+      "rarity": 6,
+      "hp": 20524,
+      "attack": 18094,
+      "speed": 345.27,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
     },
     {
       "id": "7762",
@@ -3987,72 +4118,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "亜人"
-    },
-    {
-      "id": "7763",
-      "name": "シデッド",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7763/#f7763",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔王"
-    },
-    {
-      "id": "7764",
-      "name": "ファルデ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7764/#f7764",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "魔王"
-    },
-    {
-      "id": "7765",
-      "name": "グリア",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7765/#f7765",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔人"
-    },
-    {
-      "id": "7767",
-      "name": "アレスター",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7766/#f7767",
-      "evolution": "真獣神化",
-      "type": "反射",
-      "style": "超砲撃",
-      "race": "幻妖"
-    },
-    {
-      "id": "7768",
-      "name": "デトリタス",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7768/#f7768",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔人"
-    },
-    {
-      "id": "7769",
-      "name": "ハイビスカス",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4153/#f7769",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超砲撃",
-      "race": "妖精"
     }
   ]
 }

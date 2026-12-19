@@ -2,6 +2,28 @@
   "version": 1,
   "characters": [
     {
+      "id": "883",
+      "name": "ジャック",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/881/#f883",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "妖精"
+    },
+    {
+      "id": "885",
+      "name": "マミー",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/884/#f885",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔族"
+    },
+    {
       "id": "898",
       "name": "コノハナサクヤヒメ",
       "attribute": "火",
@@ -2348,28 +2370,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "鳥"
-    },
-    {
-      "id": "1525",
-      "name": "ハートの女王",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1523/#f1525",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "1528",
-      "name": "ジョーカー",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1526/#f1528",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "魔人"
     }
   ]
 }

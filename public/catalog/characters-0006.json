@@ -2,6 +2,52 @@
   "version": 1,
   "characters": [
     {
+      "id": "2693",
+      "name": "悪魔と融け合いし者 ゲーテ",
+      "attribute": "光",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2693.webp",
+      "source": "https://game.technophere.com/monst/char/2691/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "魔人",
+      "friendship": "超強貫通拡散弾EL3 （光） 副友情 ウェーブ （無）",
+      "ss": "自身のパワーがアップ＆味方を集める 12ターン",
+      "rarity": 6,
+      "hp": 21281,
+      "attack": 18252,
+      "speed": 259.63,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "2694",
+      "name": "紫式部",
+      "attribute": "闇",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2694.webp",
+      "source": "https://game.technophere.com/monst/char/2694/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "エナジーバースト4 （無）",
+      "ss": "スピードがアップ＆触れた味方との間にプラズマを出す 20ターン",
+      "rarity": 5,
+      "hp": 14037,
+      "attack": 12614,
+      "speed": 266.2,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
+    },
+    {
       "id": "2695",
       "name": "妄想炸裂少女 紫式部",
       "attribute": "闇",
@@ -4279,50 +4325,6 @@
       "gaugeAbilities": [
         "アンチブロック"
       ]
-    },
-    {
-      "id": "2916",
-      "name": "南の島の統一者 カメハメハ",
-      "attribute": "光",
-      "abilities": [
-        "アンチウィンド",
-        "レーザーストップ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2916.webp",
-      "source": "https://game.technophere.com/monst/char/2914/",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人",
-      "friendship": "爆破拡散弾 （光） 副友情 ロックオン毒衝撃波3 （無）",
-      "ss": "4人に分身して、駆け回る 21ターン",
-      "rarity": 6,
-      "hp": 16803,
-      "attack": 20372,
-      "speed": 247,
-      "gaugeAbilities": [
-        "アンチダメージウォール"
-      ]
-    },
-    {
-      "id": "2917",
-      "name": "リチャード1世",
-      "attribute": "闇",
-      "abilities": [
-        "アンチワープ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2917.webp",
-      "source": "https://game.technophere.com/monst/char/2917/",
-      "evolution": "進化前",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "聖騎士",
-      "friendship": "三反射分裂弾 （闇）",
-      "ss": "自身のスピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 11859,
-      "attack": 18125,
-      "speed": 202.97
     }
   ]
 }
