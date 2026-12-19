@@ -2,6 +2,69 @@
   "version": 1,
   "characters": [
     {
+      "id": "2707",
+      "name": "ヘンリーターナー",
+      "attribute": "火",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2707.webp",
+      "source": "https://game.technophere.com/monst/char/2707/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "十字レーザーS （火）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 6852,
+      "attack": 5386,
+      "speed": 249.3
+    },
+    {
+      "id": "2708",
+      "name": "ヘンリーターナー",
+      "attribute": "火",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2708.webp",
+      "source": "https://game.technophere.com/monst/char/2707/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "十字レーザーM （火）",
+      "ss": "自身のスピードとパワーがアップ＆ブロックを無効化する 14ターン",
+      "rarity": 5,
+      "hp": 11872,
+      "attack": 9061,
+      "speed": 275.77,
+      "gaugeAbilities": [
+        "回復S"
+      ]
+    },
+    {
+      "id": "2709",
+      "name": "カリーナスミス",
+      "attribute": "水",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2709.webp",
+      "source": "https://game.technophere.com/monst/char/2709/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "三反射分裂弾 （水）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 9748,
+      "attack": 9045,
+      "speed": 208.6
+    },
+    {
       "id": "2710",
       "name": "カリーナスミス",
       "attribute": "水",
@@ -3922,6 +3985,73 @@
       "race": "亜人"
     },
     {
+      "id": "2911",
+      "name": "ハンニバル",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2911.webp",
+      "source": "https://game.technophere.com/monst/char/2911/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "聖騎士",
+      "friendship": "弱点ロックオン衝撃波5 （水）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 12040,
+      "attack": 17895,
+      "speed": 224.07
+    },
+    {
+      "id": "2912",
+      "name": "高名なる戦術家 ハンニバル",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2912.webp",
+      "source": "https://game.technophere.com/monst/char/2911/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "聖騎士",
+      "friendship": "弱点ロックオン衝撃波5 （水）",
+      "ss": "スピードで敵を幻惑し、一定ターン、敵の弾を無効化する 12ターン",
+      "rarity": 6,
+      "hp": 19044,
+      "attack": 20419,
+      "speed": 279.4,
+      "gaugeAbilities": [
+        "飛行",
+        "状態異常回復"
+      ]
+    },
+    {
+      "id": "2913",
+      "name": "カルタゴの英雄 ハンニバル",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2913.webp",
+      "source": "https://game.technophere.com/monst/char/2911/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "聖騎士",
+      "friendship": "斬撃 （無） 副友情 反射衝撃波6 （火）",
+      "ss": "狙った方向に、毒の波動砲を放つ 24ターン",
+      "rarity": 6,
+      "hp": 19805,
+      "attack": 21821,
+      "speed": 253.13,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
+    },
+    {
       "id": "2921",
       "name": "バートリー",
       "attribute": "火",
@@ -4075,72 +4205,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "亜人"
-    },
-    {
-      "id": "2969",
-      "name": "シャナ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2968/#f2969",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "2970",
-      "name": "逢坂大河",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2970/#f2970",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "2971",
-      "name": "イザナギ廻",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/856/#f2971",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "神"
-    },
-    {
-      "id": "2975",
-      "name": "ガラゴーラ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2974/#f2975",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "神獣"
-    },
-    {
-      "id": "2977",
-      "name": "セイミー",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2976/#f2977",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "聖域の狩人"
-    },
-    {
-      "id": "2979",
-      "name": "ゲルナンド",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2978/#f2979",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "聖域の狩人"
     }
   ]
 }

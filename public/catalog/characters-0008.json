@@ -2,6 +2,72 @@
   "version": 1,
   "characters": [
     {
+      "id": "3687",
+      "name": "トリッキィ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3686/#f3687",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "魔王"
+    },
+    {
+      "id": "3689",
+      "name": "レイレイ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3688/#f3689",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "ドラゴン"
+    },
+    {
+      "id": "3691",
+      "name": "ローゼンクロイツ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3690/#f3691",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "ロボット"
+    },
+    {
+      "id": "3692",
+      "name": "モン玉リドラ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3692/#f3692",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ドラゴン"
+    },
+    {
+      "id": "3707",
+      "name": "ナギサ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3706/#f3707",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "妖精"
+    },
+    {
+      "id": "3709",
+      "name": "渇血狸",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3708/#f3709",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "獣"
+    },
+    {
       "id": "3711",
       "name": "むっすびぃ",
       "attribute": "光",
@@ -2209,82 +2275,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "魔人"
-    },
-    {
-      "id": "4389",
-      "name": "快刃繚乱の戦乙女 大和",
-      "attribute": "火",
-      "abilities": [
-        "アンチ重力バリア",
-        "アンチ魔法陣",
-        "魔封じM"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4389.webp",
-      "source": "https://game.technophere.com/monst/char/2666/",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "friendship": "長薙ぎ払い （火） 副友情 超強貫通ロックオン衝撃波6 （無）",
-      "ss": "スピードとパワーがアップ＆ブロックを無効化する 8+8ターン",
-      "rarity": 6,
-      "hp": 17321,
-      "attack": 31133,
-      "speed": 272.3
-    },
-    {
-      "id": "4391",
-      "name": "カヤノヒメ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4390/#f4391",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "神"
-    },
-    {
-      "id": "4402",
-      "name": "芹沢鴨",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4400/#f4402",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "サムライ"
-    },
-    {
-      "id": "4404",
-      "name": "井上源三郎",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4403/#f4404",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "4406",
-      "name": "伊東甲子太郎",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4405/#f4406",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "4408",
-      "name": "山崎丞",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4407/#f4408",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "サムライ"
     }
   ]
 }

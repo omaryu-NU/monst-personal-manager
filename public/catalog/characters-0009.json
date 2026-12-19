@@ -2,6 +2,82 @@
   "version": 1,
   "characters": [
     {
+      "id": "4389",
+      "name": "快刃繚乱の戦乙女 大和",
+      "attribute": "火",
+      "abilities": [
+        "アンチ重力バリア",
+        "アンチ魔法陣",
+        "魔封じM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4389.webp",
+      "source": "https://game.technophere.com/monst/char/2666/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "friendship": "長薙ぎ払い （火） 副友情 超強貫通ロックオン衝撃波6 （無）",
+      "ss": "スピードとパワーがアップ＆ブロックを無効化する 8+8ターン",
+      "rarity": 6,
+      "hp": 17321,
+      "attack": 31133,
+      "speed": 272.3
+    },
+    {
+      "id": "4391",
+      "name": "カヤノヒメ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4390/#f4391",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "神"
+    },
+    {
+      "id": "4402",
+      "name": "芹沢鴨",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4400/#f4402",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "サムライ"
+    },
+    {
+      "id": "4404",
+      "name": "井上源三郎",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4403/#f4404",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "サムライ"
+    },
+    {
+      "id": "4406",
+      "name": "伊東甲子太郎",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4405/#f4406",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "サムライ"
+    },
+    {
+      "id": "4408",
+      "name": "山崎丞",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4407/#f4408",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "サムライ"
+    },
+    {
       "id": "4411",
       "name": "ウサフィーヌ",
       "attribute": "火",
@@ -299,6 +375,28 @@
       "type": "反射",
       "style": "バランス",
       "race": "獣"
+    },
+    {
+      "id": "4473",
+      "name": "猛火炎熱の巨獣王 ウォッカ",
+      "attribute": "火",
+      "abilities": [
+        "マインスイーパーM",
+        "アンチワープ",
+        "カウンターキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4473.webp",
+      "source": "https://game.technophere.com/monst/char/437/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "妖精",
+      "friendship": "超強貫通ホーミング12 （火） 副友情 超強メテオ （無）",
+      "ss": "スピードとパワーがアップ＆敵の弱点ヒット時に大ダメージを与える 12+8ターン",
+      "rarity": 6,
+      "hp": 19163,
+      "attack": 26128,
+      "speed": 362.87
     },
     {
       "id": "4475",
@@ -2355,83 +2453,6 @@
       "evolution": "獣神化・改",
       "type": "貫通",
       "style": "超砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "4979",
-      "name": "緑谷出久",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4194/#f4979",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超パワー",
-      "race": "亜人"
-    },
-    {
-      "id": "4981",
-      "name": "切島鋭児郎",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4980/#f4981",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "亜人"
-    },
-    {
-      "id": "4983",
-      "name": "蛙吹梅雨",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4982/#f4983",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "4985",
-      "name": "八百万百",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4984/#f4985",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "4987",
-      "name": "上鳴電気",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4986/#f4987",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "4989",
-      "name": "常闇踏陰",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4988/#f4989",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "4992",
-      "name": "オーバーホール",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4990/#f4992",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
       "race": "亜人"
     }
   ]

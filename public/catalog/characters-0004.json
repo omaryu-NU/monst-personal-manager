@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "1554",
+      "name": "次元大介",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1553/#f1554",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "1555",
+      "name": "ルパンと銭形",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1555/#f1555",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "1560",
+      "name": "フレイ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1559/#f1560",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "神"
+    },
+    {
       "id": "1565",
       "name": "ファフニール",
       "attribute": "光",
@@ -2314,39 +2347,6 @@
       "type": "反射",
       "style": "砲撃",
       "race": "マベツム"
-    },
-    {
-      "id": "2193",
-      "name": "ウルトロン",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2192/#f2193",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "マベツム"
-    },
-    {
-      "id": "2195",
-      "name": "ヴェノム",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2194/#f2195",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "マベツム"
-    },
-    {
-      "id": "2197",
-      "name": "祭ガーゴイル",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2197/#f2197",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
     }
   ]
 }

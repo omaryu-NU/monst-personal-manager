@@ -1239,6 +1239,47 @@
       "speed": 152.47
     },
     {
+      "id": "437",
+      "name": "炎の巨人 ウォッカ",
+      "attribute": "火",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/437.webp",
+      "source": "https://game.technophere.com/monst/char/437/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "妖精",
+      "friendship": "クロスレーザーM （火）",
+      "ss": "ふれた最初の敵を乱打し、レーザーで追い討ち 12ターン",
+      "rarity": 5,
+      "hp": 11989,
+      "attack": 13228,
+      "speed": 276.13
+    },
+    {
+      "id": "438",
+      "name": "炎の巨神兵 ウォッカ",
+      "attribute": "火",
+      "abilities": [
+        "アンチワープ",
+        "レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/438.webp",
+      "source": "https://game.technophere.com/monst/char/437/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "妖精",
+      "friendship": "反射クロスレーザーL （火）",
+      "ss": "ふれた最初の敵を乱打し、レーザーで追い討ち 14ターン",
+      "rarity": 6,
+      "hp": 18962,
+      "attack": 21024,
+      "speed": 314.7
+    },
+    {
       "id": "446",
       "name": "バカルディ",
       "attribute": "光",
@@ -2840,28 +2881,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "ロボット"
-    },
-    {
-      "id": "923",
-      "name": "カブトロス",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/921/#f923",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔人"
-    },
-    {
-      "id": "924",
-      "name": "ゴジラ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/648/#f924",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "怪獣"
     }
   ]
 }

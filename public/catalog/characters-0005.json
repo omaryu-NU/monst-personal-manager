@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "2193",
+      "name": "ウルトロン",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2192/#f2193",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "マベツム"
+    },
+    {
+      "id": "2195",
+      "name": "ヴェノム",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2194/#f2195",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "マベツム"
+    },
+    {
+      "id": "2197",
+      "name": "祭ガーゴイル",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2197/#f2197",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔族"
+    },
+    {
       "id": "2198",
       "name": "祭ぬらりひょん",
       "attribute": "水",
@@ -3154,69 +3187,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "魔人"
-    },
-    {
-      "id": "2707",
-      "name": "ヘンリーターナー",
-      "attribute": "火",
-      "abilities": [
-        "アンチダメージウォール"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2707.webp",
-      "source": "https://game.technophere.com/monst/char/2707/",
-      "evolution": "進化前",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "亜人",
-      "friendship": "十字レーザーS （火）",
-      "ss": "自身のスピードがアップ 12ターン",
-      "rarity": 4,
-      "hp": 6852,
-      "attack": 5386,
-      "speed": 249.3
-    },
-    {
-      "id": "2708",
-      "name": "ヘンリーターナー",
-      "attribute": "火",
-      "abilities": [
-        "アンチダメージウォール"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2708.webp",
-      "source": "https://game.technophere.com/monst/char/2707/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "亜人",
-      "friendship": "十字レーザーM （火）",
-      "ss": "自身のスピードとパワーがアップ＆ブロックを無効化する 14ターン",
-      "rarity": 5,
-      "hp": 11872,
-      "attack": 9061,
-      "speed": 275.77,
-      "gaugeAbilities": [
-        "回復S"
-      ]
-    },
-    {
-      "id": "2709",
-      "name": "カリーナスミス",
-      "attribute": "水",
-      "abilities": [
-        "アンチワープ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2709.webp",
-      "source": "https://game.technophere.com/monst/char/2709/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人",
-      "friendship": "三反射分裂弾 （水）",
-      "ss": "自身のスピードがアップ 12ターン",
-      "rarity": 4,
-      "hp": 9748,
-      "attack": 9045,
-      "speed": 208.6
     }
   ]
 }

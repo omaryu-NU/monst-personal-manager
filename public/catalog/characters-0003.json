@@ -2,6 +2,28 @@
   "version": 1,
   "characters": [
     {
+      "id": "923",
+      "name": "カブトロス",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/921/#f923",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔人"
+    },
+    {
+      "id": "924",
+      "name": "ゴジラ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/648/#f924",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "怪獣"
+    },
+    {
       "id": "926",
       "name": "ビオランテ",
       "attribute": "木",
@@ -2164,6 +2186,30 @@
       "race": "妖精"
     },
     {
+      "id": "1507",
+      "name": "炎獄の巨獣 ウォッカ",
+      "attribute": "火",
+      "abilities": [
+        "マインスイーパー",
+        "カウンターキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1507.webp",
+      "source": "https://game.technophere.com/monst/char/437/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "妖精",
+      "friendship": "超強貫通ホーミング12 （火） 副友情 十字レーザーS （闇）",
+      "ss": "ふれた敵にメテオで追い討ち 30ターン",
+      "rarity": 6,
+      "hp": 16649,
+      "attack": 14762,
+      "speed": 255.2,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
+    },
+    {
       "id": "1508",
       "name": "鋼の撃墜少女 コルセア",
       "attribute": "木",
@@ -2324,39 +2370,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "亜人"
-    },
-    {
-      "id": "1554",
-      "name": "次元大介",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1553/#f1554",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "1555",
-      "name": "ルパンと銭形",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1555/#f1555",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "1560",
-      "name": "フレイ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1559/#f1560",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "神"
     }
   ]
 }
