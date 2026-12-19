@@ -1280,6 +1280,66 @@
       "speed": 314.7
     },
     {
+      "id": "439",
+      "name": "水の精 テキーラ",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/439.webp",
+      "source": "https://game.technophere.com/monst/char/439/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "妖精",
+      "friendship": "バーティカルレーザーL （水）",
+      "ss": "敵の弱点にヒットした際に大ダメージを与える 16ターン",
+      "rarity": 5,
+      "hp": 12242,
+      "attack": 18813,
+      "speed": 180.07
+    },
+    {
+      "id": "440",
+      "name": "水精の天女 テキーラ",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/440.webp",
+      "source": "https://game.technophere.com/monst/char/439/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "妖精",
+      "friendship": "ワンウェイレーザーEL （水）",
+      "ss": "水の精霊の力で、ヒットしたボスの弱点を全て出現させる 25ターン",
+      "rarity": 6,
+      "hp": 19361,
+      "attack": 29901,
+      "speed": 205.23
+    },
+    {
+      "id": "441",
+      "name": "女神 テキーラシャイン",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/441.webp",
+      "source": "https://game.technophere.com/monst/char/439/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "妖精",
+      "friendship": "ワンウェイレーザーEL （水） 副友情 クロスレーザーS （光）",
+      "ss": "翡翠の力で、ヒットしたボスの弱点を全て出現させる 25ターン",
+      "rarity": 6,
+      "hp": 19555,
+      "attack": 26911,
+      "speed": 225.77
+    },
+    {
       "id": "446",
       "name": "バカルディ",
       "attribute": "光",
@@ -2847,39 +2907,6 @@
       "evolution": "進化",
       "type": "反射",
       "style": "パワー",
-      "race": "ロボット"
-    },
-    {
-      "id": "915",
-      "name": "タランチュラス",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/914/#f915",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ロボット"
-    },
-    {
-      "id": "918",
-      "name": "ギガマンティス",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/916/#f918",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "920",
-      "name": "キラービー",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/919/#f920",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
       "race": "ロボット"
     }
   ]

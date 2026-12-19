@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "2187",
+      "name": "ロナン",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2186/#f2187",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "マベツム"
+    },
+    {
+      "id": "2189",
+      "name": "グリーンゴブリン",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2188/#f2189",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "マベツム"
+    },
+    {
+      "id": "2191",
+      "name": "ロキ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2190/#f2191",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "マベツム"
+    },
+    {
       "id": "2193",
       "name": "ウルトロン",
       "attribute": "闇",
@@ -2800,6 +2833,30 @@
       ]
     },
     {
+      "id": "2685",
+      "name": "純美なる水精の女王 テキーラ",
+      "attribute": "水",
+      "abilities": [
+        "アンチウィンド",
+        "アンチブロック"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2685.webp",
+      "source": "https://game.technophere.com/monst/char/439/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "妖精",
+      "friendship": "ツインバーティカルレーザーEL （水） 副友情 バーティカルレーザーL （水）",
+      "ss": "美しき水の力で、ヒットしたボスの弱点を全て出現させる 20+4ターン",
+      "rarity": 6,
+      "hp": 19342,
+      "attack": 24300,
+      "speed": 240.1,
+      "gaugeAbilities": [
+        "アンチ重力バリア"
+      ]
+    },
+    {
       "id": "2686",
       "name": "ブルータス",
       "attribute": "木",
@@ -3110,83 +3167,6 @@
       "hp": 16018,
       "attack": 14729,
       "speed": 234.87
-    },
-    {
-      "id": "2700",
-      "name": "雨中人",
-      "attribute": "木",
-      "abilities": [
-        "アンチダメージウォール"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2700.webp",
-      "source": "https://game.technophere.com/monst/char/2699/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "妖精",
-      "friendship": "フレイム （無）",
-      "ss": "自身のスピードがアップ 16ターン",
-      "rarity": 6,
-      "hp": 19563,
-      "attack": 16412,
-      "speed": 212.03,
-      "gaugeAbilities": [
-        "アンチブロック"
-      ]
-    },
-    {
-      "id": "2701",
-      "name": "カビカビーズ",
-      "attribute": "光",
-      "abilities": [
-        "マインスイーパー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2701.webp",
-      "source": "https://game.technophere.com/monst/char/2701/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "race": "妖精",
-      "friendship": "毒拡散8 （無）",
-      "ss": "ふれた最初の敵を乱打し、レーザーで追い討ち 12ターン",
-      "rarity": 4,
-      "hp": 5611,
-      "attack": 6330,
-      "speed": 174.53
-    },
-    {
-      "id": "2702",
-      "name": "カビカビーズ",
-      "attribute": "光",
-      "abilities": [
-        "マインスイーパー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2702.webp",
-      "source": "https://game.technophere.com/monst/char/2701/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "妖精",
-      "friendship": "毒拡散8 （無）",
-      "ss": "ふれた最初の敵を乱打し、レーザーで追い討ち 14ターン",
-      "rarity": 5,
-      "hp": 9822,
-      "attack": 9528,
-      "speed": 203.93,
-      "gaugeAbilities": [
-        "アンチブロック"
-      ]
-    },
-    {
-      "id": "2705",
-      "name": "ジュン",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2703/#f2705",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔人"
     }
   ]
 }

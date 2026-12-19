@@ -2,6 +2,160 @@
   "version": 1,
   "characters": [
     {
+      "id": "8441",
+      "name": "メアリー＆世良真純",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8440/#f8441",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
+      "id": "8443",
+      "name": "紅葉＆伊織",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8442/#f8443",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "8445",
+      "name": "沖田総司",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8444/#f8445",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "8446",
+      "name": "大和＆諸伏＆上原",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8446/#f8446",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "8447",
+      "name": "ジン＆ウォッカ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8447/#f8447",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "8448",
+      "name": "マゼラン",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2578/#f8448",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超バランス",
+      "race": "コスモ"
+    },
+    {
+      "id": "8449",
+      "name": "少年探偵団",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8449/#f8449",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "8450",
+      "name": "京極真",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8450/#f8450",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "8451",
+      "name": "黄金＆白金",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8451/#f8451",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "コスモ"
+    },
+    {
+      "id": "8452",
+      "name": "フォルトゥナ",
+      "attribute": "火",
+      "abilities": [
+        "アンチ減速壁",
+        "アンチ減速床",
+        "木属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8452.webp",
+      "source": "https://game.technophere.com/monst/char/5379/",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超スピード",
+      "race": "神",
+      "friendship": "超絶破裂斬撃弾 （火） 副友情 超強ウォールボム （無）",
+      "ss": "パワーがアップ＆最初にふれた壁に加速壁を張る 8+8ターン",
+      "rarity": 6,
+      "hp": 19171,
+      "attack": 25286,
+      "speed": 455.23,
+      "connectAbilities": [
+        "超マインスイーパーL",
+        "回復L SSターンチャージM 条件: 神以外が2体以上／合計ラック100以上"
+      ]
+    },
+    {
+      "id": "8453",
+      "name": "森蘭丸",
+      "attribute": "光",
+      "abilities": [
+        "超アンチダメージウォール",
+        "ゲージ倍率保持"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8453.webp",
+      "source": "https://game.technophere.com/monst/char/2797/",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超スピード",
+      "race": "サムライ",
+      "friendship": "超絶スパークバレット （光） 副友情 爆絶爆発 （無）",
+      "ss": "貫通タイプになり、ダメージウォール/重力バリア/ワープ/地雷を無効化する 8+16ターン",
+      "rarity": 6,
+      "hp": 21540,
+      "attack": 21999,
+      "speed": 438.57,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "ダッシュM"
+      ],
+      "connectAbilities": [
+        "超アンチワープ",
+        "魔封じM 神王封じM 条件: サムライ以外が1体以上＆スピード型以外が1体以上"
+      ]
+    },
+    {
       "id": "8455",
       "name": "コディエゴス",
       "attribute": "木",
@@ -2428,127 +2582,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "亜人"
-    },
-    {
-      "id": "8741",
-      "name": "アイラ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8740/#f8741",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "8743",
-      "name": "モモ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8742/#f8743",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "8745",
-      "name": "金太",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8744/#f8745",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "ロボット"
-    },
-    {
-      "id": "8747",
-      "name": "ジジ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8746/#f8747",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "8748",
-      "name": "ターボババア＆星子",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8748/#f8748",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "8750",
-      "name": "モンゴリアンデスワーム",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8749/#f8750",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "魔族"
-    },
-    {
-      "id": "8752",
-      "name": "ドーバーデーモン",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8751/#f8752",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "8754",
-      "name": "鬼頭ナキ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8753/#f8754",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "魔族"
-    },
-    {
-      "id": "8756",
-      "name": "フラットウッズモンスター",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8755/#f8756",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔族"
-    },
-    {
-      "id": "8758",
-      "name": "セルポ星人",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8757/#f8758",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "魔族"
-    },
-    {
-      "id": "8759",
-      "name": "太郎＆花",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8759/#f8759",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "魔族"
     }
   ]
 }

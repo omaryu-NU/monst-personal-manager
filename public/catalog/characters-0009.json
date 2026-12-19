@@ -2,6 +2,83 @@
   "version": 1,
   "characters": [
     {
+      "id": "4360",
+      "name": "キュウビ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4359/#f4360",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "妖怪"
+    },
+    {
+      "id": "4362",
+      "name": "オロチ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4361/#f4362",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "妖怪"
+    },
+    {
+      "id": "4363",
+      "name": "エンマ大王",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4363/#f4363",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "妖怪"
+    },
+    {
+      "id": "4376",
+      "name": "キャンディ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4375/#f4376",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "4378",
+      "name": "ヴァンプキッド",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4377/#f4378",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "4380",
+      "name": "タピルウ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4379/#f4380",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "妖精"
+    },
+    {
+      "id": "4383",
+      "name": "メア",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4381/#f4383",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔人"
+    },
+    {
       "id": "4389",
       "name": "快刃繚乱の戦乙女 大和",
       "attribute": "火",
@@ -1984,6 +2061,31 @@
       "race": "亜人"
     },
     {
+      "id": "4857",
+      "name": "邁進する南の島の大女王 カメハメハ",
+      "attribute": "光",
+      "abilities": [
+        "超アンチダメージウォール",
+        "アンチウィンド",
+        "レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4857.webp",
+      "source": "https://game.technophere.com/monst/char/2914/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "爆破拡散弾 （光） 副友情 超強貫通毒ロックオン衝撃波6 （無）",
+      "ss": "スピードとパワーがアップ＆固定砲台が追従するレーザーで追い討ち 16+8ターン",
+      "rarity": 6,
+      "hp": 18733,
+      "attack": 21302,
+      "speed": 413.37,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
       "id": "4862",
       "name": "真イシス",
       "attribute": "木",
@@ -2354,105 +2456,6 @@
       "evolution": "神化",
       "type": "反射",
       "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "4962",
-      "name": "ペンペンファイターズ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4961/#f4962",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "鳥"
-    },
-    {
-      "id": "4964",
-      "name": "ケモミミガールズ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4963/#f4964",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "獣"
-    },
-    {
-      "id": "4966",
-      "name": "夏の海の大魔法少女 レンブラント",
-      "attribute": "光",
-      "abilities": [
-        "アンチ重力バリア",
-        "アンチダメージウォール",
-        "全属性耐性"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4966.webp",
-      "source": "https://game.technophere.com/monst/char/2833/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "亜人",
-      "friendship": "超絶斬撃 （無） 副友情 スピードアップ （無）",
-      "ss": "スピードがアップ＆最初にふれた敵種族に大ダメージ 8+8ターン",
-      "rarity": 6,
-      "hp": 19224,
-      "attack": 22838,
-      "speed": 460.27
-    },
-    {
-      "id": "4968",
-      "name": "レザン",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4967/#f4968",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "獣"
-    },
-    {
-      "id": "4970",
-      "name": "ヘルヘイム",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4969/#f4970",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔人"
-    },
-    {
-      "id": "4975",
-      "name": "韋駄天廻",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3297/#f4975",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "ロボット"
-    },
-    {
-      "id": "4977",
-      "name": "爆豪勝己",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4188/#f4977",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "4978",
-      "name": "轟焦凍",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4190/#f4978",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超砲撃",
       "race": "亜人"
     }
   ]

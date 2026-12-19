@@ -2,6 +2,182 @@
   "version": 1,
   "characters": [
     {
+      "id": "5289",
+      "name": "テレック・キーネス",
+      "attribute": "水",
+      "abilities": [
+        "魔族キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5289.webp",
+      "source": "https://game.technophere.com/monst/char/5289/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "魔王",
+      "friendship": "クロスウェーブ （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 17859,
+      "attack": 17860,
+      "speed": 294.67
+    },
+    {
+      "id": "5290",
+      "name": "テレックキーネス",
+      "attribute": "水",
+      "abilities": [
+        "アンチ魔法陣",
+        "魔族キラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5290.webp",
+      "source": "https://game.technophere.com/monst/char/5289/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "魔王",
+      "friendship": "クロスウェーブ （無）",
+      "ss": "最初にふれた壁にスピードアップウォールを張る 16ターン",
+      "rarity": 6,
+      "hp": 19184,
+      "attack": 16386,
+      "speed": 305.33,
+      "gaugeAbilities": [
+        "アンチ減速壁"
+      ]
+    },
+    {
+      "id": "5291",
+      "name": "グラウソン",
+      "attribute": "木",
+      "abilities": [
+        "回復S"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5291.webp",
+      "source": "https://game.technophere.com/monst/char/5291/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "獣",
+      "friendship": "中距離毒拡散弾9 （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 16426,
+      "attack": 17435,
+      "speed": 240.83
+    },
+    {
+      "id": "5292",
+      "name": "グラウソン",
+      "attribute": "木",
+      "abilities": [
+        "アンチワープ",
+        "回復S"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5292.webp",
+      "source": "https://game.technophere.com/monst/char/5291/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "獣",
+      "friendship": "中距離毒拡散弾9 （無）",
+      "ss": "ふれた最初の敵を乱打し、ふっとばす＆HPを回復 20ターン",
+      "rarity": 6,
+      "hp": 19236,
+      "attack": 16302,
+      "speed": 224.43,
+      "gaugeAbilities": [
+        "アンチ減速壁"
+      ]
+    },
+    {
+      "id": "5293",
+      "name": "テレシー＆パレシー",
+      "attribute": "光",
+      "abilities": [
+        "アンチ魔法陣"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5293.webp",
+      "source": "https://game.technophere.com/monst/char/5293/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "race": "魔人",
+      "friendship": "クロス炸裂弾 （光）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 10499,
+      "attack": 13748,
+      "speed": 250.63
+    },
+    {
+      "id": "5294",
+      "name": "デモニック・シスターズ テレシー＆パレシー",
+      "attribute": "光",
+      "abilities": [
+        "アンチ魔法陣",
+        "闇属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5294.webp",
+      "source": "https://game.technophere.com/monst/char/5293/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "魔人",
+      "friendship": "クロス炸裂弾 （光）",
+      "ss": "スピードとパワーがアップ＆反撃モードになる 12ターン",
+      "rarity": 6,
+      "hp": 16605,
+      "attack": 16259,
+      "speed": 320.33,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "5295",
+      "name": "魔性のパフォーマー テレシー＆パレシー",
+      "attribute": "光",
+      "abilities": [
+        "アンチブロック",
+        "リジェネ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5295.webp",
+      "source": "https://game.technophere.com/monst/char/5293/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔人",
+      "friendship": "十字炸裂弾 （光） 副友情 超メテオ （無）",
+      "ss": "スピードとパワーがアップ＆シールドンとビットンに大ダメージ 18ターン",
+      "rarity": 6,
+      "hp": 15291,
+      "attack": 17185,
+      "speed": 282.93,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
+    },
+    {
+      "id": "5296",
+      "name": "ミハネ",
+      "attribute": "火",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5296.webp",
+      "source": "https://game.technophere.com/monst/char/5296/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "スナイプバレット （火）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15102,
+      "attack": 16359,
+      "speed": 288.5
+    },
+    {
       "id": "5297",
       "name": "ミハネ",
       "attribute": "火",
@@ -1486,15 +1662,48 @@
       ]
     },
     {
+      "id": "5394",
+      "name": "仮面ライダービルド ラビットタンクフォーム",
+      "attribute": "水",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5394.webp",
+      "source": "https://game.technophere.com/monst/char/5394/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "コスモ",
+      "friendship": "超強拡大貫通ロックオン衝撃波 （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 10650,
+      "attack": 12372,
+      "speed": 220
+    },
+    {
       "id": "5395",
       "name": "ビルド",
       "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5394/#f5395",
+      "abilities": [
+        "超アンチワープ",
+        "回復 状態異常回復"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5395.webp",
+      "source": "https://game.technophere.com/monst/char/5394/",
       "evolution": "進化",
       "type": "反射",
       "style": "砲撃",
-      "race": "コスモ"
+      "race": "コスモ",
+      "friendship": "超強拡大貫通ロックオン衝撃波 （無）",
+      "ss": "スピードとパワーがアップ＆最初にふれた敵にジーニアスフィニッシュで攻撃 16ターン",
+      "rarity": 5,
+      "hp": 15733,
+      "attack": 14315,
+      "speed": 288.17,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
     },
     {
       "id": "5397",
@@ -2966,105 +3175,6 @@
       "evolution": "進化",
       "type": "貫通",
       "style": "パワー",
-      "race": "獣"
-    },
-    {
-      "id": "5695",
-      "name": "ルミル",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5694/#f5695",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "聖騎士"
-    },
-    {
-      "id": "5697",
-      "name": "ローウェン",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5696/#f5697",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "亜人"
-    },
-    {
-      "id": "5699",
-      "name": "木座敷わらし",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5698/#f5699",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "妖精"
-    },
-    {
-      "id": "5701",
-      "name": "ロフストラ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5700/#f5701",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "5703",
-      "name": "光酒呑童子",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5702/#f5703",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "5705",
-      "name": "コンブリット",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5704/#f5705",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "聖騎士"
-    },
-    {
-      "id": "5707",
-      "name": "リドリゲ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5706/#f5707",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "獣"
-    },
-    {
-      "id": "5709",
-      "name": "サージョンキリー",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5708/#f5709",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "5710",
-      "name": "ルガッサ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5710/#f5710",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
       "race": "獣"
     }
   ]
