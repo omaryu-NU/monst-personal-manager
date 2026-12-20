@@ -2,6 +2,63 @@
   "version": 1,
   "characters": [
     {
+      "id": "1500",
+      "name": "クワガトロン",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1499/#f1500",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "ロボット"
+    },
+    {
+      "id": "1503",
+      "name": "ADWs",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1501/#f1503",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "1506",
+      "name": "西瓜頭",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1504/#f1506",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "妖精"
+    },
+    {
+      "id": "1507",
+      "name": "炎獄の巨獣 ウォッカ",
+      "attribute": "火",
+      "abilities": [
+        "マインスイーパー",
+        "カウンターキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1507.webp",
+      "source": "https://game.technophere.com/monst/char/437/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "妖精",
+      "friendship": "超強貫通ホーミング12 （火） 副友情 十字レーザーS （闇）",
+      "ss": "ふれた敵にメテオで追い討ち 30ターン",
+      "rarity": 6,
+      "hp": 16649,
+      "attack": 14762,
+      "speed": 255.2,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
+    },
+    {
       "id": "1508",
       "name": "鋼の撃墜少女 コルセア",
       "attribute": "木",
@@ -2308,64 +2365,6 @@
       "type": "貫通",
       "style": "スピード",
       "race": "妖精"
-    },
-    {
-      "id": "2145",
-      "name": "全知全能の最高神 ゼウス",
-      "attribute": "光",
-      "abilities": [
-        "飛行",
-        "全属性耐性M"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2145.webp",
-      "source": "https://game.technophere.com/monst/char/389/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "神",
-      "friendship": "超絶爆発 （無） 副友情 反射クロスレーザーEL （闇）",
-      "ss": "ふれた敵すべてをHP吸収状態にする 24+4ターン",
-      "rarity": 6,
-      "hp": 22637,
-      "attack": 20357,
-      "speed": 305.53,
-      "gaugeAbilities": [
-        "超アンチダメージウォール",
-        "アンチ減速壁"
-      ]
-    },
-    {
-      "id": "2147",
-      "name": "ツクヨミ零",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2146/#f2147",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "神"
-    },
-    {
-      "id": "2159",
-      "name": "グレモリー",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2157/#f2159",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "2162",
-      "name": "バアル",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2160/#f2162",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "神"
     }
   ]
 }

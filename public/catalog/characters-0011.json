@@ -2,6 +2,110 @@
   "version": 1,
   "characters": [
     {
+      "id": "5246",
+      "name": "愛染明王廻",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3537/#f5246",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "聖騎士"
+    },
+    {
+      "id": "5248",
+      "name": "紅星ましろ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5247/#f5248",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "神"
+    },
+    {
+      "id": "5251",
+      "name": "ミルク",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5250/#f5251",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "獣"
+    },
+    {
+      "id": "5252",
+      "name": "ニューイヤーキッド",
+      "attribute": "火",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5252.webp",
+      "source": "https://game.technophere.com/monst/char/5252/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "超強ブレス （火）",
+      "ss": "敵にふれる毎にフレアを放つ 20ターン",
+      "rarity": 6,
+      "hp": 18366,
+      "attack": 16737,
+      "speed": 253.37,
+      "gaugeAbilities": [
+        "アンチ魔法陣"
+      ]
+    },
+    {
+      "id": "5253",
+      "name": "初春御前",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア",
+        "レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5253.webp",
+      "source": "https://game.technophere.com/monst/char/5253/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "サムライ",
+      "friendship": "超強ホーミング12 （木） 副友情 超強ホーミング12 （木）",
+      "ss": "仲間たちを率いて敵へ撃ちこむ 20ターン",
+      "rarity": 6,
+      "hp": 18225,
+      "attack": 15513,
+      "speed": 303.97,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "5254",
+      "name": "はつひ",
+      "attribute": "光",
+      "abilities": [
+        "マインスイーパー",
+        "友情底力"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5254.webp",
+      "source": "https://game.technophere.com/monst/char/5254/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "神",
+      "friendship": "ツインダンクレーザーEL （光）",
+      "ss": "スピードがアップ＆最初にふれた敵の位置に移動 12ターン",
+      "rarity": 6,
+      "hp": 17125,
+      "attack": 15886,
+      "speed": 334.03,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
+    },
+    {
       "id": "5255",
       "name": "賀正の聖剣 エクスカリバー",
       "attribute": "火",
@@ -2438,15 +2542,48 @@
       ]
     },
     {
+      "id": "5407",
+      "name": "仮面ライダーBLACK",
+      "attribute": "木",
+      "abilities": [
+        "アンチ魔法陣"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5407.webp",
+      "source": "https://game.technophere.com/monst/char/5407/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "ユニバース",
+      "friendship": "8方向レーザーM （木）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 14324,
+      "attack": 12543,
+      "speed": 311.3
+    },
+    {
       "id": "5408",
       "name": "ブラック",
       "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5407/#f5408",
+      "abilities": [
+        "アンチ魔法陣",
+        "リジェネ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5408.webp",
+      "source": "https://game.technophere.com/monst/char/5407/",
       "evolution": "進化",
       "type": "貫通",
       "style": "スピード",
-      "race": "ユニバース"
+      "race": "ユニバース",
+      "friendship": "8方向レーザーEL （木）",
+      "ss": "ふれた最初の敵にリボルクラッシュで攻撃 12ターン",
+      "rarity": 6,
+      "hp": 17906,
+      "attack": 17165,
+      "speed": 298.83,
+      "gaugeAbilities": [
+        "アンチ重力バリア"
+      ]
     },
     {
       "id": "5410",
@@ -3474,83 +3611,6 @@
       "source": "https://game.technophere.com/monst/char/5633/#f5634",
       "evolution": "進化",
       "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "5636",
-      "name": "ブラス",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5635/#f5636",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "魔族"
-    },
-    {
-      "id": "5638",
-      "name": "クロコダイン",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5637/#f5638",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "獣"
-    },
-    {
-      "id": "5642",
-      "name": "キラーマシン",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5641/#f5642",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "5644",
-      "name": "ハドラー",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5643/#f5644",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "魔王"
-    },
-    {
-      "id": "5646",
-      "name": "フレイザード",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5645/#f5646",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔人"
-    },
-    {
-      "id": "5648",
-      "name": "ヒュンケル",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5647/#f5648",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "5649",
-      "name": "アバン",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5649/#f5649",
-      "evolution": "進化",
-      "type": "反射",
       "style": "バランス",
       "race": "亜人"
     }

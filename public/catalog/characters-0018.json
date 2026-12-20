@@ -2,6 +2,161 @@
   "version": 1,
   "characters": [
     {
+      "id": "7743",
+      "name": "蝉丸",
+      "attribute": "火",
+      "abilities": [
+        "ダウンポジションキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7743.webp",
+      "source": "https://game.technophere.com/monst/char/7743/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "race": "亜人",
+      "friendship": "貫通扇形拡散弾10 （火）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 19929,
+      "attack": 23445,
+      "speed": 243.3
+    },
+    {
+      "id": "7744",
+      "name": "蝉丸",
+      "attribute": "火",
+      "abilities": [
+        "アンチ重力バリア",
+        "アンチ減速壁",
+        "ダウンポジションキラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7744.webp",
+      "source": "https://game.technophere.com/monst/char/7743/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "亜人",
+      "friendship": "貫通扇形拡散弾10 （火）",
+      "ss": "スピードとパワーがアップ＆敵にふれる毎に溜めたパワーを放出する 20ターン",
+      "rarity": 6,
+      "hp": 21200,
+      "attack": 23730,
+      "speed": 233.6,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "SSターン短縮"
+      ]
+    },
+    {
+      "id": "7745",
+      "name": "異界の看守長 エレボス",
+      "attribute": "水",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7745.webp",
+      "source": "https://game.technophere.com/monst/char/7745/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔王",
+      "friendship": "超絶乱気弾 （水）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 21898,
+      "attack": 14375,
+      "speed": 257.13
+    },
+    {
+      "id": "7746",
+      "name": "水エレボス",
+      "attribute": "水",
+      "abilities": [
+        "アンチダメージウォール",
+        "アンチワープ",
+        "アンチ魔法陣",
+        "火属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7746.webp",
+      "source": "https://game.technophere.com/monst/char/7745/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔王",
+      "friendship": "超絶乱気弾 （水）",
+      "ss": "スピードとパワーがアップ＆停止後に一定期間、アクセラレータ状態になる 12ターン",
+      "rarity": 6,
+      "hp": 20415,
+      "attack": 21862,
+      "speed": 289.77
+    },
+    {
+      "id": "7747",
+      "name": "ナンマドール",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7747.webp",
+      "source": "https://game.technophere.com/monst/char/7747/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "魔人",
+      "friendship": "剛落雷 （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 17945,
+      "attack": 18085,
+      "speed": 251.23
+    },
+    {
+      "id": "7748",
+      "name": "ナンマドール",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア",
+        "マインスイーパーM",
+        "友情コンボ×2"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7748.webp",
+      "source": "https://game.technophere.com/monst/char/7747/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "魔人",
+      "friendship": "剛落雷 （無）",
+      "ss": "スピードとパワーがアップ＆ふれた敵の防御力を一定期間ダウン 16ターン",
+      "rarity": 6,
+      "hp": 19141,
+      "attack": 17782,
+      "speed": 282.17,
+      "gaugeAbilities": [
+        "アンチ減速壁",
+        "回復"
+      ]
+    },
+    {
+      "id": "7749",
+      "name": "藤原定家",
+      "attribute": "水",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7749.webp",
+      "source": "https://game.technophere.com/monst/char/7749/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "鋭角3方向追従型貫通弾 （水）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 19697,
+      "attack": 25903,
+      "speed": 322.5
+    },
+    {
       "id": "7750",
       "name": "藤原定家",
       "attribute": "水",
@@ -353,12 +508,27 @@
       "id": "7765",
       "name": "グリア",
       "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7765/#f7765",
+      "abilities": [
+        "マインスイーパーM",
+        "アンチ転送壁",
+        "弱点キラー ノーダメヒール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7765.webp",
+      "source": "https://game.technophere.com/monst/char/7765/",
       "evolution": "進化",
       "type": "貫通",
       "style": "バランス",
-      "race": "魔人"
+      "race": "魔人",
+      "friendship": "超強ウォールセットトライデントレーザー （闇）",
+      "ss": "スピードとパワーがアップ＆弱点ヒットで敵がマヒ 20ターン",
+      "rarity": 6,
+      "hp": 19119,
+      "attack": 18128,
+      "speed": 278.13,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "SSターン短縮"
+      ]
     },
     {
       "id": "7767",
@@ -2422,100 +2592,6 @@
       "type": "反射",
       "style": "砲撃",
       "race": "聖騎士"
-    },
-    {
-      "id": "8055",
-      "name": "アイーダ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8054/#f8055",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "8057",
-      "name": "ドラスポラ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8056/#f8057",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "ドラゴン"
-    },
-    {
-      "id": "8059",
-      "name": "シアネジャマ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8058/#f8059",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔人"
-    },
-    {
-      "id": "8062",
-      "name": "カーティット",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8060/#f8062",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "獣"
-    },
-    {
-      "id": "8065",
-      "name": "タイガーアイ",
-      "attribute": "闇",
-      "abilities": [
-        "アンチ重力バリア",
-        "超アンチウィンド",
-        "アンチ転送壁"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8065.webp",
-      "source": "https://game.technophere.com/monst/char/5210/",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "亜人",
-      "friendship": "超絶拡大貫通ロックオン衝撃波 （無） 副友情 爆絶爆発 （無）",
-      "ss": "狙った方向にいる敵に、状態異常弾で攻撃 12+12ターン",
-      "rarity": 6,
-      "hp": 21320,
-      "attack": 20994,
-      "speed": 323.47,
-      "gaugeAbilities": [
-        "アンチブロック"
-      ],
-      "connectAbilities": [
-        "弱点キラーM 状態異常回復 条件: 亜人以外が1体以上／攻撃力4万以上が1体以上"
-      ]
-    },
-    {
-      "id": "8067",
-      "name": "ペディオ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8066/#f8067",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "幻妖"
-    },
-    {
-      "id": "8069",
-      "name": "中野一花",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8068/#f8069",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人"
     }
   ]
 }

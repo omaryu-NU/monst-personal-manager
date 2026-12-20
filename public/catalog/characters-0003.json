@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "852",
+      "name": "ラザニコフ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/851/#f852",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "855",
+      "name": "ヴァニラ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/853/#f855",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔人"
+    },
+    {
+      "id": "863",
+      "name": "豪&ヴィクトリー",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/862/#f863",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
       "id": "865",
       "name": "エンシェントリドラ",
       "attribute": "水",
@@ -343,6 +376,29 @@
       "speed": 319.97,
       "gaugeAbilities": [
         "回復"
+      ]
+    },
+    {
+      "id": "951",
+      "name": "伝説の人魚姫 ローレライ",
+      "attribute": "水",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/951.webp",
+      "source": "https://game.technophere.com/monst/char/462/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "超強貫通ホーミング12 （水） 副友情 十字レーザーS （木）",
+      "ss": "触れた敵に、人魚の歌声が降り注ぐ 30ターン",
+      "rarity": 6,
+      "hp": 16547,
+      "attack": 14971,
+      "speed": 251.7,
+      "gaugeAbilities": [
+        "アンチワープ"
       ]
     },
     {
@@ -2294,63 +2350,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "獣"
-    },
-    {
-      "id": "1500",
-      "name": "クワガトロン",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1499/#f1500",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "ロボット"
-    },
-    {
-      "id": "1503",
-      "name": "ADWs",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1501/#f1503",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "1506",
-      "name": "西瓜頭",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1504/#f1506",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "妖精"
-    },
-    {
-      "id": "1507",
-      "name": "炎獄の巨獣 ウォッカ",
-      "attribute": "火",
-      "abilities": [
-        "マインスイーパー",
-        "カウンターキラー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1507.webp",
-      "source": "https://game.technophere.com/monst/char/437/",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "妖精",
-      "friendship": "超強貫通ホーミング12 （火） 副友情 十字レーザーS （闇）",
-      "ss": "ふれた敵にメテオで追い討ち 30ターン",
-      "rarity": 6,
-      "hp": 16649,
-      "attack": 14762,
-      "speed": 255.2,
-      "gaugeAbilities": [
-        "アンチワープ"
-      ]
     }
   ]
 }

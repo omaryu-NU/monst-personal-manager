@@ -1681,15 +1681,86 @@
       "speed": 257.23
     },
     {
+      "id": "462",
+      "name": "マーメイド・ローレライ",
+      "attribute": "水",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/462.webp",
+      "source": "https://game.technophere.com/monst/char/462/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "貫通ホーミング6 （水）",
+      "ss": "触れた敵に、人魚の涙が降り注ぐ 26ターン",
+      "rarity": 5,
+      "hp": 11566,
+      "attack": 11365,
+      "speed": 209.17
+    },
+    {
+      "id": "463",
+      "name": "青海の歌姫 ローレライ",
+      "attribute": "水",
+      "abilities": [
+        "アンチワープ",
+        "アンチブロック"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/463.webp",
+      "source": "https://game.technophere.com/monst/char/462/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "超強貫通ホーミング8 （水）",
+      "ss": "触れた敵に、人魚の歌声が降り注ぐ 30ターン",
+      "rarity": 6,
+      "hp": 18286,
+      "attack": 17820,
+      "speed": 231.77
+    },
+    {
+      "id": "464",
+      "name": "長靴をはいた猫ミント",
+      "attribute": "木",
+      "abilities": [
+        "亜人キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/464.webp",
+      "source": "https://game.technophere.com/monst/char/464/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "バーティカルレーザーM （木）",
+      "ss": "猫の魔力で自身のスピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 6840,
+      "attack": 6365,
+      "speed": 295.93
+    },
+    {
       "id": "465",
       "name": "ミント",
       "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/464/#f465",
+      "abilities": [
+        "アンチ転送壁",
+        "亜人キラーEL 亜人耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/465.webp",
+      "source": "https://game.technophere.com/monst/char/464/",
       "evolution": "進化",
       "type": "貫通",
       "style": "スピード",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "ツインバーティカルレーザーL （木）",
+      "ss": "ふれた敵の攻撃ターンを増加させる 24ターン",
+      "rarity": 5,
+      "hp": 13020,
+      "attack": 12188,
+      "speed": 345.73
     },
     {
       "id": "468",
@@ -3000,39 +3071,6 @@
       "type": "貫通",
       "style": "スピード",
       "race": "魔族"
-    },
-    {
-      "id": "852",
-      "name": "ラザニコフ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/851/#f852",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "855",
-      "name": "ヴァニラ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/853/#f855",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔人"
-    },
-    {
-      "id": "863",
-      "name": "豪&ヴィクトリー",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/862/#f863",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
     }
   ]
 }

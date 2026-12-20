@@ -2,6 +2,64 @@
   "version": 1,
   "characters": [
     {
+      "id": "2145",
+      "name": "全知全能の最高神 ゼウス",
+      "attribute": "光",
+      "abilities": [
+        "飛行",
+        "全属性耐性M"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2145.webp",
+      "source": "https://game.technophere.com/monst/char/389/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "超絶爆発 （無） 副友情 反射クロスレーザーEL （闇）",
+      "ss": "ふれた敵すべてをHP吸収状態にする 24+4ターン",
+      "rarity": 6,
+      "hp": 22637,
+      "attack": 20357,
+      "speed": 305.53,
+      "gaugeAbilities": [
+        "超アンチダメージウォール",
+        "アンチ減速壁"
+      ]
+    },
+    {
+      "id": "2147",
+      "name": "ツクヨミ零",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2146/#f2147",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神"
+    },
+    {
+      "id": "2159",
+      "name": "グレモリー",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2157/#f2159",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔族"
+    },
+    {
+      "id": "2162",
+      "name": "バアル",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2160/#f2162",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神"
+    },
+    {
       "id": "2164",
       "name": "バルバトス",
       "attribute": "木",
@@ -2961,96 +3019,6 @@
       "hp": 15929,
       "attack": 19247,
       "speed": 204.63
-    },
-    {
-      "id": "2683",
-      "name": "シュモクマン",
-      "attribute": "闇",
-      "abilities": [
-        "アンチウィンド"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2683.webp",
-      "source": "https://game.technophere.com/monst/char/2682/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "魔族",
-      "friendship": "超強メテオ （無）",
-      "ss": "ふれた最初の敵で爆発し、周囲の敵を巻き込み大ダメージ 20ターン",
-      "rarity": 6,
-      "hp": 18662,
-      "attack": 18820,
-      "speed": 192.4,
-      "gaugeAbilities": [
-        "アンチダメージウォール"
-      ]
-    },
-    {
-      "id": "2685",
-      "name": "純美なる水精の女王 テキーラ",
-      "attribute": "水",
-      "abilities": [
-        "アンチウィンド",
-        "アンチブロック"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2685.webp",
-      "source": "https://game.technophere.com/monst/char/439/",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "妖精",
-      "friendship": "ツインバーティカルレーザーEL （水） 副友情 バーティカルレーザーL （水）",
-      "ss": "美しき水の力で、ヒットしたボスの弱点を全て出現させる 20+4ターン",
-      "rarity": 6,
-      "hp": 19342,
-      "attack": 24300,
-      "speed": 240.1,
-      "gaugeAbilities": [
-        "アンチ重力バリア"
-      ]
-    },
-    {
-      "id": "2686",
-      "name": "ブルータス",
-      "attribute": "木",
-      "abilities": [
-        "アンチワープ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2686.webp",
-      "source": "https://game.technophere.com/monst/char/2686/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "スピード",
-      "race": "魔人",
-      "friendship": "分裂貫通衝撃波3 （木）",
-      "ss": "自身のスピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 16961,
-      "attack": 15748,
-      "speed": 292.33
-    },
-    {
-      "id": "2687",
-      "name": "裏切りの凶刃 ブルータス",
-      "attribute": "木",
-      "abilities": [
-        "アンチワープ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2687.webp",
-      "source": "https://game.technophere.com/monst/char/2686/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "魔人",
-      "friendship": "超強分裂貫通衝撃波3 （木）",
-      "ss": "スピードで敵を幻惑し、一定ターン、敵の弾を無効化する 12ターン",
-      "rarity": 6,
-      "hp": 18488,
-      "attack": 15452,
-      "speed": 273,
-      "gaugeAbilities": [
-        "アンチ重力バリア"
-      ]
     }
   ]
 }

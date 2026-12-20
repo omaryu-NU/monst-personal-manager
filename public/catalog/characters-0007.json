@@ -2,6 +2,72 @@
   "version": 1,
   "characters": [
     {
+      "id": "2906",
+      "name": "ヤマトタケル廻",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/757/#f2906",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "聖騎士"
+    },
+    {
+      "id": "2908",
+      "name": "ラグナロク",
+      "attribute": "火",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2908.webp",
+      "source": "https://game.technophere.com/monst/char/2908/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "race": "魔王",
+      "friendship": "貫通拡散弾EL3 （火）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15128,
+      "attack": 14401,
+      "speed": 364.3
+    },
+    {
+      "id": "2909",
+      "name": "ラグナロク",
+      "attribute": "火",
+      "abilities": [
+        "アンチ重力バリア",
+        "木属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2909.webp",
+      "source": "https://game.technophere.com/monst/char/2908/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "魔王",
+      "friendship": "ソリッドバレット （火） 副友情 大爆発 （無）",
+      "ss": "スピードとパワーがアップ＆壁をすり抜け反対側から出現する 12ターン",
+      "rarity": 6,
+      "hp": 20320,
+      "attack": 15883,
+      "speed": 297.87,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
+    },
+    {
+      "id": "2910",
+      "name": "カイ（ストア）",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1789/#f2910",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
       "id": "2911",
       "name": "ハンニバル",
       "attribute": "水",
@@ -437,15 +503,47 @@
       "race": "アクシス"
     },
     {
+      "id": "2932",
+      "name": "ヨトセ",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2932.webp",
+      "source": "https://game.technophere.com/monst/char/2932/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "大々爆発 （無）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 16950,
+      "attack": 16338,
+      "speed": 191.83
+    },
+    {
       "id": "2933",
       "name": "ヨトセ",
       "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2932/#f2933",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2933.webp",
+      "source": "https://game.technophere.com/monst/char/2932/",
       "evolution": "進化",
       "type": "貫通",
       "style": "バランス",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "超爆発 （無）",
+      "ss": "フレイムを前方の広範囲に放出 21ターン",
+      "rarity": 6,
+      "hp": 19544,
+      "attack": 15170,
+      "speed": 202.6,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
     },
     {
       "id": "2939",
@@ -2407,61 +2505,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "ミッキー&フレンズ"
-    },
-    {
-      "id": "3598",
-      "name": "ドナルド",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3597/#f3598",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ミッキー&フレンズ"
-    },
-    {
-      "id": "3600",
-      "name": "チップ＆デール",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3599/#f3600",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "ミッキー&フレンズ"
-    },
-    {
-      "id": "3603",
-      "name": "ミッキー",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3601/#f3603",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "ミッキー&フレンズ"
-    },
-    {
-      "id": "3605",
-      "name": "グーフィー",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3604/#f3605",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "ミッキー&フレンズ"
-    },
-    {
-      "id": "3607",
-      "name": "ヴィランジョン万次郎",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3606/#f3607",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "サムライ"
     }
   ]
 }
