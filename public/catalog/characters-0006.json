@@ -2,6 +2,96 @@
   "version": 1,
   "characters": [
     {
+      "id": "2688",
+      "name": "イソップ",
+      "attribute": "水",
+      "abilities": [
+        "アンチダメージウォール",
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2688.webp",
+      "source": "https://game.technophere.com/monst/char/2688/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "毒拡散8 （無）",
+      "ss": "DWにふれる度に自身のパワーがアップ 18ターン",
+      "rarity": 5,
+      "hp": 15765,
+      "attack": 16592,
+      "speed": 305.57
+    },
+    {
+      "id": "2689",
+      "name": "吹き荒ぶ北風使い イソップ",
+      "attribute": "水",
+      "abilities": [
+        "アンチダメージウォール",
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2689.webp",
+      "source": "https://game.technophere.com/monst/char/2688/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "超強毒拡散16 （無）",
+      "ss": "DWにふれる度に自身のパワーがアップ 22ターン",
+      "rarity": 6,
+      "hp": 19457,
+      "attack": 25110,
+      "speed": 335.63
+    },
+    {
+      "id": "2690",
+      "name": "照り付ける太陽使い イソップ",
+      "attribute": "水",
+      "abilities": [
+        "マインスイーパー",
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2690.webp",
+      "source": "https://game.technophere.com/monst/char/2688/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "亜人",
+      "friendship": "超強毒拡散16 （無） 副友情 大爆発 （無）",
+      "ss": "狙った方向にレーザーを放ち、ホーミング弾で追い討ち 24ターン",
+      "rarity": 6,
+      "hp": 20994,
+      "attack": 28077,
+      "speed": 205.73,
+      "gaugeAbilities": [
+        "ダッシュ"
+      ]
+    },
+    {
+      "id": "2691",
+      "name": "ゲーテ",
+      "attribute": "光",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2691.webp",
+      "source": "https://game.technophere.com/monst/char/2691/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "反射レーザーM3 （光）",
+      "ss": "ヒットしたボスの弱点の効果をアップさせる 18ターン",
+      "rarity": 5,
+      "hp": 15552,
+      "attack": 13700,
+      "speed": 291,
+      "gaugeAbilities": [
+        "アンチ魔法陣",
+        "SSターン短縮"
+      ]
+    },
+    {
       "id": "2692",
       "name": "悪魔と契約せし者 ゲーテ",
       "attribute": "光",
@@ -4239,93 +4329,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "亜人"
-    },
-    {
-      "id": "2911",
-      "name": "ハンニバル",
-      "attribute": "水",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2911.webp",
-      "source": "https://game.technophere.com/monst/char/2911/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "race": "聖騎士",
-      "friendship": "弱点ロックオン衝撃波5 （水）",
-      "ss": "自身のスピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 12040,
-      "attack": 17895,
-      "speed": 224.07
-    },
-    {
-      "id": "2912",
-      "name": "高名なる戦術家 ハンニバル",
-      "attribute": "水",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2912.webp",
-      "source": "https://game.technophere.com/monst/char/2911/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "聖騎士",
-      "friendship": "弱点ロックオン衝撃波5 （水）",
-      "ss": "スピードで敵を幻惑し、一定ターン、敵の弾を無効化する 12ターン",
-      "rarity": 6,
-      "hp": 19044,
-      "attack": 20419,
-      "speed": 279.4,
-      "gaugeAbilities": [
-        "飛行",
-        "状態異常回復"
-      ]
-    },
-    {
-      "id": "2913",
-      "name": "カルタゴの英雄 ハンニバル",
-      "attribute": "水",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2913.webp",
-      "source": "https://game.technophere.com/monst/char/2911/",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "聖騎士",
-      "friendship": "斬撃 （無） 副友情 反射衝撃波6 （火）",
-      "ss": "狙った方向に、毒の波動砲を放つ 24ターン",
-      "rarity": 6,
-      "hp": 19805,
-      "attack": 21821,
-      "speed": 253.13,
-      "gaugeAbilities": [
-        "アンチワープ"
-      ]
-    },
-    {
-      "id": "2914",
-      "name": "カメハメハ",
-      "attribute": "光",
-      "abilities": [
-        "アンチダメージウォール"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2914.webp",
-      "source": "https://game.technophere.com/monst/char/2914/",
-      "evolution": "進化前",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "亜人",
-      "friendship": "爆破拡散弾 （光）",
-      "ss": "自身のスピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 11163,
-      "attack": 17965,
-      "speed": 256.33
     }
   ]
 }

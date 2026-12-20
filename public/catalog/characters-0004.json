@@ -2,6 +2,58 @@
   "version": 1,
   "characters": [
     {
+      "id": "1508",
+      "name": "鋼の撃墜少女 コルセア",
+      "attribute": "木",
+      "abilities": [
+        "飛行",
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1508.webp",
+      "source": "https://game.technophere.com/monst/char/348/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "スピード",
+      "friendship": "エナジーサークルL （木） 副友情 スピードアップS （無）",
+      "ss": "反射タイプになり、縦横無尽に駆けまわる 16ターン",
+      "rarity": 6,
+      "hp": 15194,
+      "attack": 20038,
+      "speed": 399.3
+    },
+    {
+      "id": "1509",
+      "name": "円卓の騎士王 アーサー",
+      "attribute": "光",
+      "abilities": [
+        "アンチ重力バリア",
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1509.webp",
+      "source": "https://game.technophere.com/monst/char/288/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "聖騎士",
+      "friendship": "ワンウェイレーザーEL （光） 副友情 十字レーザーL （光）",
+      "ss": "狙った方向に、聖なる波動砲を放つ 25ターン",
+      "rarity": 6,
+      "hp": 17748,
+      "attack": 22565,
+      "speed": 255.57
+    },
+    {
+      "id": "1511",
+      "name": "くるみ割り人形",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1510/#f1511",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "妖精"
+    },
+    {
       "id": "1513",
       "name": "青い鳥",
       "attribute": "水",
@@ -2314,39 +2366,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "神"
-    },
-    {
-      "id": "2164",
-      "name": "バルバトス",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2163/#f2164",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "魔人"
-    },
-    {
-      "id": "2166",
-      "name": "デカラビア",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2165/#f2166",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "魔族"
-    },
-    {
-      "id": "2168",
-      "name": "サブナック",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2167/#f2168",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔人"
     }
   ]
 }

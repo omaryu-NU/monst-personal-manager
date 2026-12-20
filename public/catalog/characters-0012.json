@@ -2,6 +2,105 @@
   "version": 1,
   "characters": [
     {
+      "id": "5650",
+      "name": "少年ダイ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5650/#f5650",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "5651",
+      "name": "ドラゴン",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5651/#f5651",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ドラゴン"
+    },
+    {
+      "id": "5652",
+      "name": "ヒドラ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5652/#f5652",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "ドラゴン"
+    },
+    {
+      "id": "5653",
+      "name": "ライオンヘッド",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5653/#f5653",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "獣"
+    },
+    {
+      "id": "5654",
+      "name": "魔のサソリ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5654/#f5654",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔族"
+    },
+    {
+      "id": "5655",
+      "name": "鉄球デーモン",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5655/#f5655",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔族"
+    },
+    {
+      "id": "5656",
+      "name": "はぐれメタル",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5656/#f5656",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "鉱物"
+    },
+    {
+      "id": "5657",
+      "name": "オーク",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5657/#f5657",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "獣"
+    },
+    {
+      "id": "5658",
+      "name": "フレイム",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5658/#f5658",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "魔族"
+    },
+    {
       "id": "5659",
       "name": "ブリザード",
       "attribute": "水",
@@ -2307,119 +2406,6 @@
       "type": "貫通",
       "style": "砲撃",
       "race": "ボーダー隊員"
-    },
-    {
-      "id": "6096",
-      "name": "影浦隊",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6095/#f6096",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ボーダー隊員"
-    },
-    {
-      "id": "6098",
-      "name": "二宮隊",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6097/#f6098",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "ボーダー隊員"
-    },
-    {
-      "id": "6100",
-      "name": "ガトリン",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6099/#f6100",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "近界民"
-    },
-    {
-      "id": "6101",
-      "name": "玉狛第2",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6101/#f6101",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "ボーダー隊員"
-    },
-    {
-      "id": "6102",
-      "name": "三輪隊",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6102/#f6102",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "ボーダー隊員"
-    },
-    {
-      "id": "6103",
-      "name": "グランディオーソ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6103/#f6103",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "魔王"
-    },
-    {
-      "id": "6106",
-      "name": "ベルゼブブ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/626/#f6106",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超スピード",
-      "race": "魔王"
-    },
-    {
-      "id": "6107",
-      "name": "ヒュース",
-      "attribute": "光",
-      "abilities": [
-        "アンチダメージウォール",
-        "超レーザーストップ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6107.webp",
-      "source": "https://game.technophere.com/monst/char/5321/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "ボーダー隊員",
-      "friendship": "スクランブルレーザーL （光）",
-      "ss": "スピードとパワーがアップ＆停止後に近くの敵を「エスクード」で攻撃し、ふっとばす 17ターン",
-      "rarity": 6,
-      "hp": 18336,
-      "attack": 18081,
-      "speed": 249.03,
-      "gaugeAbilities": [
-        "アンチ減速壁",
-        "SSターン短縮"
-      ]
-    },
-    {
-      "id": "6109",
-      "name": "ピリカ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6108/#f6109",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "亜人"
     }
   ]
 }

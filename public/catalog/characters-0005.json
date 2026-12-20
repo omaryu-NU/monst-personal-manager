@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "2164",
+      "name": "バルバトス",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2163/#f2164",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "魔人"
+    },
+    {
+      "id": "2166",
+      "name": "デカラビア",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2165/#f2166",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "魔族"
+    },
+    {
+      "id": "2168",
+      "name": "サブナック",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2167/#f2168",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔人"
+    },
+    {
       "id": "2173",
       "name": "スパイダーマン",
       "attribute": "火",
@@ -1457,6 +1490,27 @@
       "gaugeAbilities": [
         "ダッシュ SSターンチャージ"
       ]
+    },
+    {
+      "id": "2604",
+      "name": "おとぎの魔法少女 赤ずきんノンノ",
+      "attribute": "火",
+      "abilities": [
+        "マインスイーパーEL",
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2604.webp",
+      "source": "https://game.technophere.com/monst/char/459/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "ツインワンウェイレーザーEL （火） 副友情 全敵メテオ （無）",
+      "ss": "自身のスピードとパワーがアップ＆最初にふれた敵の位置に移動 12+12ターン",
+      "rarity": 6,
+      "hp": 19647,
+      "attack": 26142,
+      "speed": 279.13
     },
     {
       "id": "2605",
@@ -2996,96 +3050,6 @@
       "speed": 273,
       "gaugeAbilities": [
         "アンチ重力バリア"
-      ]
-    },
-    {
-      "id": "2688",
-      "name": "イソップ",
-      "attribute": "水",
-      "abilities": [
-        "アンチダメージウォール",
-        "アンチウィンド"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2688.webp",
-      "source": "https://game.technophere.com/monst/char/2688/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "毒拡散8 （無）",
-      "ss": "DWにふれる度に自身のパワーがアップ 18ターン",
-      "rarity": 5,
-      "hp": 15765,
-      "attack": 16592,
-      "speed": 305.57
-    },
-    {
-      "id": "2689",
-      "name": "吹き荒ぶ北風使い イソップ",
-      "attribute": "水",
-      "abilities": [
-        "アンチダメージウォール",
-        "アンチウィンド"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2689.webp",
-      "source": "https://game.technophere.com/monst/char/2688/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "超強毒拡散16 （無）",
-      "ss": "DWにふれる度に自身のパワーがアップ 22ターン",
-      "rarity": 6,
-      "hp": 19457,
-      "attack": 25110,
-      "speed": 335.63
-    },
-    {
-      "id": "2690",
-      "name": "照り付ける太陽使い イソップ",
-      "attribute": "水",
-      "abilities": [
-        "マインスイーパー",
-        "アンチウィンド"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2690.webp",
-      "source": "https://game.technophere.com/monst/char/2688/",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "亜人",
-      "friendship": "超強毒拡散16 （無） 副友情 大爆発 （無）",
-      "ss": "狙った方向にレーザーを放ち、ホーミング弾で追い討ち 24ターン",
-      "rarity": 6,
-      "hp": 20994,
-      "attack": 28077,
-      "speed": 205.73,
-      "gaugeAbilities": [
-        "ダッシュ"
-      ]
-    },
-    {
-      "id": "2691",
-      "name": "ゲーテ",
-      "attribute": "光",
-      "abilities": [
-        "アンチダメージウォール"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2691.webp",
-      "source": "https://game.technophere.com/monst/char/2691/",
-      "evolution": "進化前",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "反射レーザーM3 （光）",
-      "ss": "ヒットしたボスの弱点の効果をアップさせる 18ターン",
-      "rarity": 5,
-      "hp": 15552,
-      "attack": 13700,
-      "speed": 291,
-      "gaugeAbilities": [
-        "アンチ魔法陣",
-        "SSターン短縮"
       ]
     }
   ]

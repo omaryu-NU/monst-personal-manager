@@ -1618,6 +1618,69 @@
       "speed": 166.07
     },
     {
+      "id": "459",
+      "name": "赤ずきん ノンノ",
+      "attribute": "火",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/459.webp",
+      "source": "https://game.technophere.com/monst/char/459/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "バーティカルレーザーL （火）",
+      "ss": "ふれた最初の敵を乱打し、レーザーで追い討ち 14ターン",
+      "rarity": 5,
+      "hp": 11685,
+      "attack": 17071,
+      "speed": 261
+    },
+    {
+      "id": "460",
+      "name": "炎狼の赤ずきん ノンノ",
+      "attribute": "火",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/460.webp",
+      "source": "https://game.technophere.com/monst/char/459/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "ワンウェイレーザーEL （火）",
+      "ss": "スピードで敵を幻惑し、一定ターン、敵の弾を無効化する 23ターン",
+      "rarity": 6,
+      "hp": 19531,
+      "attack": 20552,
+      "speed": 279.13,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
+    },
+    {
+      "id": "461",
+      "name": "神狼の赤ずきん ノンノ",
+      "attribute": "火",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/461.webp",
+      "source": "https://game.technophere.com/monst/char/459/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "ワンウェイレーザーEL （火） 副友情 貫通ホーミング4 （木）",
+      "ss": "ふれた最初の敵を乱打し、レーザーで追い討ち 15ターン",
+      "rarity": 6,
+      "hp": 20099,
+      "attack": 25754,
+      "speed": 257.23
+    },
+    {
       "id": "465",
       "name": "ミント",
       "attribute": "木",
@@ -2970,39 +3033,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "亜人"
-    },
-    {
-      "id": "865",
-      "name": "エンシェントリドラ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/864/#f865",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "ドラゴン"
-    },
-    {
-      "id": "875",
-      "name": "フランケン",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/874/#f875",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔人"
-    },
-    {
-      "id": "878",
-      "name": "ドラキュラ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/876/#f878",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔王"
     }
   ]
 }

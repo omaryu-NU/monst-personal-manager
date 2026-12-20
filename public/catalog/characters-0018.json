@@ -2,6 +2,211 @@
   "version": 1,
   "characters": [
     {
+      "id": "7750",
+      "name": "藤原定家",
+      "attribute": "水",
+      "abilities": [
+        "アンチワープ",
+        "アンチ減速壁"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7750.webp",
+      "source": "https://game.technophere.com/monst/char/7749/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "鋭角3方向追従型貫通弾 （水）",
+      "ss": "スピードとパワーが一定期間アップ 16ターン",
+      "rarity": 6,
+      "hp": 20200,
+      "attack": 17961,
+      "speed": 297.47,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "アンチ転送壁"
+      ]
+    },
+    {
+      "id": "7751",
+      "name": "異界の巨神 ヘカトンケイル",
+      "attribute": "木",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7751.webp",
+      "source": "https://game.technophere.com/monst/char/7751/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "鉱物",
+      "friendship": "コピー （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 22664,
+      "attack": 19832,
+      "speed": 272.17
+    },
+    {
+      "id": "7752",
+      "name": "木ヘカトンケイル",
+      "attribute": "木",
+      "abilities": [
+        "アンチダメージウォール",
+        "マインスイーパー",
+        "アンチ減速壁",
+        "水属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7752.webp",
+      "source": "https://game.technophere.com/monst/char/7751/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "鉱物",
+      "friendship": "コピー （無）",
+      "ss": "スピードとパワーがアップ＆敵にふれる毎に電撃を放つ 16ターン",
+      "rarity": 6,
+      "hp": 21422,
+      "attack": 21128,
+      "speed": 284.77
+    },
+    {
+      "id": "7753",
+      "name": "吉野ケ里",
+      "attribute": "木",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7753.webp",
+      "source": "https://game.technophere.com/monst/char/7753/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "聖騎士",
+      "friendship": "ハイクロススティンガー （木）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 17382,
+      "attack": 19165,
+      "speed": 270.5
+    },
+    {
+      "id": "7754",
+      "name": "吉野ケ里",
+      "attribute": "木",
+      "abilities": [
+        "アンチワープ",
+        "マインスイーパーM",
+        "アンチブロック"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7754.webp",
+      "source": "https://game.technophere.com/monst/char/7753/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "聖騎士",
+      "friendship": "ハイクロススティンガー （木）",
+      "ss": "スピードがアップ＆ワープの数に応じてパワーがアップする 16ターン",
+      "rarity": 6,
+      "hp": 20293,
+      "attack": 18022,
+      "speed": 277.7,
+      "gaugeAbilities": [
+        "カウンターキラー"
+      ]
+    },
+    {
+      "id": "7755",
+      "name": "パルテノン",
+      "attribute": "光",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7755.webp",
+      "source": "https://game.technophere.com/monst/char/7755/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "ラウンドスパーク （光）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 17113,
+      "attack": 18742,
+      "speed": 268.23
+    },
+    {
+      "id": "7756",
+      "name": "パルテノン",
+      "attribute": "光",
+      "abilities": [
+        "アンチダメージウォール",
+        "アンチ転送壁",
+        "パワーモード"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7756.webp",
+      "source": "https://game.technophere.com/monst/char/7755/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "ラウンドスパーク （光）",
+      "ss": "スピードとパワーがアップ＆ふれた味方の数に応じてパワーがアップする 24ターン",
+      "rarity": 6,
+      "hp": 19831,
+      "attack": 18361,
+      "speed": 276.83,
+      "gaugeAbilities": [
+        "アンチ魔法陣",
+        "SSターン短縮"
+      ]
+    },
+    {
+      "id": "7757",
+      "name": "赤染衛門",
+      "attribute": "光",
+      "abilities": [
+        "バイタルキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7757.webp",
+      "source": "https://game.technophere.com/monst/char/7757/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "ラウンドバースト （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15887,
+      "attack": 24785,
+      "speed": 352.63
+    },
+    {
+      "id": "7758",
+      "name": "赤染衛門",
+      "attribute": "光",
+      "abilities": [
+        "アンチ重力バリア",
+        "アンチワープ",
+        "バイタルキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7758.webp",
+      "source": "https://game.technophere.com/monst/char/7757/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "ラウンドバースト （無）",
+      "ss": "スピードとパワーがアップ＆ふれた敵の攻撃力を吸収する 16ターン",
+      "rarity": 6,
+      "hp": 18200,
+      "attack": 17891,
+      "speed": 337.67,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "ダッシュ"
+      ]
+    },
+    {
       "id": "7759",
       "name": "異界を彷徨う者 エウリュアレ",
       "attribute": "闇",
@@ -96,23 +301,53 @@
       "id": "7763",
       "name": "シデッド",
       "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7763/#f7763",
+      "abilities": [
+        "アンチ重力バリア",
+        "アンチ魔法陣",
+        "アンチ減速壁",
+        "状態異常回復"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7763.webp",
+      "source": "https://game.technophere.com/monst/char/7763/",
       "evolution": "進化",
       "type": "貫通",
       "style": "バランス",
-      "race": "魔王"
+      "race": "魔王",
+      "friendship": "インクリーススフィア （無）",
+      "ss": "ふれた味方のパワーとスピードを一定期間アップ 16ターン",
+      "rarity": 6,
+      "hp": 18200,
+      "attack": 18675,
+      "speed": 265.6,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "ソウルスティールM"
+      ]
     },
     {
       "id": "7764",
       "name": "ファルデ",
       "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7764/#f7764",
+      "abilities": [
+        "アンチダメージウォール",
+        "マインスイーパーM",
+        "ダウンポジションキラー 闇属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7764.webp",
+      "source": "https://game.technophere.com/monst/char/7764/",
       "evolution": "進化",
       "type": "反射",
       "style": "砲撃",
-      "race": "魔王"
+      "race": "魔王",
+      "friendship": "超強貫通弱点ロックオン衝撃波5 （光）",
+      "ss": "スピードとパワーがアップ＆ふれた敵の弱点倍率を一定期間アップさせる 18ターン",
+      "rarity": 6,
+      "hp": 20165,
+      "attack": 17728,
+      "speed": 295.63,
+      "gaugeAbilities": [
+        "アンチ減速壁"
+      ]
     },
     {
       "id": "7765",
@@ -2281,124 +2516,6 @@
       "type": "貫通",
       "style": "砲撃",
       "race": "亜人"
-    },
-    {
-      "id": "8071",
-      "name": "中野二乃",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8070/#f8071",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "8073",
-      "name": "中野三玖",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8072/#f8073",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "8075",
-      "name": "中野四葉",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8074/#f8075",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "8077",
-      "name": "中野五月",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8076/#f8077",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "8078",
-      "name": "上杉風太郎＆らいは",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8078/#f8078",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "8079",
-      "name": "楊セン",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2036/#f8079",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "神"
-    },
-    {
-      "id": "8080",
-      "name": "ティターニア",
-      "attribute": "光",
-      "abilities": [
-        "超アンチウィンド",
-        "アンチ転送壁",
-        "闇属性耐性"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8080.webp",
-      "source": "https://game.technophere.com/monst/char/2636/",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超砲撃",
-      "race": "妖精",
-      "friendship": "爆絶ブレス （光） 副友情 防友アップ （無）",
-      "ss": "ふれた最初の敵を乱打＆一定期間、反撃モードになる 8+8ターン",
-      "rarity": 6,
-      "hp": 22547,
-      "attack": 21598,
-      "speed": 311.27,
-      "gaugeAbilities": [
-        "アンチブロック",
-        "SSターンチャージ"
-      ],
-      "connectAbilities": [
-        "超アンチワープ",
-        "カウンターキラーM 条件: 砲撃型以外が2体以上／貫通が2体以上"
-      ]
-    },
-    {
-      "id": "8082",
-      "name": "ビリミスク",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8081/#f8082",
-      "evolution": "真獣神化",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "幻妖"
-    },
-    {
-      "id": "8084",
-      "name": "サワロ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8083/#f8084",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "妖精"
     }
   ]
 }
