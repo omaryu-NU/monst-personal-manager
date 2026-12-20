@@ -1578,15 +1578,44 @@
       "speed": 377.17
     },
     {
+      "id": "457",
+      "name": "電撃のタートルアサシン",
+      "attribute": "光",
+      "abilities": [
+        "ロボットキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/457.webp",
+      "source": "https://game.technophere.com/monst/char/457/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔王",
+      "friendship": "ホーミング4 （光）",
+      "ss": "光の力で、自身のスピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 6300,
+      "attack": 11744,
+      "speed": 150.47
+    },
+    {
       "id": "458",
       "name": "電撃のタートルアサシン",
       "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/457/#f458",
+      "abilities": [
+        "ロボットキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/458.webp",
+      "source": "https://game.technophere.com/monst/char/457/",
       "evolution": "進化",
       "type": "反射",
       "style": "パワー",
-      "race": "魔王"
+      "race": "魔王",
+      "friendship": "ホーミング6 （光）",
+      "ss": "閃光の力で、自身のスピードが大アップ 12ターン",
+      "rarity": 5,
+      "hp": 10793,
+      "attack": 20786,
+      "speed": 166.07
     },
     {
       "id": "465",
@@ -2974,17 +3003,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "魔王"
-    },
-    {
-      "id": "880",
-      "name": "ファング",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/879/#f880",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "亜人"
     }
   ]
 }

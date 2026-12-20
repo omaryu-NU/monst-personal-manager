@@ -2,6 +2,97 @@
   "version": 1,
   "characters": [
     {
+      "id": "7759",
+      "name": "異界を彷徨う者 エウリュアレ",
+      "attribute": "闇",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7759.webp",
+      "source": "https://game.technophere.com/monst/char/7759/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "race": "神",
+      "friendship": "超強毒フレア （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 20507,
+      "attack": 21581,
+      "speed": 331.6
+    },
+    {
+      "id": "7760",
+      "name": "闇エウリュアレ",
+      "attribute": "闇",
+      "abilities": [
+        "アンチワープ",
+        "アンチ減速壁",
+        "光属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7760.webp",
+      "source": "https://game.technophere.com/monst/char/7759/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "神",
+      "friendship": "超強毒フレア （無）",
+      "ss": "スピードがアップ＆ふれた壁すべてに加速壁を張る 16ターン",
+      "rarity": 6,
+      "hp": 20524,
+      "attack": 18094,
+      "speed": 345.27,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "7761",
+      "name": "相模",
+      "attribute": "闇",
+      "abilities": [
+        "カウンターキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7761.webp",
+      "source": "https://game.technophere.com/monst/char/7761/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "超強バウンドヒール （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 13137,
+      "attack": 16564,
+      "speed": 210.07
+    },
+    {
+      "id": "7762",
+      "name": "相模",
+      "attribute": "闇",
+      "abilities": [
+        "マインスイーパーM",
+        "アンチウィンド",
+        "カウンターキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7762.webp",
+      "source": "https://game.technophere.com/monst/char/7761/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "超強バウンドヒール （無）",
+      "ss": "スピードとパワーがアップ＆停止後に一定期間、パワーフィールドを展開する 12ターン",
+      "rarity": 6,
+      "hp": 19200,
+      "attack": 18518,
+      "speed": 254.57,
+      "gaugeAbilities": [
+        "アンチワープ",
+        "回復"
+      ]
+    },
+    {
       "id": "7763",
       "name": "シデッド",
       "attribute": "木",
@@ -2308,50 +2399,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "妖精"
-    },
-    {
-      "id": "8086",
-      "name": "マリーゴールド",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8085/#f8086",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "妖精"
-    },
-    {
-      "id": "8088",
-      "name": "ルピナス",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8087/#f8088",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "妖精"
-    },
-    {
-      "id": "8090",
-      "name": "ダンディマット",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8089/#f8090",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "8092",
-      "name": "キカンボCSL",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8091/#f8092",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "ロボット"
     }
   ]
 }

@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "1513",
+      "name": "青い鳥",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1512/#f1513",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "鳥"
+    },
+    {
       "id": "1525",
       "name": "ハートの女王",
       "attribute": "火",
@@ -2336,17 +2347,6 @@
       "type": "反射",
       "style": "パワー",
       "race": "魔人"
-    },
-    {
-      "id": "2173",
-      "name": "スパイダーマン",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2171/#f2173",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "マベツム"
     }
   ]
 }

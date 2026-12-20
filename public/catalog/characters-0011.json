@@ -2,6 +2,51 @@
   "version": 1,
   "characters": [
     {
+      "id": "5262",
+      "name": "ジャスティス市長",
+      "attribute": "光",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5262.webp",
+      "source": "https://game.technophere.com/monst/char/5262/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "クロスウェーブ （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 18205,
+      "attack": 17472,
+      "speed": 267.7
+    },
+    {
+      "id": "5263",
+      "name": "ジャスティス",
+      "attribute": "光",
+      "abilities": [
+        "アンチ重力バリア",
+        "友情コンボ×2"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5263.webp",
+      "source": "https://game.technophere.com/monst/char/5262/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "超強クロスウェーブ （無）",
+      "ss": "ふれた最初の敵で爆発し、周囲の敵を巻き込み大ダメージ 28ターン",
+      "rarity": 6,
+      "hp": 18115,
+      "attack": 17574,
+      "speed": 267.07,
+      "gaugeAbilities": [
+        "アンチ魔法陣",
+        "SSターン短縮"
+      ]
+    },
+    {
       "id": "5265",
       "name": "世界を切り取る者 ディヴィジョン",
       "attribute": "火",
@@ -2082,23 +2127,71 @@
       "id": "5401",
       "name": "クウガ",
       "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5400/#f5401",
+      "abilities": [
+        "超アンチダメージウォール",
+        "アンチ減速壁"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5401.webp",
+      "source": "https://game.technophere.com/monst/char/5400/",
       "evolution": "獣神化",
       "type": "貫通",
       "style": "砲撃",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "超強プラズマ （闇） 副友情 超絶爆発 （無）",
+      "ss": "スピードがアップし超自然発火能力で画面上にいる敵の防御力をダウン＆一定期間弱点ヒット時に大ダメージを与える 16+8ターン",
+      "rarity": 6,
+      "hp": 17228,
+      "attack": 21279,
+      "speed": 330.97,
+      "gaugeAbilities": [
+        "ソウルスティール 底力"
+      ]
+    },
+    {
+      "id": "5402",
+      "name": "仮面ライダー龍騎",
+      "attribute": "火",
+      "abilities": [
+        "アンチワープ",
+        "レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5402.webp",
+      "source": "https://game.technophere.com/monst/char/5402/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "race": "ドラゴン",
+      "friendship": "スピードアップS （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 9531,
+      "attack": 9387,
+      "speed": 276.2
     },
     {
       "id": "5403",
       "name": "龍騎",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5402/#f5403",
+      "abilities": [
+        "アンチワープ",
+        "レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5403.webp",
+      "source": "https://game.technophere.com/monst/char/5402/",
       "evolution": "進化",
       "type": "反射",
       "style": "スピード",
-      "race": "ドラゴン"
+      "race": "ドラゴン",
+      "friendship": "スピードアップ （無）",
+      "ss": "スピードとパワーがアップ＆最初にふれた敵にドラゴンファイヤーストームで攻撃 18ターン",
+      "rarity": 5,
+      "hp": 11816,
+      "attack": 10450,
+      "speed": 292.07,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "ダッシュ"
+      ]
     },
     {
       "id": "5406",
@@ -3326,39 +3419,6 @@
       "type": "反射",
       "style": "砲撃",
       "race": "魔族"
-    },
-    {
-      "id": "5659",
-      "name": "ブリザード",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5659/#f5659",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "魔族"
-    },
-    {
-      "id": "5660",
-      "name": "スライム",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5660/#f5660",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "5661",
-      "name": "ガーゴイル",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5661/#f5661",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "魔人"
     }
   ]
 }

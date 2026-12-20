@@ -2,6 +2,28 @@
   "version": 1,
   "characters": [
     {
+      "id": "4334",
+      "name": "シュライミ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4333/#f4334",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "魔人"
+    },
+    {
+      "id": "4336",
+      "name": "キョウリンポー",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4335/#f4336",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "魔人"
+    },
+    {
       "id": "4339",
       "name": "ジュジュアロメロ",
       "attribute": "光",
@@ -2461,28 +2483,6 @@
       "attribute": "闇",
       "abilities": [],
       "source": "https://game.technophere.com/monst/char/4908/#f4909",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "4911",
-      "name": "チュデルキン",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4910/#f4911",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "4913",
-      "name": "ヴァサゴ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4912/#f4913",
       "evolution": "進化",
       "type": "貫通",
       "style": "バランス",

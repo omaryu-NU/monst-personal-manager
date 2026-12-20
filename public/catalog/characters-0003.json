@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "880",
+      "name": "ファング",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/879/#f880",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
       "id": "883",
       "name": "ジャック",
       "attribute": "光",
@@ -2359,17 +2370,6 @@
       "type": "反射",
       "style": "パワー",
       "race": "妖精"
-    },
-    {
-      "id": "1513",
-      "name": "青い鳥",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1512/#f1513",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "鳥"
     }
   ]
 }

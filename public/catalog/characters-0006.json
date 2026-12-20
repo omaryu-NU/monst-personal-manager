@@ -2,6 +2,30 @@
   "version": 1,
   "characters": [
     {
+      "id": "2692",
+      "name": "悪魔と契約せし者 ゲーテ",
+      "attribute": "光",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2692.webp",
+      "source": "https://game.technophere.com/monst/char/2691/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "反射レーザーEL4 （光）",
+      "ss": "ヒットしたボスの弱点の効果をアップさせる 18ターン",
+      "rarity": 6,
+      "hp": 19878,
+      "attack": 22144,
+      "speed": 320.93,
+      "gaugeAbilities": [
+        "アンチ魔法陣",
+        "SSターン短縮"
+      ]
+    },
+    {
       "id": "2693",
       "name": "悪魔と融け合いし者 ゲーテ",
       "attribute": "光",
@@ -4302,29 +4326,6 @@
       "hp": 11163,
       "attack": 17965,
       "speed": 256.33
-    },
-    {
-      "id": "2915",
-      "name": "南の海のカメハメハ",
-      "attribute": "光",
-      "abilities": [
-        "アンチダメージウォール"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2915.webp",
-      "source": "https://game.technophere.com/monst/char/2914/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "亜人",
-      "friendship": "爆破拡散弾 （光）",
-      "ss": "ふれた最初の敵を乱打し、白爆発を放つ 20ターン",
-      "rarity": 6,
-      "hp": 18152,
-      "attack": 19816,
-      "speed": 372.1,
-      "gaugeAbilities": [
-        "アンチブロック"
-      ]
     }
   ]
 }

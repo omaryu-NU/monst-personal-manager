@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "7502",
+      "name": "シトリン",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4331/#f7502",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超砲撃",
+      "race": "聖騎士"
+    },
+    {
+      "id": "7504",
+      "name": "エリクサー",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7503/#f7504",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔人"
+    },
+    {
+      "id": "7505",
+      "name": "変若水",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7505/#f7505",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔人"
+    },
+    {
       "id": "7506",
       "name": "メイ",
       "attribute": "火",
@@ -4062,62 +4095,6 @@
         "アンチブロック",
         "ダッシュ"
       ]
-    },
-    {
-      "id": "7759",
-      "name": "異界を彷徨う者 エウリュアレ",
-      "attribute": "闇",
-      "abilities": [
-        "アンチワープ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7759.webp",
-      "source": "https://game.technophere.com/monst/char/7759/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "スピード",
-      "race": "神",
-      "friendship": "超強毒フレア （無）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 20507,
-      "attack": 21581,
-      "speed": 331.6
-    },
-    {
-      "id": "7760",
-      "name": "闇エウリュアレ",
-      "attribute": "闇",
-      "abilities": [
-        "アンチワープ",
-        "アンチ減速壁",
-        "光属性耐性"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7760.webp",
-      "source": "https://game.technophere.com/monst/char/7759/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "神",
-      "friendship": "超強毒フレア （無）",
-      "ss": "スピードがアップ＆ふれた壁すべてに加速壁を張る 16ターン",
-      "rarity": 6,
-      "hp": 20524,
-      "attack": 18094,
-      "speed": 345.27,
-      "gaugeAbilities": [
-        "アンチブロック"
-      ]
-    },
-    {
-      "id": "7762",
-      "name": "相模",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7761/#f7762",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
     }
   ]
 }

@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "2173",
+      "name": "スパイダーマン",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2171/#f2173",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "マベツム"
+    },
+    {
       "id": "2175",
       "name": "キャプテンアメリカ",
       "attribute": "水",
@@ -3072,30 +3083,6 @@
       "hp": 15552,
       "attack": 13700,
       "speed": 291,
-      "gaugeAbilities": [
-        "アンチ魔法陣",
-        "SSターン短縮"
-      ]
-    },
-    {
-      "id": "2692",
-      "name": "悪魔と契約せし者 ゲーテ",
-      "attribute": "光",
-      "abilities": [
-        "アンチダメージウォール"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2692.webp",
-      "source": "https://game.technophere.com/monst/char/2691/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "反射レーザーEL4 （光）",
-      "ss": "ヒットしたボスの弱点の効果をアップさせる 18ターン",
-      "rarity": 6,
-      "hp": 19878,
-      "attack": 22144,
-      "speed": 320.93,
       "gaugeAbilities": [
         "アンチ魔法陣",
         "SSターン短縮"
