@@ -2,6 +2,153 @@
   "version": 1,
   "characters": [
     {
+      "id": "5236",
+      "name": "クリスマスの狂奏者 パーティナ",
+      "attribute": "水",
+      "abilities": [
+        "マインスイーパー",
+        "魔封じ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5236.webp",
+      "source": "https://game.technophere.com/monst/char/5235/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "魔人",
+      "friendship": "超強貫通拡散弾EL5 （水）",
+      "ss": "スピードがアップ＆ふれた敵を毒状態にする 12ターン",
+      "rarity": 6,
+      "hp": 17521,
+      "attack": 16343,
+      "speed": 297.83,
+      "gaugeAbilities": [
+        "アンチ重力バリア"
+      ]
+    },
+    {
+      "id": "5237",
+      "name": "パーティナ",
+      "attribute": "水",
+      "abilities": [
+        "アンチ魔法陣",
+        "火属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5237.webp",
+      "source": "https://game.technophere.com/monst/char/5235/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔人",
+      "friendship": "超氷塊 （無） 副友情 拡大爆破弾 （無）",
+      "ss": "スピードとパワーがアップ＆敵にふれる毎にHPが回復 20ターン",
+      "rarity": 6,
+      "hp": 19803,
+      "attack": 16969,
+      "speed": 240.43,
+      "gaugeAbilities": [
+        "アンチワープ",
+        "SSターン短縮"
+      ]
+    },
+    {
+      "id": "5238",
+      "name": "柊木参太郎",
+      "attribute": "木",
+      "abilities": [
+        "レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5238.webp",
+      "source": "https://game.technophere.com/monst/char/5238/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "サムライ",
+      "friendship": "長薙ぎ払い （木）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 14309,
+      "attack": 21670,
+      "speed": 224.63
+    },
+    {
+      "id": "5239",
+      "name": "柊木参太郎",
+      "attribute": "木",
+      "abilities": [
+        "レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5239.webp",
+      "source": "https://game.technophere.com/monst/char/5238/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "サムライ",
+      "friendship": "長薙ぎ払い （木）",
+      "ss": "ダメージウォール、バリア、ワープ、地雷を無効化する 8ターン",
+      "rarity": 6,
+      "hp": 17070,
+      "attack": 18038,
+      "speed": 217.6,
+      "gaugeAbilities": [
+        "アンチ減速壁"
+      ]
+    },
+    {
+      "id": "5240",
+      "name": "ホワイト☆さむ",
+      "attribute": "光",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5240.webp",
+      "source": "https://game.technophere.com/monst/char/5240/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "妖精",
+      "friendship": "乱気弾 （光）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15440,
+      "attack": 19094,
+      "speed": 266.97
+    },
+    {
+      "id": "5241",
+      "name": "ホワイトさむ",
+      "attribute": "光",
+      "abilities": [
+        "アンチワープ",
+        "亜人キラー 神キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5241.webp",
+      "source": "https://game.technophere.com/monst/char/5240/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "妖精",
+      "friendship": "乱気弾 （光）",
+      "ss": "壁に反射する毎に威力が増す弾を放つ 21ターン",
+      "rarity": 6,
+      "hp": 18143,
+      "attack": 16835,
+      "speed": 237.27,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "5243",
+      "name": "阿鼻",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5242/#f5243",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔人"
+    },
+    {
       "id": "5246",
       "name": "愛染明王廻",
       "attribute": "闇",
@@ -2586,15 +2733,49 @@
       ]
     },
     {
+      "id": "5409",
+      "name": "仮面ライダージオウ",
+      "attribute": "光",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5409.webp",
+      "source": "https://game.technophere.com/monst/char/5409/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "魔王",
+      "friendship": "ラウンドフラッシュ （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 6198,
+      "attack": 9207,
+      "speed": 238.73
+    },
+    {
       "id": "5410",
       "name": "ジオウ",
       "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5409/#f5410",
+      "abilities": [
+        "マインスイーパー",
+        "SSターンアクセル"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5410.webp",
+      "source": "https://game.technophere.com/monst/char/5409/",
       "evolution": "進化",
       "type": "反射",
       "style": "砲撃",
-      "race": "魔王"
+      "race": "魔王",
+      "friendship": "ラウンドフラッシュ （無）",
+      "ss": "ふれた最初の敵に逢魔時王必殺撃を放ち、画面上の敵を攻撃 24ターン",
+      "rarity": 5,
+      "hp": 10609,
+      "attack": 10764,
+      "speed": 246.1,
+      "gaugeAbilities": [
+        "アンチ魔法陣",
+        "SSターン短縮"
+      ]
     },
     {
       "id": "5412",
@@ -3509,109 +3690,6 @@
       "evolution": "獣神化・改",
       "type": "反射",
       "style": "超スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "5620",
-      "name": "服部半蔵MV",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3644/#f5620",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "5622",
-      "name": "仲間という財宝を守る海賊女王 アルビダ",
-      "attribute": "闇",
-      "abilities": [
-        "アンチ重力バリア",
-        "アンチダメージウォール",
-        "鉱物キラーL ゲージ倍率保持"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5622.webp",
-      "source": "https://game.technophere.com/monst/char/2844/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "聖騎士",
-      "friendship": "衛星弾8 （闇） 副友情 超強毒フレア （無）",
-      "ss": "仲間たちを率いて敵へ撃ちこむ 16+8ターン",
-      "rarity": 6,
-      "hp": 18125,
-      "attack": 21752,
-      "speed": 359.1,
-      "gaugeAbilities": [
-        "アンチブロック",
-        "SSターン短縮"
-      ]
-    },
-    {
-      "id": "5624",
-      "name": "デッドラビッツ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1683/#f5624",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "妖精"
-    },
-    {
-      "id": "5626",
-      "name": "デッドラビッツMCG",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3975/#f5626",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "妖精"
-    },
-    {
-      "id": "5628",
-      "name": "マァム",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5627/#f5628",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "亜人"
-    },
-    {
-      "id": "5630",
-      "name": "ダイ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5629/#f5630",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "5632",
-      "name": "ポップ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5631/#f5632",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "5634",
-      "name": "レオナ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5633/#f5634",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
       "race": "亜人"
     }
   ]

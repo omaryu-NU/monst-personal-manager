@@ -2,6 +2,111 @@
   "version": 1,
   "characters": [
     {
+      "id": "4856",
+      "name": "ホド",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4855/#f4856",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
+      "id": "4857",
+      "name": "邁進する南の島の大女王 カメハメハ",
+      "attribute": "光",
+      "abilities": [
+        "超アンチダメージウォール",
+        "アンチウィンド",
+        "レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4857.webp",
+      "source": "https://game.technophere.com/monst/char/2914/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "爆破拡散弾 （光） 副友情 超強貫通毒ロックオン衝撃波6 （無）",
+      "ss": "スピードとパワーがアップ＆固定砲台が追従するレーザーで追い討ち 16+8ターン",
+      "rarity": 6,
+      "hp": 18733,
+      "attack": 21302,
+      "speed": 413.37,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "4862",
+      "name": "真イシス",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4861/#f4862",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "神"
+    },
+    {
+      "id": "4863",
+      "name": "万物を魅了せし音楽の女神 サラスヴァティ",
+      "attribute": "水",
+      "abilities": [
+        "マインスイーパーL",
+        "超アンチウィンド",
+        "火属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4863.webp",
+      "source": "https://game.technophere.com/monst/char/2863/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "神",
+      "friendship": "超強スパークバレット （水） 副友情 ラウンドフラッシュ （無）",
+      "ss": "スピードとパワーがアップ＆最初にふれた敵の位置に移動 8+8ターン",
+      "rarity": 6,
+      "hp": 20374,
+      "attack": 20691,
+      "speed": 302.57,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "4874",
+      "name": "可児才蔵",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4873/#f4874",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "サムライ"
+    },
+    {
+      "id": "4876",
+      "name": "仙石秀久",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4875/#f4876",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "サムライ"
+    },
+    {
+      "id": "4879",
+      "name": "徳川秀忠",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4877/#f4879",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "サムライ"
+    },
+    {
       "id": "4881",
       "name": "空弥",
       "attribute": "光",
@@ -3422,153 +3527,6 @@
       "hp": 15974,
       "attack": 19396,
       "speed": 319.73
-    },
-    {
-      "id": "5236",
-      "name": "クリスマスの狂奏者 パーティナ",
-      "attribute": "水",
-      "abilities": [
-        "マインスイーパー",
-        "魔封じ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5236.webp",
-      "source": "https://game.technophere.com/monst/char/5235/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "魔人",
-      "friendship": "超強貫通拡散弾EL5 （水）",
-      "ss": "スピードがアップ＆ふれた敵を毒状態にする 12ターン",
-      "rarity": 6,
-      "hp": 17521,
-      "attack": 16343,
-      "speed": 297.83,
-      "gaugeAbilities": [
-        "アンチ重力バリア"
-      ]
-    },
-    {
-      "id": "5237",
-      "name": "パーティナ",
-      "attribute": "水",
-      "abilities": [
-        "アンチ魔法陣",
-        "火属性耐性"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5237.webp",
-      "source": "https://game.technophere.com/monst/char/5235/",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔人",
-      "friendship": "超氷塊 （無） 副友情 拡大爆破弾 （無）",
-      "ss": "スピードとパワーがアップ＆敵にふれる毎にHPが回復 20ターン",
-      "rarity": 6,
-      "hp": 19803,
-      "attack": 16969,
-      "speed": 240.43,
-      "gaugeAbilities": [
-        "アンチワープ",
-        "SSターン短縮"
-      ]
-    },
-    {
-      "id": "5238",
-      "name": "柊木参太郎",
-      "attribute": "木",
-      "abilities": [
-        "レーザーストップ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5238.webp",
-      "source": "https://game.technophere.com/monst/char/5238/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "race": "サムライ",
-      "friendship": "長薙ぎ払い （木）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 14309,
-      "attack": 21670,
-      "speed": 224.63
-    },
-    {
-      "id": "5239",
-      "name": "柊木参太郎",
-      "attribute": "木",
-      "abilities": [
-        "レーザーストップ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5239.webp",
-      "source": "https://game.technophere.com/monst/char/5238/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "サムライ",
-      "friendship": "長薙ぎ払い （木）",
-      "ss": "ダメージウォール、バリア、ワープ、地雷を無効化する 8ターン",
-      "rarity": 6,
-      "hp": 17070,
-      "attack": 18038,
-      "speed": 217.6,
-      "gaugeAbilities": [
-        "アンチ減速壁"
-      ]
-    },
-    {
-      "id": "5240",
-      "name": "ホワイト☆さむ",
-      "attribute": "光",
-      "abilities": [
-        "アンチワープ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5240.webp",
-      "source": "https://game.technophere.com/monst/char/5240/",
-      "evolution": "進化前",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "妖精",
-      "friendship": "乱気弾 （光）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 15440,
-      "attack": 19094,
-      "speed": 266.97
-    },
-    {
-      "id": "5241",
-      "name": "ホワイトさむ",
-      "attribute": "光",
-      "abilities": [
-        "アンチワープ",
-        "亜人キラー 神キラー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5241.webp",
-      "source": "https://game.technophere.com/monst/char/5240/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "妖精",
-      "friendship": "乱気弾 （光）",
-      "ss": "壁に反射する毎に威力が増す弾を放つ 21ターン",
-      "rarity": 6,
-      "hp": 18143,
-      "attack": 16835,
-      "speed": 237.27,
-      "gaugeAbilities": [
-        "アンチブロック"
-      ]
-    },
-    {
-      "id": "5243",
-      "name": "阿鼻",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5242/#f5243",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔人"
     }
   ]
 }

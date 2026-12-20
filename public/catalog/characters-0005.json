@@ -2,6 +2,28 @@
   "version": 1,
   "characters": [
     {
+      "id": "2139",
+      "name": "本多忠勝",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2137/#f2139",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "サムライ"
+    },
+    {
+      "id": "2141",
+      "name": "オリーブ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2140/#f2141",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "妖精"
+    },
+    {
       "id": "2145",
       "name": "全知全能の最高神 ゼウス",
       "attribute": "光",
@@ -2976,49 +2998,6 @@
       "hp": 18430,
       "attack": 15016,
       "speed": 215.77
-    },
-    {
-      "id": "2681",
-      "name": "クリオドン",
-      "attribute": "光",
-      "abilities": [
-        "アンチワープ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2681.webp",
-      "source": "https://game.technophere.com/monst/char/2680/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族",
-      "friendship": "貫通拡散弾EL3 （光）",
-      "ss": "ふれた最初の敵を乱打し、ふっとばす 12ターン",
-      "rarity": 6,
-      "hp": 18187,
-      "attack": 13784,
-      "speed": 221.83,
-      "gaugeAbilities": [
-        "神キラーM"
-      ]
-    },
-    {
-      "id": "2682",
-      "name": "シュモクマン",
-      "attribute": "闇",
-      "abilities": [
-        "アンチダメージウォール"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2682.webp",
-      "source": "https://game.technophere.com/monst/char/2682/",
-      "evolution": "進化前",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "魔族",
-      "friendship": "メテオ （無）",
-      "ss": "ふれた最初の敵で爆発し、周囲の敵を巻き込み大ダメージ 18ターン",
-      "rarity": 5,
-      "hp": 15929,
-      "attack": 19247,
-      "speed": 204.63
     }
   ]
 }

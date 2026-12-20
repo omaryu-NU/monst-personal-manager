@@ -2,6 +2,28 @@
   "version": 1,
   "characters": [
     {
+      "id": "848",
+      "name": "グラトニー",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/847/#f848",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔族"
+    },
+    {
+      "id": "850",
+      "name": "ジンジャー博士",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/849/#f850",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "魔族"
+    },
+    {
       "id": "852",
       "name": "ラザニコフ",
       "attribute": "光",
@@ -2328,28 +2350,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "サムライ"
-    },
-    {
-      "id": "1496",
-      "name": "ハナビ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1495/#f1496",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "魔人"
-    },
-    {
-      "id": "1498",
-      "name": "ぽんぽこ腹太鼓",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1497/#f1498",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "獣"
     }
   ]
 }

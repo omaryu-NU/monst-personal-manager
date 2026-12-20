@@ -2,6 +2,155 @@
   "version": 1,
   "characters": [
     {
+      "id": "7734",
+      "name": "スプンタマンユ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7732/#f7734",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "神"
+    },
+    {
+      "id": "7736",
+      "name": "星霜",
+      "attribute": "闇",
+      "abilities": [
+        "超アンチワープ",
+        "バイタルキラーEL リジェネM ノーダメヒール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7736.webp",
+      "source": "https://game.technophere.com/monst/char/7735/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "コスモ",
+      "friendship": "超強ダンクレーザーEL （闇） 副友情 超強リバースダンクレーザーEL （闇）",
+      "ss": "パワーがアップ＆停止後に一定期間、自身の防御力をダウンし、超反撃モードになる 8+8ターン",
+      "rarity": 6,
+      "hp": 15160,
+      "attack": 19802,
+      "speed": 378.7,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "超アンチ転送壁"
+      ]
+    },
+    {
+      "id": "7737",
+      "name": "項羽",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5518/#f7737",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超バランス",
+      "race": "魔王"
+    },
+    {
+      "id": "7738",
+      "name": "劉邦",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/6064/#f7738",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超バランス",
+      "race": "サムライ"
+    },
+    {
+      "id": "7739",
+      "name": "異界の鳥人 セイレーン",
+      "attribute": "火",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7739.webp",
+      "source": "https://game.technophere.com/monst/char/7739/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "鳥",
+      "friendship": "超強拡大爆破弾 （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 22621,
+      "attack": 25507,
+      "speed": 398.03
+    },
+    {
+      "id": "7740",
+      "name": "火セイレーン",
+      "attribute": "火",
+      "abilities": [
+        "アンチダメージウォール",
+        "マインスイーパーM",
+        "木属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7740.webp",
+      "source": "https://game.technophere.com/monst/char/7739/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "鳥",
+      "friendship": "超強拡大爆破弾 （無）",
+      "ss": "スピードとパワーがアップ＆停止後に一定期間、友情ビットを展開 16ターン",
+      "rarity": 6,
+      "hp": 20551,
+      "attack": 17687,
+      "speed": 367.17,
+      "gaugeAbilities": [
+        "アンチ減速壁"
+      ]
+    },
+    {
+      "id": "7741",
+      "name": "兵馬俑坑",
+      "attribute": "火",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7741.webp",
+      "source": "https://game.technophere.com/monst/char/7741/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "サムライ",
+      "friendship": "エナジーボール （火）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15806,
+      "attack": 17860,
+      "speed": 370
+    },
+    {
+      "id": "7742",
+      "name": "兵馬俑坑",
+      "attribute": "火",
+      "abilities": [
+        "アンチワープ",
+        "アンチ魔法陣",
+        "スピードモード"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7742.webp",
+      "source": "https://game.technophere.com/monst/char/7741/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "サムライ",
+      "friendship": "エナジーボール （火）",
+      "ss": "スピードがアップ＆シールドンとビットンに大ダメージ 8ターン",
+      "rarity": 6,
+      "hp": 18603,
+      "attack": 17730,
+      "speed": 352.93,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "SSターンチャージ"
+      ]
+    },
+    {
       "id": "7743",
       "name": "蝉丸",
       "attribute": "火",
@@ -531,15 +680,50 @@
       ]
     },
     {
+      "id": "7766",
+      "name": "アレスター",
+      "attribute": "火",
+      "abilities": [
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7766.webp",
+      "source": "https://game.technophere.com/monst/char/7766/",
+      "evolution": "真獣神化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "幻妖",
+      "friendship": "貫通ターゲットロックオン衝撃波8 （火）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 6,
+      "hp": 19060,
+      "attack": 14832,
+      "speed": 205.87
+    },
+    {
       "id": "7767",
       "name": "アレスター",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7766/#f7767",
+      "abilities": [
+        "超アンチ重力バリア",
+        "超アンチウィンド",
+        "アンチ転送壁",
+        "プロテクション"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7767.webp",
+      "source": "https://game.technophere.com/monst/char/7766/",
       "evolution": "真獣神化",
       "type": "反射",
       "style": "超砲撃",
-      "race": "幻妖"
+      "race": "幻妖",
+      "friendship": "貫通ターゲットロックオン衝撃波8 （火） 副友情 超絶オールレンジバレット （火）",
+      "ss": "スピードとパワーがアップ＆壁をすり抜け、すり抜けた壁面数に応じてパワーがアップ 16+8ターン",
+      "rarity": 6,
+      "hp": 21045,
+      "attack": 16033,
+      "speed": 230.73,
+      "gaugeAbilities": [
+        "アンチ減速壁"
+      ]
     },
     {
       "id": "7768",
@@ -2493,105 +2677,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "ロボット"
-    },
-    {
-      "id": "8041",
-      "name": "王元姫",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4624/#f8041",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "8042",
-      "name": "ラウルクルーゼ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8042/#f8042",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "ロボット"
-    },
-    {
-      "id": "8043",
-      "name": "ハサウェイ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8043/#f8043",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "ロボット"
-    },
-    {
-      "id": "8044",
-      "name": "ブリュンヒルデ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1556/#f8044",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超スピード",
-      "race": "聖騎士"
-    },
-    {
-      "id": "8045",
-      "name": "シャア",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6772/#f8045",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ロボット"
-    },
-    {
-      "id": "8048",
-      "name": "三途",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8046/#f8048",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "8049",
-      "name": "島津義弘",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4869/#f8049",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超パワー",
-      "race": "サムライ"
-    },
-    {
-      "id": "8051",
-      "name": "ドンジョヴァンニ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8050/#f8051",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "聖騎士"
-    },
-    {
-      "id": "8053",
-      "name": "トゥーランドット",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8052/#f8053",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "聖騎士"
     }
   ]
 }

@@ -2,6 +2,49 @@
   "version": 1,
   "characters": [
     {
+      "id": "2681",
+      "name": "クリオドン",
+      "attribute": "光",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2681.webp",
+      "source": "https://game.technophere.com/monst/char/2680/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔族",
+      "friendship": "貫通拡散弾EL3 （光）",
+      "ss": "ふれた最初の敵を乱打し、ふっとばす 12ターン",
+      "rarity": 6,
+      "hp": 18187,
+      "attack": 13784,
+      "speed": 221.83,
+      "gaugeAbilities": [
+        "神キラーM"
+      ]
+    },
+    {
+      "id": "2682",
+      "name": "シュモクマン",
+      "attribute": "闇",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2682.webp",
+      "source": "https://game.technophere.com/monst/char/2682/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "魔族",
+      "friendship": "メテオ （無）",
+      "ss": "ふれた最初の敵で爆発し、周囲の敵を巻き込み大ダメージ 18ターン",
+      "rarity": 5,
+      "hp": 15929,
+      "attack": 19247,
+      "speed": 204.63
+    },
+    {
       "id": "2683",
       "name": "シュモクマン",
       "attribute": "闇",
@@ -4310,48 +4353,6 @@
       "speed": 262.83,
       "gaugeAbilities": [
         "アンチワープ"
-      ]
-    },
-    {
-      "id": "2904",
-      "name": "エリザベス&ホーク",
-      "attribute": "光",
-      "abilities": [],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2904.webp",
-      "source": "https://game.technophere.com/monst/char/2904/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "ウェーブ （無）",
-      "ss": "自身のスピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 13484,
-      "attack": 12328,
-      "speed": 247.27
-    },
-    {
-      "id": "2905",
-      "name": "王女エリザベス&喋る豚ホーク",
-      "attribute": "光",
-      "abilities": [
-        "アンチウィンド",
-        "回復S"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2905.webp",
-      "source": "https://game.technophere.com/monst/char/2904/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人",
-      "friendship": "ウェーブ （無）",
-      "ss": "自身のスピードとパワーがアップ＆停止時にHPを範囲回復 25ターン",
-      "rarity": 6,
-      "hp": 15179,
-      "attack": 12900,
-      "speed": 196.3,
-      "gaugeAbilities": [
-        "アンチブロック"
       ]
     }
   ]

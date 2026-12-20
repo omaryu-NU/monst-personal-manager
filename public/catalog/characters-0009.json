@@ -2,6 +2,72 @@
   "version": 1,
   "characters": [
     {
+      "id": "4274",
+      "name": "高杉晋助＆鬼兵隊",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4273/#f4274",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "サムライ"
+    },
+    {
+      "id": "4276",
+      "name": "ハタ皇子",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4275/#f4276",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "4278",
+      "name": "柳生九兵衛",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4277/#f4278",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "サムライ"
+    },
+    {
+      "id": "4281",
+      "name": "神威",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4279/#f4281",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "4283",
+      "name": "お登勢",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4282/#f4283",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "4285",
+      "name": "坂田金時",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4284/#f4285",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "サムライ"
+    },
+    {
       "id": "4287",
       "name": "佐々木異三郎＆今井信女",
       "attribute": "闇",
@@ -1230,6 +1296,31 @@
       "race": "サムライ"
     },
     {
+      "id": "4587",
+      "name": "目覚めし衆生の救済者 ミロク",
+      "attribute": "水",
+      "abilities": [
+        "アンチブロック",
+        "火属性耐性 友情コンボ×2"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4587.webp",
+      "source": "https://game.technophere.com/monst/char/2941/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "超強電撃 （無） 副友情 超強防御ダウンブラスト （無）",
+      "ss": "貫通タイプになり、敵を貫く＆DW、バリア、ワープ、地雷が無効 12+8ターン",
+      "rarity": 6,
+      "hp": 20062,
+      "attack": 24744,
+      "speed": 370.43,
+      "gaugeAbilities": [
+        "飛行",
+        "回復 火属性キラー"
+      ]
+    },
+    {
       "id": "4589",
       "name": "アナザーワールド",
       "attribute": "闇",
@@ -2374,111 +2465,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "亜人"
-    },
-    {
-      "id": "4856",
-      "name": "ホド",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4855/#f4856",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "4857",
-      "name": "邁進する南の島の大女王 カメハメハ",
-      "attribute": "光",
-      "abilities": [
-        "超アンチダメージウォール",
-        "アンチウィンド",
-        "レーザーストップ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4857.webp",
-      "source": "https://game.technophere.com/monst/char/2914/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "亜人",
-      "friendship": "爆破拡散弾 （光） 副友情 超強貫通毒ロックオン衝撃波6 （無）",
-      "ss": "スピードとパワーがアップ＆固定砲台が追従するレーザーで追い討ち 16+8ターン",
-      "rarity": 6,
-      "hp": 18733,
-      "attack": 21302,
-      "speed": 413.37,
-      "gaugeAbilities": [
-        "アンチブロック"
-      ]
-    },
-    {
-      "id": "4862",
-      "name": "真イシス",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4861/#f4862",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "神"
-    },
-    {
-      "id": "4863",
-      "name": "万物を魅了せし音楽の女神 サラスヴァティ",
-      "attribute": "水",
-      "abilities": [
-        "マインスイーパーL",
-        "超アンチウィンド",
-        "火属性耐性"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4863.webp",
-      "source": "https://game.technophere.com/monst/char/2863/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "神",
-      "friendship": "超強スパークバレット （水） 副友情 ラウンドフラッシュ （無）",
-      "ss": "スピードとパワーがアップ＆最初にふれた敵の位置に移動 8+8ターン",
-      "rarity": 6,
-      "hp": 20374,
-      "attack": 20691,
-      "speed": 302.57,
-      "gaugeAbilities": [
-        "アンチブロック"
-      ]
-    },
-    {
-      "id": "4874",
-      "name": "可児才蔵",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4873/#f4874",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "4876",
-      "name": "仙石秀久",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4875/#f4876",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "4879",
-      "name": "徳川秀忠",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4877/#f4879",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "サムライ"
     }
   ]
 }
