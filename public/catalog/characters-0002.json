@@ -1825,6 +1825,66 @@
       "speed": 143.43
     },
     {
+      "id": "469",
+      "name": "ハーメルン",
+      "attribute": "闇",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/469.webp",
+      "source": "https://game.technophere.com/monst/char/469/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "クロスレーザーM （闇）",
+      "ss": "ふれた敵の重力バリアを自身を含め4ターン消滅させる 16ターン",
+      "rarity": 5,
+      "hp": 12746,
+      "attack": 14404,
+      "speed": 242.5
+    },
+    {
+      "id": "470",
+      "name": "笛吹の魔導士 ハーメルン",
+      "attribute": "闇",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/470.webp",
+      "source": "https://game.technophere.com/monst/char/469/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "ワンウェイレーザーEL （闇）",
+      "ss": "ふれた敵の重力バリアを自身を含め4ターン消滅させる 12ターン",
+      "rarity": 6,
+      "hp": 21557,
+      "attack": 20556,
+      "speed": 284.6
+    },
+    {
+      "id": "471",
+      "name": "マグス・ハーメルン",
+      "attribute": "闇",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/471.webp",
+      "source": "https://game.technophere.com/monst/char/469/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "超爆発 （無） 副友情 ホーミング8 （火）",
+      "ss": "ふれた敵の重力バリアを自身を含め6ターン消滅させる 16ターン",
+      "rarity": 6,
+      "hp": 21258,
+      "attack": 22541,
+      "speed": 265.43
+    },
+    {
       "id": "474",
       "name": "桃太郎",
       "attribute": "火",
@@ -3067,39 +3127,6 @@
       "type": "貫通",
       "style": "パワー",
       "race": "ドラゴン"
-    },
-    {
-      "id": "832",
-      "name": "ビービィ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/831/#f832",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "843",
-      "name": "ピノキオ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/842/#f843",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "ロボット"
-    },
-    {
-      "id": "846",
-      "name": "ヴィシャス",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/844/#f846",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔王"
     }
   ]
 }

@@ -2,6 +2,119 @@
   "version": 1,
   "characters": [
     {
+      "id": "7718",
+      "name": "魔猿＆黒狗",
+      "attribute": "水",
+      "abilities": [
+        "アンチダメージウォール",
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7718.webp",
+      "source": "https://game.technophere.com/monst/char/7718/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "超強分身弾 （水）",
+      "ss": "魔猿と黒狗の部下と駆け回る 16ターン",
+      "rarity": 6,
+      "hp": 19142,
+      "attack": 16788,
+      "speed": 329.73,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "連撃キラー"
+      ]
+    },
+    {
+      "id": "7719",
+      "name": "神代利世",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7719/#f7719",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "7720",
+      "name": "真珠",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2286/#f7720",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超砲撃",
+      "race": "聖騎士"
+    },
+    {
+      "id": "7721",
+      "name": "大谷吉継",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4871/#f7721",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超バランス",
+      "race": "サムライ"
+    },
+    {
+      "id": "7723",
+      "name": "ジャヒー",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7722/#f7723",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "妖精"
+    },
+    {
+      "id": "7725",
+      "name": "タローマティ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7724/#f7725",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "妖精"
+    },
+    {
+      "id": "7727",
+      "name": "サルワ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7726/#f7727",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "妖精"
+    },
+    {
+      "id": "7729",
+      "name": "アナーヒター",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7728/#f7729",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "神"
+    },
+    {
+      "id": "7731",
+      "name": "フシャスラ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7730/#f7731",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神"
+    },
+    {
       "id": "7734",
       "name": "スプンタマンユ",
       "attribute": "光",
@@ -729,12 +842,27 @@
       "id": "7768",
       "name": "デトリタス",
       "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7768/#f7768",
+      "abilities": [
+        "マインスイーパーM",
+        "アンチ転送壁",
+        "バブリーモード"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7768.webp",
+      "source": "https://game.technophere.com/monst/char/7768/",
       "evolution": "進化",
       "type": "反射",
       "style": "パワー",
-      "race": "魔人"
+      "race": "魔人",
+      "friendship": "プラズマ弾 （水）",
+      "ss": "スピードがアップ＆最初にふれた敵種族に大ダメージ 8ターン",
+      "rarity": 6,
+      "hp": 19004,
+      "attack": 24366,
+      "speed": 215.2,
+      "gaugeAbilities": [
+        "超アンチ減速壁（ラック）",
+        "連撃キラー"
+      ]
     },
     {
       "id": "7769",
@@ -2495,12 +2623,28 @@
       "id": "8014",
       "name": "ハーメルン",
       "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/469/#f8014",
+      "abilities": [
+        "アンチ重力バリア",
+        "超マインスイーパー",
+        "アンチ魔法陣",
+        "状態異常回復"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8014.webp",
+      "source": "https://game.technophere.com/monst/char/469/",
       "evolution": "真獣神化",
       "type": "反射",
       "style": "超砲撃",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "超強全敵貫通ロックオン衝撃波3 （闇） 副友情 爆絶爆発 （無）",
+      "ss": "スピードとパワーがアップ＆停止後に一定期間、アクセラレータ状態になる 8+8ターン",
+      "rarity": 6,
+      "hp": 22781,
+      "attack": 21865,
+      "speed": 301.7,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "敵少底力"
+      ]
     },
     {
       "id": "8015",
@@ -2574,105 +2718,6 @@
       "attribute": "光",
       "abilities": [],
       "source": "https://game.technophere.com/monst/char/8024/#f8025",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ロボット"
-    },
-    {
-      "id": "8027",
-      "name": "シーブック",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8026/#f8027",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "ロボット"
-    },
-    {
-      "id": "8028",
-      "name": "クワトロ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8028/#f8028",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "ロボット"
-    },
-    {
-      "id": "8030",
-      "name": "鉄仮面",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8029/#f8030",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "ロボット"
-    },
-    {
-      "id": "8032",
-      "name": "ノリス",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8031/#f8032",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ロボット"
-    },
-    {
-      "id": "8034",
-      "name": "ガトー",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8033/#f8034",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ロボット"
-    },
-    {
-      "id": "8036",
-      "name": "ミリアルド",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8035/#f8036",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "ロボット"
-    },
-    {
-      "id": "8038",
-      "name": "ミスターブシドー",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8037/#f8038",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "ロボット"
-    },
-    {
-      "id": "8039",
-      "name": "ロラン",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8039/#f8039",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "ロボット"
-    },
-    {
-      "id": "8040",
-      "name": "ガロード＆ティファ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8040/#f8040",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",

@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "1479",
+      "name": "テルーマン",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1478/#f1479",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "亜人"
+    },
+    {
+      "id": "1492",
+      "name": "ピノキオα",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1491/#f1492",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "ロボット"
+    },
+    {
+      "id": "1494",
+      "name": "ジョン万次郎α",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1493/#f1494",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "サムライ"
+    },
+    {
       "id": "1496",
       "name": "ハナビ",
       "attribute": "火",
@@ -1582,6 +1615,29 @@
       "race": "獣"
     },
     {
+      "id": "1930",
+      "name": "闇へ導く魔笛 ハーメルン",
+      "attribute": "闇",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1930.webp",
+      "source": "https://game.technophere.com/monst/char/469/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "超強爆発 （無） 副友情 8方向レーザーL （火）",
+      "ss": "ふれた敵の重力バリアを一定ターン消滅させる 8+8ターン",
+      "rarity": 6,
+      "hp": 21258,
+      "attack": 20434,
+      "speed": 282.93,
+      "gaugeAbilities": [
+        "状態異常回復"
+      ]
+    },
+    {
       "id": "1933",
       "name": "エウロパ",
       "attribute": "木",
@@ -2321,50 +2377,6 @@
       "type": "反射",
       "style": "砲撃",
       "race": "ゴジエヴァ"
-    },
-    {
-      "id": "2129",
-      "name": "井伊直虎",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2128/#f2129",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "サムライ"
-    },
-    {
-      "id": "2131",
-      "name": "今川義元",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2130/#f2131",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "2133",
-      "name": "柴田勝家",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2132/#f2133",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "獣"
-    },
-    {
-      "id": "2136",
-      "name": "明智光秀",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2134/#f2136",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
     }
   ]
 }

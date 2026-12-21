@@ -2,6 +2,121 @@
   "version": 1,
   "characters": [
     {
+      "id": "8660",
+      "name": "メルクリウス",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア",
+        "超アンチダメージウォール",
+        "超アンチウィンド",
+        "火属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8660.webp",
+      "source": "https://game.technophere.com/monst/char/5381/",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超パワー",
+      "race": "神",
+      "friendship": "爆絶ホーミング6 （水） 副友情 攻防アップ （無）",
+      "ss": "ふれた最初の敵を乱打し、ふっとばす＆HPを回復 8+12ターン",
+      "rarity": 6,
+      "hp": 21646,
+      "attack": 36665,
+      "speed": 282.57,
+      "connectAbilities": [
+        "超アンチ減速壁",
+        "カウンターキラーM ソウルスティール 条件: 神以外が2体以上／パワー型以外が2体以上"
+      ]
+    },
+    {
+      "id": "8663",
+      "name": "ムンドゥス",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8663/#f8663",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "魔王"
+    },
+    {
+      "id": "8665",
+      "name": "ルルネーヴェ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8664/#f8665",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
+      "id": "8667",
+      "name": "バービッド",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8666/#f8667",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "獣"
+    },
+    {
+      "id": "8669",
+      "name": "リリネーヴェ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8668/#f8669",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "8671",
+      "name": "アストロオ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8670/#f8671",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "ユニバース"
+    },
+    {
+      "id": "8673",
+      "name": "カモノドン",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8672/#f8673",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "幻獣"
+    },
+    {
+      "id": "8676",
+      "name": "うーぱる",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8674/#f8676",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ユニバース"
+    },
+    {
+      "id": "8677",
+      "name": "エルマルー",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5582/#f8677",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超パワー",
+      "race": "聖騎士"
+    },
+    {
       "id": "8678",
       "name": "ドロシー",
       "attribute": "光",
@@ -2342,105 +2457,6 @@
       "evolution": "進化",
       "type": "貫通",
       "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "8965",
-      "name": "ラオフェン",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8964/#f8965",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "8967",
-      "name": "フリーレン＆ヒンメル",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8966/#f8967",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "8968",
-      "name": "ゼーリエ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8968/#f8968",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "妖精"
-    },
-    {
-      "id": "8970",
-      "name": "エーレ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8969/#f8970",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "8972",
-      "name": "リヒター",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8971/#f8972",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "8974",
-      "name": "ユーベル",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8973/#f8974",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "8976",
-      "name": "デンケン",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8975/#f8976",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "8978",
-      "name": "ヴィアベル",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8977/#f8978",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "8979",
-      "name": "ゼンゼ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8979/#f8979",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
       "race": "亜人"
     }
   ]

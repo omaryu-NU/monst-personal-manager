@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "2129",
+      "name": "井伊直虎",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2128/#f2129",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "サムライ"
+    },
+    {
+      "id": "2131",
+      "name": "今川義元",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2130/#f2131",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "2133",
+      "name": "柴田勝家",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2132/#f2133",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "獣"
+    },
+    {
+      "id": "2136",
+      "name": "明智光秀",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2134/#f2136",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
       "id": "2139",
       "name": "本多忠勝",
       "attribute": "闇",
@@ -2910,94 +2954,6 @@
       "gaugeAbilities": [
         "アンチ重力バリア"
       ]
-    },
-    {
-      "id": "2677",
-      "name": "スコーピカ",
-      "attribute": "木",
-      "abilities": [
-        "アンチワープ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2677.webp",
-      "source": "https://game.technophere.com/monst/char/2677/",
-      "evolution": "進化前",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔人",
-      "friendship": "毒拡散8 （無）",
-      "ss": "自身のスピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 18944,
-      "attack": 18523,
-      "speed": 239.13
-    },
-    {
-      "id": "2678",
-      "name": "蠍怪獣娘 スコーピカ",
-      "attribute": "木",
-      "abilities": [
-        "アンチワープ",
-        "レーザーストップ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2678.webp",
-      "source": "https://game.technophere.com/monst/char/2677/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔人",
-      "friendship": "超強毒拡散16 （無）",
-      "ss": "ふれた最初の敵で爆発し、周囲の敵を巻き込み大ダメージ 21ターン",
-      "rarity": 6,
-      "hp": 17293,
-      "attack": 16214,
-      "speed": 223.13,
-      "gaugeAbilities": [
-        "アンチ重力バリア"
-      ]
-    },
-    {
-      "id": "2679",
-      "name": "スコーピカ",
-      "attribute": "木",
-      "abilities": [
-        "アンチ魔法陣",
-        "ドラゴンキラー 妖精キラー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2679.webp",
-      "source": "https://game.technophere.com/monst/char/2677/",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔人",
-      "friendship": "超強貫通ロックオン衝撃波6 （無） 副友情 ロックオン毒衝撃波3 （無）",
-      "ss": "ふれた最初の敵を乱打し、ふっとばす 16ターン",
-      "rarity": 6,
-      "hp": 16296,
-      "attack": 16382,
-      "speed": 241.17,
-      "gaugeAbilities": [
-        "アンチブロック"
-      ]
-    },
-    {
-      "id": "2680",
-      "name": "クリオドン",
-      "attribute": "光",
-      "abilities": [
-        "アンチワープ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2680.webp",
-      "source": "https://game.technophere.com/monst/char/2680/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族",
-      "friendship": "貫通拡散弾EL3 （光）",
-      "ss": "ふれた最初の敵を乱打し、ふっとばす 12ターン",
-      "rarity": 5,
-      "hp": 18430,
-      "attack": 15016,
-      "speed": 215.77
     }
   ]
 }

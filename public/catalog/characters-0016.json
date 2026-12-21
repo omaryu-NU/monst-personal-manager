@@ -2,6 +2,105 @@
   "version": 1,
   "characters": [
     {
+      "id": "7135",
+      "name": "ラプラス",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4942/#f7135",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔王"
+    },
+    {
+      "id": "7136",
+      "name": "タージマハル",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3924/#f7136",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "7137",
+      "name": "天草四郎",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1249/#f7137",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超バランス",
+      "race": "聖騎士"
+    },
+    {
+      "id": "7138",
+      "name": "天草四郎MV",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2357/#f7138",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超バランス",
+      "race": "聖騎士"
+    },
+    {
+      "id": "7139",
+      "name": "華佗",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3829/#f7139",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "7140",
+      "name": "テキーラα",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1482/#f7140",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超バランス",
+      "race": "妖精"
+    },
+    {
+      "id": "7141",
+      "name": "ノンノα",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1485/#f7141",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "7142",
+      "name": "サタンα",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1488/#f7142",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超バランス",
+      "race": "魔王"
+    },
+    {
+      "id": "7143",
+      "name": "煉獄杏寿郎",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/6148/#f7143",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超バランス",
+      "race": "亜人"
+    },
+    {
       "id": "7144",
       "name": "禰豆子",
       "attribute": "木",
@@ -2441,210 +2540,6 @@
         "飛行",
         "ダウンポジションキラーL SSターン短縮 条件: ユニオン以外が2体以上／スピード型以外が2体以上"
       ]
-    },
-    {
-      "id": "7461",
-      "name": "コルセア（クリスマス）",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2391/#f7461",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超スピード",
-      "race": "ユニオン"
-    },
-    {
-      "id": "7463",
-      "name": "水戸光圀",
-      "attribute": "闇",
-      "abilities": [
-        "超アンチダメージウォール",
-        "超アンチワープ",
-        "状態異常レジスト パワーオーラ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7463.webp",
-      "source": "https://game.technophere.com/monst/char/7462/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "サムライ",
-      "friendship": "攻スピアップ （無） 副友情 全敵超強毒メテオ （無）",
-      "ss": "スピードがアップ＆最初にふれた敵にパワーフィールドを展開するユニットをセットする 8+8ターン",
-      "rarity": 6,
-      "hp": 17361,
-      "attack": 29313,
-      "speed": 260.17,
-      "gaugeAbilities": [
-        "アンチ転送壁",
-        "ドレインM"
-      ]
-    },
-    {
-      "id": "7464",
-      "name": "ユーリ",
-      "attribute": "水",
-      "abilities": [
-        "アンチワープ",
-        "超マインスイーパー",
-        "カウンターキラー（ラック） SSターン短縮"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7464.webp",
-      "source": "https://game.technophere.com/monst/char/7464/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "ラウンドバースト （無）",
-      "ss": "スピードとパワーがアップ＆停止後にすべての敵を攻撃 22ターン",
-      "rarity": 6,
-      "hp": 20546,
-      "attack": 19168,
-      "speed": 264.13,
-      "gaugeAbilities": [
-        "アンチブロック"
-      ]
-    },
-    {
-      "id": "7465",
-      "name": "カメハメハα",
-      "attribute": "水",
-      "abilities": [
-        "アンチ重力バリア",
-        "アンチブロック",
-        "亜人耐性M サムライ耐性M"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7465.webp",
-      "source": "https://game.technophere.com/monst/char/5229/",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超砲撃",
-      "race": "亜人",
-      "friendship": "エナジーボール （水） 副友情 全敵超強落雷 （無）",
-      "ss": "スピードとパワーがアップ＆反撃モードになる 6+12ターン",
-      "rarity": 6,
-      "hp": 15278,
-      "attack": 27830,
-      "speed": 350.07,
-      "connectAbilities": [
-        "超アンチ減速壁",
-        "亜侍封じEL SSターン短縮 条件: 亜人以外が2体以上／砲撃型以外が2体以上"
-      ]
-    },
-    {
-      "id": "7466",
-      "name": "フォーミュラα",
-      "attribute": "光",
-      "abilities": [
-        "アンチ魔法陣",
-        "アンチ減速壁",
-        "ロングスピードモード"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7466.webp",
-      "source": "https://game.technophere.com/monst/char/5231/",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超スピード",
-      "race": "聖騎士",
-      "friendship": "ヒーリングボムスロー （無） 副友情 バブリーギフト （無）",
-      "ss": "スピードとパワーがアップ＆シールドンとビットンに大ダメージ 8+8ターン",
-      "rarity": 6,
-      "hp": 18590,
-      "attack": 25128,
-      "speed": 426.17,
-      "connectAbilities": [
-        "アンチ重力バリア",
-        "アンチワープ",
-        "幻竜封じL 条件: 聖騎士以外が2体以上／スピード型以外が2体以上"
-      ]
-    },
-    {
-      "id": "7467",
-      "name": "アロンズロッドα",
-      "attribute": "闇",
-      "abilities": [
-        "アンチ魔法陣",
-        "アンチ転送壁",
-        "ゲージ倍率保持"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7467.webp",
-      "source": "https://game.technophere.com/monst/char/5233/",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超パワー",
-      "race": "聖騎士",
-      "friendship": "超絶毒フレア （無） 副友情 爆絶爆発 （無）",
-      "ss": "貫通タイプになり、スピードがアップ＆壁にふれると反射タイプに戻る 8+8ターン",
-      "rarity": 6,
-      "hp": 21961,
-      "attack": 27838,
-      "speed": 293.7,
-      "gaugeAbilities": [
-        "アンチブロック"
-      ],
-      "connectAbilities": [
-        "超アンチ重力バリア",
-        "重力バリアキラー 連撃キラーM 条件: 聖騎士以外が2体以上／パワー型以外が2体以上"
-      ]
-    },
-    {
-      "id": "7468",
-      "name": "ミロク",
-      "attribute": "水",
-      "abilities": [
-        "超アンチワープ",
-        "飛行",
-        "火属性耐性"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7468.webp",
-      "source": "https://game.technophere.com/monst/char/2941/",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "神",
-      "friendship": "コピー （無） 副友情 超絶防御ダウンブラスト （無）",
-      "ss": "貫通タイプになり、ダメージウォール/重力バリア/ワープ/地雷を無効化する 8+8ターン",
-      "rarity": 6,
-      "hp": 21489,
-      "attack": 26081,
-      "speed": 389.67,
-      "gaugeAbilities": [
-        "アンチブロック",
-        "回復"
-      ],
-      "connectAbilities": [
-        "火属性キラー 状態異常レジスト SSターンチャージ 条件: 神以外が2体以上／貫通が2体以上"
-      ]
-    },
-    {
-      "id": "7469",
-      "name": "ミロク（クリスマス）",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3772/#f7469",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "神"
-    },
-    {
-      "id": "7470",
-      "name": "江間宮まよい",
-      "attribute": "水",
-      "abilities": [
-        "回復"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7470.webp",
-      "source": "https://game.technophere.com/monst/char/7470/",
-      "evolution": "進化前",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔族",
-      "friendship": "超強中距離拡散弾9 （水）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 17575,
-      "attack": 14053,
-      "speed": 253.6
     }
   ]
 }
