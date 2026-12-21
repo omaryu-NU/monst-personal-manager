@@ -2,6 +2,28 @@
   "version": 1,
   "characters": [
     {
+      "id": "2115",
+      "name": "ゴジラ&覚醒初号機",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2114/#f2115",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "ゴジエヴァ"
+    },
+    {
+      "id": "2116",
+      "name": "ゴジラVS初号機",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2116/#f2116",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "ゴジエヴァ"
+    },
+    {
       "id": "2129",
       "name": "井伊直虎",
       "attribute": "火",
@@ -2910,49 +2932,6 @@
       "speed": 245.2,
       "gaugeAbilities": [
         "アンチブロック"
-      ]
-    },
-    {
-      "id": "2675",
-      "name": "ボルカノザウラー",
-      "attribute": "火",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2675.webp",
-      "source": "https://game.technophere.com/monst/char/2675/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "パワー",
-      "race": "鉱物",
-      "friendship": "貫通ホーミング4 （火）",
-      "ss": "多数のホーミング弾を放つ 21ターン",
-      "rarity": 4,
-      "hp": 8648,
-      "attack": 14666,
-      "speed": 143.53
-    },
-    {
-      "id": "2676",
-      "name": "ボルカノザウラー",
-      "attribute": "火",
-      "abilities": [
-        "亜人キラーM"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2676.webp",
-      "source": "https://game.technophere.com/monst/char/2675/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "鉱物",
-      "friendship": "貫通ホーミング6 （火）",
-      "ss": "多数のホーミング弾を放つ 21ターン",
-      "rarity": 5,
-      "hp": 14816,
-      "attack": 16052,
-      "speed": 137.4,
-      "gaugeAbilities": [
-        "アンチ重力バリア"
       ]
     }
   ]

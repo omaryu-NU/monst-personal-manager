@@ -2,6 +2,49 @@
   "version": 1,
   "characters": [
     {
+      "id": "2675",
+      "name": "ボルカノザウラー",
+      "attribute": "火",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2675.webp",
+      "source": "https://game.technophere.com/monst/char/2675/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "race": "鉱物",
+      "friendship": "貫通ホーミング4 （火）",
+      "ss": "多数のホーミング弾を放つ 21ターン",
+      "rarity": 4,
+      "hp": 8648,
+      "attack": 14666,
+      "speed": 143.53
+    },
+    {
+      "id": "2676",
+      "name": "ボルカノザウラー",
+      "attribute": "火",
+      "abilities": [
+        "亜人キラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2676.webp",
+      "source": "https://game.technophere.com/monst/char/2675/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "鉱物",
+      "friendship": "貫通ホーミング6 （火）",
+      "ss": "多数のホーミング弾を放つ 21ターン",
+      "rarity": 5,
+      "hp": 14816,
+      "attack": 16052,
+      "speed": 137.4,
+      "gaugeAbilities": [
+        "アンチ重力バリア"
+      ]
+    },
+    {
       "id": "2677",
       "name": "スコーピカ",
       "attribute": "木",
@@ -4307,50 +4350,6 @@
       "gaugeAbilities": [
         "アンチブロック"
       ]
-    },
-    {
-      "id": "2898",
-      "name": "ヘルブラム",
-      "attribute": "木",
-      "abilities": [
-        "飛行"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2898.webp",
-      "source": "https://game.technophere.com/monst/char/2897/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "妖精",
-      "friendship": "貫通毒ロックオン衝撃波6 （無）",
-      "ss": "一定期間、味方の攻撃力がダウンし、自身の攻撃力がアップ 18ターン",
-      "rarity": 6,
-      "hp": 17128,
-      "attack": 17180,
-      "speed": 248.1,
-      "gaugeAbilities": [
-        "アンチブロック"
-      ]
-    },
-    {
-      "id": "2899",
-      "name": "ギルサンダー",
-      "attribute": "光",
-      "abilities": [
-        "アンチウィンド",
-        "魔族キラー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2899.webp",
-      "source": "https://game.technophere.com/monst/char/2899/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "スピード",
-      "race": "聖騎士",
-      "friendship": "落雷 （無）",
-      "ss": "自身のスピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 13418,
-      "attack": 14152,
-      "speed": 305.4
     }
   ]
 }

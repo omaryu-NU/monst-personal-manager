@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "2898",
+      "name": "ヘルブラム",
+      "attribute": "木",
+      "abilities": [
+        "飛行"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2898.webp",
+      "source": "https://game.technophere.com/monst/char/2897/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "妖精",
+      "friendship": "貫通毒ロックオン衝撃波6 （無）",
+      "ss": "一定期間、味方の攻撃力がダウンし、自身の攻撃力がアップ 18ターン",
+      "rarity": 6,
+      "hp": 17128,
+      "attack": 17180,
+      "speed": 248.1,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "2899",
+      "name": "ギルサンダー",
+      "attribute": "光",
+      "abilities": [
+        "アンチウィンド",
+        "魔族キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2899.webp",
+      "source": "https://game.technophere.com/monst/char/2899/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "race": "聖騎士",
+      "friendship": "落雷 （無）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 13418,
+      "attack": 14152,
+      "speed": 305.4
+    },
+    {
       "id": "2900",
       "name": "ギルサンダー",
       "attribute": "光",
@@ -831,6 +875,70 @@
       "speed": 251.97,
       "gaugeAbilities": [
         "状態異常回復 神キラー"
+      ]
+    },
+    {
+      "id": "2947",
+      "name": "フェルメール",
+      "attribute": "火",
+      "abilities": [
+        "神耐性 神キラーEL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2947.webp",
+      "source": "https://game.technophere.com/monst/char/2947/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "race": "亜人",
+      "friendship": "気弾 （火）",
+      "ss": "狙った方向に、波動砲を放つ 20ターン",
+      "rarity": 5,
+      "hp": 17706,
+      "attack": 20188,
+      "speed": 215.9
+    },
+    {
+      "id": "2948",
+      "name": "赤光の郵便夫 フェルメール",
+      "attribute": "火",
+      "abilities": [
+        "神耐性 神キラーEL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2948.webp",
+      "source": "https://game.technophere.com/monst/char/2947/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "亜人",
+      "friendship": "気弾 （火）",
+      "ss": "狙った方向に、波動砲を放つ 20ターン",
+      "rarity": 6,
+      "hp": 20279,
+      "attack": 29676,
+      "speed": 216.13
+    },
+    {
+      "id": "2949",
+      "name": "赤光の魔術師 フェルメール",
+      "attribute": "火",
+      "abilities": [
+        "アンチ重力バリア",
+        "獣キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2949.webp",
+      "source": "https://game.technophere.com/monst/char/2947/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "防御アップ （無） 副友情 反射衝撃波6 （光）",
+      "ss": "ふれた敵の重力バリアを一定ターン消滅させる 12ターン",
+      "rarity": 6,
+      "hp": 19076,
+      "attack": 24586,
+      "speed": 244.1,
+      "gaugeAbilities": [
+        "アンチワープ"
       ]
     },
     {
@@ -2581,61 +2689,6 @@
       "source": "https://game.technophere.com/monst/char/3546/#f3547",
       "evolution": "進化",
       "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "3549",
-      "name": "比古清十郎",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3548/#f3549",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "3551",
-      "name": "巻町操",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3550/#f3551",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "3554",
-      "name": "志々雄真実",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3552/#f3554",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "3556",
-      "name": "悠久山安慈",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3555/#f3556",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "3558",
-      "name": "四乃森蒼紫",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3557/#f3558",
-      "evolution": "進化",
-      "type": "貫通",
       "style": "バランス",
       "race": "亜人"
     }

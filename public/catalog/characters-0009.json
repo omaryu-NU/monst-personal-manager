@@ -2,6 +2,61 @@
   "version": 1,
   "characters": [
     {
+      "id": "4238",
+      "name": "ジパング",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4237/#f4238",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ドラゴン"
+    },
+    {
+      "id": "4243",
+      "name": "ドゥーム廻",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2169/#f4243",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "闘神"
+    },
+    {
+      "id": "4245",
+      "name": "マンダリーヌ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4244/#f4245",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "4253",
+      "name": "涼繁御前",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4252/#f4253",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "4256",
+      "name": "シブキ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4254/#f4256",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "魔人"
+    },
+    {
       "id": "4258",
       "name": "カキゴロイド",
       "attribute": "木",
@@ -2405,79 +2460,6 @@
       "type": "貫通",
       "style": "パワー",
       "race": "幻妖"
-    },
-    {
-      "id": "4830",
-      "name": "ビヤーキー",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4829/#f4830",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "鳥"
-    },
-    {
-      "id": "4832",
-      "name": "焔摩天廻",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3050/#f4832",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "魔王"
-    },
-    {
-      "id": "4834",
-      "name": "星海を護りし鋼鉄機巧戦姫 ナナミ",
-      "attribute": "水",
-      "abilities": [
-        "アンチワープ",
-        "SSターンアクセル"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4834.webp",
-      "source": "https://game.technophere.com/monst/char/326/",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超スピード",
-      "race": "ロボット",
-      "friendship": "超強ブレス （水） 副友情 中距離拡散弾9 （闇）",
-      "ss": "ふれた敵をふっとばす 16+4ターン",
-      "rarity": 6,
-      "hp": 19867,
-      "attack": 18432,
-      "speed": 385.33,
-      "gaugeAbilities": [
-        "アンチ魔法陣",
-        "光属性キラー"
-      ],
-      "connectAbilities": [
-        "超アンチ重力バリア",
-        "条件: 全ての種族が異なる／スピード型以外が2体以上"
-      ]
-    },
-    {
-      "id": "4840",
-      "name": "フォルネウス＆カシエル",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4839/#f4840",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "妖精"
-    },
-    {
-      "id": "4842",
-      "name": "ノア&パンドラ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4841/#f4842",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
     }
   ]
 }

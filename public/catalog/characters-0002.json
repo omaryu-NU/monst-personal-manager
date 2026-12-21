@@ -1885,15 +1885,64 @@
       "speed": 265.43
     },
     {
+      "id": "472",
+      "name": "桃太郎",
+      "attribute": "火",
+      "abilities": [
+        "魔族キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/472.webp",
+      "source": "https://game.technophere.com/monst/char/472/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "race": "亜人",
+      "friendship": "ロックオン衝撃波6 （無）",
+      "ss": "吉備団子の力で自身のスピードとパワーがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15461,
+      "attack": 26918,
+      "speed": 182.47
+    },
+    {
+      "id": "473",
+      "name": "吉備津彦命 桃太郎",
+      "attribute": "火",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/473.webp",
+      "source": "https://game.technophere.com/monst/char/472/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "ロックオン衝撃波6 （無）",
+      "ss": "貫通タイプになり、剣で敵を貫く 18ターン",
+      "rarity": 6,
+      "hp": 21732,
+      "attack": 16425,
+      "speed": 356.77
+    },
+    {
       "id": "474",
       "name": "桃太郎",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/472/#f474",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/474.webp",
+      "source": "https://game.technophere.com/monst/char/472/",
       "evolution": "神化",
       "type": "反射",
       "style": "パワー",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "ロックオン衝撃波6 （無） 副友情 クロスレーザーS （木）",
+      "ss": "吉備団子の力で仲間を弾いて敵へ撃ちこむ 26ターン",
+      "rarity": 6,
+      "hp": 23012,
+      "attack": 29700,
+      "speed": 144.53
     },
     {
       "id": "476",
@@ -3105,28 +3154,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "聖騎士"
-    },
-    {
-      "id": "824",
-      "name": "アイルー",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/824/#f824",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "獣"
-    },
-    {
-      "id": "829",
-      "name": "アンデッドドラゴン",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/828/#f829",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "ドラゴン"
     }
   ]
 }

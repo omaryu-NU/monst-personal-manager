@@ -2,6 +2,28 @@
   "version": 1,
   "characters": [
     {
+      "id": "824",
+      "name": "アイルー",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/824/#f824",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "獣"
+    },
+    {
+      "id": "829",
+      "name": "アンデッドドラゴン",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/828/#f829",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "ドラゴン"
+    },
+    {
       "id": "832",
       "name": "ビービィ",
       "attribute": "火",
@@ -2327,28 +2349,6 @@
       "evolution": "神化",
       "type": "反射",
       "style": "パワー",
-      "race": "亜人"
-    },
-    {
-      "id": "1475",
-      "name": "さなぱっちょ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1474/#f1475",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "1477",
-      "name": "ぱなえ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1476/#f1477",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "スピード",
       "race": "亜人"
     }
   ]
