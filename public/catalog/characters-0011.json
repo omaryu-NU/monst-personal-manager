@@ -2,6 +2,122 @@
   "version": 1,
   "characters": [
     {
+      "id": "5209",
+      "name": "輝かしき幸福の魔砲士 ペリドット",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア",
+        "鳥獣封じ SSターンアクセル"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5209.webp",
+      "source": "https://game.technophere.com/monst/char/5208/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "聖騎士",
+      "friendship": "8方向炸裂弾 （木） 副友情 8方向レーザーEL （光）",
+      "ss": "スピードとパワーがアップ＆弱点ヒットで敵がマヒ 20+8ターン",
+      "rarity": 6,
+      "hp": 15199,
+      "attack": 20036,
+      "speed": 396.23,
+      "gaugeAbilities": [
+        "アンチ減速壁",
+        "底力L"
+      ]
+    },
+    {
+      "id": "5211",
+      "name": "輝かしき洞見の特攻拳士 タイガーアイ",
+      "attribute": "闇",
+      "abilities": [
+        "超アンチウィンド",
+        "弱点キラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5211.webp",
+      "source": "https://game.technophere.com/monst/char/5210/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "超強拡大貫通ロックオン衝撃波 （無） 副友情 超絶爆発 （無）",
+      "ss": "狙った方向にいる敵に、状態異常弾で攻撃 12+12ターン",
+      "rarity": 6,
+      "hp": 19843,
+      "attack": 20027,
+      "speed": 302.33,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "状態異常回復"
+      ]
+    },
+    {
+      "id": "5212",
+      "name": "コクスティア",
+      "attribute": "火",
+      "abilities": [
+        "アンチ魔法陣"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5212.webp",
+      "source": "https://game.technophere.com/monst/char/5212/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔人",
+      "friendship": "ウォールムービングバレット （火）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 16860,
+      "attack": 15457,
+      "speed": 224.17
+    },
+    {
+      "id": "5213",
+      "name": "骸炭の呪具使い コクスティア",
+      "attribute": "火",
+      "abilities": [
+        "聖精封じM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5213.webp",
+      "source": "https://game.technophere.com/monst/char/5212/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔人",
+      "friendship": "ウォールムービングバレット （火）",
+      "ss": "ダメージウォール、バリア、ワープ、地雷を無効化する 8ターン",
+      "rarity": 6,
+      "hp": 19630,
+      "attack": 17253,
+      "speed": 225.47,
+      "gaugeAbilities": [
+        "アンチ魔法陣"
+      ]
+    },
+    {
+      "id": "5214",
+      "name": "コクスティア",
+      "attribute": "火",
+      "abilities": [
+        "マインスイーパーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5214.webp",
+      "source": "https://game.technophere.com/monst/char/5212/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔人",
+      "friendship": "気弾 （火） 副友情 毒メテオ （無）",
+      "ss": "ふれた敵で爆発し、周囲の敵を巻き込み大ダメージ 20ターン",
+      "rarity": 6,
+      "hp": 19414,
+      "attack": 16998,
+      "speed": 263.7,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
       "id": "5215",
       "name": "クルーディル",
       "attribute": "光",
@@ -2745,6 +2861,28 @@
       "speed": 446.93
     },
     {
+      "id": "5388",
+      "name": "新しき感性に目覚めし巨匠 モネ",
+      "attribute": "光",
+      "abilities": [
+        "超マインスイーパー",
+        "アンチワープ",
+        "レーザーバリアキラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5388.webp",
+      "source": "https://game.technophere.com/monst/char/2953/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "超絶全属性ホーミング15 （全） 副友情 超強全属性エナジーサークル （全）",
+      "ss": "ふれた敵の攻撃アップ、防御アップ、反撃モード、怒りを打ち消す 8+12ターン",
+      "rarity": 6,
+      "hp": 19271,
+      "attack": 24246,
+      "speed": 453.73
+    },
+    {
       "id": "5389",
       "name": "魂を連れ去りし魔笛奏者 ハーメルン",
       "attribute": "闇",
@@ -3352,12 +3490,27 @@
       "id": "5424",
       "name": "モーツァルトα",
       "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5423/#f5424",
+      "abilities": [
+        "超アンチワープ",
+        "アンチ魔法陣",
+        "SSターン短縮"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5424.webp",
+      "source": "https://game.technophere.com/monst/char/5423/",
       "evolution": "獣神化",
       "type": "貫通",
       "style": "砲撃",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "超絶ホーミング12 （木） 副友情 ウォールボム （無）",
+      "ss": "スピードとパワーがアップ＆友情ビットを展開 18+8ターン",
+      "rarity": 6,
+      "hp": 18102,
+      "attack": 19700,
+      "speed": 281.33,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "ダッシュ"
+      ]
     },
     {
       "id": "5426",
@@ -3866,72 +4019,6 @@
       "type": "反射",
       "style": "超砲撃",
       "race": "ロボット"
-    },
-    {
-      "id": "5523",
-      "name": "降三世明王",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5522/#f5523",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "神"
-    },
-    {
-      "id": "5528",
-      "name": "コクウ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5527/#f5528",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "5537",
-      "name": "胡木",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5536/#f5537",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "5539",
-      "name": "ピスター",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5538/#f5539",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "5542",
-      "name": "ダミア",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5540/#f5542",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "5544",
-      "name": "ピノック",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5543/#f5544",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ドラゴン"
     }
   ]
 }

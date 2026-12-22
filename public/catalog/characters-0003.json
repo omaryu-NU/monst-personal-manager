@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "820",
+      "name": "ティガレックス",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/819/#f820",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "ドラゴン"
+    },
+    {
       "id": "821",
       "name": "モンハンキリン",
       "attribute": "光",
@@ -2339,17 +2350,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "魔人"
-    },
-    {
-      "id": "1468",
-      "name": "夏ニーズヘッグ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1468/#f1468",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "ドラゴン"
     }
   ]
 }

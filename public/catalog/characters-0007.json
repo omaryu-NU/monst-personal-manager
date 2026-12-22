@@ -2,6 +2,26 @@
   "version": 1,
   "characters": [
     {
+      "id": "2895",
+      "name": "ジェリコ",
+      "attribute": "水",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2895.webp",
+      "source": "https://game.technophere.com/monst/char/2895/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "race": "聖騎士",
+      "friendship": "斬撃 （無）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 7318,
+      "attack": 8645,
+      "speed": 266.13
+    },
+    {
       "id": "2896",
       "name": "ジェリコ",
       "attribute": "水",
@@ -1058,15 +1078,118 @@
       ]
     },
     {
+      "id": "2953",
+      "name": "モネ",
+      "attribute": "光",
+      "abilities": [
+        "飛行"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2953.webp",
+      "source": "https://game.technophere.com/monst/char/2953/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "全属性エナジーサークル （全）",
+      "ss": "ふれた最初の敵を打撃し、レーザーで追い討ち 8ターン",
+      "rarity": 5,
+      "hp": 13213,
+      "attack": 12234,
+      "speed": 370.2,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "2954",
+      "name": "色彩の探求者 モネ",
+      "attribute": "光",
+      "abilities": [
+        "飛行",
+        "重力バリアキラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2954.webp",
+      "source": "https://game.technophere.com/monst/char/2953/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "全属性エナジーサークル （全）",
+      "ss": "ふれた最初の敵を打撃し、レーザーで追い討ち 8ターン",
+      "rarity": 6,
+      "hp": 19938,
+      "attack": 18606,
+      "speed": 378.83,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "2955",
+      "name": "光の追求者 モネ",
+      "attribute": "光",
+      "abilities": [
+        "マインスイーパーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2955.webp",
+      "source": "https://game.technophere.com/monst/char/2953/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "超強全属性ホーミング15 （全） 副友情 全属性エナジーサークル （全）",
+      "ss": "ふれた敵の攻撃アップ、防御アップ、反撃モード、怒りを打ち消す 18ターン",
+      "rarity": 6,
+      "hp": 18856,
+      "attack": 18942,
+      "speed": 435.43,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
+    },
+    {
+      "id": "2956",
+      "name": "高坂桐乃",
+      "attribute": "火",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2956.webp",
+      "source": "https://game.technophere.com/monst/char/2956/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "十字レーザーS （火）",
+      "ss": "貫通タイプになり、敵を貫く 16ターン",
+      "rarity": 4,
+      "hp": 7490,
+      "attack": 6790,
+      "speed": 158.73
+    },
+    {
       "id": "2957",
       "name": "高坂桐乃",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2956/#f2957",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2957.webp",
+      "source": "https://game.technophere.com/monst/char/2956/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "十字レーザーM （火）",
+      "ss": "貫通タイプになり敵を貫く 16ターン",
+      "rarity": 5,
+      "hp": 12979,
+      "attack": 10269,
+      "speed": 184.17,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "ダッシュM"
+      ]
     },
     {
       "id": "2959",
@@ -2697,61 +2820,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "聖騎士"
-    },
-    {
-      "id": "3512",
-      "name": "アリス・ツーベルク",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3512/#f3512",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "3514",
-      "name": "デスガン",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3513/#f3514",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "3516",
-      "name": "ユウキ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3515/#f3516",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "妖精"
-    },
-    {
-      "id": "3529",
-      "name": "ストロング志賀井",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3528/#f3529",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "妖精"
-    },
-    {
-      "id": "3531",
-      "name": "センプウガー",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3530/#f3531",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "ロボット"
     }
   ]
 }

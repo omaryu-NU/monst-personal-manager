@@ -2025,15 +2025,44 @@
       "speed": 375.57
     },
     {
+      "id": "479",
+      "name": "ぶんぶく茶釜",
+      "attribute": "光",
+      "abilities": [
+        "ロボットキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/479.webp",
+      "source": "https://game.technophere.com/monst/char/479/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "獣",
+      "friendship": "ホーミング8 （光）",
+      "ss": "守鶴の力で自身がパワーアップ 13ターン",
+      "rarity": 4,
+      "hp": 7516,
+      "attack": 8976,
+      "speed": 211.23
+    },
+    {
       "id": "480",
       "name": "ぶんぶく茶釜",
       "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/479/#f480",
+      "abilities": [
+        "ロボットキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/480.webp",
+      "source": "https://game.technophere.com/monst/char/479/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "ロボット"
+      "race": "ロボット",
+      "friendship": "貫通ホーミング6 （光）",
+      "ss": "ふれた最初の敵を乱打し、レーザーで追い討ち 14ターン",
+      "rarity": 5,
+      "hp": 13024,
+      "attack": 15785,
+      "speed": 258.33
     },
     {
       "id": "482",
@@ -3178,17 +3207,6 @@
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "ドラゴン"
-    },
-    {
-      "id": "820",
-      "name": "ティガレックス",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/819/#f820",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
       "race": "ドラゴン"
     }
   ]

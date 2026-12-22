@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "2104",
+      "name": "ピグモン",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2104/#f2104",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "怪獣"
+    },
+    {
       "id": "2105",
       "name": "帰ってきたウルトラマンとリドラ",
       "attribute": "光",
@@ -2890,25 +2901,6 @@
       "gaugeAbilities": [
         "水属性キラー ダッシュ"
       ]
-    },
-    {
-      "id": "2672",
-      "name": "P-47",
-      "attribute": "闇",
-      "abilities": [
-        "飛行"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2672.webp",
-      "source": "https://game.technophere.com/monst/char/2672/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "friendship": "ショットガン （闇）",
-      "ss": "ふれた敵すべてに、雷で追い討ち 26ターン",
-      "rarity": 5,
-      "hp": 16624,
-      "attack": 17190,
-      "speed": 246.7
     }
   ]
 }

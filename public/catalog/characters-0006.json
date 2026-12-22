@@ -2,6 +2,25 @@
   "version": 1,
   "characters": [
     {
+      "id": "2672",
+      "name": "P-47",
+      "attribute": "闇",
+      "abilities": [
+        "飛行"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2672.webp",
+      "source": "https://game.technophere.com/monst/char/2672/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "friendship": "ショットガン （闇）",
+      "ss": "ふれた敵すべてに、雷で追い討ち 26ターン",
+      "rarity": 5,
+      "hp": 16624,
+      "attack": 17190,
+      "speed": 246.7
+    },
+    {
       "id": "2673",
       "name": "高高度の戦士 P-47",
       "attribute": "闇",
@@ -4330,26 +4349,6 @@
       "gaugeAbilities": [
         "アンチダメージウォール"
       ]
-    },
-    {
-      "id": "2895",
-      "name": "ジェリコ",
-      "attribute": "水",
-      "abilities": [
-        "マインスイーパー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2895.webp",
-      "source": "https://game.technophere.com/monst/char/2895/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "スピード",
-      "race": "聖騎士",
-      "friendship": "斬撃 （無）",
-      "ss": "自身のスピードがアップ 12ターン",
-      "rarity": 4,
-      "hp": 7318,
-      "attack": 8645,
-      "speed": 266.13
     }
   ]
 }
