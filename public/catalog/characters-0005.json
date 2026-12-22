@@ -2,6 +2,28 @@
   "version": 1,
   "characters": [
     {
+      "id": "2105",
+      "name": "帰ってきたウルトラマンとリドラ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2105/#f2105",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ウルトラ兄弟"
+    },
+    {
+      "id": "2113",
+      "name": "ゴジラ×13号機",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2112/#f2113",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "ゴジエヴァ"
+    },
+    {
       "id": "2115",
       "name": "ゴジラ&覚醒初号機",
       "attribute": "闇",
@@ -2887,52 +2909,6 @@
       "hp": 16624,
       "attack": 17190,
       "speed": 246.7
-    },
-    {
-      "id": "2673",
-      "name": "高高度の戦士 P-47",
-      "attribute": "闇",
-      "abilities": [
-        "飛行",
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2673.webp",
-      "source": "https://game.technophere.com/monst/char/2672/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "friendship": "ショットガン （闇）",
-      "ss": "自身のスピードがアップ＆周りに電気攻撃 26ターン",
-      "rarity": 6,
-      "hp": 19259,
-      "attack": 18938,
-      "speed": 304.1,
-      "gaugeAbilities": [
-        "SSターン短縮"
-      ]
-    },
-    {
-      "id": "2674",
-      "name": "雷電の戦士 P-47",
-      "attribute": "闇",
-      "abilities": [
-        "飛行",
-        "アンチウィンド"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2674.webp",
-      "source": "https://game.technophere.com/monst/char/2672/",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "friendship": "フレア （無） 副友情 エナジーサークルS （光）",
-      "ss": "ふれた最初の敵でフレアを放ち、周囲の敵を巻き込み大ダメージ 20ターン",
-      "rarity": 6,
-      "hp": 19972,
-      "attack": 17960,
-      "speed": 245.2,
-      "gaugeAbilities": [
-        "アンチブロック"
-      ]
     }
   ]
 }

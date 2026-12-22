@@ -2,6 +2,61 @@
   "version": 1,
   "characters": [
     {
+      "id": "4211",
+      "name": "頑張れって感じのデク",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4211/#f4211",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "4217",
+      "name": "ネオン（ストア）",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3047/#f4217",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "4228",
+      "name": "ジョンクレイ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4227/#f4228",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "獣"
+    },
+    {
+      "id": "4230",
+      "name": "ミルヴァートン",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4229/#f4230",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔人"
+    },
+    {
+      "id": "4232",
+      "name": "ロイロット",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4231/#f4232",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
       "id": "4238",
       "name": "ジパング",
       "attribute": "火",
@@ -2405,61 +2460,6 @@
       "type": "反射",
       "style": "砲撃",
       "race": "魔人"
-    },
-    {
-      "id": "4803",
-      "name": "クォンマー",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4802/#f4803",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "4815",
-      "name": "キラリ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4814/#f4815",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "4823",
-      "name": "クトゥグア",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4822/#f4823",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "幻妖"
-    },
-    {
-      "id": "4825",
-      "name": "イタクァ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4824/#f4825",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "幻妖"
-    },
-    {
-      "id": "4828",
-      "name": "ハスター",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4826/#f4828",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "幻妖"
     }
   ]
 }

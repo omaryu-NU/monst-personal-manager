@@ -1945,26 +1945,84 @@
       "speed": 144.53
     },
     {
+      "id": "475",
+      "name": "浦島太郎",
+      "attribute": "水",
+      "abilities": [
+        "神キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/475.webp",
+      "source": "https://game.technophere.com/monst/char/475/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "大爆発 （無）",
+      "ss": "竜宮の恵みで自身のスピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 6960,
+      "attack": 8257,
+      "speed": 247.93
+    },
+    {
       "id": "476",
       "name": "浦島太郎",
       "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/475/#f476",
+      "abilities": [
+        "神キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/476.webp",
+      "source": "https://game.technophere.com/monst/char/475/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "大々爆発 （無）",
+      "ss": "竜宮の力でビットンに大ダメージ 18ターン",
+      "rarity": 5,
+      "hp": 12060,
+      "attack": 14522,
+      "speed": 287.63
+    },
+    {
+      "id": "477",
+      "name": "一寸法師",
+      "attribute": "木",
+      "abilities": [
+        "魔封じ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/477.webp",
+      "source": "https://game.technophere.com/monst/char/477/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "拡散弾EL3 （木）",
+      "ss": "ふれた敵にどんぐりメテオで追い討ち 25ターン",
+      "rarity": 5,
+      "hp": 14678,
+      "attack": 13508,
+      "speed": 408.63
     },
     {
       "id": "478",
       "name": "一寸法師",
       "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/477/#f478",
+      "abilities": [
+        "魔封じ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/478.webp",
+      "source": "https://game.technophere.com/monst/char/477/",
       "evolution": "進化",
       "type": "反射",
       "style": "スピード",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "拡散弾EL3 （木）",
+      "ss": "ふれた敵にどんぐりメテオで追い討ち 28ターン",
+      "rarity": 6,
+      "hp": 18965,
+      "attack": 17902,
+      "speed": 375.57
     },
     {
       "id": "480",
@@ -3132,28 +3190,6 @@
       "type": "反射",
       "style": "パワー",
       "race": "ドラゴン"
-    },
-    {
-      "id": "821",
-      "name": "モンハンキリン",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/821/#f821",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "幻獣"
-    },
-    {
-      "id": "823",
-      "name": "シェリア",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/822/#f823",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "聖騎士"
     }
   ]
 }

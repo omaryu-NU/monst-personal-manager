@@ -2,6 +2,52 @@
   "version": 1,
   "characters": [
     {
+      "id": "2896",
+      "name": "ジェリコ",
+      "attribute": "水",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2896.webp",
+      "source": "https://game.technophere.com/monst/char/2895/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "聖騎士",
+      "friendship": "斬撃 （無）",
+      "ss": "ふれた最初の敵に神速之十閃を放つ 22ターン",
+      "rarity": 5,
+      "hp": 12809,
+      "attack": 9113,
+      "speed": 311.03,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
+    },
+    {
+      "id": "2897",
+      "name": "ヘルブラム",
+      "attribute": "木",
+      "abilities": [
+        "飛行"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2897.webp",
+      "source": "https://game.technophere.com/monst/char/2897/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "聖騎士",
+      "friendship": "貫通毒ロックオン衝撃波6 （無）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 13101,
+      "attack": 16704,
+      "speed": 231.3,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
       "id": "2898",
       "name": "ヘルブラム",
       "attribute": "木",
@@ -939,6 +985,76 @@
       "speed": 244.1,
       "gaugeAbilities": [
         "アンチワープ"
+      ]
+    },
+    {
+      "id": "2950",
+      "name": "雪舟",
+      "attribute": "木",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2950.webp",
+      "source": "https://game.technophere.com/monst/char/2950/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "攻撃アップ （無）",
+      "ss": "全員の撃種を変更し、匠の筆運びで味方を動かし敵へ撃ちこむ 24ターン",
+      "rarity": 5,
+      "hp": 14834,
+      "attack": 13333,
+      "speed": 294.6,
+      "gaugeAbilities": [
+        "水属性キラー"
+      ]
+    },
+    {
+      "id": "2951",
+      "name": "流浪の画僧 雪舟",
+      "attribute": "木",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2951.webp",
+      "source": "https://game.technophere.com/monst/char/2950/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "攻撃アップ （無）",
+      "ss": "全員の撃種を変更し、匠の筆運びで味方を動かし敵へ撃ちこむ 24ターン",
+      "rarity": 6,
+      "hp": 19738,
+      "attack": 20622,
+      "speed": 302.87,
+      "gaugeAbilities": [
+        "水属性キラー"
+      ]
+    },
+    {
+      "id": "2952",
+      "name": "四明天童第一座 雪舟",
+      "attribute": "木",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2952.webp",
+      "source": "https://game.technophere.com/monst/char/2950/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "貫通毒ロックオン衝撃波6 （無） 副友情 扇形拡散弾10 （水）",
+      "ss": "残りHPの75％を消費し、それに応じたダメージを与える 25ターン",
+      "rarity": 6,
+      "hp": 21828,
+      "attack": 16819,
+      "speed": 249.67,
+      "gaugeAbilities": [
+        "アンチ魔法陣",
+        "SSターン短縮"
       ]
     },
     {
@@ -2636,61 +2752,6 @@
       "type": "反射",
       "style": "パワー",
       "race": "ロボット"
-    },
-    {
-      "id": "3533",
-      "name": "ドドッカリー",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3532/#f3533",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "幻獣"
-    },
-    {
-      "id": "3536",
-      "name": "ほたね",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3534/#f3536",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "妖精"
-    },
-    {
-      "id": "3543",
-      "name": "緋村剣心",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3541/#f3543",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "3545",
-      "name": "明神弥彦",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3544/#f3545",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "3547",
-      "name": "相楽左之助",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3546/#f3547",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
     }
   ]
 }

@@ -2,6 +2,106 @@
   "version": 1,
   "characters": [
     {
+      "id": "5215",
+      "name": "クルーディル",
+      "attribute": "光",
+      "abilities": [
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5215.webp",
+      "source": "https://game.technophere.com/monst/char/5215/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔人",
+      "friendship": "三反射分裂弾 （光）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 16693,
+      "attack": 16708,
+      "speed": 279.83
+    },
+    {
+      "id": "5216",
+      "name": "クルーディル",
+      "attribute": "光",
+      "abilities": [
+        "アンチウィンド",
+        "神耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5216.webp",
+      "source": "https://game.technophere.com/monst/char/5215/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔人",
+      "friendship": "四反射分裂弾 （光）",
+      "ss": "4人に分身して、駆けまわる 21ターン",
+      "rarity": 6,
+      "hp": 19233,
+      "attack": 17491,
+      "speed": 255.9,
+      "gaugeAbilities": [
+        "アンチワープ",
+        "神キラー"
+      ]
+    },
+    {
+      "id": "5217",
+      "name": "カナロアン",
+      "attribute": "闇",
+      "abilities": [
+        "ロボット耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5217.webp",
+      "source": "https://game.technophere.com/monst/char/5217/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "鳥",
+      "friendship": "ワンウェイレーザーL （闇）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 14672,
+      "attack": 18672,
+      "speed": 360.87
+    },
+    {
+      "id": "5218",
+      "name": "カナロアン",
+      "attribute": "闇",
+      "abilities": [
+        "飛行",
+        "ロボット耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5218.webp",
+      "source": "https://game.technophere.com/monst/char/5217/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "鳥",
+      "friendship": "ワンウェイレーザーEL （闇）",
+      "ss": "狙った方向に、3本の毒の波動砲を放つ 24ターン",
+      "rarity": 6,
+      "hp": 18612,
+      "attack": 15733,
+      "speed": 319.4,
+      "gaugeAbilities": [
+        "アンチ減速壁"
+      ]
+    },
+    {
+      "id": "5219",
+      "name": "おつう",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3703/#f5219",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔人"
+    },
+    {
       "id": "5221",
       "name": "真なる魂を告白する者 ゲーテ",
       "attribute": "光",
@@ -3228,12 +3328,25 @@
       "id": "5422",
       "name": "ゼフォンα",
       "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5421/#f5422",
+      "abilities": [
+        "超アンチダメージウォール",
+        "弱点キラー ゲージ倍率保持"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5422.webp",
+      "source": "https://game.technophere.com/monst/char/5421/",
       "evolution": "獣神化",
       "type": "反射",
       "style": "スピード",
-      "race": "妖精"
+      "race": "妖精",
+      "friendship": "超強乱気弾 （水） 副友情 スピードアップ （無）",
+      "ss": "貫通タイプになり、敵を貫く 12+12ターン",
+      "rarity": 6,
+      "hp": 19415,
+      "attack": 19002,
+      "speed": 354.07,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
     },
     {
       "id": "5424",
@@ -3819,74 +3932,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "ドラゴン"
-    },
-    {
-      "id": "5549",
-      "name": "烈々たる雷霆の大戦神 インドラ",
-      "attribute": "木",
-      "abilities": [
-        "超マインスイーパーM",
-        "神キラーM 鉱物キラーM"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5549.webp",
-      "source": "https://game.technophere.com/monst/char/2866/",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "神",
-      "friendship": "超強貫通ホーミング18 （木） 副友情 超強乱気弾 （光）",
-      "ss": "ふれた敵に雷メテオで追い討ち 8+12ターン",
-      "rarity": 6,
-      "hp": 18985,
-      "attack": 19850,
-      "speed": 254.7,
-      "gaugeAbilities": [
-        "アンチブロック"
-      ]
-    },
-    {
-      "id": "5557",
-      "name": "チャペリー",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5556/#f5557",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔人"
-    },
-    {
-      "id": "5559",
-      "name": "ウェンディア",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5558/#f5559",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "魔族"
-    },
-    {
-      "id": "5562",
-      "name": "マリーアンジュ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5560/#f5562",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "5563",
-      "name": "ジョカ廻",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4084/#f5563",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "神"
     }
   ]
 }

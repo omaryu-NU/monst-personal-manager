@@ -2,6 +2,74 @@
   "version": 1,
   "characters": [
     {
+      "id": "5549",
+      "name": "烈々たる雷霆の大戦神 インドラ",
+      "attribute": "木",
+      "abilities": [
+        "超マインスイーパーM",
+        "神キラーM 鉱物キラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5549.webp",
+      "source": "https://game.technophere.com/monst/char/2866/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "神",
+      "friendship": "超強貫通ホーミング18 （木） 副友情 超強乱気弾 （光）",
+      "ss": "ふれた敵に雷メテオで追い討ち 8+12ターン",
+      "rarity": 6,
+      "hp": 18985,
+      "attack": 19850,
+      "speed": 254.7,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "5557",
+      "name": "チャペリー",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5556/#f5557",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔人"
+    },
+    {
+      "id": "5559",
+      "name": "ウェンディア",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5558/#f5559",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "魔族"
+    },
+    {
+      "id": "5562",
+      "name": "マリーアンジュ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5560/#f5562",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "5563",
+      "name": "ジョカ廻",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4084/#f5563",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "神"
+    },
+    {
       "id": "5565",
       "name": "真近藤勇",
       "attribute": "光",
@@ -2338,79 +2406,6 @@
       "type": "反射",
       "style": "砲撃",
       "race": "ロボット"
-    },
-    {
-      "id": "6012",
-      "name": "サタン",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/629/#f6012",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超パワー",
-      "race": "魔王"
-    },
-    {
-      "id": "6013",
-      "name": "銀時＆高杉＆桂",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6013/#f6013",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "6015",
-      "name": "吉田松陽",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6014/#f6015",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "6016",
-      "name": "星光を護りし鋼鉄機巧闘姫 ヒカリ",
-      "attribute": "光",
-      "abilities": [
-        "マインスイーパーL",
-        "回復 SSターンチャージ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6016.webp",
-      "source": "https://game.technophere.com/monst/char/330/",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超スピード",
-      "race": "ロボット",
-      "friendship": "超絶貫通拡散弾EL3 （光） 副友情 超絶全属性ホーミング15 （全）",
-      "ss": "貫通タイプになり、ふれた敵に雷メテオで追い討ち 16+8ターン",
-      "rarity": 6,
-      "hp": 20177,
-      "attack": 22081,
-      "speed": 449.7,
-      "gaugeAbilities": [
-        "アンチブロック",
-        "ダッシュ"
-      ],
-      "connectAbilities": [
-        "アンチ重力バリア",
-        "連撃キラーM 条件: スピード530以上を編成しない／合計ラック100以上"
-      ]
-    },
-    {
-      "id": "6020",
-      "name": "ベネットα",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6019/#f6020",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "妖精"
     }
   ]
 }
