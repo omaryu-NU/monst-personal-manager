@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "1467",
+      "name": "夏ネロ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1467/#f1467",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔人"
+    },
+    {
       "id": "1468",
       "name": "夏ニーズヘッグ",
       "attribute": "闇",
@@ -2365,17 +2376,6 @@
       "evolution": "進化",
       "type": "反射",
       "style": "パワー",
-      "race": "怪獣"
-    },
-    {
-      "id": "2103",
-      "name": "ダダ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2102/#f2103",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
       "race": "怪獣"
     }
   ]

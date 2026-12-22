@@ -2,6 +2,41 @@
   "version": 1,
   "characters": [
     {
+      "id": "4775",
+      "name": "ジューダス廻",
+      "attribute": "闇",
+      "abilities": [
+        "マインスイーパーM",
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4775.webp",
+      "source": "https://game.technophere.com/monst/char/2945/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔人",
+      "friendship": "エナジーサークルL （闇）",
+      "ss": "敵にふれる毎に雷がランダムで敵を攻撃 24ターン",
+      "rarity": 6,
+      "hp": 16452,
+      "attack": 15997,
+      "speed": 251.97,
+      "gaugeAbilities": [
+        "状態異常回復 神キラー"
+      ]
+    },
+    {
+      "id": "4776",
+      "name": "ニューワード",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4776/#f4776",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神"
+    },
+    {
       "id": "4780",
       "name": "ノクターン",
       "attribute": "水",
@@ -3263,42 +3298,6 @@
       "gaugeAbilities": [
         "アンチ減速壁",
         "ダッシュ"
-      ]
-    },
-    {
-      "id": "5204",
-      "name": "胡喜媚（ストア）",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3964/#f5204",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔人"
-    },
-    {
-      "id": "5207",
-      "name": "輝かしき高貴の竜騎士 タンザナイト",
-      "attribute": "水",
-      "abilities": [
-        "アンチワープ",
-        "アンチ魔法陣",
-        "魔封じ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5207.webp",
-      "source": "https://game.technophere.com/monst/char/5206/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "聖騎士",
-      "friendship": "超強電撃 （無） 副友情 全敵超メテオ （無）",
-      "ss": "スピードとパワーがアップ＆壁をすり抜け反対側から出現する 8+12ターン",
-      "rarity": 6,
-      "hp": 19752,
-      "attack": 20669,
-      "speed": 315.43,
-      "gaugeAbilities": [
-        "アンチブロック"
       ]
     }
   ]

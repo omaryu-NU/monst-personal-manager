@@ -2,6 +2,28 @@
   "version": 1,
   "characters": [
     {
+      "id": "3509",
+      "name": "オベイロン",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3508/#f3509",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "妖精"
+    },
+    {
+      "id": "3511",
+      "name": "ヒースクリフ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3510/#f3511",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "聖騎士"
+    },
+    {
       "id": "3512",
       "name": "アリス・ツーベルク",
       "attribute": "光",
@@ -2260,28 +2282,6 @@
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "4201",
-      "name": "トガヒミコ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4200/#f4201",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "4203",
-      "name": "ステイン",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4202/#f4203",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
       "race": "亜人"
     }
   ]

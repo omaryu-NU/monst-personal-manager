@@ -2065,15 +2065,44 @@
       "speed": 258.33
     },
     {
+      "id": "481",
+      "name": "かぐや姫",
+      "attribute": "闇",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/481.webp",
+      "source": "https://game.technophere.com/monst/char/481/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "拡散弾L3 （闇）",
+      "ss": "仲間にふれると、HPが特大回復 20ターン",
+      "rarity": 4,
+      "hp": 5831,
+      "attack": 7216,
+      "speed": 182.37
+    },
+    {
       "id": "482",
       "name": "かぐや姫",
       "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/481/#f482",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/482.webp",
+      "source": "https://game.technophere.com/monst/char/481/",
       "evolution": "進化",
       "type": "反射",
       "style": "砲撃",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "拡散弾EL3 （闇）",
+      "ss": "仲間にふれると、HPが特大回復 20ターン",
+      "rarity": 5,
+      "hp": 10772,
+      "attack": 12628,
+      "speed": 213.07
     },
     {
       "id": "483",
@@ -3193,17 +3222,6 @@
       "attribute": "火",
       "abilities": [],
       "source": "https://game.technophere.com/monst/char/815/#f816",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ドラゴン"
-    },
-    {
-      "id": "818",
-      "name": "ジンオウガ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/817/#f818",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",

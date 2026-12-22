@@ -2,6 +2,29 @@
   "version": 1,
   "characters": [
     {
+      "id": "2894",
+      "name": "ギーラ",
+      "attribute": "火",
+      "abilities": [
+        "亜人キラー 聖騎士キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2894.webp",
+      "source": "https://game.technophere.com/monst/char/2893/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "聖騎士",
+      "friendship": "白爆発M （無）",
+      "ss": "狙った方向にチェイン・エクスプロージョンで攻撃 18ターン",
+      "rarity": 5,
+      "hp": 11925,
+      "attack": 11562,
+      "speed": 242.4,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
+    },
+    {
       "id": "2895",
       "name": "ジェリコ",
       "attribute": "水",
@@ -1192,15 +1215,47 @@
       ]
     },
     {
+      "id": "2958",
+      "name": "司波達也",
+      "attribute": "水",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2958.webp",
+      "source": "https://game.technophere.com/monst/char/2958/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "貫通ホーミング6 （水）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15505,
+      "attack": 17379,
+      "speed": 281.77
+    },
+    {
       "id": "2959",
       "name": "司波達也",
       "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2958/#f2959",
+      "abilities": [
+        "弱点キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2959.webp",
+      "source": "https://game.technophere.com/monst/char/2958/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "超強貫通ホーミング8 （水）",
+      "ss": "狙った方向に複数の貫通衝撃波を放つ 21ターン",
+      "rarity": 6,
+      "hp": 18192,
+      "attack": 15557,
+      "speed": 258.1,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
     },
     {
       "id": "2961",
@@ -2794,28 +2849,6 @@
       "attribute": "水",
       "abilities": [],
       "source": "https://game.technophere.com/monst/char/3506/#f3507",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "聖騎士"
-    },
-    {
-      "id": "3509",
-      "name": "オベイロン",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3508/#f3509",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "妖精"
-    },
-    {
-      "id": "3511",
-      "name": "ヒースクリフ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3510/#f3511",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",

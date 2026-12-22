@@ -2,6 +2,29 @@
   "version": 1,
   "characters": [
     {
+      "id": "2671",
+      "name": "絶対駆逐娘 ヤークトパンター",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア",
+        "SSターン短縮"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2671.webp",
+      "source": "https://game.technophere.com/monst/char/2669/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "パワー",
+      "friendship": "超爆発 （無） 副友情 気弾 （闇）",
+      "ss": "スピードアップ＆敵を倒せば倒すほど、攻撃力がアップする 25ターン",
+      "rarity": 6,
+      "hp": 19895,
+      "attack": 24262,
+      "speed": 226.67,
+      "gaugeAbilities": [
+        "水属性キラー ダッシュ"
+      ]
+    },
+    {
       "id": "2672",
       "name": "P-47",
       "attribute": "闇",
@@ -4326,29 +4349,6 @@
       "hp": 6881,
       "attack": 9374,
       "speed": 242.53
-    },
-    {
-      "id": "2894",
-      "name": "ギーラ",
-      "attribute": "火",
-      "abilities": [
-        "亜人キラー 聖騎士キラー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2894.webp",
-      "source": "https://game.technophere.com/monst/char/2893/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "聖騎士",
-      "friendship": "白爆発M （無）",
-      "ss": "狙った方向にチェイン・エクスプロージョンで攻撃 18ターン",
-      "rarity": 5,
-      "hp": 11925,
-      "attack": 11562,
-      "speed": 242.4,
-      "gaugeAbilities": [
-        "アンチダメージウォール"
-      ]
     }
   ]
 }

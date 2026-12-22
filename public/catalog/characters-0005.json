@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "2103",
+      "name": "ダダ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2102/#f2103",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "怪獣"
+    },
+    {
       "id": "2104",
       "name": "ピグモン",
       "attribute": "火",
@@ -2877,29 +2888,6 @@
       "speed": 320.77,
       "gaugeAbilities": [
         "状態異常回復"
-      ]
-    },
-    {
-      "id": "2671",
-      "name": "絶対駆逐娘 ヤークトパンター",
-      "attribute": "木",
-      "abilities": [
-        "アンチ重力バリア",
-        "SSターン短縮"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2671.webp",
-      "source": "https://game.technophere.com/monst/char/2669/",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "パワー",
-      "friendship": "超爆発 （無） 副友情 気弾 （闇）",
-      "ss": "スピードアップ＆敵を倒せば倒すほど、攻撃力がアップする 25ターン",
-      "rarity": 6,
-      "hp": 19895,
-      "attack": 24262,
-      "speed": 226.67,
-      "gaugeAbilities": [
-        "水属性キラー ダッシュ"
       ]
     }
   ]

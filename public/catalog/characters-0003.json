@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "818",
+      "name": "ジンオウガ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/817/#f818",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ドラゴン"
+    },
+    {
       "id": "820",
       "name": "ティガレックス",
       "attribute": "闇",
@@ -2339,17 +2350,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "サムライ"
-    },
-    {
-      "id": "1467",
-      "name": "夏ネロ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1467/#f1467",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔人"
     }
   ]
 }
