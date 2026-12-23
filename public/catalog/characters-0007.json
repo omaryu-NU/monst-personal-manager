@@ -2,6 +2,103 @@
   "version": 1,
   "characters": [
     {
+      "id": "2889",
+      "name": "ゴウセル",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2888/#f2889",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "人形"
+    },
+    {
+      "id": "2890",
+      "name": "メリオダス",
+      "attribute": "闇",
+      "abilities": [
+        "アンチワープ",
+        "アンチブロック"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2890.webp",
+      "source": "https://game.technophere.com/monst/char/2890/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "ホライゾンレーザーL （闇）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 11222,
+      "attack": 19940,
+      "speed": 260.97
+    },
+    {
+      "id": "2891",
+      "name": "〈憤怒の罪〉 メリオダス",
+      "attribute": "闇",
+      "abilities": [
+        "アンチワープ",
+        "アンチブロック"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2891.webp",
+      "source": "https://game.technophere.com/monst/char/2890/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "ツインホライゾンレーザーEL （闇）",
+      "ss": "自身のスピードとパワーがアップ＆リベンジ・カウンターモードになる 23ターン",
+      "rarity": 6,
+      "hp": 17800,
+      "attack": 26328,
+      "speed": 333.97
+    },
+    {
+      "id": "2892",
+      "name": "魔神化 メリオダス",
+      "attribute": "闇",
+      "abilities": [
+        "マインスイーパーM",
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2892.webp",
+      "source": "https://game.technophere.com/monst/char/2890/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "全敵ロックオン衝撃波3 （闇） 副友情 弱点ロックオン衝撃波5 （闇）",
+      "ss": "自身のスピードとパワーがアップ＆魔神の力で攻撃 20ターン",
+      "rarity": 6,
+      "hp": 19135,
+      "attack": 23814,
+      "speed": 278.93,
+      "gaugeAbilities": [
+        "カウンターキラー"
+      ]
+    },
+    {
+      "id": "2893",
+      "name": "ギーラ",
+      "attribute": "火",
+      "abilities": [
+        "亜人キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2893.webp",
+      "source": "https://game.technophere.com/monst/char/2893/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "聖騎士",
+      "friendship": "白爆発S （無）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 6881,
+      "attack": 9374,
+      "speed": 242.53
+    },
+    {
       "id": "2894",
       "name": "ギーラ",
       "attribute": "火",
@@ -1297,6 +1394,49 @@
       "hp": 19165,
       "attack": 16134,
       "speed": 233.73
+    },
+    {
+      "id": "2962",
+      "name": "アスナ&キリト",
+      "attribute": "光",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2962.webp",
+      "source": "https://game.technophere.com/monst/char/2962/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "聖騎士",
+      "friendship": "次元斬 （無）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15989,
+      "attack": 12157,
+      "speed": 266.47
+    },
+    {
+      "id": "2963",
+      "name": "閃光のアスナ&黒の剣士キリト",
+      "attribute": "光",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2963.webp",
+      "source": "https://game.technophere.com/monst/char/2962/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "聖騎士",
+      "friendship": "次元斬 （無）",
+      "ss": "スピードとパワーがアップ＆近くの敵にマザーズ・ロザリオを放つ 22ターン",
+      "rarity": 6,
+      "hp": 18126,
+      "attack": 14515,
+      "speed": 306.53,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
     },
     {
       "id": "2965",
@@ -2795,83 +2935,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "亜人"
-    },
-    {
-      "id": "3479",
-      "name": "ネズビリー",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3478/#f3479",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "獣"
-    },
-    {
-      "id": "3481",
-      "name": "シロアラント",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3480/#f3481",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "ロボット"
-    },
-    {
-      "id": "3485",
-      "name": "カンナ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3484/#f3485",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "3492",
-      "name": "クィーンバタフライ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3492/#f3492",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "3494",
-      "name": "シリカ&リズベット",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3493/#f3494",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "3498",
-      "name": "リーファ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3497/#f3498",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "妖精"
-    },
-    {
-      "id": "3505",
-      "name": "ユージーン",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3504/#f3505",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "妖精"
     }
   ]
 }

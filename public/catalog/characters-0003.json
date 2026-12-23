@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "810",
+      "name": "座敷わらし",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/808/#f810",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "妖精"
+    },
+    {
+      "id": "812",
+      "name": "がしゃどくろ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/811/#f812",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔族"
+    },
+    {
+      "id": "814",
+      "name": "マジカルハスラー珠輝",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/814/#f814",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "神"
+    },
+    {
+      "id": "816",
+      "name": "リオレウス",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/815/#f816",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ドラゴン"
+    },
+    {
       "id": "818",
       "name": "ジンオウガ",
       "attribute": "木",
@@ -2306,50 +2350,6 @@
       "type": "反射",
       "style": "パワー",
       "race": "妖精"
-    },
-    {
-      "id": "1463",
-      "name": "ミミック",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1462/#f1463",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "1464",
-      "name": "夏スルト",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1464/#f1464",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "魔王"
-    },
-    {
-      "id": "1465",
-      "name": "夏クイバタ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1465/#f1465",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "1466",
-      "name": "夏ケーキ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1466/#f1466",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "サムライ"
     }
   ]
 }

@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "2095",
+      "name": "ゼットン",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2094/#f2095",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "怪獣"
+    },
+    {
+      "id": "2097",
+      "name": "バルタン星人",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2096/#f2097",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "怪獣"
+    },
+    {
+      "id": "2099",
+      "name": "ゴモラ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2098/#f2099",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "怪獣"
+    },
+    {
+      "id": "2101",
+      "name": "レッドキング",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2100/#f2101",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "怪獣"
+    },
+    {
       "id": "2103",
       "name": "ダダ",
       "attribute": "闇",
@@ -33,6 +77,30 @@
       "type": "反射",
       "style": "バランス",
       "race": "ウルトラ兄弟"
+    },
+    {
+      "id": "2108",
+      "name": "維新回天の英傑 坂本龍馬",
+      "attribute": "火",
+      "abilities": [
+        "アンチ重力バリア",
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2108.webp",
+      "source": "https://game.technophere.com/monst/char/484/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "サムライ",
+      "friendship": "スパークバレット （火） 副友情 反射拡散弾EL3 （光）",
+      "ss": "龍の力で仲間たちを率いて敵へ打ち込む 22+4ターン",
+      "rarity": 6,
+      "hp": 19944,
+      "attack": 23692,
+      "speed": 345.87,
+      "gaugeAbilities": [
+        "木属性キラー"
+      ]
     },
     {
       "id": "2113",
@@ -2787,107 +2855,6 @@
       "gaugeAbilities": [
         "超アンチ重力バリア",
         "底力"
-      ]
-    },
-    {
-      "id": "2666",
-      "name": "大和",
-      "attribute": "火",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2666.webp",
-      "source": "https://game.technophere.com/monst/char/2666/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "friendship": "次元斬 （無）",
-      "ss": "自身のスピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 10791,
-      "attack": 21034,
-      "speed": 210.47
-    },
-    {
-      "id": "2667",
-      "name": "不沈の戦乙女 大和",
-      "attribute": "火",
-      "abilities": [
-        "アンチ重力バリア",
-        "アンチ魔法陣"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2667.webp",
-      "source": "https://game.technophere.com/monst/char/2666/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "friendship": "超強次元斬 （無）",
-      "ss": "狙った方向および逆方向に２本の反射波動砲を放つ 20ターン",
-      "rarity": 6,
-      "hp": 17116,
-      "attack": 27773,
-      "speed": 269.33
-    },
-    {
-      "id": "2668",
-      "name": "進撃の戦乙女 大和",
-      "attribute": "火",
-      "abilities": [
-        "アンチ重力バリア",
-        "魔封じM"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2668.webp",
-      "source": "https://game.technophere.com/monst/char/2666/",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "friendship": "超強貫通ロックオン衝撃波6 （無） 副友情 貫通拡散弾L2 （闇）",
-      "ss": "自身のスピードとパワーがアップ＆ブロックを無効化する 12ターン",
-      "rarity": 6,
-      "hp": 18946,
-      "attack": 22698,
-      "speed": 287.57
-    },
-    {
-      "id": "2669",
-      "name": "パンターG",
-      "attribute": "木",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2669.webp",
-      "source": "https://game.technophere.com/monst/char/2669/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "friendship": "ワンウェイレーザーL （木）",
-      "ss": "敵にバウンドする毎に、レーザーを放つ 24ターン",
-      "rarity": 5,
-      "hp": 14579,
-      "attack": 15428,
-      "speed": 276.17
-    },
-    {
-      "id": "2670",
-      "name": "鋼鉄の戦少女 パンターG",
-      "attribute": "木",
-      "abilities": [
-        "アンチ重力バリア",
-        "魔族キラーM"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2670.webp",
-      "source": "https://game.technophere.com/monst/char/2669/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "friendship": "トライデントレーザーL （木）",
-      "ss": "敵にバウンドする毎に、レーザーを放つ 24ターン",
-      "rarity": 6,
-      "hp": 21257,
-      "attack": 17040,
-      "speed": 320.77,
-      "gaugeAbilities": [
-        "状態異常回復"
       ]
     }
   ]

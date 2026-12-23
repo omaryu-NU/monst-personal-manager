@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "1463",
+      "name": "ミミック",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1462/#f1463",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔族"
+    },
+    {
+      "id": "1464",
+      "name": "夏スルト",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1464/#f1464",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "魔王"
+    },
+    {
+      "id": "1465",
+      "name": "夏クイバタ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1465/#f1465",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔族"
+    },
+    {
+      "id": "1466",
+      "name": "夏ケーキ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1466/#f1466",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "サムライ"
+    },
+    {
       "id": "1467",
       "name": "夏ネロ",
       "attribute": "光",
@@ -2333,50 +2377,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "ウルトラ兄弟"
-    },
-    {
-      "id": "2095",
-      "name": "ゼットン",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2094/#f2095",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "怪獣"
-    },
-    {
-      "id": "2097",
-      "name": "バルタン星人",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2096/#f2097",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "怪獣"
-    },
-    {
-      "id": "2099",
-      "name": "ゴモラ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2098/#f2099",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "怪獣"
-    },
-    {
-      "id": "2101",
-      "name": "レッドキング",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2100/#f2101",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "怪獣"
     }
   ]
 }

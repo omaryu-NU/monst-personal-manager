@@ -2125,15 +2125,110 @@
       "speed": 334.13
     },
     {
+      "id": "484",
+      "name": "坂本龍馬",
+      "attribute": "火",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/484.webp",
+      "source": "https://game.technophere.com/monst/char/484/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "サムライ",
+      "friendship": "拡散弾EL3 （火）",
+      "ss": "海援隊を率いて敵へ撃ちこむ 24ターン",
+      "rarity": 5,
+      "hp": 11675,
+      "attack": 17380,
+      "speed": 285.47
+    },
+    {
+      "id": "485",
+      "name": "海援隊隊長 坂本龍馬",
+      "attribute": "火",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/485.webp",
+      "source": "https://game.technophere.com/monst/char/484/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "サムライ",
+      "friendship": "拡散弾EL3 （火）",
+      "ss": "海援隊を率いて敵へ撃ちこむ 26ターン",
+      "rarity": 6,
+      "hp": 18467,
+      "attack": 27622,
+      "speed": 325.33
+    },
+    {
+      "id": "486",
+      "name": "維新の奇跡 坂本龍馬",
+      "attribute": "火",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/486.webp",
+      "source": "https://game.technophere.com/monst/char/484/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "サムライ",
+      "friendship": "拡散弾EL3 （火） 副友情 クロスレーザーS （木）",
+      "ss": "海援隊を率いて敵へ撃ちこむ 26ターン",
+      "rarity": 6,
+      "hp": 19419,
+      "attack": 23601,
+      "speed": 310.87,
+      "gaugeAbilities": [
+        "木属性キラー"
+      ]
+    },
+    {
+      "id": "487",
+      "name": "勝海舟",
+      "attribute": "水",
+      "abilities": [
+        "アクシスキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/487.webp",
+      "source": "https://game.technophere.com/monst/char/487/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "サムライ",
+      "friendship": "バーティカルレーザーM （水）",
+      "ss": "黒船の汽笛で自身のスピードがアップ 13ターン",
+      "rarity": 4,
+      "hp": 7027,
+      "attack": 6818,
+      "speed": 338.37
+    },
+    {
       "id": "488",
       "name": "勝海舟",
       "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/487/#f488",
+      "abilities": [
+        "アクシスキラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/488.webp",
+      "source": "https://game.technophere.com/monst/char/487/",
       "evolution": "進化",
       "type": "貫通",
       "style": "スピード",
-      "race": "サムライ"
+      "race": "サムライ",
+      "friendship": "バーティカルレーザーL （水）",
+      "ss": "咸臨丸に乗って自身のスピードとパワーがアップ 18ターン",
+      "rarity": 5,
+      "hp": 12270,
+      "attack": 10125,
+      "speed": 374.3,
+      "gaugeAbilities": [
+        "シールドブレイカー"
+      ]
     },
     {
       "id": "493",
@@ -3191,50 +3286,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "魔人"
-    },
-    {
-      "id": "810",
-      "name": "座敷わらし",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/808/#f810",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "妖精"
-    },
-    {
-      "id": "812",
-      "name": "がしゃどくろ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/811/#f812",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔族"
-    },
-    {
-      "id": "814",
-      "name": "マジカルハスラー珠輝",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/814/#f814",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "神"
-    },
-    {
-      "id": "816",
-      "name": "リオレウス",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/815/#f816",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ドラゴン"
     }
   ]
 }
