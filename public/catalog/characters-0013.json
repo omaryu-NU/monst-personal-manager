@@ -2,6 +2,28 @@
   "version": 1,
   "characters": [
     {
+      "id": "5981",
+      "name": "マルクト廻",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4387/#f5981",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "魔王"
+    },
+    {
+      "id": "5985",
+      "name": "ことぶき",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5984/#f5985",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "魔人"
+    },
+    {
       "id": "5986",
       "name": "オルフェウス",
       "attribute": "木",
@@ -2338,28 +2360,6 @@
       "gaugeAbilities": [
         "アンチブロック"
       ]
-    },
-    {
-      "id": "6383",
-      "name": "フラパアフラマズダー",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6059/#f6383",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "神"
-    },
-    {
-      "id": "6386",
-      "name": "トロピール",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6385/#f6386",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
     }
   ]
 }

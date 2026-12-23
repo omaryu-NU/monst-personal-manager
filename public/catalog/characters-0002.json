@@ -2108,12 +2108,21 @@
       "id": "483",
       "name": "ラスカル",
       "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/483/#f483",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/483.webp",
+      "source": "https://game.technophere.com/monst/char/483/",
       "evolution": "進化",
       "type": "反射",
       "style": "スピード",
-      "race": "獣"
+      "race": "獣",
+      "friendship": "クロスレーザーM （光）",
+      "ss": "ふれた最初の敵を乱打し、ラスカルの力でふっとばす 15ターン",
+      "rarity": 5,
+      "hp": 5476,
+      "attack": 6013,
+      "speed": 334.13
     },
     {
       "id": "488",

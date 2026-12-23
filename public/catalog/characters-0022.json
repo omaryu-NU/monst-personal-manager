@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "8921",
+      "name": "ラファエル",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/893/#f8921",
+      "evolution": "真獣神化",
+      "type": "反射",
+      "style": "超バランス",
+      "race": "妖精"
+    },
+    {
+      "id": "8922",
+      "name": "ラファエル（クリスマス）",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2390/#f8922",
+      "evolution": "真獣神化",
+      "type": "反射",
+      "style": "超バランス",
+      "race": "妖精"
+    },
+    {
+      "id": "8923",
+      "name": "シェリル＆ランカ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8906/#f8923",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "8924",
+      "name": "アングリー",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8924/#f8924",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
       "id": "8925",
       "name": "石川五右衛門",
       "attribute": "木",
@@ -2299,68 +2343,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "亜人"
-    },
-    {
-      "id": "9226",
-      "name": "インドラ",
-      "attribute": "木",
-      "abilities": [
-        "アンチダメージウォール",
-        "アンチ減速床",
-        "SSターン短縮"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9226.webp",
-      "source": "https://game.technophere.com/monst/char/2866/",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超砲撃",
-      "race": "神",
-      "friendship": "超絶貫通ホーミング18 （木） 副友情 爆絶乱気弾 （木）",
-      "ss": "パワーがアップ＆停止後にふれた敵を雷メテオで追い討ち 26+4ターン",
-      "rarity": 6,
-      "hp": 20661,
-      "attack": 20904,
-      "speed": 287.97,
-      "gaugeAbilities": [
-        "アンチブロック"
-      ],
-      "connectAbilities": [
-        "超マインスイーパーM",
-        "神キラーM 鉱物キラーM 条件: 砲撃型以外が1体以上／貫通が1体以上"
-      ]
-    },
-    {
-      "id": "9227",
-      "name": "ゾディアック",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/9227/#f9227",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "神"
-    },
-    {
-      "id": "9229",
-      "name": "ポットスターラー",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/9228/#f9229",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "幻妖"
-    },
-    {
-      "id": "9231",
-      "name": "アンペア",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/9230/#f9231",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "幻妖"
     }
   ]
 }

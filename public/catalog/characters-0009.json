@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "4199",
+      "name": "荼毘",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4198/#f4199",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
       "id": "4201",
       "name": "トガヒミコ",
       "attribute": "水",
@@ -2435,17 +2446,6 @@
       "evolution": "進化",
       "type": "貫通",
       "style": "バランス",
-      "race": "エヴァパイロット"
-    },
-    {
-      "id": "4773",
-      "name": "マリ8号機",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4773/#f4773",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
       "race": "エヴァパイロット"
     }
   ]

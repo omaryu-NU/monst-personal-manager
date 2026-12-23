@@ -2,6 +2,68 @@
   "version": 1,
   "characters": [
     {
+      "id": "9226",
+      "name": "インドラ",
+      "attribute": "木",
+      "abilities": [
+        "アンチダメージウォール",
+        "アンチ減速床",
+        "SSターン短縮"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9226.webp",
+      "source": "https://game.technophere.com/monst/char/2866/",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超砲撃",
+      "race": "神",
+      "friendship": "超絶貫通ホーミング18 （木） 副友情 爆絶乱気弾 （木）",
+      "ss": "パワーがアップ＆停止後にふれた敵を雷メテオで追い討ち 26+4ターン",
+      "rarity": 6,
+      "hp": 20661,
+      "attack": 20904,
+      "speed": 287.97,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ],
+      "connectAbilities": [
+        "超マインスイーパーM",
+        "神キラーM 鉱物キラーM 条件: 砲撃型以外が1体以上／貫通が1体以上"
+      ]
+    },
+    {
+      "id": "9227",
+      "name": "ゾディアック",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/9227/#f9227",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "神"
+    },
+    {
+      "id": "9229",
+      "name": "ポットスターラー",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/9228/#f9229",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "幻妖"
+    },
+    {
+      "id": "9231",
+      "name": "アンペア",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/9230/#f9231",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "幻妖"
+    },
+    {
       "id": "9232",
       "name": "ポルトス",
       "attribute": "闇",
@@ -3452,50 +3514,6 @@
       "evolution": "獣神化・改",
       "type": "貫通",
       "style": "超パワー",
-      "race": "サムライ"
-    },
-    {
-      "id": "9485",
-      "name": "童子切安綱",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4858/#f9485",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超スピード",
-      "race": "サムライ"
-    },
-    {
-      "id": "9486",
-      "name": "三日月宗近",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4807/#f9486",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超砲撃",
-      "race": "サムライ"
-    },
-    {
-      "id": "9487",
-      "name": "大典太光世",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4971/#f9487",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "9488",
-      "name": "数珠丸恒次",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5028/#f9488",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
       "race": "サムライ"
     }
   ]

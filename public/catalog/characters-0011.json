@@ -2,6 +2,31 @@
   "version": 1,
   "characters": [
     {
+      "id": "5203",
+      "name": "マーチ",
+      "attribute": "闇",
+      "abilities": [
+        "アンチ重力バリア",
+        "超アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5203.webp",
+      "source": "https://game.technophere.com/monst/char/5202/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "幻妖",
+      "friendship": "超強分裂貫通衝撃波3 （闇） 副友情 エナジーソード （闇）",
+      "ss": "貫通タイプになり、敵を貫く 12+12ターン",
+      "rarity": 6,
+      "hp": 20251,
+      "attack": 15135,
+      "speed": 254.93,
+      "gaugeAbilities": [
+        "アンチ減速壁",
+        "ダッシュ"
+      ]
+    },
+    {
       "id": "5204",
       "name": "胡喜媚（ストア）",
       "attribute": "水",
@@ -3638,15 +3663,48 @@
       ]
     },
     {
+      "id": "5430",
+      "name": "関ヶ原のの",
+      "attribute": "光",
+      "abilities": [
+        "鉱物キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5430.webp",
+      "source": "https://game.technophere.com/monst/char/5430/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "サムライ",
+      "friendship": "超強貫通拡散弾EL5 （光）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15969,
+      "attack": 21049,
+      "speed": 161.47
+    },
+    {
       "id": "5431",
       "name": "関ヶ原のの",
       "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5430/#f5431",
+      "abilities": [
+        "アンチブロック",
+        "鉱物キラーM 聖騎士キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5431.webp",
+      "source": "https://game.technophere.com/monst/char/5430/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "サムライ"
+      "race": "サムライ",
+      "friendship": "超強貫通拡散弾EL5 （光）",
+      "ss": "貫通タイプになり、敵を貫く＆アンチブロックになり、壁にふれるとアンチブロックを無効化 12ターン",
+      "rarity": 6,
+      "hp": 19918,
+      "attack": 16847,
+      "speed": 262.5,
+      "gaugeAbilities": [
+        "飛行"
+      ]
     },
     {
       "id": "5433",
@@ -4039,45 +4097,6 @@
       "gaugeAbilities": [
         "状態異常回復 SSターン短縮"
       ]
-    },
-    {
-      "id": "5499",
-      "name": "強烈無比なる全知全能の最高神 ゼウス",
-      "attribute": "光",
-      "abilities": [
-        "マインスイーパーM",
-        "全属性耐性M 友情ブースト"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5499.webp",
-      "source": "https://game.technophere.com/monst/char/389/",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "神",
-      "friendship": "超絶爆発 （無） 副友情 全敵超落雷 （無）",
-      "ss": "ふれた敵をHP吸収状態にする 16+8ターン",
-      "rarity": 6,
-      "hp": 23630,
-      "attack": 20970,
-      "speed": 316.4,
-      "gaugeAbilities": [
-        "アンチ減速壁"
-      ],
-      "connectAbilities": [
-        "超アンチダメージウォール",
-        "ドレイン"
-      ]
-    },
-    {
-      "id": "5501",
-      "name": "エリミネイター",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5500/#f5501",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "幻妖"
     }
   ]
 }

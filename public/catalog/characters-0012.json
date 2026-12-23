@@ -2,6 +2,45 @@
   "version": 1,
   "characters": [
     {
+      "id": "5499",
+      "name": "強烈無比なる全知全能の最高神 ゼウス",
+      "attribute": "光",
+      "abilities": [
+        "マインスイーパーM",
+        "全属性耐性M 友情ブースト"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5499.webp",
+      "source": "https://game.technophere.com/monst/char/389/",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超バランス",
+      "race": "神",
+      "friendship": "超絶爆発 （無） 副友情 全敵超落雷 （無）",
+      "ss": "ふれた敵をHP吸収状態にする 16+8ターン",
+      "rarity": 6,
+      "hp": 23630,
+      "attack": 20970,
+      "speed": 316.4,
+      "gaugeAbilities": [
+        "アンチ減速壁"
+      ],
+      "connectAbilities": [
+        "超アンチダメージウォール",
+        "ドレイン"
+      ]
+    },
+    {
+      "id": "5501",
+      "name": "エリミネイター",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5500/#f5501",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "幻妖"
+    },
+    {
       "id": "5509",
       "name": "モスマン",
       "attribute": "火",
@@ -2384,28 +2423,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "サムライ"
-    },
-    {
-      "id": "5981",
-      "name": "マルクト廻",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4387/#f5981",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "魔王"
-    },
-    {
-      "id": "5985",
-      "name": "ことぶき",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5984/#f5985",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "魔人"
     }
   ]
 }
