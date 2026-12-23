@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "1456",
+      "name": "クラーケン",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1454/#f1456",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔族"
+    },
+    {
+      "id": "1459",
+      "name": "セイレーン",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1457/#f1459",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "鳥"
+    },
+    {
+      "id": "1461",
+      "name": "スプリガン",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1460/#f1461",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "妖精"
+    },
+    {
       "id": "1463",
       "name": "ミミック",
       "attribute": "闇",
@@ -2342,39 +2375,6 @@
       "source": "https://game.technophere.com/monst/char/2085/#f2086",
       "evolution": "進化",
       "type": "反射",
-      "style": "バランス",
-      "race": "ウルトラ兄弟"
-    },
-    {
-      "id": "2088",
-      "name": "ウルトラマンエース",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2087/#f2088",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "ウルトラ兄弟"
-    },
-    {
-      "id": "2091",
-      "name": "ウルトラマン",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2089/#f2091",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "ウルトラ兄弟"
-    },
-    {
-      "id": "2093",
-      "name": "ウルトラマンレオ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2092/#f2093",
-      "evolution": "進化",
-      "type": "貫通",
       "style": "バランス",
       "race": "ウルトラ兄弟"
     }

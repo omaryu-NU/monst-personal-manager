@@ -2,6 +2,61 @@
   "version": 1,
   "characters": [
     {
+      "id": "2882",
+      "name": "バン",
+      "attribute": "火",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2882.webp",
+      "source": "https://game.technophere.com/monst/char/2882/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "大々爆発 （無）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 12322,
+      "attack": 10657,
+      "speed": 259.9
+    },
+    {
+      "id": "2883",
+      "name": "〈強欲の罪〉 バン",
+      "attribute": "火",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2883.webp",
+      "source": "https://game.technophere.com/monst/char/2882/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "コピー （無）",
+      "ss": "自身のスピードがアップ＆ふれた敵の攻撃力を吸収する 24ターン",
+      "rarity": 6,
+      "hp": 20113,
+      "attack": 20678,
+      "speed": 306.83,
+      "gaugeAbilities": [
+        "アンチダメージウォール",
+        "ドレイン"
+      ]
+    },
+    {
+      "id": "2885",
+      "name": "ディアンヌ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2884/#f2885",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "巨人"
+    },
+    {
       "id": "2889",
       "name": "ゴウセル",
       "attribute": "光",
@@ -1439,26 +1494,92 @@
       ]
     },
     {
+      "id": "2964",
+      "name": "平和島静雄",
+      "attribute": "闇",
+      "abilities": [
+        "アンチダメージウォール",
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2964.webp",
+      "source": "https://game.technophere.com/monst/char/2964/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "拡大爆破弾 （無）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 6388,
+      "attack": 8198,
+      "speed": 192.87
+    },
+    {
       "id": "2965",
       "name": "平和島静雄",
       "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2964/#f2965",
+      "abilities": [
+        "アンチダメージウォール",
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2965.webp",
+      "source": "https://game.technophere.com/monst/char/2964/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "拡大爆破弾 （無）",
+      "ss": "ふれた敵全てをふっとばす 23ターン",
+      "rarity": 5,
+      "hp": 11070,
+      "attack": 12400,
+      "speed": 223.7,
+      "gaugeAbilities": [
+        "底力"
+      ]
+    },
+    {
+      "id": "2966",
+      "name": "一方通行",
+      "attribute": "闇",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2966.webp",
+      "source": "https://game.technophere.com/monst/char/2966/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "リバースダンクレーザーL （闇）",
+      "ss": "自身のスピード＆パワーがアップ反撃モードになる 12ターン",
+      "rarity": 5,
+      "hp": 14751,
+      "attack": 11766,
+      "speed": 263.17
     },
     {
       "id": "2967",
       "name": "アクセラレータ（闇）",
       "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2966/#f2967",
+      "abilities": [
+        "亜人キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2967.webp",
+      "source": "https://game.technophere.com/monst/char/2966/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "リバースダンクレーザーEL （闇）",
+      "ss": "自身のスピードとパワーがアップ＆反撃モードになる 22ターン",
+      "rarity": 6,
+      "hp": 17133,
+      "attack": 13111,
+      "speed": 237.6,
+      "gaugeAbilities": [
+        "アンチ重力バリア"
+      ]
     },
     {
       "id": "2969",
@@ -2866,75 +2987,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "サムライ"
-    },
-    {
-      "id": "3455",
-      "name": "マグメルSP",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2548/#f3455",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "3456",
-      "name": "エルドラドSP",
-      "attribute": "光",
-      "abilities": [
-        "アンチ重力バリア",
-        "アンチ魔法陣",
-        "リジェネ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3456.webp",
-      "source": "https://game.technophere.com/monst/char/2651/",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ユニバース",
-      "friendship": "ラウンドフラッシュ （無） 副友情 バウンドヒール （無）",
-      "ss": "ふれた敵すべてを、ふっとばす 18ターン",
-      "rarity": 6,
-      "hp": 19930,
-      "attack": 16151,
-      "speed": 216.83,
-      "gaugeAbilities": [
-        "回復 状態異常回復"
-      ]
-    },
-    {
-      "id": "3457",
-      "name": "エレシュキガルSP",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3134/#f3457",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔人"
-    },
-    {
-      "id": "3460",
-      "name": "フラッグ&エクスコーン",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3459/#f3460",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "3477",
-      "name": "超人ジー",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3476/#f3477",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
     }
   ]
 }

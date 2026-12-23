@@ -2231,6 +2231,69 @@
       ]
     },
     {
+      "id": "489",
+      "name": "おりょう",
+      "attribute": "木",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/489.webp",
+      "source": "https://game.technophere.com/monst/char/489/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "サムライ",
+      "friendship": "大々爆発 （無）",
+      "ss": "龍馬への慕情で自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 13528,
+      "attack": 14639,
+      "speed": 241.27
+    },
+    {
+      "id": "490",
+      "name": "龍馬の妻 おりょう",
+      "attribute": "木",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/490.webp",
+      "source": "https://game.technophere.com/monst/char/489/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "サムライ",
+      "friendship": "超爆発 （無）",
+      "ss": "自身のスピードとパワーが大アップ＆ビットンに大ダメージ 18ターン",
+      "rarity": 6,
+      "hp": 21397,
+      "attack": 23266,
+      "speed": 275.03
+    },
+    {
+      "id": "491",
+      "name": "幕末の強女 おりょう",
+      "attribute": "木",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/491.webp",
+      "source": "https://game.technophere.com/monst/char/489/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "サムライ",
+      "friendship": "クロスレーザーL （木） 副友情 バーティカルレーザーS （闇）",
+      "ss": "自身のスピードとパワーが大アップ＆ビットンに大ダメージ 18ターン",
+      "rarity": 6,
+      "hp": 19481,
+      "attack": 19968,
+      "speed": 282.4,
+      "gaugeAbilities": [
+        "アンチ重力バリア"
+      ]
+    },
+    {
       "id": "493",
       "name": "ジョン万次郎",
       "attribute": "光",
@@ -3253,39 +3316,6 @@
       "type": "反射",
       "style": "砲撃",
       "race": "サムライ"
-    },
-    {
-      "id": "802",
-      "name": "火車",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/801/#f802",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "魔族"
-    },
-    {
-      "id": "804",
-      "name": "河童",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/803/#f804",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "807",
-      "name": "天狗",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/805/#f807",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔人"
     }
   ]
 }

@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "802",
+      "name": "火車",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/801/#f802",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "魔族"
+    },
+    {
+      "id": "804",
+      "name": "河童",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/803/#f804",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔族"
+    },
+    {
+      "id": "807",
+      "name": "天狗",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/805/#f807",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔人"
+    },
+    {
       "id": "810",
       "name": "座敷わらし",
       "attribute": "光",
@@ -2317,39 +2350,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "魔族"
-    },
-    {
-      "id": "1456",
-      "name": "クラーケン",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1454/#f1456",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔族"
-    },
-    {
-      "id": "1459",
-      "name": "セイレーン",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1457/#f1459",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "鳥"
-    },
-    {
-      "id": "1461",
-      "name": "スプリガン",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1460/#f1461",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "妖精"
     }
   ]
 }

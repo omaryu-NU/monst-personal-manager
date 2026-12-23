@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "2088",
+      "name": "ウルトラマンエース",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2087/#f2088",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "ウルトラ兄弟"
+    },
+    {
+      "id": "2091",
+      "name": "ウルトラマン",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2089/#f2091",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "ウルトラ兄弟"
+    },
+    {
+      "id": "2093",
+      "name": "ウルトラマンレオ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2092/#f2093",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "ウルトラ兄弟"
+    },
+    {
       "id": "2095",
       "name": "ゼットン",
       "attribute": "火",
@@ -2791,71 +2824,6 @@
       "hp": 12647,
       "attack": 8487,
       "speed": 231.13
-    },
-    {
-      "id": "2663",
-      "name": "ワイヤード",
-      "attribute": "木",
-      "abilities": [
-        "アンチ重力バリア",
-        "神獣スレイヤー レーザーストップ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2663.webp",
-      "source": "https://game.technophere.com/monst/char/2662/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "聖域の狩人",
-      "friendship": "超強貫通拡散弾EL3 （木）",
-      "ss": "自身のスピード＆パワーがアップ＆反撃モードになる 21ターン",
-      "rarity": 6,
-      "hp": 17685,
-      "attack": 16953,
-      "speed": 295.33
-    },
-    {
-      "id": "2664",
-      "name": "カグツチ",
-      "attribute": "火",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2664.webp",
-      "source": "https://game.technophere.com/monst/char/2664/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "race": "神",
-      "friendship": "貫通ロックオン衝撃波6 （無）",
-      "ss": "自身のスピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 10224,
-      "attack": 15900,
-      "speed": 253.13
-    },
-    {
-      "id": "2665",
-      "name": "カグツチ",
-      "attribute": "火",
-      "abilities": [
-        "火属性キラーM 光属性キラーM"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2665.webp",
-      "source": "https://game.technophere.com/monst/char/2664/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "神",
-      "friendship": "貫通ロックオン衝撃波6 （無）",
-      "ss": "ふれた最初の敵で爆発し、周囲の敵を巻き込み大ダメージ 20ターン",
-      "rarity": 6,
-      "hp": 16984,
-      "attack": 22974,
-      "speed": 313.47,
-      "gaugeAbilities": [
-        "超アンチ重力バリア",
-        "底力"
-      ]
     }
   ]
 }

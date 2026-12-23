@@ -2,6 +2,71 @@
   "version": 1,
   "characters": [
     {
+      "id": "2663",
+      "name": "ワイヤード",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア",
+        "神獣スレイヤー レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2663.webp",
+      "source": "https://game.technophere.com/monst/char/2662/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "聖域の狩人",
+      "friendship": "超強貫通拡散弾EL3 （木）",
+      "ss": "自身のスピード＆パワーがアップ＆反撃モードになる 21ターン",
+      "rarity": 6,
+      "hp": 17685,
+      "attack": 16953,
+      "speed": 295.33
+    },
+    {
+      "id": "2664",
+      "name": "カグツチ",
+      "attribute": "火",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2664.webp",
+      "source": "https://game.technophere.com/monst/char/2664/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "貫通ロックオン衝撃波6 （無）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 10224,
+      "attack": 15900,
+      "speed": 253.13
+    },
+    {
+      "id": "2665",
+      "name": "カグツチ",
+      "attribute": "火",
+      "abilities": [
+        "火属性キラーM 光属性キラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2665.webp",
+      "source": "https://game.technophere.com/monst/char/2664/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "貫通ロックオン衝撃波6 （無）",
+      "ss": "ふれた最初の敵で爆発し、周囲の敵を巻き込み大ダメージ 20ターン",
+      "rarity": 6,
+      "hp": 16984,
+      "attack": 22974,
+      "speed": 313.47,
+      "gaugeAbilities": [
+        "超アンチ重力バリア",
+        "底力"
+      ]
+    },
+    {
       "id": "2666",
       "name": "大和",
       "attribute": "火",
@@ -4298,61 +4363,6 @@
       "gaugeAbilities": [
         "アンチ重力バリア"
       ]
-    },
-    {
-      "id": "2882",
-      "name": "バン",
-      "attribute": "火",
-      "abilities": [
-        "マインスイーパー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2882.webp",
-      "source": "https://game.technophere.com/monst/char/2882/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "大々爆発 （無）",
-      "ss": "自身のスピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 12322,
-      "attack": 10657,
-      "speed": 259.9
-    },
-    {
-      "id": "2883",
-      "name": "〈強欲の罪〉 バン",
-      "attribute": "火",
-      "abilities": [
-        "マインスイーパー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2883.webp",
-      "source": "https://game.technophere.com/monst/char/2882/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "コピー （無）",
-      "ss": "自身のスピードがアップ＆ふれた敵の攻撃力を吸収する 24ターン",
-      "rarity": 6,
-      "hp": 20113,
-      "attack": 20678,
-      "speed": 306.83,
-      "gaugeAbilities": [
-        "アンチダメージウォール",
-        "ドレイン"
-      ]
-    },
-    {
-      "id": "2885",
-      "name": "ディアンヌ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2884/#f2885",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "巨人"
     }
   ]
 }
