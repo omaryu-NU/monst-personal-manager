@@ -2,6 +2,67 @@
   "version": 1,
   "characters": [
     {
+      "id": "2877",
+      "name": "ナーガ",
+      "attribute": "光",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2877.webp",
+      "source": "https://game.technophere.com/monst/char/2877/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ドラゴン",
+      "friendship": "毒拡散8 （無）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 16018,
+      "attack": 14707,
+      "speed": 247.5
+    },
+    {
+      "id": "2878",
+      "name": "ナーガ",
+      "attribute": "光",
+      "abilities": [
+        "アンチ重力バリア",
+        "SSターン短縮"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2878.webp",
+      "source": "https://game.technophere.com/monst/char/2877/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ドラゴン",
+      "friendship": "中距離毒拡散弾9 （無）",
+      "ss": "ふれた敵すべてを、ふっとばす 23ターン",
+      "rarity": 6,
+      "hp": 19563,
+      "attack": 19057,
+      "speed": 223.43
+    },
+    {
+      "id": "2879",
+      "name": "ピシャーチャ",
+      "attribute": "闇",
+      "abilities": [
+        "獣キラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2879.webp",
+      "source": "https://game.technophere.com/monst/char/2879/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔族",
+      "friendship": "ホーミング8 （闇）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 5611,
+      "attack": 6330,
+      "speed": 174.53
+    },
+    {
       "id": "2880",
       "name": "ピシャーチャ",
       "attribute": "闇",
@@ -1653,12 +1714,24 @@
       "id": "2970",
       "name": "逢坂大河",
       "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2970/#f2970",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2970.webp",
+      "source": "https://game.technophere.com/monst/char/2970/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "反射レーザーM3 （光）",
+      "ss": "ふれた最初の敵を乱打し、ふっ飛ばす 12ターン",
+      "rarity": 5,
+      "hp": 12619,
+      "attack": 10596,
+      "speed": 203.03,
+      "gaugeAbilities": [
+        "ドラゴンキラー 獣キラー"
+      ]
     },
     {
       "id": "2971",
@@ -2985,39 +3058,6 @@
       "attribute": "水",
       "abilities": [],
       "source": "https://game.technophere.com/monst/char/3433/#f3434",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "3437",
-      "name": "ダーウィン",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3435/#f3437",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "神"
-    },
-    {
-      "id": "3439",
-      "name": "杉田玄白",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3438/#f3439",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "3441",
-      "name": "ピタゴラス",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3440/#f3441",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",

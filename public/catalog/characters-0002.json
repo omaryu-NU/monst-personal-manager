@@ -2337,6 +2337,69 @@
       ]
     },
     {
+      "id": "494",
+      "name": "西郷隆盛",
+      "attribute": "闇",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/494.webp",
+      "source": "https://game.technophere.com/monst/char/494/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "race": "サムライ",
+      "friendship": "バーティカルレーザーL （闇）",
+      "ss": "薩摩の誇りで壁に触れる毎に自身のパワーがアップ 22ターン",
+      "rarity": 5,
+      "hp": 12534,
+      "attack": 21813,
+      "speed": 148.87
+    },
+    {
+      "id": "495",
+      "name": "薩摩の英傑 西郷隆盛",
+      "attribute": "闇",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/495.webp",
+      "source": "https://game.technophere.com/monst/char/494/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "サムライ",
+      "friendship": "クロスレーザーL （闇）",
+      "ss": "薩摩の魂で壁に触れる毎に自身のパワーがアップ 22ターン",
+      "rarity": 6,
+      "hp": 21380,
+      "attack": 30512,
+      "speed": 168.37
+    },
+    {
+      "id": "496",
+      "name": "南洲翁 西郷隆盛",
+      "attribute": "闇",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/496.webp",
+      "source": "https://game.technophere.com/monst/char/494/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "サムライ",
+      "friendship": "クロスレーザーL （闇） 副友情 クロスレーザーS （水）",
+      "ss": "最後の侍魂で、壁に触れる毎に自身のパワーがアップ 22ターン",
+      "rarity": 6,
+      "hp": 21254,
+      "attack": 26833,
+      "speed": 165.43,
+      "gaugeAbilities": [
+        "光属性キラー"
+      ]
+    },
+    {
       "id": "498",
       "name": "斉藤一",
       "attribute": "火",
@@ -3292,51 +3355,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "魔人"
-    },
-    {
-      "id": "784",
-      "name": "ダヴィンチ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/782/#f784",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "ユニバース"
-    },
-    {
-      "id": "787",
-      "name": "炎輝神 アグナムートX",
-      "attribute": "火",
-      "abilities": [
-        "マインスイーパー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/787.webp",
-      "source": "https://game.technophere.com/monst/char/280/",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "神",
-      "friendship": "白爆発L （無） 副友情 貫通ホーミング4 （光）",
-      "ss": "ふれた敵すべてを、ふっとばす 24ターン",
-      "rarity": 6,
-      "hp": 18989,
-      "attack": 16308,
-      "speed": 346.4,
-      "gaugeAbilities": [
-        "アンチ重力バリア"
-      ]
-    },
-    {
-      "id": "795",
-      "name": "北条氏康",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/794/#f795",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "サムライ"
     }
   ]
 }

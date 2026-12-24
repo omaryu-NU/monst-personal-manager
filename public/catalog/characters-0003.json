@@ -2,6 +2,51 @@
   "version": 1,
   "characters": [
     {
+      "id": "784",
+      "name": "ダヴィンチ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/782/#f784",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "ユニバース"
+    },
+    {
+      "id": "787",
+      "name": "炎輝神 アグナムートX",
+      "attribute": "火",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/787.webp",
+      "source": "https://game.technophere.com/monst/char/280/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "神",
+      "friendship": "白爆発L （無） 副友情 貫通ホーミング4 （光）",
+      "ss": "ふれた敵すべてを、ふっとばす 24ターン",
+      "rarity": 6,
+      "hp": 18989,
+      "attack": 16308,
+      "speed": 346.4,
+      "gaugeAbilities": [
+        "アンチ重力バリア"
+      ]
+    },
+    {
+      "id": "795",
+      "name": "北条氏康",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/794/#f795",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "サムライ"
+    },
+    {
       "id": "797",
       "name": "直江兼続",
       "attribute": "光",
@@ -2317,39 +2362,6 @@
       "type": "貫通",
       "style": "スピード",
       "race": "ファイター"
-    },
-    {
-      "id": "1436",
-      "name": "サガット",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1435/#f1436",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "ファイター"
-    },
-    {
-      "id": "1443",
-      "name": "キルケー",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1442/#f1443",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔人"
-    },
-    {
-      "id": "1445",
-      "name": "ケンタウロス",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1444/#f1445",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "幻獣"
     }
   ]
 }

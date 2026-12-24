@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "2657",
+      "name": "ウィル",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2656/#f2657",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "聖域の狩人"
+    },
+    {
+      "id": "2659",
+      "name": "エティカ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2658/#f2659",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "聖域の狩人"
+    },
+    {
+      "id": "2661",
+      "name": "ハトリー",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2660/#f2661",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "聖域の狩人"
+    },
+    {
       "id": "2662",
       "name": "ワイヤード",
       "attribute": "木",
@@ -4298,67 +4331,6 @@
       "gaugeAbilities": [
         "魔王キラーM"
       ]
-    },
-    {
-      "id": "2877",
-      "name": "ナーガ",
-      "attribute": "光",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2877.webp",
-      "source": "https://game.technophere.com/monst/char/2877/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ドラゴン",
-      "friendship": "毒拡散8 （無）",
-      "ss": "自身のスピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 16018,
-      "attack": 14707,
-      "speed": 247.5
-    },
-    {
-      "id": "2878",
-      "name": "ナーガ",
-      "attribute": "光",
-      "abilities": [
-        "アンチ重力バリア",
-        "SSターン短縮"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2878.webp",
-      "source": "https://game.technophere.com/monst/char/2877/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ドラゴン",
-      "friendship": "中距離毒拡散弾9 （無）",
-      "ss": "ふれた敵すべてを、ふっとばす 23ターン",
-      "rarity": 6,
-      "hp": 19563,
-      "attack": 19057,
-      "speed": 223.43
-    },
-    {
-      "id": "2879",
-      "name": "ピシャーチャ",
-      "attribute": "闇",
-      "abilities": [
-        "獣キラーL"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2879.webp",
-      "source": "https://game.technophere.com/monst/char/2879/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族",
-      "friendship": "ホーミング8 （闇）",
-      "ss": "自身のスピードがアップ 12ターン",
-      "rarity": 4,
-      "hp": 5611,
-      "attack": 6330,
-      "speed": 174.53
     }
   ]
 }

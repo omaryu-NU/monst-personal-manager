@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "7059",
+      "name": "フラーシャ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7058/#f7059",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "神"
+    },
+    {
+      "id": "7062",
+      "name": "ヒノウェデ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7060/#f7062",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "魔族"
+    },
+    {
+      "id": "7064",
+      "name": "ブライセーナ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7063/#f7064",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "獣"
+    },
+    {
+      "id": "7065",
+      "name": "大喬小喬",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1762/#f7065",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超スピード",
+      "race": "亜人"
+    },
+    {
       "id": "7066",
       "name": "セイラム",
       "attribute": "木",
@@ -2233,65 +2277,6 @@
       "type": "貫通",
       "style": "砲撃",
       "race": "妖精"
-    },
-    {
-      "id": "7391",
-      "name": "ウォッカ",
-      "attribute": "火",
-      "abilities": [
-        "アンチワープ",
-        "アンチ転送壁",
-        "カウンターキラー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7391.webp",
-      "source": "https://game.technophere.com/monst/char/437/",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超砲撃",
-      "race": "妖精",
-      "friendship": "超絶貫通ホーミング12 （火） 副友情 攻防アップ （無）",
-      "ss": "スピードとパワーがアップ＆敵の弱点ヒット時に大ダメージを与える 12+8ターン",
-      "rarity": 6,
-      "hp": 20506,
-      "attack": 26995,
-      "speed": 378.77,
-      "connectAbilities": [
-        "超マインスイーパーM",
-        "バイタルキラー 超レーザーストップ 条件: 妖精以外が1体以上＆砲撃型以外が1体以上"
-      ]
-    },
-    {
-      "id": "7392",
-      "name": "バルムンク",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4523/#f7392",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "ドラゴン"
-    },
-    {
-      "id": "7394",
-      "name": "デルタ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7393/#f7394",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "亜人"
-    },
-    {
-      "id": "7396",
-      "name": "ベータ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7395/#f7396",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
     }
   ]
 }

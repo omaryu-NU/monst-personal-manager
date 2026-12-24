@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "1436",
+      "name": "サガット",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1435/#f1436",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "ファイター"
+    },
+    {
+      "id": "1443",
+      "name": "キルケー",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1442/#f1443",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔人"
+    },
+    {
+      "id": "1445",
+      "name": "ケンタウロス",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1444/#f1445",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "幻獣"
+    },
+    {
       "id": "1453",
       "name": "アラクネ",
       "attribute": "火",
@@ -2344,39 +2377,6 @@
       "type": "貫通",
       "style": "パワー",
       "race": "魔族"
-    },
-    {
-      "id": "2077",
-      "name": "ザコネミーズ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2076/#f2077",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "魔族"
-    },
-    {
-      "id": "2080",
-      "name": "赤木凛",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2078/#f2080",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "2084",
-      "name": "ウルトラマンタロウ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2083/#f2084",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "ウルトラ兄弟"
     }
   ]
 }

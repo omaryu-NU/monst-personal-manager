@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "2077",
+      "name": "ザコネミーズ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2076/#f2077",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "魔族"
+    },
+    {
+      "id": "2080",
+      "name": "赤木凛",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2078/#f2080",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "2084",
+      "name": "ウルトラマンタロウ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2083/#f2084",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "ウルトラ兄弟"
+    },
+    {
       "id": "2086",
       "name": "ウルトラセブン",
       "attribute": "水",
@@ -2782,39 +2815,6 @@
       "gaugeAbilities": [
         "アンチブロック"
       ]
-    },
-    {
-      "id": "2657",
-      "name": "ウィル",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2656/#f2657",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "聖域の狩人"
-    },
-    {
-      "id": "2659",
-      "name": "エティカ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2658/#f2659",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "聖域の狩人"
-    },
-    {
-      "id": "2661",
-      "name": "ハトリー",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2660/#f2661",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "聖域の狩人"
     }
   ]
 }
