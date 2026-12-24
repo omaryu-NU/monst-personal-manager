@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "777",
+      "name": "ミケランジェロ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/775/#f777",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "亜人"
+    },
+    {
+      "id": "779",
+      "name": "ロダン",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/778/#f779",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "鉱物"
+    },
+    {
+      "id": "781",
+      "name": "ラファエロ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/780/#f781",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "魔人"
+    },
+    {
       "id": "784",
       "name": "ダヴィンチ",
       "attribute": "闇",
@@ -2327,39 +2360,6 @@
       "source": "https://game.technophere.com/monst/char/1427/#f1428",
       "evolution": "進化",
       "type": "反射",
-      "style": "スピード",
-      "race": "ファイター"
-    },
-    {
-      "id": "1430",
-      "name": "豪鬼",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1429/#f1430",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "ファイター"
-    },
-    {
-      "id": "1432",
-      "name": "バイソン",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1431/#f1432",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "ファイター"
-    },
-    {
-      "id": "1434",
-      "name": "バルログ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1433/#f1434",
-      "evolution": "進化",
-      "type": "貫通",
       "style": "スピード",
       "race": "ファイター"
     }

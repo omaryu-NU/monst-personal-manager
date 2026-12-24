@@ -2,6 +2,73 @@
   "version": 1,
   "characters": [
     {
+      "id": "2874",
+      "name": "ヴリトラ",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2874.webp",
+      "source": "https://game.technophere.com/monst/char/2874/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "貫通拡散弾EL3 （木）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 13327,
+      "attack": 11262,
+      "speed": 331.7
+    },
+    {
+      "id": "2875",
+      "name": "邪龍神 ヴリトラ",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2875.webp",
+      "source": "https://game.technophere.com/monst/char/2874/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "超強貫通拡散弾EL3 （木）",
+      "ss": "自身のスピード＆パワーがアップ 18ターン",
+      "rarity": 6,
+      "hp": 20141,
+      "attack": 15592,
+      "speed": 282.87,
+      "gaugeAbilities": [
+        "飛行"
+      ]
+    },
+    {
+      "id": "2876",
+      "name": "ヴリトラ",
+      "attribute": "木",
+      "abilities": [
+        "飛行",
+        "魔王耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2876.webp",
+      "source": "https://game.technophere.com/monst/char/2874/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "神",
+      "friendship": "超爆発 （無） 副友情 反射衝撃波6 （光）",
+      "ss": "ふれた最初の敵を乱打し、ふっとばす 16ターン",
+      "rarity": 6,
+      "hp": 18133,
+      "attack": 15636,
+      "speed": 331.7,
+      "gaugeAbilities": [
+        "魔王キラーM"
+      ]
+    },
+    {
       "id": "2877",
       "name": "ナーガ",
       "attribute": "光",
@@ -1756,15 +1823,48 @@
       "race": "神獣"
     },
     {
+      "id": "2976",
+      "name": "セイミー",
+      "attribute": "火",
+      "abilities": [
+        "神獣キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2976.webp",
+      "source": "https://game.technophere.com/monst/char/2976/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "神",
+      "friendship": "超強ロックオン衝撃波6 （無）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 14833,
+      "attack": 9693,
+      "speed": 216.8
+    },
+    {
       "id": "2977",
       "name": "セイミー",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2976/#f2977",
+      "abilities": [
+        "アンチワープ",
+        "神獣スレイヤー 回復S"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2977.webp",
+      "source": "https://game.technophere.com/monst/char/2976/",
       "evolution": "進化",
       "type": "貫通",
       "style": "砲撃",
-      "race": "聖域の狩人"
+      "race": "聖域の狩人",
+      "friendship": "拡大貫通ロックオン衝撃波 （無）",
+      "ss": "自身のスピード＆パワーがアップ 18ターン",
+      "rarity": 6,
+      "hp": 18279,
+      "attack": 17251,
+      "speed": 312.07,
+      "gaugeAbilities": [
+        "アンチ重力バリア"
+      ]
     },
     {
       "id": "2979",
@@ -3016,50 +3116,6 @@
       "source": "https://game.technophere.com/monst/char/3414/#f3414",
       "evolution": "進化",
       "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "3416",
-      "name": "ベルゼキュー",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3415/#f3416",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "魔人"
-    },
-    {
-      "id": "3418",
-      "name": "リリス&貂蝉",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3417/#f3418",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "サムライ"
-    },
-    {
-      "id": "3420",
-      "name": "ドラギロス",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3419/#f3420",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔族"
-    },
-    {
-      "id": "3434",
-      "name": "ファーブル",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3433/#f3434",
-      "evolution": "進化",
-      "type": "反射",
       "style": "バランス",
       "race": "亜人"
     }

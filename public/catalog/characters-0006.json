@@ -2,6 +2,79 @@
   "version": 1,
   "characters": [
     {
+      "id": "2652",
+      "name": "黄金の怪盗 エルドラド",
+      "attribute": "光",
+      "abilities": [
+        "アンチ重力バリア",
+        "アンチ魔法陣",
+        "リジェネ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2652.webp",
+      "source": "https://game.technophere.com/monst/char/2651/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ユニバース",
+      "friendship": "ラウンドフラッシュ （無） 副友情 バウンドヒール （無）",
+      "ss": "ふれた敵すべてを、ふっとばす 18ターン",
+      "rarity": 6,
+      "hp": 19930,
+      "attack": 16151,
+      "speed": 216.83,
+      "gaugeAbilities": [
+        "回復 状態異常回復"
+      ]
+    },
+    {
+      "id": "2654",
+      "name": "ティグノス",
+      "attribute": "光",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2654.webp",
+      "source": "https://game.technophere.com/monst/char/2654/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "斬撃 （無）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 14026,
+      "attack": 10948,
+      "speed": 237.57,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "2655",
+      "name": "ティグノス",
+      "attribute": "光",
+      "abilities": [
+        "超アンチワープ（ラック）",
+        "アンチ魔法陣",
+        "闇属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2655.webp",
+      "source": "https://game.technophere.com/monst/char/2654/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "超絶斬撃 （無）",
+      "ss": "壁にバウンドすればするほど、攻撃力がアップする 20ターン",
+      "rarity": 6,
+      "hp": 18703,
+      "attack": 19007,
+      "speed": 274.87,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
       "id": "2657",
       "name": "ウィル",
       "attribute": "闇",
@@ -4263,73 +4336,6 @@
       "speed": 262.9,
       "gaugeAbilities": [
         "アンチ重力バリア"
-      ]
-    },
-    {
-      "id": "2874",
-      "name": "ヴリトラ",
-      "attribute": "木",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2874.webp",
-      "source": "https://game.technophere.com/monst/char/2874/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "race": "神",
-      "friendship": "貫通拡散弾EL3 （木）",
-      "ss": "自身のスピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 13327,
-      "attack": 11262,
-      "speed": 331.7
-    },
-    {
-      "id": "2875",
-      "name": "邪龍神 ヴリトラ",
-      "attribute": "木",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2875.webp",
-      "source": "https://game.technophere.com/monst/char/2874/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "神",
-      "friendship": "超強貫通拡散弾EL3 （木）",
-      "ss": "自身のスピード＆パワーがアップ 18ターン",
-      "rarity": 6,
-      "hp": 20141,
-      "attack": 15592,
-      "speed": 282.87,
-      "gaugeAbilities": [
-        "飛行"
-      ]
-    },
-    {
-      "id": "2876",
-      "name": "ヴリトラ",
-      "attribute": "木",
-      "abilities": [
-        "飛行",
-        "魔王耐性"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2876.webp",
-      "source": "https://game.technophere.com/monst/char/2874/",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "神",
-      "friendship": "超爆発 （無） 副友情 反射衝撃波6 （光）",
-      "ss": "ふれた最初の敵を乱打し、ふっとばす 16ターン",
-      "rarity": 6,
-      "hp": 18133,
-      "attack": 15636,
-      "speed": 331.7,
-      "gaugeAbilities": [
-        "魔王キラーM"
       ]
     }
   ]

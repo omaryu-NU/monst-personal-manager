@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "1430",
+      "name": "豪鬼",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1429/#f1430",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "ファイター"
+    },
+    {
+      "id": "1432",
+      "name": "バイソン",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1431/#f1432",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "ファイター"
+    },
+    {
+      "id": "1434",
+      "name": "バルログ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1433/#f1434",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "ファイター"
+    },
+    {
       "id": "1436",
       "name": "サガット",
       "attribute": "光",
@@ -2344,39 +2377,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "獣"
-    },
-    {
-      "id": "2070",
-      "name": "ヤマタノオロチ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2068/#f2070",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ドラゴン"
-    },
-    {
-      "id": "2072",
-      "name": "サイクロプス",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2071/#f2072",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔族"
-    },
-    {
-      "id": "2075",
-      "name": "スキュラ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2073/#f2075",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "魔族"
     }
   ]
 }

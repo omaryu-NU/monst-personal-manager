@@ -2400,26 +2400,109 @@
       ]
     },
     {
+      "id": "497",
+      "name": "斉藤一",
+      "attribute": "火",
+      "abilities": [
+        "神キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/497.webp",
+      "source": "https://game.technophere.com/monst/char/497/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "サムライ",
+      "friendship": "ロックオン衝撃波3 （無）",
+      "ss": "炎の刃で、自身のスピードがアップ 13ターン",
+      "rarity": 4,
+      "hp": 7591,
+      "attack": 7689,
+      "speed": 230.67
+    },
+    {
       "id": "498",
       "name": "斉藤一",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/497/#f498",
+      "abilities": [
+        "アンチワープ",
+        "アンチ転送壁",
+        "神王封じ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/498.webp",
+      "source": "https://game.technophere.com/monst/char/497/",
       "evolution": "進化",
       "type": "貫通",
       "style": "バランス",
-      "race": "サムライ"
+      "race": "サムライ",
+      "friendship": "超強トライブパルス （無）",
+      "ss": "スピードとパワーがアップ＆シールドンに大ダメージ 18ターン",
+      "rarity": 5,
+      "hp": 13286,
+      "attack": 15557,
+      "speed": 269.53
+    },
+    {
+      "id": "499",
+      "name": "沖田総司",
+      "attribute": "水",
+      "abilities": [
+        "ロボットキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/499.webp",
+      "source": "https://game.technophere.com/monst/char/499/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "サムライ",
+      "friendship": "バーティカルレーザーL （水）",
+      "ss": "ふれた最初の敵を乱打し、滅多突きでふっとばす 15ターン",
+      "rarity": 5,
+      "hp": 11652,
+      "attack": 12633,
+      "speed": 362.3
+    },
+    {
+      "id": "500",
+      "name": "薄幸の天才剣士 沖田総司",
+      "attribute": "水",
+      "abilities": [
+        "ロボットキラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/500.webp",
+      "source": "https://game.technophere.com/monst/char/499/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "サムライ",
+      "friendship": "クロスレーザーL （水）",
+      "ss": "ふれた最初の敵を乱打し、滅多突きでふっとばす 16ターン",
+      "rarity": 6,
+      "hp": 14749,
+      "attack": 20702,
+      "speed": 365.1
     },
     {
       "id": "501",
       "name": "沖田総司",
       "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/499/#f501",
+      "abilities": [
+        "ロボットキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/501.webp",
+      "source": "https://game.technophere.com/monst/char/499/",
       "evolution": "神化",
       "type": "貫通",
       "style": "スピード",
-      "race": "サムライ"
+      "race": "サムライ",
+      "friendship": "ホーミング12 （水） 副友情 拡散弾L2 （闇）",
+      "ss": "反射タイプになり、縦横無尽に駆けまわる 16ターン",
+      "rarity": 6,
+      "hp": 13943,
+      "attack": 17956,
+      "speed": 334.97,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
     },
     {
       "id": "504",
@@ -3322,39 +3405,6 @@
       "type": "反射",
       "style": "パワー",
       "race": "ロボット"
-    },
-    {
-      "id": "777",
-      "name": "ミケランジェロ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/775/#f777",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "亜人"
-    },
-    {
-      "id": "779",
-      "name": "ロダン",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/778/#f779",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "鉱物"
-    },
-    {
-      "id": "781",
-      "name": "ラファエロ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/780/#f781",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "魔人"
     }
   ]
 }
