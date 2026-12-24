@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "8279",
+      "name": "パンドラ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2397/#f8279",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "8280",
+      "name": "パンドラ（新春）",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3091/#f8280",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "8281",
+      "name": "アザトース",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4816/#f8281",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超スピード",
+      "race": "幻妖"
+    },
+    {
       "id": "8282",
       "name": "アンデルセン",
       "attribute": "水",
@@ -2501,39 +2534,6 @@
       "evolution": "獣神化",
       "type": "貫通",
       "style": "バランス",
-      "race": "ロボット"
-    },
-    {
-      "id": "8587",
-      "name": "マチュ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8586/#f8587",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ロボット"
-    },
-    {
-      "id": "8589",
-      "name": "シャリアブル",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8588/#f8589",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ロボット"
-    },
-    {
-      "id": "8591",
-      "name": "エグザベ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8590/#f8591",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
       "race": "ロボット"
     }
   ]

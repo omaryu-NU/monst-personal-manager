@@ -2,6 +2,26 @@
   "version": 1,
   "characters": [
     {
+      "id": "2662",
+      "name": "ワイヤード",
+      "attribute": "木",
+      "abilities": [
+        "神獣キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2662.webp",
+      "source": "https://game.technophere.com/monst/char/2662/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "神",
+      "friendship": "貫通拡散弾EL3 （木）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 12647,
+      "attack": 8487,
+      "speed": 231.13
+    },
+    {
       "id": "2663",
       "name": "ワイヤード",
       "attribute": "木",
@@ -4339,30 +4359,6 @@
       "hp": 5611,
       "attack": 6330,
       "speed": 174.53
-    },
-    {
-      "id": "2880",
-      "name": "ピシャーチャ",
-      "attribute": "闇",
-      "abilities": [
-        "アンチ減速壁",
-        "獣キラーL"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2880.webp",
-      "source": "https://game.technophere.com/monst/char/2879/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族",
-      "friendship": "ヨーヨー弾 （闇）",
-      "ss": "スピードとパワーがアップ 12ターン",
-      "rarity": 5,
-      "hp": 12972,
-      "attack": 9528,
-      "speed": 203.93,
-      "gaugeAbilities": [
-        "アンチ重力バリア"
-      ]
     }
   ]
 }

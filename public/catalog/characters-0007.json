@@ -2,6 +2,30 @@
   "version": 1,
   "characters": [
     {
+      "id": "2880",
+      "name": "ピシャーチャ",
+      "attribute": "闇",
+      "abilities": [
+        "アンチ減速壁",
+        "獣キラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2880.webp",
+      "source": "https://game.technophere.com/monst/char/2879/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔族",
+      "friendship": "ヨーヨー弾 （闇）",
+      "ss": "スピードとパワーがアップ 12ターン",
+      "rarity": 5,
+      "hp": 12972,
+      "attack": 9528,
+      "speed": 203.93,
+      "gaugeAbilities": [
+        "アンチ重力バリア"
+      ]
+    },
+    {
       "id": "2882",
       "name": "バン",
       "attribute": "火",
@@ -1582,15 +1606,48 @@
       ]
     },
     {
+      "id": "2968",
+      "name": "シャナ",
+      "attribute": "火",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2968.webp",
+      "source": "https://game.technophere.com/monst/char/2968/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "フレイム （無）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15875,
+      "attack": 11277,
+      "speed": 275.9
+    },
+    {
       "id": "2969",
       "name": "シャナ",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2968/#f2969",
+      "abilities": [
+        "飛行",
+        "亜人キラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2969.webp",
+      "source": "https://game.technophere.com/monst/char/2968/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "フレイム （無）",
+      "ss": "ふれた最初の敵を乱打し、ふっ飛ばす 12ターン",
+      "rarity": 6,
+      "hp": 18374,
+      "attack": 12545,
+      "speed": 265.57,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
     },
     {
       "id": "2970",
@@ -2965,28 +3022,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "亜人"
-    },
-    {
-      "id": "3453",
-      "name": "みくもSP",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2413/#f3453",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "神"
-    },
-    {
-      "id": "3454",
-      "name": "司馬懿SP",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2341/#f3454",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "サムライ"
     }
   ]
 }

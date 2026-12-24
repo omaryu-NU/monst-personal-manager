@@ -2,6 +2,69 @@
   "version": 1,
   "characters": [
     {
+      "id": "9460",
+      "name": "ユリウス＆アナスタシア",
+      "attribute": "火",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9460.webp",
+      "source": "https://game.technophere.com/monst/char/9460/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "爆絶全属性ホーミング25 （全）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 8868,
+      "attack": 14112,
+      "speed": 358
+    },
+    {
+      "id": "9461",
+      "name": "ユリウス＆アナスタシア",
+      "attribute": "火",
+      "abilities": [
+        "超アンチ重力バリア",
+        "マインスイーパーL",
+        "アンチ減速床",
+        "友情ブーストEL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9461.webp",
+      "source": "https://game.technophere.com/monst/char/9460/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "爆絶全属性ホーミング25 （全）",
+      "ss": "スピードとパワーがアップ＆停止後に最初にふれた敵にアル・クラウゼリアを放つ 16ターン",
+      "rarity": 5,
+      "hp": 14123,
+      "attack": 17410,
+      "speed": 407.93
+    },
+    {
+      "id": "9462",
+      "name": "オットー",
+      "attribute": "水",
+      "abilities": [
+        "アンチ減速壁"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9462.webp",
+      "source": "https://game.technophere.com/monst/char/9462/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "クロススパイラルレイ （水）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 9868,
+      "attack": 10514,
+      "speed": 265.07
+    },
+    {
       "id": "9463",
       "name": "オットー",
       "attribute": "水",

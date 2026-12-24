@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "7398",
+      "name": "イプシロン",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7397/#f7398",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "7400",
+      "name": "アルファ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7399/#f7400",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "7402",
+      "name": "シャドウ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7401/#f7402",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
       "id": "7403",
       "name": "ローズ＆アレクシア",
       "attribute": "木",
@@ -3960,72 +3993,6 @@
       "hp": 18801,
       "attack": 29994,
       "speed": 381.8
-    },
-    {
-      "id": "7666",
-      "name": "アウラ",
-      "attribute": "闇",
-      "abilities": [
-        "マインスイーパー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7666.webp",
-      "source": "https://game.technophere.com/monst/char/7666/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "魔族",
-      "friendship": "超強SS短縮弾 （無）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 16180,
-      "attack": 15655,
-      "speed": 267.27
-    },
-    {
-      "id": "7667",
-      "name": "アウラ",
-      "attribute": "闇",
-      "abilities": [
-        "超アンチ重力バリア",
-        "アンチダメージウォール",
-        "マインスイーパーL",
-        "回復"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7667.webp",
-      "source": "https://game.technophere.com/monst/char/7666/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "魔族",
-      "friendship": "超強SS短縮弾 （無）",
-      "ss": "スピードとパワーがアップ＆停止後に服従させる魔法＜アゼリューゼ＞を唱える 12ターン",
-      "rarity": 6,
-      "hp": 19196,
-      "attack": 21308,
-      "speed": 256.6
-    },
-    {
-      "id": "7668",
-      "name": "勇者一行",
-      "attribute": "光",
-      "abilities": [
-        "アンチワープ",
-        "マインスイーパーM",
-        "アンチ減速壁",
-        "状態異常回復"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7668.webp",
-      "source": "https://game.technophere.com/monst/char/7668/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "超絶爆破拡散弾 （光）",
-      "ss": "スピードとパワーがアップ＆停止後に一定期間、回復フィールドを展開する",
-      "rarity": 6,
-      "hp": 20304,
-      "attack": 20962,
-      "speed": 259.87
     }
   ]
 }

@@ -2294,15 +2294,47 @@
       ]
     },
     {
+      "id": "492",
+      "name": "ジョン万次郎",
+      "attribute": "光",
+      "abilities": [
+        "鉱物キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/492.webp",
+      "source": "https://game.technophere.com/monst/char/492/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "サムライ",
+      "friendship": "白爆発S （無）",
+      "ss": "ゴールドラッシュの勢いで自身のスピードがアップ 13ターン",
+      "rarity": 4,
+      "hp": 6395,
+      "attack": 9566,
+      "speed": 205.4
+    },
+    {
       "id": "493",
       "name": "ジョン万次郎",
       "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/492/#f493",
+      "abilities": [
+        "鉱物キラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/493.webp",
+      "source": "https://game.technophere.com/monst/char/492/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "サムライ"
+      "race": "サムライ",
+      "friendship": "白爆発M （無）",
+      "ss": "ヒットした敵の残りHPの25%ダメージ 26ターン",
+      "rarity": 5,
+      "hp": 11080,
+      "attack": 14468,
+      "speed": 238.3,
+      "gaugeAbilities": [
+        "サムライキラー"
+      ]
     },
     {
       "id": "498",
@@ -3304,17 +3336,6 @@
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "797",
-      "name": "直江兼続",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/796/#f797",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
       "race": "サムライ"
     }
   ]

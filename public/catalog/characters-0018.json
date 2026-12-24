@@ -2,6 +2,72 @@
   "version": 1,
   "characters": [
     {
+      "id": "7666",
+      "name": "アウラ",
+      "attribute": "闇",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7666.webp",
+      "source": "https://game.technophere.com/monst/char/7666/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "魔族",
+      "friendship": "超強SS短縮弾 （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 16180,
+      "attack": 15655,
+      "speed": 267.27
+    },
+    {
+      "id": "7667",
+      "name": "アウラ",
+      "attribute": "闇",
+      "abilities": [
+        "超アンチ重力バリア",
+        "アンチダメージウォール",
+        "マインスイーパーL",
+        "回復"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7667.webp",
+      "source": "https://game.technophere.com/monst/char/7666/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "魔族",
+      "friendship": "超強SS短縮弾 （無）",
+      "ss": "スピードとパワーがアップ＆停止後に服従させる魔法＜アゼリューゼ＞を唱える 12ターン",
+      "rarity": 6,
+      "hp": 19196,
+      "attack": 21308,
+      "speed": 256.6
+    },
+    {
+      "id": "7668",
+      "name": "勇者一行",
+      "attribute": "光",
+      "abilities": [
+        "アンチワープ",
+        "マインスイーパーM",
+        "アンチ減速壁",
+        "状態異常回復"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7668.webp",
+      "source": "https://game.technophere.com/monst/char/7668/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "超絶爆破拡散弾 （光）",
+      "ss": "スピードとパワーがアップ＆停止後に一定期間、回復フィールドを展開する",
+      "rarity": 6,
+      "hp": 20304,
+      "attack": 20962,
+      "speed": 259.87
+    },
+    {
       "id": "7669",
       "name": "静御前",
       "attribute": "火",
@@ -2123,12 +2189,28 @@
       "id": "7794",
       "name": "日比野カフカ",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7793/#f7794",
+      "abilities": [
+        "超アンチ重力バリア",
+        "超アンチダメージウォール",
+        "超マインスイーパー",
+        "重力バリアキラー 神王封じEL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7794.webp",
+      "source": "https://game.technophere.com/monst/char/7793/",
       "evolution": "獣神化",
       "type": "反射",
       "style": "パワー",
-      "race": "怪獣"
+      "race": "獣",
+      "friendship": "チェイススフィア （火） 副友情 超強バウンドヒール （無）",
+      "ss": "ふれた最初の敵の弱点倍率を一定期間アップさせて殴る 20+4ターン",
+      "rarity": 6,
+      "hp": 20478,
+      "attack": 37094,
+      "speed": 257.03,
+      "gaugeAbilities": [
+        "アンチワープ",
+        "ダッシュM"
+      ]
     },
     {
       "id": "7796",
@@ -3190,39 +3272,6 @@
       "type": "貫通",
       "style": "砲撃",
       "race": "サムライ"
-    },
-    {
-      "id": "7949",
-      "name": "犬飼現八",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7948/#f7949",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "7951",
-      "name": "足利成氏",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7950/#f7951",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "7954",
-      "name": "赤岩一角",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7952/#f7954",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "獣"
     }
   ]
 }

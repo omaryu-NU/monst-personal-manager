@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "7949",
+      "name": "犬飼現八",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7948/#f7949",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "サムライ"
+    },
+    {
+      "id": "7951",
+      "name": "足利成氏",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7950/#f7951",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "サムライ"
+    },
+    {
+      "id": "7954",
+      "name": "赤岩一角",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7952/#f7954",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "獣"
+    },
+    {
       "id": "7956",
       "name": "赤岩牙二郎",
       "attribute": "闇",
@@ -2419,39 +2452,6 @@
       "type": "反射",
       "style": "超砲撃",
       "race": "亜人"
-    },
-    {
-      "id": "8279",
-      "name": "パンドラ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2397/#f8279",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "8280",
-      "name": "パンドラ（新春）",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3091/#f8280",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "8281",
-      "name": "アザトース",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4816/#f8281",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超スピード",
-      "race": "幻妖"
     }
   ]
 }

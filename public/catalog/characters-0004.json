@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "1453",
+      "name": "アラクネ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1452/#f1453",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔族"
+    },
+    {
       "id": "1456",
       "name": "クラーケン",
       "attribute": "水",
@@ -2365,17 +2376,6 @@
       "evolution": "進化",
       "type": "貫通",
       "style": "スピード",
-      "race": "ウルトラ兄弟"
-    },
-    {
-      "id": "2086",
-      "name": "ウルトラセブン",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2085/#f2086",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
       "race": "ウルトラ兄弟"
     }
   ]
