@@ -2568,15 +2568,45 @@
       "speed": 230.87
     },
     {
+      "id": "505",
+      "name": "近藤勇",
+      "attribute": "光",
+      "abilities": [
+        "魔族キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/505.webp",
+      "source": "https://game.technophere.com/monst/char/505/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "race": "サムライ",
+      "friendship": "クロスレーザーS （光）",
+      "ss": "壬生狼の魂で、自身のスピードがアップ 13ターン",
+      "rarity": 4,
+      "hp": 9128,
+      "attack": 12542,
+      "speed": 164.43
+    },
+    {
       "id": "506",
       "name": "近藤勇",
       "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/505/#f506",
+      "abilities": [
+        "アンチ減速壁",
+        "魔族キラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/506.webp",
+      "source": "https://game.technophere.com/monst/char/505/",
       "evolution": "進化",
       "type": "反射",
       "style": "パワー",
-      "race": "サムライ"
+      "race": "サムライ",
+      "friendship": "ランページレーザーL （光）",
+      "ss": "ふれた最初の敵を乱打し、刀光で追い討ち 14ターン",
+      "rarity": 5,
+      "hp": 15635,
+      "attack": 22200,
+      "speed": 181.47
     },
     {
       "id": "508",
@@ -3420,17 +3450,6 @@
       "attribute": "火",
       "abilities": [],
       "source": "https://game.technophere.com/monst/char/759/#f759",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "764",
-      "name": "チャイコフスキー",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/763/#f764",
       "evolution": "進化",
       "type": "貫通",
       "style": "スピード",

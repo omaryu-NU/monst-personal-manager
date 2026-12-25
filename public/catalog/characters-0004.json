@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "1419",
+      "name": "E.本田",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1418/#f1419",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "ファイター"
+    },
+    {
       "id": "1426",
       "name": "リュウ",
       "attribute": "闇",
@@ -2354,29 +2365,6 @@
       "type": "反射",
       "style": "砲撃",
       "race": "魔族"
-    },
-    {
-      "id": "2051",
-      "name": "英魂の導き手 ヴァルキリー",
-      "attribute": "木",
-      "abilities": [
-        "超アンチダメージウォール"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2051.webp",
-      "source": "https://game.technophere.com/monst/char/386/",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "神",
-      "friendship": "ツインダンクレーザーEL （木） 副友情 超強クロスウェーブ （無）",
-      "ss": "ふれた最初の敵を乱打＆ふれた仲間が多いほど大ダメージ 16+4ターン",
-      "rarity": 6,
-      "hp": 20079,
-      "attack": 18087,
-      "speed": 288.33,
-      "gaugeAbilities": [
-        "アンチワープ"
-      ]
     }
   ]
 }

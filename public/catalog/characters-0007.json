@@ -2,6 +2,29 @@
   "version": 1,
   "characters": [
     {
+      "id": "2871",
+      "name": "踊る幸運神 ガネーシャ",
+      "attribute": "光",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2871.webp",
+      "source": "https://game.technophere.com/monst/char/2869/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "ワンウェイレーザーEL （光） 副友情 大爆発 （無）",
+      "ss": "ダメージウォール、バリア、ワープ、地雷を無効化する 10ターン",
+      "rarity": 6,
+      "hp": 19878,
+      "attack": 20481,
+      "speed": 336.13,
+      "gaugeAbilities": [
+        "状態異常回復 SSターン短縮"
+      ]
+    },
+    {
       "id": "2872",
       "name": "ヤクシニー",
       "attribute": "火",
@@ -1995,15 +2018,46 @@
       ]
     },
     {
+      "id": "2982",
+      "name": "ミューラン",
+      "attribute": "光",
+      "abilities": [
+        "神獣キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2982.webp",
+      "source": "https://game.technophere.com/monst/char/2982/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "race": "神",
+      "friendship": "貫通拡散弾EL3 （光）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 12444,
+      "attack": 9114,
+      "speed": 243.13
+    },
+    {
       "id": "2983",
       "name": "ミューラン",
       "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2982/#f2983",
+      "abilities": [
+        "アンチダメージウォール",
+        "アンチ魔法陣",
+        "神獣スレイヤー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2983.webp",
+      "source": "https://game.technophere.com/monst/char/2982/",
       "evolution": "進化",
       "type": "反射",
       "style": "スピード",
-      "race": "聖域の狩人"
+      "race": "聖域の狩人",
+      "friendship": "超強貫通拡散弾EL3 （光）",
+      "ss": "スピードとパワーがアップ＆シールドンとビットンに大ダメージ 18ターン",
+      "rarity": 6,
+      "hp": 17435,
+      "attack": 17896,
+      "speed": 310.7
     },
     {
       "id": "2995",
@@ -3158,28 +3212,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "妖精"
-    },
-    {
-      "id": "3380",
-      "name": "わさびだこ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3379/#f3380",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "3382",
-      "name": "アポカリプス",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3381/#f3382",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔王"
     }
   ]
 }

@@ -2,6 +2,29 @@
   "version": 1,
   "characters": [
     {
+      "id": "2051",
+      "name": "英魂の導き手 ヴァルキリー",
+      "attribute": "木",
+      "abilities": [
+        "超アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2051.webp",
+      "source": "https://game.technophere.com/monst/char/386/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "ツインダンクレーザーEL （木） 副友情 超強クロスウェーブ （無）",
+      "ss": "ふれた最初の敵を乱打＆ふれた仲間が多いほど大ダメージ 16+4ターン",
+      "rarity": 6,
+      "hp": 20079,
+      "attack": 18087,
+      "speed": 288.33,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
+    },
+    {
       "id": "2053",
       "name": "イザナギ零",
       "attribute": "光",
@@ -2730,31 +2753,6 @@
       "hp": 15889,
       "attack": 13972,
       "speed": 275.6
-    },
-    {
-      "id": "2649",
-      "name": "ドジっ娘 ラブリードリィ",
-      "attribute": "光",
-      "abilities": [
-        "アンチダメージウォール",
-        "マインスイーパー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2649.webp",
-      "source": "https://game.technophere.com/monst/char/2648/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "ロボット",
-      "friendship": "超絶貫通拡散弾EL3 （光）",
-      "ss": "ふれた最初の敵を乱打し、ふっとばす 13ターン",
-      "rarity": 6,
-      "hp": 19406,
-      "attack": 17669,
-      "speed": 248.8,
-      "gaugeAbilities": [
-        "アンチ重力バリア",
-        "底力"
-      ]
     }
   ]
 }

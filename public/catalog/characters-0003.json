@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "764",
+      "name": "チャイコフスキー",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/763/#f764",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
       "id": "772",
       "name": "ショパン",
       "attribute": "闇",
@@ -2351,17 +2362,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "ドラゴン"
-    },
-    {
-      "id": "1419",
-      "name": "E.本田",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1418/#f1419",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "ファイター"
     }
   ]
 }

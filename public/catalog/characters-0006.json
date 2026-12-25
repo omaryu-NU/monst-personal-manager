@@ -2,6 +2,31 @@
   "version": 1,
   "characters": [
     {
+      "id": "2649",
+      "name": "ドジっ娘 ラブリードリィ",
+      "attribute": "光",
+      "abilities": [
+        "アンチダメージウォール",
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2649.webp",
+      "source": "https://game.technophere.com/monst/char/2648/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "ロボット",
+      "friendship": "超絶貫通拡散弾EL3 （光）",
+      "ss": "ふれた最初の敵を乱打し、ふっとばす 13ターン",
+      "rarity": 6,
+      "hp": 19406,
+      "attack": 17669,
+      "speed": 248.8,
+      "gaugeAbilities": [
+        "アンチ重力バリア",
+        "底力"
+      ]
+    },
+    {
       "id": "2650",
       "name": "ドリィ",
       "attribute": "光",
@@ -4312,29 +4337,6 @@
       "speed": 250.47,
       "gaugeAbilities": [
         "SSターン短縮"
-      ]
-    },
-    {
-      "id": "2871",
-      "name": "踊る幸運神 ガネーシャ",
-      "attribute": "光",
-      "abilities": [
-        "アンチダメージウォール"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2871.webp",
-      "source": "https://game.technophere.com/monst/char/2869/",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "神",
-      "friendship": "ワンウェイレーザーEL （光） 副友情 大爆発 （無）",
-      "ss": "ダメージウォール、バリア、ワープ、地雷を無効化する 10ターン",
-      "rarity": 6,
-      "hp": 19878,
-      "attack": 20481,
-      "speed": 336.13,
-      "gaugeAbilities": [
-        "状態異常回復 SSターン短縮"
       ]
     }
   ]

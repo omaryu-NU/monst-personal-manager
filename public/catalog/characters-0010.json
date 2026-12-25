@@ -2,6 +2,28 @@
   "version": 1,
   "characters": [
     {
+      "id": "4706",
+      "name": "ストロベリーナイツ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4705/#f4706",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "妖精"
+    },
+    {
+      "id": "4708",
+      "name": "アズキ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4707/#f4708",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "聖騎士"
+    },
+    {
       "id": "4710",
       "name": "マカロン",
       "attribute": "闇",
@@ -3005,53 +3027,6 @@
       "gaugeAbilities": [
         "アンチブロック",
         "魔法陣ブースト"
-      ]
-    },
-    {
-      "id": "5163",
-      "name": "タラスク",
-      "attribute": "闇",
-      "abilities": [
-        "マインスイーパーM"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5163.webp",
-      "source": "https://game.technophere.com/monst/char/5161/",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "ロボット",
-      "friendship": "超強反射拡散弾EL5 （闇） 副友情 スピードアップS （無）",
-      "ss": "ふれた敵にHIT数に応じて威力が増すメテオで追い討ち 24ターン",
-      "rarity": 6,
-      "hp": 19055,
-      "attack": 17147,
-      "speed": 236.6,
-      "gaugeAbilities": [
-        "アンチ重力バリア"
-      ]
-    },
-    {
-      "id": "5166",
-      "name": "希望と創造の救世神 ノア MV",
-      "attribute": "水",
-      "abilities": [
-        "飛行",
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5166.webp",
-      "source": "https://game.technophere.com/monst/char/5166/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "超強プラズマ （水） 副友情 スピードアップ （無）",
-      "ss": "スピードとパワーがアップ＆ふれた順に応じて威力が上がるメテオで追い討ち 16+8ターン",
-      "rarity": 6,
-      "hp": 20368,
-      "attack": 17558,
-      "speed": 311.17,
-      "gaugeAbilities": [
-        "アンチワープ"
       ]
     }
   ]
