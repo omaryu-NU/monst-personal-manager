@@ -2,6 +2,93 @@
   "version": 1,
   "characters": [
     {
+      "id": "5429",
+      "name": "ギザーニャ",
+      "attribute": "火",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5429.webp",
+      "source": "https://game.technophere.com/monst/char/5427/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "神",
+      "friendship": "全敵超落雷 （無） 副友情 スピードアップS （無）",
+      "ss": "無数の爆裂ホーミング弾を放つ 24ターン",
+      "rarity": 6,
+      "hp": 17152,
+      "attack": 15735,
+      "speed": 350.73,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "5430",
+      "name": "関ヶ原のの",
+      "attribute": "光",
+      "abilities": [
+        "鉱物キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5430.webp",
+      "source": "https://game.technophere.com/monst/char/5430/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "サムライ",
+      "friendship": "超強貫通拡散弾EL5 （光）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15969,
+      "attack": 21049,
+      "speed": 161.47
+    },
+    {
+      "id": "5431",
+      "name": "関ヶ原のの",
+      "attribute": "光",
+      "abilities": [
+        "アンチブロック",
+        "鉱物キラーM 聖騎士キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5431.webp",
+      "source": "https://game.technophere.com/monst/char/5430/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "サムライ",
+      "friendship": "超強貫通拡散弾EL5 （光）",
+      "ss": "貫通タイプになり、敵を貫く＆アンチブロックになり、壁にふれるとアンチブロックを無効化 12ターン",
+      "rarity": 6,
+      "hp": 19918,
+      "attack": 16847,
+      "speed": 262.5,
+      "gaugeAbilities": [
+        "飛行"
+      ]
+    },
+    {
+      "id": "5432",
+      "name": "レイカ・ヘビガミ",
+      "attribute": "闇",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5432.webp",
+      "source": "https://game.technophere.com/monst/char/5432/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔族",
+      "friendship": "超強毒フレア （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 14570,
+      "attack": 13772,
+      "speed": 242.4
+    },
+    {
       "id": "5433",
       "name": "レイカ",
       "attribute": "闇",
@@ -395,15 +482,48 @@
       ]
     },
     {
+      "id": "5456",
+      "name": "ビュー",
+      "attribute": "光",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5456.webp",
+      "source": "https://game.technophere.com/monst/char/5456/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔人",
+      "friendship": "反射衝撃波6 （光）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 13454,
+      "attack": 14530,
+      "speed": 219.87
+    },
+    {
       "id": "5457",
       "name": "ビュー",
       "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5456/#f5457",
+      "abilities": [
+        "アンチ重力バリア",
+        "闇属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5457.webp",
+      "source": "https://game.technophere.com/monst/char/5456/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "魔人"
+      "race": "魔人",
+      "friendship": "反射衝撃波12 （光）",
+      "ss": "スピードとパワーがアップ＆敵にふれる毎にHPが回復 20ターン",
+      "rarity": 6,
+      "hp": 18534,
+      "attack": 17501,
+      "speed": 245,
+      "gaugeAbilities": [
+        "アンチ減速壁"
+      ]
     },
     {
       "id": "5460",
@@ -1419,12 +1539,26 @@
       "id": "5664",
       "name": "アレキサンドライト",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2984/#f5664",
+      "abilities": [
+        "アンチ重力バリア",
+        "超アンチダメージウォール",
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5664.webp",
+      "source": "https://game.technophere.com/monst/char/2984/",
       "evolution": "獣神化",
       "type": "貫通",
       "style": "スピード",
-      "race": "幻獣"
+      "race": "幻獣",
+      "friendship": "トライデントレーザーEL （火） 副友情 超絶爆発 （無）",
+      "ss": "彩光なる一角の力でスピードとパワーがアップ 16+8ターン",
+      "rarity": 6,
+      "hp": 13553,
+      "attack": 24906,
+      "speed": 394.53,
+      "gaugeAbilities": [
+        "状態異常底力M ダッシュM SSターン短縮"
+      ]
     },
     {
       "id": "5665",
@@ -2578,79 +2712,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "サムライ"
-    },
-    {
-      "id": "5881",
-      "name": "山林房八",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5879/#f5881",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "5882",
-      "name": "ショクイン廻",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4262/#f5882",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "鳥"
-    },
-    {
-      "id": "5885",
-      "name": "オーディン",
-      "attribute": "水",
-      "abilities": [
-        "アンチ魔法陣",
-        "友情ブーストM"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5885.webp",
-      "source": "https://game.technophere.com/monst/char/383/",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超パワー",
-      "race": "神",
-      "friendship": "超絶ホーミング12 （水） 副友情 超絶ホーミング12 （火）",
-      "ss": "ふれた敵で爆発し、周囲の敵を巻き込み大ダメージ 12+8ターン",
-      "rarity": 6,
-      "hp": 26683,
-      "attack": 34414,
-      "speed": 174.93,
-      "gaugeAbilities": [
-        "アンチブロック",
-        "ダッシュ"
-      ],
-      "connectAbilities": [
-        "超アンチ重力バリア",
-        "ダウンポジションキラー 条件: パワー型以外が2体以上／合計ラック100以上"
-      ]
-    },
-    {
-      "id": "5887",
-      "name": "アメノトリフネ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5886/#f5887",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "神"
-    },
-    {
-      "id": "5888",
-      "name": "パーシィ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3190/#f5888",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "コスモ"
     }
   ]
 }

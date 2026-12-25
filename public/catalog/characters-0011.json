@@ -2,6 +2,94 @@
   "version": 1,
   "characters": [
     {
+      "id": "5159",
+      "name": "エウリュアレ",
+      "attribute": "水",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5159.webp",
+      "source": "https://game.technophere.com/monst/char/5159/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "反射衝撃波6 （水）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 16111,
+      "attack": 18899,
+      "speed": 274.47
+    },
+    {
+      "id": "5160",
+      "name": "エウリュアレ",
+      "attribute": "水",
+      "abilities": [
+        "アンチダメージウォール",
+        "回復S"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5160.webp",
+      "source": "https://game.technophere.com/monst/char/5159/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "反射衝撃波6 （水）",
+      "ss": "ふれた敵に毒メテオで追い討ち 30ターン",
+      "rarity": 6,
+      "hp": 19519,
+      "attack": 16844,
+      "speed": 252,
+      "gaugeAbilities": [
+        "アンチワープ",
+        "SSターン短縮"
+      ]
+    },
+    {
+      "id": "5161",
+      "name": "タラスク",
+      "attribute": "闇",
+      "abilities": [],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5161.webp",
+      "source": "https://game.technophere.com/monst/char/5161/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "鉱物",
+      "friendship": "ブレス （闇）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15985,
+      "attack": 26764,
+      "speed": 150.83
+    },
+    {
+      "id": "5162",
+      "name": "暴怒の巨竜 タラスク",
+      "attribute": "闇",
+      "abilities": [
+        "アンチウィンド",
+        "友情ブースト"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5162.webp",
+      "source": "https://game.technophere.com/monst/char/5161/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "鉱物",
+      "friendship": "超強ブレス （闇）",
+      "ss": "ふれた最初の敵を乱打し、白爆発を放つ 12ターン",
+      "rarity": 6,
+      "hp": 17112,
+      "attack": 21690,
+      "speed": 171.83,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "魔法陣ブースト"
+      ]
+    },
+    {
       "id": "5163",
       "name": "タラスク",
       "attribute": "闇",
@@ -4287,93 +4375,6 @@
       "gaugeAbilities": [
         "ダッシュM"
       ]
-    },
-    {
-      "id": "5429",
-      "name": "ギザーニャ",
-      "attribute": "火",
-      "abilities": [
-        "アンチワープ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5429.webp",
-      "source": "https://game.technophere.com/monst/char/5427/",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "神",
-      "friendship": "全敵超落雷 （無） 副友情 スピードアップS （無）",
-      "ss": "無数の爆裂ホーミング弾を放つ 24ターン",
-      "rarity": 6,
-      "hp": 17152,
-      "attack": 15735,
-      "speed": 350.73,
-      "gaugeAbilities": [
-        "アンチブロック"
-      ]
-    },
-    {
-      "id": "5430",
-      "name": "関ヶ原のの",
-      "attribute": "光",
-      "abilities": [
-        "鉱物キラー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5430.webp",
-      "source": "https://game.technophere.com/monst/char/5430/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "race": "サムライ",
-      "friendship": "超強貫通拡散弾EL5 （光）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 15969,
-      "attack": 21049,
-      "speed": 161.47
-    },
-    {
-      "id": "5431",
-      "name": "関ヶ原のの",
-      "attribute": "光",
-      "abilities": [
-        "アンチブロック",
-        "鉱物キラーM 聖騎士キラー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5431.webp",
-      "source": "https://game.technophere.com/monst/char/5430/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "サムライ",
-      "friendship": "超強貫通拡散弾EL5 （光）",
-      "ss": "貫通タイプになり、敵を貫く＆アンチブロックになり、壁にふれるとアンチブロックを無効化 12ターン",
-      "rarity": 6,
-      "hp": 19918,
-      "attack": 16847,
-      "speed": 262.5,
-      "gaugeAbilities": [
-        "飛行"
-      ]
-    },
-    {
-      "id": "5432",
-      "name": "レイカ・ヘビガミ",
-      "attribute": "闇",
-      "abilities": [
-        "アンチワープ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5432.webp",
-      "source": "https://game.technophere.com/monst/char/5432/",
-      "evolution": "進化前",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔族",
-      "friendship": "超強毒フレア （無）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 14570,
-      "attack": 13772,
-      "speed": 242.4
     }
   ]
 }

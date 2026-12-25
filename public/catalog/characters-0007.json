@@ -2,6 +2,29 @@
   "version": 1,
   "characters": [
     {
+      "id": "2870",
+      "name": "富の神 ガネーシャ",
+      "attribute": "光",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2870.webp",
+      "source": "https://game.technophere.com/monst/char/2869/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "神",
+      "friendship": "ワンウェイレーザーEL （光）",
+      "ss": "自身のスピード＆パワーがアップ＆反撃モードになる 18ターン",
+      "rarity": 6,
+      "hp": 18495,
+      "attack": 17880,
+      "speed": 250.47,
+      "gaugeAbilities": [
+        "SSターン短縮"
+      ]
+    },
+    {
       "id": "2871",
       "name": "踊る幸運神 ガネーシャ",
       "attribute": "光",
@@ -2060,6 +2083,75 @@
       "speed": 310.7
     },
     {
+      "id": "2984",
+      "name": "アレキサンドライト",
+      "attribute": "火",
+      "abilities": [
+        "アンチダメージウォール",
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2984.webp",
+      "source": "https://game.technophere.com/monst/char/2984/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "幻獣",
+      "friendship": "トライデントレーザーM （火）",
+      "ss": "スピードとパワーがアップ、ヒットしたボスの弱点の効果をアップさせる 24ターン",
+      "rarity": 5,
+      "hp": 10727,
+      "attack": 14852,
+      "speed": 370.97,
+      "gaugeAbilities": [
+        "SSターン短縮 ダッシュ"
+      ]
+    },
+    {
+      "id": "2985",
+      "name": "宝石一角獣少女 アレキサンドライト",
+      "attribute": "火",
+      "abilities": [
+        "アンチダメージウォール",
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2985.webp",
+      "source": "https://game.technophere.com/monst/char/2984/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "幻獣",
+      "friendship": "トライデントレーザーL （火）",
+      "ss": "スピードとパワーがアップ、ヒットしたボスの弱点の効果をアップさせる 24ターン",
+      "rarity": 6,
+      "hp": 14267,
+      "attack": 24336,
+      "speed": 383.07,
+      "gaugeAbilities": [
+        "SSターン短縮 ダッシュ"
+      ]
+    },
+    {
+      "id": "2986",
+      "name": "変彩の魔射手 アレキサンドライト",
+      "attribute": "火",
+      "abilities": [
+        "アンチダメージウォール",
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2986.webp",
+      "source": "https://game.technophere.com/monst/char/2984/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "聖騎士",
+      "friendship": "トライデントレーザーL （火） 副友情 大爆発 （無）",
+      "ss": "自身のスピードとパワーがアップ＆最初にふれた敵の位置に移動 12ターン",
+      "rarity": 6,
+      "hp": 18160,
+      "attack": 19957,
+      "speed": 237.5
+    },
+    {
       "id": "2995",
       "name": "マティーニ",
       "attribute": "水",
@@ -3168,50 +3260,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "サムライ"
-    },
-    {
-      "id": "3359",
-      "name": "定春",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3359/#f3359",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "獣"
-    },
-    {
-      "id": "3373",
-      "name": "ハッカクリザード",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3372/#f3373",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "3376",
-      "name": "ジョルノロキア",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3374/#f3376",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "3378",
-      "name": "弐久丸",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3377/#f3378",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "妖精"
     }
   ]
 }

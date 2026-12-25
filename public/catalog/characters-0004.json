@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "1417",
+      "name": "ディスクドラゴン",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1416/#f1417",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "ドラゴン"
+    },
+    {
       "id": "1419",
       "name": "E.本田",
       "attribute": "火",
@@ -2354,17 +2365,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "亜人"
-    },
-    {
-      "id": "2050",
-      "name": "酒池肉林",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2049/#f2050",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "魔族"
     }
   ]
 }

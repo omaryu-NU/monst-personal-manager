@@ -2,6 +2,26 @@
   "version": 1,
   "characters": [
     {
+      "id": "2648",
+      "name": "ラブリードリィ",
+      "attribute": "光",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2648.webp",
+      "source": "https://game.technophere.com/monst/char/2648/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "ロボット",
+      "friendship": "拡散弾EL3 （光）",
+      "ss": "ふれた最初の敵を乱打し、ふっとばす 13ターン",
+      "rarity": 5,
+      "hp": 15889,
+      "attack": 13972,
+      "speed": 275.6
+    },
+    {
       "id": "2649",
       "name": "ドジっ娘 ラブリードリィ",
       "attribute": "光",
@@ -4312,29 +4332,6 @@
       "hp": 13213,
       "attack": 12234,
       "speed": 244.5,
-      "gaugeAbilities": [
-        "SSターン短縮"
-      ]
-    },
-    {
-      "id": "2870",
-      "name": "富の神 ガネーシャ",
-      "attribute": "光",
-      "abilities": [
-        "マインスイーパー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2870.webp",
-      "source": "https://game.technophere.com/monst/char/2869/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "神",
-      "friendship": "ワンウェイレーザーEL （光）",
-      "ss": "自身のスピード＆パワーがアップ＆反撃モードになる 18ターン",
-      "rarity": 6,
-      "hp": 18495,
-      "attack": 17880,
-      "speed": 250.47,
       "gaugeAbilities": [
         "SSターン短縮"
       ]

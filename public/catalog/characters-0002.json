@@ -2609,15 +2609,44 @@
       "speed": 181.47
     },
     {
+      "id": "507",
+      "name": "土方歳三",
+      "attribute": "闇",
+      "abilities": [
+        "魔封じ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/507.webp",
+      "source": "https://game.technophere.com/monst/char/507/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "race": "サムライ",
+      "friendship": "ホーミング8 （闇）",
+      "ss": "鬼の副長の力で、自身のスピードがアップ 13ターン",
+      "rarity": 4,
+      "hp": 6945,
+      "attack": 8126,
+      "speed": 256.1
+    },
+    {
       "id": "508",
       "name": "土方歳三",
       "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/507/#f508",
+      "abilities": [
+        "魔封じL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/508.webp",
+      "source": "https://game.technophere.com/monst/char/507/",
       "evolution": "進化",
       "type": "反射",
       "style": "スピード",
-      "race": "サムライ"
+      "race": "サムライ",
+      "friendship": "超強次元斬 （闇）",
+      "ss": "鬼の副長の力で、自身のスピードとパワーがアップ 18ターン",
+      "rarity": 5,
+      "hp": 12035,
+      "attack": 14291,
+      "speed": 297.03
     },
     {
       "id": "516",
@@ -3443,17 +3472,6 @@
       "hp": 14976,
       "attack": 18283,
       "speed": 264.37
-    },
-    {
-      "id": "759",
-      "name": "八木君",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/759/#f759",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "亜人"
     }
   ]
 }
