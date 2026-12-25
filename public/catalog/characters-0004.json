@@ -2,6 +2,28 @@
   "version": 1,
   "characters": [
     {
+      "id": "1426",
+      "name": "リュウ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1424/#f1426",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ファイター"
+    },
+    {
+      "id": "1428",
+      "name": "ブランカ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1427/#f1428",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "ファイター"
+    },
+    {
       "id": "1430",
       "name": "豪鬼",
       "attribute": "火",
@@ -2355,28 +2377,6 @@
       "gaugeAbilities": [
         "アンチワープ"
       ]
-    },
-    {
-      "id": "2053",
-      "name": "イザナギ零",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2052/#f2053",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "神"
-    },
-    {
-      "id": "2067",
-      "name": "ヘルハウンド",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2066/#f2067",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "獣"
     }
   ]
 }

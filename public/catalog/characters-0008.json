@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "3400",
+      "name": "海坊主",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3399/#f3400",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "妖精"
+    },
+    {
+      "id": "3402",
+      "name": "豆だぬき",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3401/#f3402",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "獣"
+    },
+    {
+      "id": "3412",
+      "name": "刹那",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3411/#f3412",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔王"
+    },
+    {
+      "id": "3414",
+      "name": "フォイエン",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3414/#f3414",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
       "id": "3416",
       "name": "ベルゼキュー",
       "attribute": "水",
@@ -2266,50 +2310,6 @@
       "type": "反射",
       "style": "砲撃",
       "race": "亜人"
-    },
-    {
-      "id": "4106",
-      "name": "ゲーラ＆メイス",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4105/#f4106",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "バーニッシュ"
-    },
-    {
-      "id": "4108",
-      "name": "リオ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4107/#f4108",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "バーニッシュ"
-    },
-    {
-      "id": "4110",
-      "name": "クレイ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4109/#f4110",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "4112",
-      "name": "ヴィラルエンキ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4111/#f4112",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "獣"
     }
   ]
 }

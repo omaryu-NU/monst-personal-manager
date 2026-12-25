@@ -2,6 +2,61 @@
   "version": 1,
   "characters": [
     {
+      "id": "7372",
+      "name": "ヒヤシンス",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7371/#f7372",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "妖精"
+    },
+    {
+      "id": "7374",
+      "name": "スノードロップ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7373/#f7374",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "妖精"
+    },
+    {
+      "id": "7376",
+      "name": "クロッカス",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7375/#f7376",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "妖精"
+    },
+    {
+      "id": "7378",
+      "name": "ガイザラシ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7377/#f7378",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "獣"
+    },
+    {
+      "id": "7380",
+      "name": "ファダダス",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7379/#f7380",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "聖騎士"
+    },
+    {
       "id": "7383",
       "name": "エンプレス",
       "attribute": "闇",
@@ -3789,116 +3844,6 @@
         "超アンチ減速壁",
         "シールドブレイカー 底力"
       ]
-    },
-    {
-      "id": "7649",
-      "name": "与謝蕪村",
-      "attribute": "火",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7649.webp",
-      "source": "https://game.technophere.com/monst/char/7649/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "超絶ホーミング6 （火）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 20634,
-      "attack": 22409,
-      "speed": 269.33
-    },
-    {
-      "id": "7650",
-      "name": "与謝蕪村",
-      "attribute": "火",
-      "abilities": [
-        "アンチ重力バリア",
-        "魔法陣ブースト",
-        "魔人キラーM"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7650.webp",
-      "source": "https://game.technophere.com/monst/char/7649/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "超絶ホーミング18 （火）",
-      "ss": "スピードとパワーがアップ＆ふれた味方を一定期間、リジェネ状態にする 20ターン",
-      "rarity": 6,
-      "hp": 20913,
-      "attack": 18108,
-      "speed": 288.87,
-      "gaugeAbilities": [
-        "アンチワープ"
-      ]
-    },
-    {
-      "id": "7651",
-      "name": "尾形光琳",
-      "attribute": "水",
-      "abilities": [
-        "アンチワープ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7651.webp",
-      "source": "https://game.technophere.com/monst/char/7651/",
-      "evolution": "進化前",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人",
-      "friendship": "ランページレーザーL （水）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 18933,
-      "attack": 20014,
-      "speed": 314.23
-    },
-    {
-      "id": "7652",
-      "name": "尾形光琳",
-      "attribute": "水",
-      "abilities": [
-        "アンチワープ",
-        "アンチ魔法陣",
-        "回復"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7652.webp",
-      "source": "https://game.technophere.com/monst/char/7651/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人",
-      "friendship": "ランページ反射レーザーEL1 （水）",
-      "ss": "スピードとパワーがアップ＆ふれた敵のレーザーバリアを一定期間、消滅させる 12ターン",
-      "rarity": 6,
-      "hp": 19700,
-      "attack": 17189,
-      "speed": 292.13,
-      "gaugeAbilities": [
-        "アンチ重力バリア"
-      ]
-    },
-    {
-      "id": "7653",
-      "name": "井原西鶴",
-      "attribute": "闇",
-      "abilities": [
-        "マインスイーパー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7653.webp",
-      "source": "https://game.technophere.com/monst/char/7653/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔人",
-      "friendship": "ヒーリングボムスロー （無）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 20090,
-      "attack": 21756,
-      "speed": 205.97
     }
   ]
 }

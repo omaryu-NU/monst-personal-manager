@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "4106",
+      "name": "ゲーラ＆メイス",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4105/#f4106",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "バーニッシュ"
+    },
+    {
+      "id": "4108",
+      "name": "リオ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4107/#f4108",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "バーニッシュ"
+    },
+    {
+      "id": "4110",
+      "name": "クレイ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4109/#f4110",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "4112",
+      "name": "ヴィラルエンキ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4111/#f4112",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "獣"
+    },
+    {
       "id": "4114",
       "name": "鬼龍院皐月",
       "attribute": "光",
@@ -2372,79 +2416,6 @@
       "evolution": "進化",
       "type": "反射",
       "style": "パワー",
-      "race": "聖騎士"
-    },
-    {
-      "id": "4710",
-      "name": "マカロン",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4709/#f4710",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "妖精"
-    },
-    {
-      "id": "4712",
-      "name": "デーヴァダッタ廻",
-      "attribute": "光",
-      "abilities": [
-        "マインスイーパー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4712.webp",
-      "source": "https://game.technophere.com/monst/char/2856/",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔人",
-      "friendship": "気弾 （光）",
-      "ss": "壁に反射する毎に威力が増す弾を放つ 22ターン",
-      "rarity": 6,
-      "hp": 18135,
-      "attack": 15255,
-      "speed": 227.03,
-      "gaugeAbilities": [
-        "アンチワープ"
-      ]
-    },
-    {
-      "id": "4714",
-      "name": "英魂を束ねし燦然の戦乙女 ヴァルキリー",
-      "attribute": "木",
-      "abilities": [
-        "超アンチダメージウォール",
-        "レーザーストップ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4714.webp",
-      "source": "https://game.technophere.com/monst/char/386/",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "神",
-      "friendship": "ツインダンクレーザーEL （木） 副友情 超強クロスウェーブ （無）",
-      "ss": "ふれた最初の敵を乱打＆ふれた仲間が多いほど大ダメージ 12+8ターン",
-      "rarity": 6,
-      "hp": 21087,
-      "attack": 18618,
-      "speed": 300.37,
-      "gaugeAbilities": [
-        "アンチブロック"
-      ],
-      "connectAbilities": [
-        "アンチワープ",
-        "弱点キラーM 条件: 貫通が2体以上／合計HP10.5万以上"
-      ]
-    },
-    {
-      "id": "4727",
-      "name": "スイハンガール",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4726/#f4727",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
       "race": "聖騎士"
     }
   ]

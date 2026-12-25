@@ -2,6 +2,49 @@
   "version": 1,
   "characters": [
     {
+      "id": "2872",
+      "name": "ヤクシニー",
+      "attribute": "火",
+      "abilities": [
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2872.webp",
+      "source": "https://game.technophere.com/monst/char/2872/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "斬撃 （無）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15990,
+      "attack": 12817,
+      "speed": 310.83
+    },
+    {
+      "id": "2873",
+      "name": "夜叉女 ヤクシニー",
+      "attribute": "火",
+      "abilities": [
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2873.webp",
+      "source": "https://game.technophere.com/monst/char/2872/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "斬撃 （無）",
+      "ss": "自身のスピード＆パワーがアップ＆反撃モードになる 21ターン",
+      "rarity": 6,
+      "hp": 19494,
+      "attack": 15569,
+      "speed": 262.9,
+      "gaugeAbilities": [
+        "アンチ重力バリア"
+      ]
+    },
+    {
       "id": "2874",
       "name": "ヴリトラ",
       "attribute": "木",
@@ -1867,26 +1910,89 @@
       ]
     },
     {
+      "id": "2978",
+      "name": "ゲルナンド",
+      "attribute": "火",
+      "abilities": [
+        "神獣キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2978.webp",
+      "source": "https://game.technophere.com/monst/char/2978/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "反射レーザーM3 （火）",
+      "ss": "ふれた最初の敵で爆発し、周囲の敵を巻き込み大ダメージ 18ターン",
+      "rarity": 5,
+      "hp": 15715,
+      "attack": 14287,
+      "speed": 179.6
+    },
+    {
       "id": "2979",
       "name": "ゲルナンド",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2978/#f2979",
+      "abilities": [
+        "アンチワープ",
+        "神獣スレイヤー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2979.webp",
+      "source": "https://game.technophere.com/monst/char/2978/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "聖域の狩人"
+      "race": "聖域の狩人",
+      "friendship": "反射レーザーEL4 （火）",
+      "ss": "ふれた最初の敵で爆発し、周囲の敵を巻き込み大ダメージ 20ターン",
+      "rarity": 6,
+      "hp": 19366,
+      "attack": 21470,
+      "speed": 264.53
+    },
+    {
+      "id": "2980",
+      "name": "ブルリオ",
+      "attribute": "光",
+      "abilities": [
+        "神獣キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2980.webp",
+      "source": "https://game.technophere.com/monst/char/2980/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "クロスレーザーM （光）",
+      "ss": "ふれた最初の敵を乱打し、ふっとばす 13ターン",
+      "rarity": 5,
+      "hp": 15515,
+      "attack": 13011,
+      "speed": 160
     },
     {
       "id": "2981",
       "name": "ブルリオ",
       "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2980/#f2981",
+      "abilities": [
+        "アンチ重力バリア",
+        "神獣スレイヤー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2981.webp",
+      "source": "https://game.technophere.com/monst/char/2980/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "聖域の狩人"
+      "race": "聖域の狩人",
+      "friendship": "クロスレーザーEL （光）",
+      "ss": "ふれた最初の敵を乱打し、ふっとばす 13ターン",
+      "rarity": 6,
+      "hp": 19119,
+      "attack": 16560,
+      "speed": 239.43,
+      "gaugeAbilities": [
+        "アンチ魔法陣"
+      ]
     },
     {
       "id": "2983",
@@ -3074,50 +3180,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "魔王"
-    },
-    {
-      "id": "3400",
-      "name": "海坊主",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3399/#f3400",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "妖精"
-    },
-    {
-      "id": "3402",
-      "name": "豆だぬき",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3401/#f3402",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "獣"
-    },
-    {
-      "id": "3412",
-      "name": "刹那",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3411/#f3412",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔王"
-    },
-    {
-      "id": "3414",
-      "name": "フォイエン",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3414/#f3414",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
     }
   ]
 }

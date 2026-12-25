@@ -2,6 +2,48 @@
   "version": 1,
   "characters": [
     {
+      "id": "2650",
+      "name": "ドリィ",
+      "attribute": "光",
+      "abilities": [
+        "アンチダメージウォール",
+        "アンチ転送壁",
+        "闇属性耐性 友情ブーストM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2650.webp",
+      "source": "https://game.technophere.com/monst/char/2648/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "ロボット",
+      "friendship": "トライデントレーザーL （光） 副友情 インボリュートスフィア・モア （火）",
+      "ss": "狙った方向に、十字砲を放つ 25ターン",
+      "rarity": 6,
+      "hp": 19883,
+      "attack": 22579,
+      "speed": 148.13
+    },
+    {
+      "id": "2651",
+      "name": "エルドラド",
+      "attribute": "光",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2651.webp",
+      "source": "https://game.technophere.com/monst/char/2651/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "大々爆発 （無）",
+      "ss": "ふれた敵すべてを、ふっとばす 21ターン",
+      "rarity": 5,
+      "hp": 14495,
+      "attack": 14530,
+      "speed": 215.57
+    },
+    {
       "id": "2652",
       "name": "黄金の怪盗 エルドラド",
       "attribute": "光",
@@ -4293,49 +4335,6 @@
       "speed": 336.13,
       "gaugeAbilities": [
         "状態異常回復 SSターン短縮"
-      ]
-    },
-    {
-      "id": "2872",
-      "name": "ヤクシニー",
-      "attribute": "火",
-      "abilities": [
-        "アンチウィンド"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2872.webp",
-      "source": "https://game.technophere.com/monst/char/2872/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "race": "神",
-      "friendship": "斬撃 （無）",
-      "ss": "自身のスピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 15990,
-      "attack": 12817,
-      "speed": 310.83
-    },
-    {
-      "id": "2873",
-      "name": "夜叉女 ヤクシニー",
-      "attribute": "火",
-      "abilities": [
-        "アンチウィンド"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2873.webp",
-      "source": "https://game.technophere.com/monst/char/2872/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "神",
-      "friendship": "斬撃 （無）",
-      "ss": "自身のスピード＆パワーがアップ＆反撃モードになる 21ターン",
-      "rarity": 6,
-      "hp": 19494,
-      "attack": 15569,
-      "speed": 262.9,
-      "gaugeAbilities": [
-        "アンチ重力バリア"
       ]
     }
   ]
