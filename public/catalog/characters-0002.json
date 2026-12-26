@@ -2649,6 +2649,111 @@
       "speed": 297.03
     },
     {
+      "id": "510",
+      "name": "アリス",
+      "attribute": "闇",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/510.webp",
+      "source": "https://game.technophere.com/monst/char/510/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "妖精",
+      "friendship": "貫通ホーミング6 （闇）",
+      "ss": "うさぎに導かれ自身のスピード＆パワーアップ 12ターン",
+      "rarity": 5,
+      "hp": 14731,
+      "attack": 18916,
+      "speed": 295.57
+    },
+    {
+      "id": "511",
+      "name": "不思議の国のアリス",
+      "attribute": "闇",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/511.webp",
+      "source": "https://game.technophere.com/monst/char/510/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "妖精",
+      "friendship": "貫通ホーミング8 （闇）",
+      "ss": "不思議の国の魔導波を撃ったあと、マシンガンで追撃 21ターン",
+      "rarity": 6,
+      "hp": 23300,
+      "attack": 30063,
+      "speed": 336.87
+    },
+    {
+      "id": "512",
+      "name": "桜木リリィ",
+      "attribute": "火",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/512.webp",
+      "source": "https://game.technophere.com/monst/char/512/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "聖騎士",
+      "friendship": "クロスレーザーM （火）",
+      "ss": "バラの力で自身がパワーアップ 20ターン",
+      "rarity": 5,
+      "hp": 8857,
+      "attack": 12185,
+      "speed": 348.97
+    },
+    {
+      "id": "513",
+      "name": "モンストローズ",
+      "attribute": "火",
+      "abilities": [
+        "飛行",
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/513.webp",
+      "source": "https://game.technophere.com/monst/char/512/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "聖騎士",
+      "friendship": "クロスレーザーL （火）",
+      "ss": "敵の弱点にヒットした際に大ダメージを与える 21ターン",
+      "rarity": 6,
+      "hp": 16955,
+      "attack": 19430,
+      "speed": 402.27,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "514",
+      "name": "桜光戦士モンストローズ",
+      "attribute": "火",
+      "abilities": [
+        "飛行",
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/514.webp",
+      "source": "https://game.technophere.com/monst/char/512/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "聖騎士",
+      "friendship": "クロスレーザーL （火） 副友情 バーティカルレーザーS （光）",
+      "ss": "自身のスピードとパワーが大アップ＆ビットンに大ダメージ 18ターン",
+      "rarity": 6,
+      "hp": 19274,
+      "attack": 22689,
+      "speed": 372.53
+    },
+    {
       "id": "516",
       "name": "モンストマリン",
       "attribute": "水",
@@ -3387,91 +3492,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "神"
-    },
-    {
-      "id": "751",
-      "name": "バハムートX",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/750/#f751",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔王"
-    },
-    {
-      "id": "753",
-      "name": "ぬらりひょんX",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/752/#f753",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔王"
-    },
-    {
-      "id": "754",
-      "name": "グレート・エクリプス",
-      "attribute": "闇",
-      "abilities": [
-        "アンチダメージウォール"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/754.webp",
-      "source": "https://game.technophere.com/monst/char/268/",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "コスモ",
-      "friendship": "クロスレーザーL （闇） 副友情 貫通ホーミング4 （火）",
-      "ss": "ふれた敵に氷メテオで追い討ち 30ターン",
-      "rarity": 6,
-      "hp": 18720,
-      "attack": 25848,
-      "speed": 162.3,
-      "gaugeAbilities": [
-        "アンチワープ"
-      ]
-    },
-    {
-      "id": "755",
-      "name": "夏ノ陣の猛将 真田幸村",
-      "attribute": "火",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/755.webp",
-      "source": "https://game.technophere.com/monst/char/303/",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "サムライ",
-      "friendship": "貫通拡散弾EL3 （火） 副友情 短距離拡散弾9 （光）",
-      "ss": "敵にバウンドする毎に、刃を周囲に放つ 24ターン",
-      "rarity": 6,
-      "hp": 20071,
-      "attack": 18963,
-      "speed": 366
-    },
-    {
-      "id": "756",
-      "name": "乱獲神 ハンターキング",
-      "attribute": "木",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/756.webp",
-      "source": "https://game.technophere.com/monst/char/195/",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "神",
-      "friendship": "ワンウェイレーザーEL （木） 副友情 拡散弾L2 （闇）",
-      "ss": "壁にバウンドすればするほど、攻撃力がアップする 22ターン",
-      "rarity": 6,
-      "hp": 14976,
-      "attack": 18283,
-      "speed": 264.37
     }
   ]
 }

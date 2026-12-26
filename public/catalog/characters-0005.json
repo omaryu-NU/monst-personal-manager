@@ -2,6 +2,84 @@
   "version": 1,
   "characters": [
     {
+      "id": "2028",
+      "name": "ハイランドスカルドラゴン",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2027/#f2028",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ドラゴン"
+    },
+    {
+      "id": "2029",
+      "name": "目覚めたる戦神 オーディン",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2029.webp",
+      "source": "https://game.technophere.com/monst/char/383/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "神",
+      "friendship": "超絶ホーミング6 （水） 副友情 超絶ホーミング6 （火）",
+      "ss": "ふれた最初の敵で爆発し、周囲の敵を巻き込み大ダメージ 20+4ターン",
+      "rarity": 6,
+      "hp": 25607,
+      "attack": 34015,
+      "speed": 160.53,
+      "gaugeAbilities": [
+        "ダッシュ"
+      ]
+    },
+    {
+      "id": "2041",
+      "name": "申公豹",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2039/#f2041",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "魔人"
+    },
+    {
+      "id": "2043",
+      "name": "アンデッドロンロン",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2042/#f2043",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔族"
+    },
+    {
+      "id": "2046",
+      "name": "聞仲",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2044/#f2046",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔人"
+    },
+    {
+      "id": "2048",
+      "name": "紂王",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2047/#f2048",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
       "id": "2050",
       "name": "酒池肉林",
       "attribute": "闇",
@@ -2614,135 +2692,6 @@
       "speed": 243.9,
       "gaugeAbilities": [
         "アンチワープ"
-      ]
-    },
-    {
-      "id": "2642",
-      "name": "オペレーションクラブ",
-      "attribute": "火",
-      "abilities": [
-        "鉱物キラー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2642.webp",
-      "source": "https://game.technophere.com/monst/char/2642/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ロボット",
-      "friendship": "VレーザーM （火）",
-      "ss": "貫通タイプになり、敵を貫く 16ターン",
-      "rarity": 5,
-      "hp": 15904,
-      "attack": 15128,
-      "speed": 251
-    },
-    {
-      "id": "2643",
-      "name": "オペレーションクラブ",
-      "attribute": "火",
-      "abilities": [
-        "鉱物キラー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2643.webp",
-      "source": "https://game.technophere.com/monst/char/2642/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "ロボット",
-      "friendship": "VレーザーL （火）",
-      "ss": "貫通タイプになり、敵を貫く 18ターン",
-      "rarity": 6,
-      "hp": 19423,
-      "attack": 16857,
-      "speed": 226.6,
-      "gaugeAbilities": [
-        "アンチワープ"
-      ]
-    },
-    {
-      "id": "2644",
-      "name": "ホイールキング",
-      "attribute": "水",
-      "abilities": [
-        "アンチワープ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2644.webp",
-      "source": "https://game.technophere.com/monst/char/2644/",
-      "evolution": "進化前",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "ロボット",
-      "friendship": "クロスレーザーM （水）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 15059,
-      "attack": 14456,
-      "speed": 358
-    },
-    {
-      "id": "2645",
-      "name": "ホイールキング",
-      "attribute": "水",
-      "abilities": [
-        "アンチワープ",
-        "アンチ減速壁",
-        "サムライキラーM"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2645.webp",
-      "source": "https://game.technophere.com/monst/char/2644/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "ロボット",
-      "friendship": "反射クロスレーザーEL （水）",
-      "ss": "スピードがアップ 16ターン",
-      "rarity": 6,
-      "hp": 18392,
-      "attack": 18730,
-      "speed": 323.2
-    },
-    {
-      "id": "2646",
-      "name": "カンガルーエンジン",
-      "attribute": "木",
-      "abilities": [
-        "ロボットキラーM"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2646.webp",
-      "source": "https://game.technophere.com/monst/char/2646/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "ロボット",
-      "friendship": "エナジーサークルS （木）",
-      "ss": "ふれた最初の敵を乱打し、ふっとばす 12ターン",
-      "rarity": 4,
-      "hp": 5921,
-      "attack": 5865,
-      "speed": 201.53
-    },
-    {
-      "id": "2647",
-      "name": "カンガルーエンジン",
-      "attribute": "木",
-      "abilities": [
-        "ロボットキラーM"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2647.webp",
-      "source": "https://game.technophere.com/monst/char/2646/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "ロボット",
-      "friendship": "ダブルエナジーサークルM （木）",
-      "ss": "ふれた最初の敵を乱打し、ふっとばす 12ターン",
-      "rarity": 5,
-      "hp": 10365,
-      "attack": 8828,
-      "speed": 235.5,
-      "gaugeAbilities": [
-        "アンチワープ",
-        "アンチ減速壁"
       ]
     }
   ]

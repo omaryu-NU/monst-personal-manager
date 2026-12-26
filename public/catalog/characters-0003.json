@@ -2,6 +2,91 @@
   "version": 1,
   "characters": [
     {
+      "id": "751",
+      "name": "バハムートX",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/750/#f751",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔王"
+    },
+    {
+      "id": "753",
+      "name": "ぬらりひょんX",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/752/#f753",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔王"
+    },
+    {
+      "id": "754",
+      "name": "グレート・エクリプス",
+      "attribute": "闇",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/754.webp",
+      "source": "https://game.technophere.com/monst/char/268/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "コスモ",
+      "friendship": "クロスレーザーL （闇） 副友情 貫通ホーミング4 （火）",
+      "ss": "ふれた敵に氷メテオで追い討ち 30ターン",
+      "rarity": 6,
+      "hp": 18720,
+      "attack": 25848,
+      "speed": 162.3,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
+    },
+    {
+      "id": "755",
+      "name": "夏ノ陣の猛将 真田幸村",
+      "attribute": "火",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/755.webp",
+      "source": "https://game.technophere.com/monst/char/303/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "サムライ",
+      "friendship": "貫通拡散弾EL3 （火） 副友情 短距離拡散弾9 （光）",
+      "ss": "敵にバウンドする毎に、刃を周囲に放つ 24ターン",
+      "rarity": 6,
+      "hp": 20071,
+      "attack": 18963,
+      "speed": 366
+    },
+    {
+      "id": "756",
+      "name": "乱獲神 ハンターキング",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/756.webp",
+      "source": "https://game.technophere.com/monst/char/195/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "神",
+      "friendship": "ワンウェイレーザーEL （木） 副友情 拡散弾L2 （闇）",
+      "ss": "壁にバウンドすればするほど、攻撃力がアップする 22ターン",
+      "rarity": 6,
+      "hp": 14976,
+      "attack": 18283,
+      "speed": 264.37
+    },
+    {
       "id": "759",
       "name": "八木君",
       "attribute": "火",
@@ -2306,61 +2391,6 @@
       "evolution": "進化",
       "type": "貫通",
       "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "1405",
-      "name": "ロック鳥",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1403/#f1405",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "鳥"
-    },
-    {
-      "id": "1407",
-      "name": "キャメル",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1406/#f1407",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "獣"
-    },
-    {
-      "id": "1409",
-      "name": "セサミ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1408/#f1409",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "鉱物"
-    },
-    {
-      "id": "1414",
-      "name": "サンドマン",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1413/#f1414",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "魔族"
-    },
-    {
-      "id": "1415",
-      "name": "ジャンプブラック",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/886/#f1415",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
       "race": "亜人"
     }
   ]

@@ -2,6 +2,135 @@
   "version": 1,
   "characters": [
     {
+      "id": "2642",
+      "name": "オペレーションクラブ",
+      "attribute": "火",
+      "abilities": [
+        "鉱物キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2642.webp",
+      "source": "https://game.technophere.com/monst/char/2642/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ロボット",
+      "friendship": "VレーザーM （火）",
+      "ss": "貫通タイプになり、敵を貫く 16ターン",
+      "rarity": 5,
+      "hp": 15904,
+      "attack": 15128,
+      "speed": 251
+    },
+    {
+      "id": "2643",
+      "name": "オペレーションクラブ",
+      "attribute": "火",
+      "abilities": [
+        "鉱物キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2643.webp",
+      "source": "https://game.technophere.com/monst/char/2642/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "ロボット",
+      "friendship": "VレーザーL （火）",
+      "ss": "貫通タイプになり、敵を貫く 18ターン",
+      "rarity": 6,
+      "hp": 19423,
+      "attack": 16857,
+      "speed": 226.6,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
+    },
+    {
+      "id": "2644",
+      "name": "ホイールキング",
+      "attribute": "水",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2644.webp",
+      "source": "https://game.technophere.com/monst/char/2644/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "ロボット",
+      "friendship": "クロスレーザーM （水）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15059,
+      "attack": 14456,
+      "speed": 358
+    },
+    {
+      "id": "2645",
+      "name": "ホイールキング",
+      "attribute": "水",
+      "abilities": [
+        "アンチワープ",
+        "アンチ減速壁",
+        "サムライキラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2645.webp",
+      "source": "https://game.technophere.com/monst/char/2644/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "ロボット",
+      "friendship": "反射クロスレーザーEL （水）",
+      "ss": "スピードがアップ 16ターン",
+      "rarity": 6,
+      "hp": 18392,
+      "attack": 18730,
+      "speed": 323.2
+    },
+    {
+      "id": "2646",
+      "name": "カンガルーエンジン",
+      "attribute": "木",
+      "abilities": [
+        "ロボットキラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2646.webp",
+      "source": "https://game.technophere.com/monst/char/2646/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "ロボット",
+      "friendship": "エナジーサークルS （木）",
+      "ss": "ふれた最初の敵を乱打し、ふっとばす 12ターン",
+      "rarity": 4,
+      "hp": 5921,
+      "attack": 5865,
+      "speed": 201.53
+    },
+    {
+      "id": "2647",
+      "name": "カンガルーエンジン",
+      "attribute": "木",
+      "abilities": [
+        "ロボットキラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2647.webp",
+      "source": "https://game.technophere.com/monst/char/2646/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "ロボット",
+      "friendship": "ダブルエナジーサークルM （木）",
+      "ss": "ふれた最初の敵を乱打し、ふっとばす 12ターン",
+      "rarity": 5,
+      "hp": 10365,
+      "attack": 8828,
+      "speed": 235.5,
+      "gaugeAbilities": [
+        "アンチワープ",
+        "アンチ減速壁"
+      ]
+    },
+    {
       "id": "2648",
       "name": "ラブリードリィ",
       "attribute": "光",
@@ -4196,144 +4325,6 @@
       "speed": 248.53,
       "gaugeAbilities": [
         "アンチブロック"
-      ]
-    },
-    {
-      "id": "2864",
-      "name": "音楽の女神 サラスヴァティ",
-      "attribute": "水",
-      "abilities": [
-        "アンチウィンド",
-        "火属性耐性"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2864.webp",
-      "source": "https://game.technophere.com/monst/char/2863/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "神",
-      "friendship": "超強貫通拡散弾EL5 （水）",
-      "ss": "自身のスピードとパワーがアップ＆最初にふれた敵の位置に移動 12ターン",
-      "rarity": 6,
-      "hp": 19878,
-      "attack": 18783,
-      "speed": 247.6,
-      "gaugeAbilities": [
-        "アンチブロック"
-      ]
-    },
-    {
-      "id": "2865",
-      "name": "水と豊穣の女神 サラスヴァティ",
-      "attribute": "水",
-      "abilities": [
-        "マインスイーパーM",
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2865.webp",
-      "source": "https://game.technophere.com/monst/char/2863/",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "神",
-      "friendship": "超強貫通拡散弾EL5 （水） 副友情 スピードアップS （無）",
-      "ss": "最初に触れた壁にヒーリングウォールを張る 19ターン",
-      "rarity": 6,
-      "hp": 19076,
-      "attack": 23780,
-      "speed": 309.93
-    },
-    {
-      "id": "2866",
-      "name": "インドラ",
-      "attribute": "木",
-      "abilities": [
-        "マインスイーパー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2866.webp",
-      "source": "https://game.technophere.com/monst/char/2866/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "神",
-      "friendship": "超強貫通ホーミング6 （木）",
-      "ss": "ふれた敵すべてに、雷で追い討ち 16ターン",
-      "rarity": 5,
-      "hp": 13864,
-      "attack": 11963,
-      "speed": 237.33,
-      "gaugeAbilities": [
-        "鉱物キラーL"
-      ]
-    },
-    {
-      "id": "2867",
-      "name": "金剛の戦神 インドラ",
-      "attribute": "木",
-      "abilities": [
-        "アンチダメージウォール"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2867.webp",
-      "source": "https://game.technophere.com/monst/char/2866/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "神",
-      "friendship": "フレア （無）",
-      "ss": "貫通タイプになり、壁に触れると反射タイプに戻る 8ターン",
-      "rarity": 6,
-      "hp": 19738,
-      "attack": 20622,
-      "speed": 302.87,
-      "gaugeAbilities": [
-        "アンチブロック",
-        "神キラーM"
-      ]
-    },
-    {
-      "id": "2868",
-      "name": "雷霆神 インドラ",
-      "attribute": "木",
-      "abilities": [
-        "マインスイーパー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2868.webp",
-      "source": "https://game.technophere.com/monst/char/2866/",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "神",
-      "friendship": "超強貫通ホーミング12 （木） 副友情 気弾 （光）",
-      "ss": "ふれた敵すべてに、雷で追い討ち 16ターン",
-      "rarity": 6,
-      "hp": 18985,
-      "attack": 18919,
-      "speed": 242.6,
-      "gaugeAbilities": [
-        "鉱物キラーL"
-      ]
-    },
-    {
-      "id": "2869",
-      "name": "ガネーシャ",
-      "attribute": "光",
-      "abilities": [
-        "マインスイーパー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2869.webp",
-      "source": "https://game.technophere.com/monst/char/2869/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "神",
-      "friendship": "ワンウェイレーザーL （光）",
-      "ss": "自身のスピード＆パワーがアップ＆反撃モードになる 18ターン",
-      "rarity": 5,
-      "hp": 13213,
-      "attack": 12234,
-      "speed": 244.5,
-      "gaugeAbilities": [
-        "SSターン短縮"
       ]
     }
   ]

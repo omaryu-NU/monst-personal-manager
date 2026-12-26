@@ -2,6 +2,144 @@
   "version": 1,
   "characters": [
     {
+      "id": "2864",
+      "name": "音楽の女神 サラスヴァティ",
+      "attribute": "水",
+      "abilities": [
+        "アンチウィンド",
+        "火属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2864.webp",
+      "source": "https://game.technophere.com/monst/char/2863/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "神",
+      "friendship": "超強貫通拡散弾EL5 （水）",
+      "ss": "自身のスピードとパワーがアップ＆最初にふれた敵の位置に移動 12ターン",
+      "rarity": 6,
+      "hp": 19878,
+      "attack": 18783,
+      "speed": 247.6,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "2865",
+      "name": "水と豊穣の女神 サラスヴァティ",
+      "attribute": "水",
+      "abilities": [
+        "マインスイーパーM",
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2865.webp",
+      "source": "https://game.technophere.com/monst/char/2863/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "超強貫通拡散弾EL5 （水） 副友情 スピードアップS （無）",
+      "ss": "最初に触れた壁にヒーリングウォールを張る 19ターン",
+      "rarity": 6,
+      "hp": 19076,
+      "attack": 23780,
+      "speed": 309.93
+    },
+    {
+      "id": "2866",
+      "name": "インドラ",
+      "attribute": "木",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2866.webp",
+      "source": "https://game.technophere.com/monst/char/2866/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "神",
+      "friendship": "超強貫通ホーミング6 （木）",
+      "ss": "ふれた敵すべてに、雷で追い討ち 16ターン",
+      "rarity": 5,
+      "hp": 13864,
+      "attack": 11963,
+      "speed": 237.33,
+      "gaugeAbilities": [
+        "鉱物キラーL"
+      ]
+    },
+    {
+      "id": "2867",
+      "name": "金剛の戦神 インドラ",
+      "attribute": "木",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2867.webp",
+      "source": "https://game.technophere.com/monst/char/2866/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "フレア （無）",
+      "ss": "貫通タイプになり、壁に触れると反射タイプに戻る 8ターン",
+      "rarity": 6,
+      "hp": 19738,
+      "attack": 20622,
+      "speed": 302.87,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "神キラーM"
+      ]
+    },
+    {
+      "id": "2868",
+      "name": "雷霆神 インドラ",
+      "attribute": "木",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2868.webp",
+      "source": "https://game.technophere.com/monst/char/2866/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "神",
+      "friendship": "超強貫通ホーミング12 （木） 副友情 気弾 （光）",
+      "ss": "ふれた敵すべてに、雷で追い討ち 16ターン",
+      "rarity": 6,
+      "hp": 18985,
+      "attack": 18919,
+      "speed": 242.6,
+      "gaugeAbilities": [
+        "鉱物キラーL"
+      ]
+    },
+    {
+      "id": "2869",
+      "name": "ガネーシャ",
+      "attribute": "光",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2869.webp",
+      "source": "https://game.technophere.com/monst/char/2869/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "神",
+      "friendship": "ワンウェイレーザーL （光）",
+      "ss": "自身のスピード＆パワーがアップ＆反撃モードになる 18ターン",
+      "rarity": 5,
+      "hp": 13213,
+      "attack": 12234,
+      "speed": 244.5,
+      "gaugeAbilities": [
+        "SSターン短縮"
+      ]
+    },
+    {
       "id": "2870",
       "name": "富の神 ガネーシャ",
       "attribute": "光",
@@ -2152,6 +2290,69 @@
       "speed": 237.5
     },
     {
+      "id": "2987",
+      "name": "クリスタル",
+      "attribute": "水",
+      "abilities": [
+        "亜人キラーEL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2987.webp",
+      "source": "https://game.technophere.com/monst/char/2987/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "次元斬 （無）",
+      "ss": "ふれた最初の敵を乱打しふっとばす＆HPを回復 16ターン",
+      "rarity": 5,
+      "hp": 15725,
+      "attack": 14921,
+      "speed": 370.2
+    },
+    {
+      "id": "2988",
+      "name": "宝石武道少女 クリスタル",
+      "attribute": "水",
+      "abilities": [
+        "亜人耐性 亜人キラーEL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2988.webp",
+      "source": "https://game.technophere.com/monst/char/2987/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "次元斬 （無）",
+      "ss": "ふれた最初の敵を乱打しふっとばす＆HPを回復 16ターン",
+      "rarity": 6,
+      "hp": 19277,
+      "attack": 22046,
+      "speed": 377.8
+    },
+    {
+      "id": "2989",
+      "name": "神秘の魔道闘姫 クリスタル",
+      "attribute": "水",
+      "abilities": [
+        "マインスイーパーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2989.webp",
+      "source": "https://game.technophere.com/monst/char/2987/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "聖騎士",
+      "friendship": "超強氷塊 （無） 副友情 超強氷塊 （無）",
+      "ss": "自身のスピードとパワーがアップ＆アイテムが1段階成長 20ターン",
+      "rarity": 6,
+      "hp": 19006,
+      "attack": 20572,
+      "speed": 318.03,
+      "gaugeAbilities": [
+        "アンチ重力バリア"
+      ]
+    },
+    {
       "id": "2995",
       "name": "マティーニ",
       "attribute": "水",
@@ -3119,6 +3320,30 @@
       "race": "亜人"
     },
     {
+      "id": "3315",
+      "name": "モンストローズ・ジェネシス",
+      "attribute": "火",
+      "abilities": [
+        "飛行",
+        "超アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3315.webp",
+      "source": "https://game.technophere.com/monst/char/512/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "聖騎士",
+      "friendship": "エナジーハート （火） 副友情 ホライゾンレーザーEL （光）",
+      "ss": "敵の弱点にヒットした際に特大ダメージを与える 12+8ターン",
+      "rarity": 6,
+      "hp": 17635,
+      "attack": 22087,
+      "speed": 414.23,
+      "gaugeAbilities": [
+        "重力バリアキラー"
+      ]
+    },
+    {
       "id": "3320",
       "name": "マンティコア",
       "attribute": "火",
@@ -3150,116 +3375,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "魔王"
-    },
-    {
-      "id": "3327",
-      "name": "アジダハーカ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3325/#f3327",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "ドラゴン"
-    },
-    {
-      "id": "3328",
-      "name": "不動明王廻",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1480/#f3328",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔族"
-    },
-    {
-      "id": "3341",
-      "name": "志村新八",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3340/#f3341",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "サムライ"
-    },
-    {
-      "id": "3345",
-      "name": "エリザベス",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3344/#f3345",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "3347",
-      "name": "沖田総悟",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3346/#f3347",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "3349",
-      "name": "猿飛あやめ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3348/#f3349",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "3351",
-      "name": "土方十四郎",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3350/#f3351",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "3353",
-      "name": "近藤勲",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3352/#f3353",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "サムライ"
-    },
-    {
-      "id": "3355",
-      "name": "月詠",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3354/#f3355",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "3358",
-      "name": "高杉晋助",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3356/#f3358",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "サムライ"
     }
   ]
 }

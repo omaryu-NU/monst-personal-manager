@@ -2,6 +2,189 @@
   "version": 1,
   "characters": [
     {
+      "id": "5851",
+      "name": "新たな光明を創造せし太陽神 アポロX",
+      "attribute": "木",
+      "abilities": [
+        "超マインスイーパー",
+        "アンチ魔法陣",
+        "カウンターキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5851.webp",
+      "source": "https://game.technophere.com/monst/char/364/",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超バランス",
+      "race": "コスモ",
+      "friendship": "トライデントレーザーEL （木） 副友情 超絶爆発 （無）",
+      "ss": "スピードとパワーがアップ＆友情ビットを展開 16+8ターン",
+      "rarity": 6,
+      "hp": 20411,
+      "attack": 19946,
+      "speed": 344.3,
+      "gaugeAbilities": [
+        "SSターン短縮"
+      ],
+      "connectAbilities": [
+        "超アンチ重力バリア",
+        "バリア付与 条件: コスモ以外が2体以上／合計ラック100以上"
+      ]
+    },
+    {
+      "id": "5853",
+      "name": "前田利家＆まつ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3396/#f5853",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "サムライ"
+    },
+    {
+      "id": "5855",
+      "name": "ロズワール",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5854/#f5855",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "5856",
+      "name": "喫驚を与えしいたずら妖精 パック",
+      "attribute": "水",
+      "abilities": [
+        "アンチダメージウォール",
+        "飛行",
+        "超アンチウィンド",
+        "SSターンチャージM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5856.webp",
+      "source": "https://game.technophere.com/monst/char/2633/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "妖精",
+      "friendship": "白爆発EL （無） 副友情 防友アップ （無）",
+      "ss": "スピードとパワーがアップ＆ふれた敵のレーザーバリアを一定期間消滅させる 8+8ターン",
+      "rarity": 6,
+      "hp": 18381,
+      "attack": 18377,
+      "speed": 405.43,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "ダッシュ"
+      ]
+    },
+    {
+      "id": "5858",
+      "name": "深き闇を創造せし大機神 エクリプス",
+      "attribute": "闇",
+      "abilities": [
+        "アンチダメージウォール",
+        "光属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5858.webp",
+      "source": "https://game.technophere.com/monst/char/268/",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超パワー",
+      "race": "コスモ",
+      "friendship": "全敵貫通ロックオン衝撃波3 （闇） 副友情 防スピアップ （無）",
+      "ss": "ダメージウォールにふれる毎にパワーがアップ 18+4ターン",
+      "rarity": 6,
+      "hp": 20038,
+      "attack": 27284,
+      "speed": 183.83,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ],
+      "connectAbilities": [
+        "超アンチワープ",
+        "連撃キラーM 条件: パワー型以外が2体以上／合計ラック100以上"
+      ]
+    },
+    {
+      "id": "5859",
+      "name": "ラビフィーヌ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5859/#f5859",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "妖精"
+    },
+    {
+      "id": "5860",
+      "name": "ホワイノ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5860/#f5860",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "妖精"
+    },
+    {
+      "id": "5861",
+      "name": "がぐうまる",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5861/#f5861",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "妖精"
+    },
+    {
+      "id": "5865",
+      "name": "ヘンゼルグレーテル",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2410/#f5865",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "5872",
+      "name": "犬田小文吾",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5871/#f5872",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "サムライ"
+    },
+    {
+      "id": "5876",
+      "name": "亀篠",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5875/#f5876",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "5878",
+      "name": "曳手＆単節",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5877/#f5878",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "サムライ"
+    },
+    {
       "id": "5881",
       "name": "山林房八",
       "attribute": "光",
@@ -398,12 +581,23 @@
       "id": "5956",
       "name": "クリスタル",
       "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2987/#f5956",
+      "abilities": [
+        "超アンチ重力バリア",
+        "マインスイーパーL",
+        "亜人キラーEL 亜人耐性M"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5956.webp",
+      "source": "https://game.technophere.com/monst/char/2987/",
       "evolution": "獣神化",
       "type": "貫通",
       "style": "バランス",
-      "race": "聖騎士"
+      "race": "聖騎士",
+      "friendship": "ランページブレス （水） 副友情 全敵超氷塊 （無）",
+      "ss": "スピードとパワーがアップ＆アイテムが1段階成長 8+8ターン",
+      "rarity": 6,
+      "hp": 19006,
+      "attack": 25756,
+      "speed": 340.9
     },
     {
       "id": "5958",
@@ -845,12 +1039,30 @@
       "id": "6047",
       "name": "モンストローズ",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/512/#f6047",
+      "abilities": [
+        "アンチワープ",
+        "飛行",
+        "友情ブーストM ゲージ倍率保持"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6047.webp",
+      "source": "https://game.technophere.com/monst/char/512/",
       "evolution": "獣神化・改",
       "type": "貫通",
       "style": "超スピード",
-      "race": "聖騎士"
+      "race": "聖騎士",
+      "friendship": "エナジーハート （火） 副友情 超絶全属性ホーミング15 （全）",
+      "ss": "スピードとパワーがアップ＆敵の弱点ヒット時に大ダメージを与える 12+8ターン",
+      "rarity": 6,
+      "hp": 19285,
+      "attack": 23801,
+      "speed": 463.77,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ],
+      "connectAbilities": [
+        "超アンチ重力バリア",
+        "重力バリアキラー 条件: スピード型以外が2体以上"
+      ]
     },
     {
       "id": "6048",
@@ -2245,138 +2457,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "サムライ"
-    },
-    {
-      "id": "6280",
-      "name": "涅槃寂静",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6280/#f6280",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔王"
-    },
-    {
-      "id": "6282",
-      "name": "ヨル",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6281/#f6282",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "6284",
-      "name": "ロイド",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6283/#f6284",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "6286",
-      "name": "アーニャ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6285/#f6286",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "6289",
-      "name": "ウンエントリヒ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6289/#f6289",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ロボット"
-    },
-    {
-      "id": "6292",
-      "name": "デイゴ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6291/#f6292",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "妖精"
-    },
-    {
-      "id": "6294",
-      "name": "プロテア",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6293/#f6294",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "妖精"
-    },
-    {
-      "id": "6296",
-      "name": "ブーゲンビリア",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6295/#f6296",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "妖精"
-    },
-    {
-      "id": "6299",
-      "name": "マゴスチーネ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6297/#f6299",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔人"
-    },
-    {
-      "id": "6301",
-      "name": "ギスイッカ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6300/#f6301",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "魔族"
-    },
-    {
-      "id": "6303",
-      "name": "ドリアンディ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6302/#f6303",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "亜人"
-    },
-    {
-      "id": "6304",
-      "name": "ドランフルッツ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6304/#f6304",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ドラゴン"
     }
   ]
 }

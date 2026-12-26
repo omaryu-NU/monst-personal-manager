@@ -2,6 +2,61 @@
   "version": 1,
   "characters": [
     {
+      "id": "1405",
+      "name": "ロック鳥",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1403/#f1405",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "鳥"
+    },
+    {
+      "id": "1407",
+      "name": "キャメル",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1406/#f1407",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "獣"
+    },
+    {
+      "id": "1409",
+      "name": "セサミ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1408/#f1409",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "鉱物"
+    },
+    {
+      "id": "1414",
+      "name": "サンドマン",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1413/#f1414",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "魔族"
+    },
+    {
+      "id": "1415",
+      "name": "ジャンプブラック",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/886/#f1415",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
       "id": "1417",
       "name": "ディスクドラゴン",
       "attribute": "光",
@@ -494,6 +549,29 @@
       "type": "反射",
       "style": "パワー",
       "race": "妖精"
+    },
+    {
+      "id": "1535",
+      "name": "不思議の国の女王 アリス",
+      "attribute": "闇",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1535.webp",
+      "source": "https://game.technophere.com/monst/char/510/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "妖精",
+      "friendship": "超強貫通ホーミング8 （闇） 副友情 貫通ホーミング8 （闇）",
+      "ss": "自身のスピードとパワーがアップ＆シールドンに大ダメージ 18ターン",
+      "rarity": 6,
+      "hp": 20410,
+      "attack": 26216,
+      "speed": 362.47,
+      "gaugeAbilities": [
+        "回復 状態異常回復"
+      ]
     },
     {
       "id": "1546",
@@ -2287,84 +2365,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "鉱物"
-    },
-    {
-      "id": "2028",
-      "name": "ハイランドスカルドラゴン",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2027/#f2028",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ドラゴン"
-    },
-    {
-      "id": "2029",
-      "name": "目覚めたる戦神 オーディン",
-      "attribute": "水",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2029.webp",
-      "source": "https://game.technophere.com/monst/char/383/",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "神",
-      "friendship": "超絶ホーミング6 （水） 副友情 超絶ホーミング6 （火）",
-      "ss": "ふれた最初の敵で爆発し、周囲の敵を巻き込み大ダメージ 20+4ターン",
-      "rarity": 6,
-      "hp": 25607,
-      "attack": 34015,
-      "speed": 160.53,
-      "gaugeAbilities": [
-        "ダッシュ"
-      ]
-    },
-    {
-      "id": "2041",
-      "name": "申公豹",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2039/#f2041",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "魔人"
-    },
-    {
-      "id": "2043",
-      "name": "アンデッドロンロン",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2042/#f2043",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "2046",
-      "name": "聞仲",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2044/#f2046",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔人"
-    },
-    {
-      "id": "2048",
-      "name": "紂王",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2047/#f2048",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
     }
   ]
 }
