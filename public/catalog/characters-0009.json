@@ -2,6 +2,61 @@
   "version": 1,
   "characters": [
     {
+      "id": "3988",
+      "name": "タオダオ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3987/#f3988",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "聖域の狩人"
+    },
+    {
+      "id": "3998",
+      "name": "ペンネ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3996/#f3998",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "亜人"
+    },
+    {
+      "id": "4000",
+      "name": "イレイザータンク",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3999/#f4000",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "ロボット"
+    },
+    {
+      "id": "4002",
+      "name": "クレヨニッツ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4001/#f4002",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "妖精"
+    },
+    {
+      "id": "4004",
+      "name": "ケズロイザー",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4003/#f4004",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ロボット"
+    },
+    {
       "id": "4006",
       "name": "クシミタマ",
       "attribute": "光",
@@ -2359,61 +2414,6 @@
       "type": "貫通",
       "style": "スピード",
       "race": "獣"
-    },
-    {
-      "id": "4617",
-      "name": "エリュシオン",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4616/#f4617",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "幻獣"
-    },
-    {
-      "id": "4629",
-      "name": "鍾会",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4628/#f4629",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "4631",
-      "name": "劉禅",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4630/#f4631",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "4633",
-      "name": "ボクギュウ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4632/#f4633",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ロボット"
-    },
-    {
-      "id": "4636",
-      "name": "姜維",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4634/#f4636",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "サムライ"
     }
   ]
 }

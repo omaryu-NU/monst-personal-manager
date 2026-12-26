@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "731",
+      "name": "ヘルメス",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/730/#f731",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "神"
+    },
+    {
+      "id": "737",
+      "name": "ヒュドラ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/735/#f737",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ドラゴン"
+    },
+    {
+      "id": "739",
+      "name": "フロッズ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/738/#f739",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "ドラゴン"
+    },
+    {
       "id": "741",
       "name": "翠龍",
       "attribute": "木",
@@ -2317,60 +2350,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "聖騎士"
-    },
-    {
-      "id": "1382",
-      "name": "サテライト",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1380/#f1382",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ユニバース"
-    },
-    {
-      "id": "1383",
-      "name": "太陽の女神 アポロ",
-      "attribute": "火",
-      "abilities": [
-        "マインスイーパー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1383.webp",
-      "source": "https://game.technophere.com/monst/char/260/",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "コスモ",
-      "friendship": "エナジーサークルM （火） 副友情 毒拡散8 （無）",
-      "ss": "ヒットしたボスの弱点を全て出現させる 25ターン",
-      "rarity": 6,
-      "hp": 19521,
-      "attack": 20687,
-      "speed": 315.77,
-      "gaugeAbilities": [
-        "アンチ重力バリア"
-      ]
-    },
-    {
-      "id": "1384",
-      "name": "太陽の女神 アポロX",
-      "attribute": "木",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1384.webp",
-      "source": "https://game.technophere.com/monst/char/364/",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "コスモ",
-      "friendship": "ワンウェイレーザーEL （木） 副友情 反射レーザーS3 （水）",
-      "ss": "ふれた最初の敵を打撃し、レーザーで追い討ち 16ターン",
-      "rarity": 6,
-      "hp": 16387,
-      "attack": 23434,
-      "speed": 254.57
     }
   ]
 }

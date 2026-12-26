@@ -2,6 +2,60 @@
   "version": 1,
   "characters": [
     {
+      "id": "2856",
+      "name": "デーヴァダッタ",
+      "attribute": "光",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2856.webp",
+      "source": "https://game.technophere.com/monst/char/2856/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔人",
+      "friendship": "気弾 （光）",
+      "ss": "狙った方向に、波動砲を放つ 18ターン",
+      "rarity": 5,
+      "hp": 17930,
+      "attack": 15885,
+      "speed": 243.8
+    },
+    {
+      "id": "2857",
+      "name": "堕獄の悪心 デーヴァダッタ",
+      "attribute": "光",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2857.webp",
+      "source": "https://game.technophere.com/monst/char/2856/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔人",
+      "friendship": "気弾 （光）",
+      "ss": "壁に反射する毎に威力が増す弾を放つ 22ターン",
+      "rarity": 6,
+      "hp": 18135,
+      "attack": 15255,
+      "speed": 227.03,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
+    },
+    {
+      "id": "2858",
+      "name": "クシナダ廻",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/686/#f2858",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
       "id": "2860",
       "name": "マリーダ（ストア）",
       "attribute": "光",
@@ -2617,15 +2671,44 @@
       ]
     },
     {
+      "id": "2998",
+      "name": "ソルティドッグ二等水兵",
+      "attribute": "光",
+      "abilities": [
+        "亜人キラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2998.webp",
+      "source": "https://game.technophere.com/monst/char/2998/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "race": "獣",
+      "friendship": "クロスレーザーS （光）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 5633,
+      "attack": 5399,
+      "speed": 241.73
+    },
+    {
       "id": "2999",
       "name": "ソルティドッグ",
       "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2998/#f2999",
+      "abilities": [
+        "亜人キラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2999.webp",
+      "source": "https://game.technophere.com/monst/char/2998/",
       "evolution": "進化",
       "type": "反射",
       "style": "スピード",
-      "race": "獣"
+      "race": "獣",
+      "friendship": "ウォールセットレーザー （光）",
+      "ss": "自身のスピードとパワーがアップ＆シールドンに大ダメージ 18ターン",
+      "rarity": 5,
+      "hp": 9860,
+      "attack": 9451,
+      "speed": 282.47
     },
     {
       "id": "3001",
@@ -3450,63 +3533,6 @@
       "type": "貫通",
       "style": "パワー",
       "race": "魔族"
-    },
-    {
-      "id": "3287",
-      "name": "ダンタリオン",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3286/#f3287",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "3289",
-      "name": "ムルムル",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3288/#f3289",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "3291",
-      "name": "バフォメット",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3290/#f3291",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "魔族"
-    },
-    {
-      "id": "3293",
-      "name": "モンストクローバー・ジェネシス",
-      "attribute": "木",
-      "abilities": [
-        "アンチ重力バリア",
-        "魔王耐性 魔王キラーL"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3293.webp",
-      "source": "https://game.technophere.com/monst/char/517/",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "聖騎士",
-      "friendship": "フェローレーザーEL （木） 副友情 超強防御ダウンブラスト （無）",
-      "ss": "自身のスピードとパワーがアップ＆ヒットしたボスの弱点の効果をアップさせる 12+8ターン",
-      "rarity": 6,
-      "hp": 20464,
-      "attack": 20219,
-      "speed": 294.8,
-      "gaugeAbilities": [
-        "アンチ減速壁"
-      ]
     }
   ]
 }

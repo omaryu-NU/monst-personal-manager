@@ -2,6 +2,122 @@
   "version": 1,
   "characters": [
     {
+      "id": "5393",
+      "name": "電王",
+      "attribute": "火",
+      "abilities": [
+        "マインスイーパーL",
+        "アンチウィンド",
+        "友情ブースト"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5393.webp",
+      "source": "https://game.technophere.com/monst/char/5392/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "妖精",
+      "friendship": "長薙ぎ払い （火） 副友情 スクランブルレーザーL （火）",
+      "ss": "スピードとパワーがアップ＆最初にふれた敵にボイスターズスラッシュを放つ 12+12ターン",
+      "rarity": 6,
+      "hp": 17987,
+      "attack": 21005,
+      "speed": 383.43,
+      "gaugeAbilities": [
+        "アンチ魔法陣",
+        "SSターンチャージ"
+      ]
+    },
+    {
+      "id": "5394",
+      "name": "仮面ライダービルド ラビットタンクフォーム",
+      "attribute": "水",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5394.webp",
+      "source": "https://game.technophere.com/monst/char/5394/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "コスモ",
+      "friendship": "超強拡大貫通ロックオン衝撃波 （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 10650,
+      "attack": 12372,
+      "speed": 220
+    },
+    {
+      "id": "5395",
+      "name": "ビルド",
+      "attribute": "水",
+      "abilities": [
+        "超アンチワープ",
+        "回復 状態異常回復"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5395.webp",
+      "source": "https://game.technophere.com/monst/char/5394/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "コスモ",
+      "friendship": "超強拡大貫通ロックオン衝撃波 （無）",
+      "ss": "スピードとパワーがアップ＆最初にふれた敵にジーニアスフィニッシュで攻撃 16ターン",
+      "rarity": 5,
+      "hp": 15733,
+      "attack": 14315,
+      "speed": 288.17,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "5397",
+      "name": "新1号",
+      "attribute": "木",
+      "abilities": [
+        "超アンチ重力バリア",
+        "超アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5397.webp",
+      "source": "https://game.technophere.com/monst/char/5396/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "クロス分身弾 （木） 副友情 エナジーバースト6 （無）",
+      "ss": "仮面ライダー新１号と新２号で駆け回り、ふれた敵の弱点の効果をアップ＆ライダーダブルキックで攻撃 20+6ターン",
+      "rarity": 6,
+      "hp": 19298,
+      "attack": 23766,
+      "speed": 314.6,
+      "gaugeAbilities": [
+        "飛行",
+        "アンチブロック",
+        "ドレイン"
+      ]
+    },
+    {
+      "id": "5398",
+      "name": "仮面ライダーゼロワン ライジングホッパー",
+      "attribute": "光",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5398.webp",
+      "source": "https://game.technophere.com/monst/char/5398/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "衛星弾8 （光）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 7722,
+      "attack": 12069,
+      "speed": 332.67
+    },
+    {
       "id": "5399",
       "name": "ゼロツー",
       "attribute": "光",
@@ -1247,15 +1363,50 @@
       ]
     },
     {
+      "id": "5474",
+      "name": "伏黒恵",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5474.webp",
+      "source": "https://game.technophere.com/monst/char/5474/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "オートジャベリン （水）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 9222,
+      "attack": 11002,
+      "speed": 311.9
+    },
+    {
       "id": "5475",
       "name": "伏黒恵",
       "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5474/#f5475",
+      "abilities": [
+        "超アンチ重力バリア",
+        "アンチ魔法陣",
+        "カウンターキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5475.webp",
+      "source": "https://game.technophere.com/monst/char/5474/",
       "evolution": "進化",
       "type": "貫通",
       "style": "スピード",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "オートジャベリン （水）",
+      "ss": "「渾」と「鵺」と共に駆け回る 16ターン",
+      "rarity": 5,
+      "hp": 15979,
+      "attack": 14071,
+      "speed": 365.83,
+      "gaugeAbilities": [
+        "アンチ減速壁",
+        "バリア付与"
+      ]
     },
     {
       "id": "5477",
@@ -2920,72 +3071,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "ユニバース"
-    },
-    {
-      "id": "5805",
-      "name": "葛飾北斎",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2213/#f5805",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "魔人"
-    },
-    {
-      "id": "5808",
-      "name": "カノン",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5806/#f5808",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "妖精"
-    },
-    {
-      "id": "5810",
-      "name": "フェルシア",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5809/#f5810",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "妖精"
-    },
-    {
-      "id": "5812",
-      "name": "ヤトセ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5811/#f5812",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "5814",
-      "name": "カンデラ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5813/#f5814",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "ユニバース"
-    },
-    {
-      "id": "5816",
-      "name": "モーセ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3570/#f5816",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "魔人"
     }
   ]
 }

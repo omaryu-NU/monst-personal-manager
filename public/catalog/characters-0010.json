@@ -2,6 +2,61 @@
   "version": 1,
   "characters": [
     {
+      "id": "4617",
+      "name": "エリュシオン",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4616/#f4617",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "幻獣"
+    },
+    {
+      "id": "4629",
+      "name": "鍾会",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4628/#f4629",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔族"
+    },
+    {
+      "id": "4631",
+      "name": "劉禅",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4630/#f4631",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "4633",
+      "name": "ボクギュウ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4632/#f4633",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ロボット"
+    },
+    {
+      "id": "4636",
+      "name": "姜維",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4634/#f4636",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "サムライ"
+    },
+    {
       "id": "4638",
       "name": "ブルータス廻",
       "attribute": "木",
@@ -2707,118 +2762,6 @@
       "hp": 16579,
       "attack": 16132,
       "speed": 265.1
-    },
-    {
-      "id": "5123",
-      "name": "木アスタロト",
-      "attribute": "木",
-      "abilities": [
-        "アンチ重力バリア",
-        "レーザーストップ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5123.webp",
-      "source": "https://game.technophere.com/monst/char/5122/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "魔族",
-      "friendship": "トライブパルス （無）",
-      "ss": "スピードとパワーがアップ＆味方がふれるとスピードがアップする状態になる 20ターン",
-      "rarity": 6,
-      "hp": 17917,
-      "attack": 15887,
-      "speed": 316.37,
-      "gaugeAbilities": [
-        "アンチ減速壁"
-      ]
-    },
-    {
-      "id": "5124",
-      "name": "ヘンドラット",
-      "attribute": "木",
-      "abilities": [
-        "アンチワープ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5124.webp",
-      "source": "https://game.technophere.com/monst/char/5124/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "ダブルエナジーサークルM （木）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 14732,
-      "attack": 13069,
-      "speed": 253.7
-    },
-    {
-      "id": "5125",
-      "name": "ヘンドラット",
-      "attribute": "木",
-      "abilities": [
-        "アンチワープ",
-        "状態異常回復"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5125.webp",
-      "source": "https://game.technophere.com/monst/char/5124/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "ダブルエナジーサークルL （木）",
-      "ss": "前方の広範囲に無数の爆発を起こす 20ターン",
-      "rarity": 6,
-      "hp": 19449,
-      "attack": 16897,
-      "speed": 255.23,
-      "gaugeAbilities": [
-        "アンチダメージウォール"
-      ]
-    },
-    {
-      "id": "5126",
-      "name": "異界の獣人少女 サクア",
-      "attribute": "光",
-      "abilities": [
-        "アンチウィンド"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5126.webp",
-      "source": "https://game.technophere.com/monst/char/5126/",
-      "evolution": "進化前",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "獣",
-      "friendship": "エナジーサークルS （光）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 17001,
-      "attack": 16381,
-      "speed": 271.7
-    },
-    {
-      "id": "5127",
-      "name": "光サクア",
-      "attribute": "光",
-      "abilities": [
-        "アンチウィンド",
-        "ドラゴンキラー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5127.webp",
-      "source": "https://game.technophere.com/monst/char/5126/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "獣",
-      "friendship": "エナジーサークルL （光）",
-      "ss": "自身の状態異常を回復し、スピードとパワーがアップ 12ターン",
-      "rarity": 6,
-      "hp": 18856,
-      "attack": 16671,
-      "speed": 241.43,
-      "gaugeAbilities": [
-        "アンチ減速壁"
-      ]
     }
   ]
 }

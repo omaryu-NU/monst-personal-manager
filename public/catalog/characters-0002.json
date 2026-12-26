@@ -2861,6 +2861,69 @@
       ]
     },
     {
+      "id": "520",
+      "name": "フィリップ金光",
+      "attribute": "光",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/520.webp",
+      "source": "https://game.technophere.com/monst/char/520/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "race": "聖騎士",
+      "friendship": "ホーミング8 （光）",
+      "ss": "仲間たちを率いて敵へ撃ちこむ 24ターン",
+      "rarity": 5,
+      "hp": 8847,
+      "attack": 13640,
+      "speed": 338.9
+    },
+    {
+      "id": "521",
+      "name": "モンストブライト",
+      "attribute": "光",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/521.webp",
+      "source": "https://game.technophere.com/monst/char/520/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "聖騎士",
+      "friendship": "ホーミング18 （光）",
+      "ss": "仲間たちを率いて敵へ撃ちこむ 26ターン",
+      "rarity": 6,
+      "hp": 14834,
+      "attack": 19209,
+      "speed": 370.3,
+      "gaugeAbilities": [
+        "アンチ重力バリア"
+      ]
+    },
+    {
+      "id": "522",
+      "name": "蒼光騎士モンストブライト",
+      "attribute": "光",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/522.webp",
+      "source": "https://game.technophere.com/monst/char/520/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "聖騎士",
+      "friendship": "超爆発 （無） 副友情 貫通ホーミング4 （水）",
+      "ss": "仲間たちを率いて敵へ撃ちこむ 26ターン",
+      "rarity": 6,
+      "hp": 15375,
+      "attack": 19421,
+      "speed": 376.27
+    },
+    {
       "id": "524",
       "name": "黒瀬ゆずる",
       "attribute": "闇",
@@ -3511,39 +3574,6 @@
       "type": "貫通",
       "style": "スピード",
       "race": "神"
-    },
-    {
-      "id": "731",
-      "name": "ヘルメス",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/730/#f731",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "神"
-    },
-    {
-      "id": "737",
-      "name": "ヒュドラ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/735/#f737",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ドラゴン"
-    },
-    {
-      "id": "739",
-      "name": "フロッズ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/738/#f739",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "ドラゴン"
     }
   ]
 }

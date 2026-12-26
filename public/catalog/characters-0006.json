@@ -2,6 +2,76 @@
   "version": 1,
   "characters": [
     {
+      "id": "2635",
+      "name": "いたずら妖精 パック",
+      "attribute": "水",
+      "abilities": [
+        "飛行",
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2635.webp",
+      "source": "https://game.technophere.com/monst/char/2633/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "妖精",
+      "friendship": "十字レーザーEL （水） 副友情 大爆発 （無）",
+      "ss": "ふれた敵のレーザーバリアを3ターン消滅させる 8ターン",
+      "rarity": 6,
+      "hp": 18110,
+      "attack": 17516,
+      "speed": 400.63,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
+    },
+    {
+      "id": "2636",
+      "name": "ティターニア",
+      "attribute": "光",
+      "abilities": [
+        "カウンターキラー 闇属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2636.webp",
+      "source": "https://game.technophere.com/monst/char/2636/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "妖精",
+      "friendship": "ブレス （光）",
+      "ss": "ふれた最初の敵を乱打し、ふっとばす 8ターン",
+      "rarity": 5,
+      "hp": 14707,
+      "attack": 12416,
+      "speed": 252.67,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
+    },
+    {
+      "id": "2637",
+      "name": "妖精女王 ティターニア",
+      "attribute": "光",
+      "abilities": [
+        "カウンターキラー 闇属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2637.webp",
+      "source": "https://game.technophere.com/monst/char/2636/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "妖精",
+      "friendship": "ブレス （光）",
+      "ss": "ふれた最初の敵を乱打し、ふっとばす 8ターン",
+      "rarity": 6,
+      "hp": 20158,
+      "attack": 17584,
+      "speed": 241.77,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
+    },
+    {
       "id": "2638",
       "name": "麗しき妖精王妃 ティターニア",
       "attribute": "光",
@@ -4284,60 +4354,6 @@
       "gaugeAbilities": [
         "アンチワープ"
       ]
-    },
-    {
-      "id": "2856",
-      "name": "デーヴァダッタ",
-      "attribute": "光",
-      "abilities": [
-        "マインスイーパー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2856.webp",
-      "source": "https://game.technophere.com/monst/char/2856/",
-      "evolution": "進化前",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔人",
-      "friendship": "気弾 （光）",
-      "ss": "狙った方向に、波動砲を放つ 18ターン",
-      "rarity": 5,
-      "hp": 17930,
-      "attack": 15885,
-      "speed": 243.8
-    },
-    {
-      "id": "2857",
-      "name": "堕獄の悪心 デーヴァダッタ",
-      "attribute": "光",
-      "abilities": [
-        "マインスイーパー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2857.webp",
-      "source": "https://game.technophere.com/monst/char/2856/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔人",
-      "friendship": "気弾 （光）",
-      "ss": "壁に反射する毎に威力が増す弾を放つ 22ターン",
-      "rarity": 6,
-      "hp": 18135,
-      "attack": 15255,
-      "speed": 227.03,
-      "gaugeAbilities": [
-        "アンチワープ"
-      ]
-    },
-    {
-      "id": "2858",
-      "name": "クシナダ廻",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/686/#f2858",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
     }
   ]
 }
