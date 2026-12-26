@@ -2,6 +2,60 @@
   "version": 1,
   "characters": [
     {
+      "id": "1385",
+      "name": "再臨天魔王 ノブナガ",
+      "attribute": "闇",
+      "abilities": [
+        "神キラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1385.webp",
+      "source": "https://game.technophere.com/monst/char/311/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "サムライ",
+      "friendship": "ホライゾンレーザーL （闇） 副友情 超強メテオ （無）",
+      "ss": "天下一のカリスマで、仲間を導いて敵へ撃ちこむ 26ターン",
+      "rarity": 6,
+      "hp": 16455,
+      "attack": 22252,
+      "speed": 263.77,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
+    },
+    {
+      "id": "1386",
+      "name": "再臨天魔王 ノブナガX",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1386.webp",
+      "source": "https://game.technophere.com/monst/char/368/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "サムライ",
+      "friendship": "超爆発 （無） 副友情 エナジーサークルS （光）",
+      "ss": "天下一のカリスマで、味方を動かし敵へ撃ちこむ 24ターン",
+      "rarity": 6,
+      "hp": 18359,
+      "attack": 25412,
+      "speed": 291.97
+    },
+    {
+      "id": "1391",
+      "name": "カシム",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1390/#f1391",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
       "id": "1399",
       "name": "モルジアナ",
       "attribute": "光",
@@ -2332,39 +2386,6 @@
       "type": "反射",
       "style": "パワー",
       "race": "魔族"
-    },
-    {
-      "id": "2018",
-      "name": "ゴルディバルディ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2016/#f2018",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "ドラゴン"
-    },
-    {
-      "id": "2020",
-      "name": "スニック",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2019/#f2020",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "魔族"
-    },
-    {
-      "id": "2023",
-      "name": "ヴェローナ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2021/#f2023",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "聖騎士"
     }
   ]
 }

@@ -2,6 +2,128 @@
   "version": 1,
   "characters": [
     {
+      "id": "7597",
+      "name": "小久豪カンジ",
+      "attribute": "水",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7597.webp",
+      "source": "https://game.technophere.com/monst/char/7597/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "亜人",
+      "friendship": "超強防御ダウンブラスト （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 22524,
+      "attack": 26199,
+      "speed": 203.43
+    },
+    {
+      "id": "7598",
+      "name": "小久豪カンジ",
+      "attribute": "水",
+      "abilities": [
+        "アンチワープ",
+        "アンチ転送壁",
+        "ビットンブレイカー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7598.webp",
+      "source": "https://game.technophere.com/monst/char/7597/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "亜人",
+      "friendship": "超強防御ダウンブラスト （無）",
+      "ss": "ふれた最初の敵を乱打し、ふっとばす＆HPを回復 16ターン",
+      "rarity": 6,
+      "hp": 19400,
+      "attack": 23430,
+      "speed": 226.43,
+      "gaugeAbilities": [
+        "機鉱封じL"
+      ]
+    },
+    {
+      "id": "7600",
+      "name": "オウンギャック",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7599/#f7600",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "鳥"
+    },
+    {
+      "id": "7603",
+      "name": "シャルスタ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7601/#f7603",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "亜人"
+    },
+    {
+      "id": "7604",
+      "name": "アユタヤ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4930/#f7604",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超バランス",
+      "race": "コスモ"
+    },
+    {
+      "id": "7606",
+      "name": "アジテーター",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7605/#f7606",
+      "evolution": "真獣神化",
+      "type": "貫通",
+      "style": "超バランス",
+      "race": "幻妖"
+    },
+    {
+      "id": "7609",
+      "name": "ゲキリン",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7607/#f7609",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "ドラゴン"
+    },
+    {
+      "id": "7610",
+      "name": "ルビー",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1686/#f7610",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超砲撃",
+      "race": "聖騎士"
+    },
+    {
+      "id": "7611",
+      "name": "マモン",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1807/#f7611",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超パワー",
+      "race": "魔王"
+    },
+    {
       "id": "7612",
       "name": "クララミス",
       "attribute": "闇",
@@ -3544,12 +3666,26 @@
       "id": "7816",
       "name": "カフカ＆レノ",
       "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7816/#f7816",
+      "abilities": [
+        "アンチワープ",
+        "マインスイーパー",
+        "アンチ減速壁"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7816.webp",
+      "source": "https://game.technophere.com/monst/char/7816/",
       "evolution": "進化",
       "type": "貫通",
       "style": "バランス",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "超強クロスレーザーEL （光）",
+      "ss": "スピードとパワーがアップ＆停止後に近くの敵に向かって再度走り出す 18ターン",
+      "rarity": 6,
+      "hp": 17801,
+      "attack": 18044,
+      "speed": 254.67,
+      "gaugeAbilities": [
+        "魔封じ 幻竜封じ"
+      ]
     },
     {
       "id": "7817",
@@ -3770,122 +3906,6 @@
       "type": "貫通",
       "style": "砲撃",
       "race": "魔族"
-    },
-    {
-      "id": "7849",
-      "name": "ラルガメンテ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6460/#f7849",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "7850",
-      "name": "アンフェア",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5604/#f7850",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "幻妖"
-    },
-    {
-      "id": "7853",
-      "name": "ユーフリィム",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7852/#f7853",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ユニバース"
-    },
-    {
-      "id": "7855",
-      "name": "さよならグラビティ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7854/#f7855",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "7857",
-      "name": "エンベズラー",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7856/#f7857",
-      "evolution": "真獣神化",
-      "type": "反射",
-      "style": "超スピード",
-      "race": "幻妖"
-    },
-    {
-      "id": "7858",
-      "name": "Two for all",
-      "attribute": "闇",
-      "abilities": [
-        "超アンチダメージウォール",
-        "全属性耐性 ゲージ倍率保持"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7858.webp",
-      "source": "https://game.technophere.com/monst/char/2749/",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超砲撃",
-      "race": "亜人",
-      "friendship": "スクランブルレーザーEL （闇） 副友情 爆絶爆発 （無）",
-      "ss": "スピードとパワーがアップ＆ふれた敵の攻撃ターンを増加させる 24+4ターン",
-      "rarity": 6,
-      "hp": 21768,
-      "attack": 24444,
-      "speed": 342.4,
-      "gaugeAbilities": [
-        "アンチブロック"
-      ],
-      "connectAbilities": [
-        "マインスイーパーEL",
-        "友情ブーストM SSターン短縮 条件: 砲撃以外が2体以上／合計ラック100以上"
-      ]
-    },
-    {
-      "id": "7859",
-      "name": "Two for all（フラパ）",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3447/#f7859",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "7861",
-      "name": "マナ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3086/#f7861",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "聖騎士"
-    },
-    {
-      "id": "7863",
-      "name": "マナ（新春）",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3814/#f7863",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "聖騎士"
     }
   ]
 }

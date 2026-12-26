@@ -2798,6 +2798,69 @@
       ]
     },
     {
+      "id": "517",
+      "name": "トニー緑川",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/517.webp",
+      "source": "https://game.technophere.com/monst/char/517/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "聖騎士",
+      "friendship": "バーティカルレーザーL （木）",
+      "ss": "ふれた最初の敵で爆発し、周囲の敵を巻き込みダメージ 21ターン",
+      "rarity": 5,
+      "hp": 11294,
+      "attack": 12407,
+      "speed": 238.57
+    },
+    {
+      "id": "518",
+      "name": "モンストクローバー",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/518.webp",
+      "source": "https://game.technophere.com/monst/char/517/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "聖騎士",
+      "friendship": "バーティカルレーザーL （木）",
+      "ss": "ふれた最初の敵で爆発し、周囲の敵を巻き込み大ダメージ 21ターン",
+      "rarity": 6,
+      "hp": 21278,
+      "attack": 20477,
+      "speed": 285.73
+    },
+    {
+      "id": "519",
+      "name": "槌闘士モンストクローバー",
+      "attribute": "木",
+      "abilities": [
+        "魔王キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/519.webp",
+      "source": "https://game.technophere.com/monst/char/517/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "聖騎士",
+      "friendship": "バーティカルレーザーL （木） 副友情 クロスレーザーS （闇）",
+      "ss": "ふれた最初の敵で爆発し、周囲の敵を巻き込み大ダメージ 21ターン",
+      "rarity": 6,
+      "hp": 18621,
+      "attack": 17339,
+      "speed": 269.97,
+      "gaugeAbilities": [
+        "アンチ重力バリア"
+      ]
+    },
+    {
       "id": "524",
       "name": "黒瀬ゆずる",
       "attribute": "闇",
@@ -3480,39 +3543,6 @@
       "evolution": "進化",
       "type": "反射",
       "style": "スピード",
-      "race": "ドラゴン"
-    },
-    {
-      "id": "741",
-      "name": "翠龍",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/740/#f741",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ドラゴン"
-    },
-    {
-      "id": "744",
-      "name": "テュポーン",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/742/#f744",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "ドラゴン"
-    },
-    {
-      "id": "746",
-      "name": "シャドウドラゴン",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/745/#f746",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
       "race": "ドラゴン"
     }
   ]

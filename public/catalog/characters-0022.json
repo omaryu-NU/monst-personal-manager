@@ -2,6 +2,105 @@
   "version": 1,
   "characters": [
     {
+      "id": "8797",
+      "name": "炭治郎＆義勇",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8796/#f8797",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "8799",
+      "name": "不死川実弥",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8798/#f8799",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "8801",
+      "name": "栗花落カナヲ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8800/#f8801",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "8803",
+      "name": "伊黒小芭内",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8802/#f8803",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "8805",
+      "name": "獪岳",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8804/#f8805",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "魔族"
+    },
+    {
+      "id": "8806",
+      "name": "猗窩座",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/6165/#f8806",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "魔族"
+    },
+    {
+      "id": "8807",
+      "name": "炭治郎＆善逸＆伊之助",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8807/#f8807",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
+      "id": "8808",
+      "name": "宇髄天元",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8808/#f8808",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "8809",
+      "name": "李信",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5673/#f8809",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超パワー",
+      "race": "サムライ"
+    },
+    {
       "id": "8810",
       "name": "童磨",
       "attribute": "闇",
@@ -1519,12 +1618,27 @@
       "id": "9004",
       "name": "モンストクローバー",
       "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/517/#f9004",
+      "abilities": [
+        "アンチワープ",
+        "超マインスイーパーM",
+        "神耐性M 魔王耐性M"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9004.webp",
+      "source": "https://game.technophere.com/monst/char/517/",
       "evolution": "真獣神化",
       "type": "反射",
       "style": "超砲撃",
-      "race": "聖騎士"
+      "race": "聖騎士",
+      "friendship": "トライデントスパイラルレイ （木） 副友情 超絶防御ダウンブラスト （無）",
+      "ss": "スピードとパワーがアップ＆ふれた敵の弱点倍率を一定期間アップさせる 12+8ターン",
+      "rarity": 6,
+      "hp": 22931,
+      "attack": 22123,
+      "speed": 353.5,
+      "gaugeAbilities": [
+        "超アンチ減速壁",
+        "神王封じEL SSターンブースト"
+      ]
     },
     {
       "id": "9005",
@@ -2245,127 +2359,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "魔族"
-    },
-    {
-      "id": "9104",
-      "name": "ヴォーパルソード",
-      "attribute": "光",
-      "abilities": [
-        "アンチ重力バリア",
-        "ゲージ倍率保持"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9104.webp",
-      "source": "https://game.technophere.com/monst/char/5270/",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "聖騎士",
-      "friendship": "超強ランページレーザーEL （光） 副友情 轟絶斬撃 （無）",
-      "ss": "スピードとパワーがアップ＆ふれた敵の攻撃アップ、防御アップ、反撃モード、怒りを打ち消す 8+12ターン",
-      "rarity": 6,
-      "hp": 21932,
-      "attack": 22327,
-      "speed": 345.23,
-      "gaugeAbilities": [
-        "アンチブロック",
-        "重力バリアキラー"
-      ],
-      "connectAbilities": [
-        "超アンチダメージウォール",
-        "超アンチワープ",
-        "条件: 聖騎士以外が2体以上／妖精が1体以上"
-      ]
-    },
-    {
-      "id": "9105",
-      "name": "12.5周年オラゴン",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/9105/#f9105",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "ドラゴン"
-    },
-    {
-      "id": "9106",
-      "name": "えびす",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5862/#f9106",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "神"
-    },
-    {
-      "id": "9107",
-      "name": "エステル",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/9107/#f9107",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "聖騎士"
-    },
-    {
-      "id": "9108",
-      "name": "パワー",
-      "attribute": "火",
-      "abilities": [],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9108.webp",
-      "source": "https://game.technophere.com/monst/char/6633/#f9108",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "魔人"
-    },
-    {
-      "id": "9109",
-      "name": "早川アキ",
-      "attribute": "水",
-      "abilities": [],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9109.webp",
-      "source": "https://game.technophere.com/monst/char/6635/#f9109",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "9110",
-      "name": "チェンソーマン",
-      "attribute": "光",
-      "abilities": [],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9110.webp",
-      "source": "https://game.technophere.com/monst/char/6639/#f9110",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "9112",
-      "name": "レゼ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/9111/#f9112",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "9114",
-      "name": "マキマ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/9113/#f9114",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人"
     }
   ]
 }

@@ -2,6 +2,121 @@
   "version": 1,
   "characters": [
     {
+      "id": "5399",
+      "name": "ゼロツー",
+      "attribute": "光",
+      "abilities": [
+        "超アンチ重力バリア",
+        "アンチ魔法陣"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5399.webp",
+      "source": "https://game.technophere.com/monst/char/5398/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "衛星弾8 （光）",
+      "ss": "ふれた最初の敵にゼロツービッグバンで攻撃 16ターン",
+      "rarity": 5,
+      "hp": 13381,
+      "attack": 13273,
+      "speed": 390.17,
+      "gaugeAbilities": [
+        "アンチワープ",
+        "連撃キラーM"
+      ]
+    },
+    {
+      "id": "5401",
+      "name": "クウガ",
+      "attribute": "闇",
+      "abilities": [
+        "超アンチダメージウォール",
+        "アンチ減速壁"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5401.webp",
+      "source": "https://game.technophere.com/monst/char/5400/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "超強プラズマ （闇） 副友情 超絶爆発 （無）",
+      "ss": "スピードがアップし超自然発火能力で画面上にいる敵の防御力をダウン＆一定期間弱点ヒット時に大ダメージを与える 16+8ターン",
+      "rarity": 6,
+      "hp": 17228,
+      "attack": 21279,
+      "speed": 330.97,
+      "gaugeAbilities": [
+        "ソウルスティール 底力"
+      ]
+    },
+    {
+      "id": "5402",
+      "name": "仮面ライダー龍騎",
+      "attribute": "火",
+      "abilities": [
+        "アンチワープ",
+        "レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5402.webp",
+      "source": "https://game.technophere.com/monst/char/5402/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "race": "ドラゴン",
+      "friendship": "スピードアップS （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 9531,
+      "attack": 9387,
+      "speed": 276.2
+    },
+    {
+      "id": "5403",
+      "name": "龍騎",
+      "attribute": "火",
+      "abilities": [
+        "アンチワープ",
+        "レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5403.webp",
+      "source": "https://game.technophere.com/monst/char/5402/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "ドラゴン",
+      "friendship": "スピードアップ （無）",
+      "ss": "スピードとパワーがアップ＆最初にふれた敵にドラゴンファイヤーストームで攻撃 18ターン",
+      "rarity": 5,
+      "hp": 11816,
+      "attack": 10450,
+      "speed": 292.07,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "ダッシュ"
+      ]
+    },
+    {
+      "id": "5404",
+      "name": "仮面ライダーオーズ タトバ コンボ",
+      "attribute": "水",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5404.webp",
+      "source": "https://game.technophere.com/monst/char/5404/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔人",
+      "friendship": "ウォールボム （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 13926,
+      "attack": 19475,
+      "speed": 199.23
+    },
+    {
       "id": "5405",
       "name": "仮面ライダーオーズ プトティラ コンボ",
       "attribute": "水",
@@ -1063,15 +1178,73 @@
       "race": "亜人"
     },
     {
+      "id": "5470",
+      "name": "真・ベリアル",
+      "attribute": "木",
+      "abilities": [
+        "魔王キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5470.webp",
+      "source": "https://game.technophere.com/monst/char/5470/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔族",
+      "friendship": "全敵貫通ロックオン衝撃波3 （木）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 13774,
+      "attack": 19211,
+      "speed": 190.97
+    },
+    {
       "id": "5471",
       "name": "真ベリアル",
       "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5470/#f5471",
+      "abilities": [
+        "マインスイーパー",
+        "魔王キラー 弱点キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5471.webp",
+      "source": "https://game.technophere.com/monst/char/5470/",
       "evolution": "進化",
       "type": "反射",
       "style": "パワー",
-      "race": "魔族"
+      "race": "魔族",
+      "friendship": "全敵貫通ロックオン衝撃波3 （木）",
+      "ss": "パワーがアップ＆敵の弱点ヒット時に大ダメージを与える 12ターン",
+      "rarity": 6,
+      "hp": 21784,
+      "attack": 22719,
+      "speed": 244.1,
+      "gaugeAbilities": [
+        "超アンチワープ"
+      ]
+    },
+    {
+      "id": "5473",
+      "name": "両面宿儺の「器」 虎杖悠仁",
+      "attribute": "火",
+      "abilities": [
+        "超アンチ重力バリア",
+        "超レーザーストップ 毒無効"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5473.webp",
+      "source": "https://game.technophere.com/monst/char/5472/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "反射衝撃波12 （火） 副友情 貫通弱点ロックオン衝撃波5 （火）",
+      "ss": "ふれた最初の敵に黒閃で攻撃＆ゾーンに入るとパワーが一定期間アップ 20+4ターン",
+      "rarity": 6,
+      "hp": 16114,
+      "attack": 23612,
+      "speed": 339.3,
+      "gaugeAbilities": [
+        "アンチ減速壁",
+        "ダッシュ"
+      ]
     },
     {
       "id": "5475",
@@ -2813,83 +2986,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "魔人"
-    },
-    {
-      "id": "5818",
-      "name": "モーセ（新春）",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4517/#f5818",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "魔人"
-    },
-    {
-      "id": "5824",
-      "name": "クルシュ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5823/#f5824",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "5828",
-      "name": "ベアトリス",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5827/#f5828",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "妖精"
-    },
-    {
-      "id": "5830",
-      "name": "メィリィ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5829/#f5830",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "5832",
-      "name": "エルザ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5831/#f5832",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "5834",
-      "name": "ガーフィール",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5833/#f5834",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "亜人"
-    },
-    {
-      "id": "5836",
-      "name": "ヴィルヘルム",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5835/#f5836",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
     }
   ]
 }

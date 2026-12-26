@@ -2,6 +2,61 @@
   "version": 1,
   "characters": [
     {
+      "id": "4006",
+      "name": "クシミタマ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4005/#f4006",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "聖騎士"
+    },
+    {
+      "id": "4011",
+      "name": "アルマゲドン（イースター）",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3003/#f4011",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "魔王"
+    },
+    {
+      "id": "4017",
+      "name": "テンパク",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4017/#f4017",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "ドラゴン"
+    },
+    {
+      "id": "4018",
+      "name": "ランスイ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4018/#f4018",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "亜人"
+    },
+    {
+      "id": "4019",
+      "name": "シーホウ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4019/#f4019",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
       "id": "4029",
       "name": "ヴィヨルド",
       "attribute": "水",
@@ -2359,73 +2414,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "サムライ"
-    },
-    {
-      "id": "4638",
-      "name": "ブルータス廻",
-      "attribute": "木",
-      "abilities": [
-        "アンチワープ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4638.webp",
-      "source": "https://game.technophere.com/monst/char/2686/",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "魔人",
-      "friendship": "超強分裂貫通衝撃波3 （木）",
-      "ss": "スピードで敵を幻惑し、一定ターン、敵の弾を無効化する 12ターン",
-      "rarity": 6,
-      "hp": 18488,
-      "attack": 15452,
-      "speed": 273,
-      "gaugeAbilities": [
-        "アンチ重力バリア"
-      ]
-    },
-    {
-      "id": "4640",
-      "name": "火ドラえもん2020",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4639/#f4640",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "ロボット"
-    },
-    {
-      "id": "4642",
-      "name": "水ジャイアン",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4641/#f4642",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "亜人"
-    },
-    {
-      "id": "4644",
-      "name": "木スネ夫",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4643/#f4644",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "4646",
-      "name": "光のび太2020",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4645/#f4646",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人"
     }
   ]
 }
