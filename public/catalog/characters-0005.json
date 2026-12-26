@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "2025",
+      "name": "マンドム",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2024/#f2025",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "鉱物"
+    },
+    {
       "id": "2028",
       "name": "ハイランドスカルドラゴン",
       "attribute": "木",
@@ -2668,30 +2679,6 @@
       "speed": 230.8,
       "gaugeAbilities": [
         "アンチブロック"
-      ]
-    },
-    {
-      "id": "2641",
-      "name": "麗しき妖精賢王 オベロン",
-      "attribute": "闇",
-      "abilities": [
-        "アンチ魔法陣",
-        "SSターン短縮"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2641.webp",
-      "source": "https://game.technophere.com/monst/char/2639/",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "妖精",
-      "friendship": "反射衝撃波6 （闇） 副友情 貫通拡散弾L2 （水）",
-      "ss": "自身のスピード＆パワーがアップ＆反撃モードになる 16ターン",
-      "rarity": 6,
-      "hp": 18971,
-      "attack": 17100,
-      "speed": 243.9,
-      "gaugeAbilities": [
-        "アンチワープ"
       ]
     }
   ]

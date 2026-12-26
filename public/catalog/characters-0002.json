@@ -2754,15 +2754,48 @@
       "speed": 372.53
     },
     {
+      "id": "515",
+      "name": "天海雪菜",
+      "attribute": "水",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/515.webp",
+      "source": "https://game.technophere.com/monst/char/515/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "聖騎士",
+      "friendship": "ロックオン衝撃波3 （無）",
+      "ss": "ふれた最初の敵を打撃し、マリンの力でふっとばす 13ターン",
+      "rarity": 4,
+      "hp": 8660,
+      "attack": 8490,
+      "speed": 199.87
+    },
+    {
       "id": "516",
       "name": "モンストマリン",
       "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/515/#f516",
+      "abilities": [
+        "マインスイーパーL",
+        "弱点キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/516.webp",
+      "source": "https://game.technophere.com/monst/char/515/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "聖騎士"
+      "race": "聖騎士",
+      "friendship": "全敵貫通ロックオン衝撃波3 （水）",
+      "ss": "ふれた敵の重力バリアを自身を含め7ターン消滅させる 22ターン",
+      "rarity": 5,
+      "hp": 15005,
+      "attack": 12841,
+      "speed": 231.8,
+      "gaugeAbilities": [
+        "火属性キラー"
+      ]
     },
     {
       "id": "524",
@@ -3481,17 +3514,6 @@
       "type": "反射",
       "style": "パワー",
       "race": "ドラゴン"
-    },
-    {
-      "id": "749",
-      "name": "イナリX",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/748/#f749",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "神"
     }
   ]
 }

@@ -2,6 +2,144 @@
   "version": 1,
   "characters": [
     {
+      "id": "5405",
+      "name": "仮面ライダーオーズ プトティラ コンボ",
+      "attribute": "水",
+      "abilities": [
+        "アンチダメージウォール",
+        "鉱物キラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5405.webp",
+      "source": "https://game.technophere.com/monst/char/5404/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔人",
+      "friendship": "ウォールボム （無）",
+      "ss": "狙った方向に、ストレインドゥームを放つ 18ターン",
+      "rarity": 6,
+      "hp": 20492,
+      "attack": 21786,
+      "speed": 186.77,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "5406",
+      "name": "オーズ",
+      "attribute": "火",
+      "abilities": [
+        "飛行",
+        "カウンターキラー（ラック）"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5406.webp",
+      "source": "https://game.technophere.com/monst/char/5404/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔人",
+      "friendship": "ダブルエナジーサークルL （火）",
+      "ss": "ふれた最初の敵にプロミネンスドロップを放ち、周囲の敵を巻き込み大ダメージ 20ターン",
+      "rarity": 6,
+      "hp": 19697,
+      "attack": 16174,
+      "speed": 281.43,
+      "gaugeAbilities": [
+        "アンチワープ",
+        "アンチ減速壁"
+      ]
+    },
+    {
+      "id": "5407",
+      "name": "仮面ライダーBLACK",
+      "attribute": "木",
+      "abilities": [
+        "アンチ魔法陣"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5407.webp",
+      "source": "https://game.technophere.com/monst/char/5407/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "ユニバース",
+      "friendship": "8方向レーザーM （木）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 14324,
+      "attack": 12543,
+      "speed": 311.3
+    },
+    {
+      "id": "5408",
+      "name": "ブラック",
+      "attribute": "木",
+      "abilities": [
+        "アンチ魔法陣",
+        "リジェネ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5408.webp",
+      "source": "https://game.technophere.com/monst/char/5407/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "ユニバース",
+      "friendship": "8方向レーザーEL （木）",
+      "ss": "ふれた最初の敵にリボルクラッシュで攻撃 12ターン",
+      "rarity": 6,
+      "hp": 17906,
+      "attack": 17165,
+      "speed": 298.83,
+      "gaugeAbilities": [
+        "アンチ重力バリア"
+      ]
+    },
+    {
+      "id": "5409",
+      "name": "仮面ライダージオウ",
+      "attribute": "光",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5409.webp",
+      "source": "https://game.technophere.com/monst/char/5409/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "魔王",
+      "friendship": "ラウンドフラッシュ （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 6198,
+      "attack": 9207,
+      "speed": 238.73
+    },
+    {
+      "id": "5410",
+      "name": "ジオウ",
+      "attribute": "光",
+      "abilities": [
+        "マインスイーパー",
+        "SSターンアクセル"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5410.webp",
+      "source": "https://game.technophere.com/monst/char/5409/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "魔王",
+      "friendship": "ラウンドフラッシュ （無）",
+      "ss": "ふれた最初の敵に逢魔時王必殺撃を放ち、画面上の敵を攻撃 24ターン",
+      "rarity": 5,
+      "hp": 10609,
+      "attack": 10764,
+      "speed": 246.1,
+      "gaugeAbilities": [
+        "アンチ魔法陣",
+        "SSターン短縮"
+      ]
+    },
+    {
       "id": "5411",
       "name": "仮面ライダーディケイド",
       "attribute": "闇",
@@ -841,12 +979,26 @@
       "id": "5462",
       "name": "阿頼耶",
       "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5462/#f5462",
+      "abilities": [
+        "超アンチ重力バリア",
+        "友情ブースト"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5462.webp",
+      "source": "https://game.technophere.com/monst/char/5462/",
       "evolution": "神化",
       "type": "貫通",
       "style": "バランス",
-      "race": "魔王"
+      "race": "魔王",
+      "friendship": "コピー （無） 副友情 チェイススフィア （水）",
+      "ss": "スピードがアップ＆ふれた仲間の減速率を一定期間緩和する 20ターン",
+      "rarity": 6,
+      "hp": 15147,
+      "attack": 27990,
+      "speed": 109.8,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "アンチ魔法陣"
+      ]
     },
     {
       "id": "5465",
@@ -2738,87 +2890,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "亜人"
-    },
-    {
-      "id": "5838",
-      "name": "ペテルギウス",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5837/#f5838",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "5844",
-      "name": "スバル",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5839/#f5844",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "5845",
-      "name": "リカード",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5845/#f5845",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "亜人"
-    },
-    {
-      "id": "5846",
-      "name": "ミミ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5846/#f5846",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "5848",
-      "name": "小野小町",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3659/#f5848",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔人"
-    },
-    {
-      "id": "5849",
-      "name": "新たな光明を創造せし太陽神 アポロ",
-      "attribute": "火",
-      "abilities": [
-        "超アンチ重力バリア",
-        "アンチダメージウォール",
-        "SSターン短縮"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5849.webp",
-      "source": "https://game.technophere.com/monst/char/260/",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "コスモ",
-      "friendship": "ダブルエナジーサークルL （火） 副友情 超強乱気弾 （光）",
-      "ss": "ヒットした敵の弱点をすべて出現させる 16+8ターン",
-      "rarity": 6,
-      "hp": 20201,
-      "attack": 26611,
-      "speed": 343.5,
-      "connectAbilities": [
-        "超マインスイーパーM",
-        "条件: コスモ以外が2体以上／合計ラック100以上"
-      ]
     }
   ]
 }

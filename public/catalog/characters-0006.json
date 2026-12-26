@@ -2,6 +2,30 @@
   "version": 1,
   "characters": [
     {
+      "id": "2641",
+      "name": "麗しき妖精賢王 オベロン",
+      "attribute": "闇",
+      "abilities": [
+        "アンチ魔法陣",
+        "SSターン短縮"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2641.webp",
+      "source": "https://game.technophere.com/monst/char/2639/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "妖精",
+      "friendship": "反射衝撃波6 （闇） 副友情 貫通拡散弾L2 （水）",
+      "ss": "自身のスピード＆パワーがアップ＆反撃モードになる 16ターン",
+      "rarity": 6,
+      "hp": 18971,
+      "attack": 17100,
+      "speed": 243.9,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
+    },
+    {
       "id": "2642",
       "name": "オペレーションクラブ",
       "attribute": "火",
@@ -4301,30 +4325,6 @@
       "gaugeAbilities": [
         "アンチ魔法陣",
         "ドレインS"
-      ]
-    },
-    {
-      "id": "2863",
-      "name": "サラスヴァティ",
-      "attribute": "水",
-      "abilities": [
-        "アンチウィンド",
-        "火属性耐性"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2863.webp",
-      "source": "https://game.technophere.com/monst/char/2863/",
-      "evolution": "進化前",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "神",
-      "friendship": "超強貫通拡散弾EL5 （水）",
-      "ss": "自身のスピードとパワーがアップ＆最初にふれた敵の位置に移動 12ターン",
-      "rarity": 5,
-      "hp": 14116,
-      "attack": 11949,
-      "speed": 248.53,
-      "gaugeAbilities": [
-        "アンチブロック"
       ]
     }
   ]

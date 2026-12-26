@@ -2,6 +2,84 @@
   "version": 1,
   "characters": [
     {
+      "id": "5133",
+      "name": "闇クイバタ",
+      "attribute": "闇",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5133.webp",
+      "source": "https://game.technophere.com/monst/char/5132/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "魔族",
+      "friendship": "反射クロスレーザーEL （闇）",
+      "ss": "貫通タイプになり、敵を激しく貫く 20ターン",
+      "rarity": 6,
+      "hp": 17001,
+      "attack": 16272,
+      "speed": 329.83,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
+    },
+    {
+      "id": "5135",
+      "name": "闇アマイモン",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5134/#f5135",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "魔族"
+    },
+    {
+      "id": "5137",
+      "name": "スオローン",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5136/#f5137",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "聖騎士"
+    },
+    {
+      "id": "5138",
+      "name": "トレノバ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5138/#f5138",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔人"
+    },
+    {
+      "id": "5139",
+      "name": "リッシュ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5139/#f5139",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "魔人"
+    },
+    {
+      "id": "5140",
+      "name": "アドリン",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5140/#f5140",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔人"
+    },
+    {
       "id": "5142",
       "name": "ウルミーラ",
       "attribute": "火",
@@ -4220,144 +4298,6 @@
       "hp": 13926,
       "attack": 19475,
       "speed": 199.23
-    },
-    {
-      "id": "5405",
-      "name": "仮面ライダーオーズ プトティラ コンボ",
-      "attribute": "水",
-      "abilities": [
-        "アンチダメージウォール",
-        "鉱物キラーM"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5405.webp",
-      "source": "https://game.technophere.com/monst/char/5404/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔人",
-      "friendship": "ウォールボム （無）",
-      "ss": "狙った方向に、ストレインドゥームを放つ 18ターン",
-      "rarity": 6,
-      "hp": 20492,
-      "attack": 21786,
-      "speed": 186.77,
-      "gaugeAbilities": [
-        "アンチブロック"
-      ]
-    },
-    {
-      "id": "5406",
-      "name": "オーズ",
-      "attribute": "火",
-      "abilities": [
-        "飛行",
-        "カウンターキラー（ラック）"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5406.webp",
-      "source": "https://game.technophere.com/monst/char/5404/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔人",
-      "friendship": "ダブルエナジーサークルL （火）",
-      "ss": "ふれた最初の敵にプロミネンスドロップを放ち、周囲の敵を巻き込み大ダメージ 20ターン",
-      "rarity": 6,
-      "hp": 19697,
-      "attack": 16174,
-      "speed": 281.43,
-      "gaugeAbilities": [
-        "アンチワープ",
-        "アンチ減速壁"
-      ]
-    },
-    {
-      "id": "5407",
-      "name": "仮面ライダーBLACK",
-      "attribute": "木",
-      "abilities": [
-        "アンチ魔法陣"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5407.webp",
-      "source": "https://game.technophere.com/monst/char/5407/",
-      "evolution": "進化前",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "ユニバース",
-      "friendship": "8方向レーザーM （木）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 14324,
-      "attack": 12543,
-      "speed": 311.3
-    },
-    {
-      "id": "5408",
-      "name": "ブラック",
-      "attribute": "木",
-      "abilities": [
-        "アンチ魔法陣",
-        "リジェネ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5408.webp",
-      "source": "https://game.technophere.com/monst/char/5407/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "ユニバース",
-      "friendship": "8方向レーザーEL （木）",
-      "ss": "ふれた最初の敵にリボルクラッシュで攻撃 12ターン",
-      "rarity": 6,
-      "hp": 17906,
-      "attack": 17165,
-      "speed": 298.83,
-      "gaugeAbilities": [
-        "アンチ重力バリア"
-      ]
-    },
-    {
-      "id": "5409",
-      "name": "仮面ライダージオウ",
-      "attribute": "光",
-      "abilities": [
-        "マインスイーパー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5409.webp",
-      "source": "https://game.technophere.com/monst/char/5409/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "魔王",
-      "friendship": "ラウンドフラッシュ （無）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 4,
-      "hp": 6198,
-      "attack": 9207,
-      "speed": 238.73
-    },
-    {
-      "id": "5410",
-      "name": "ジオウ",
-      "attribute": "光",
-      "abilities": [
-        "マインスイーパー",
-        "SSターンアクセル"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5410.webp",
-      "source": "https://game.technophere.com/monst/char/5409/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "魔王",
-      "friendship": "ラウンドフラッシュ （無）",
-      "ss": "ふれた最初の敵に逢魔時王必殺撃を放ち、画面上の敵を攻撃 24ターン",
-      "rarity": 5,
-      "hp": 10609,
-      "attack": 10764,
-      "speed": 246.1,
-      "gaugeAbilities": [
-        "アンチ魔法陣",
-        "SSターン短縮"
-      ]
     }
   ]
 }
