@@ -2,6 +2,51 @@
   "version": 1,
   "characters": [
     {
+      "id": "5113",
+      "name": "シーラ",
+      "attribute": "水",
+      "abilities": [
+        "マインスイーパーM",
+        "友情ブースト（ラック）"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5113.webp",
+      "source": "https://game.technophere.com/monst/char/5112/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "ドラゴン",
+      "friendship": "超強貫通ホーミング18 （水）",
+      "ss": "反射タイプになり、ふれた敵に雷メテオで追い撃ち 30ターン",
+      "rarity": 6,
+      "hp": 18482,
+      "attack": 22350,
+      "speed": 209.63,
+      "gaugeAbilities": [
+        "アンチ減速壁",
+        "SSターン短縮"
+      ]
+    },
+    {
+      "id": "5114",
+      "name": "異界の総統 デスアーク",
+      "attribute": "火",
+      "abilities": [
+        "カウンターキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5114.webp",
+      "source": "https://game.technophere.com/monst/char/5114/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "魔族",
+      "friendship": "電撃 （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15084,
+      "attack": 16038,
+      "speed": 285.63
+    },
+    {
       "id": "5115",
       "name": "火デスアーク",
       "attribute": "火",
@@ -4221,55 +4266,6 @@
       "gaugeAbilities": [
         "アンチブロック",
         "バリア付与"
-      ]
-    },
-    {
-      "id": "5377",
-      "name": "六道りんね",
-      "attribute": "光",
-      "abilities": [
-        "マインスイーパー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5377.webp",
-      "source": "https://game.technophere.com/monst/char/5377/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "衛星弾4 （光）",
-      "ss": "スピードとパワーがアップ＆アイテムが1段階成長 20ターン",
-      "rarity": 6,
-      "hp": 18238,
-      "attack": 16543,
-      "speed": 258.83,
-      "gaugeAbilities": [
-        "アンチワープ",
-        "連撃キラー"
-      ]
-    },
-    {
-      "id": "5378",
-      "name": "殺生丸",
-      "attribute": "闇",
-      "abilities": [
-        "マインスイーパー",
-        "亜人キラー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5378.webp",
-      "source": "https://game.technophere.com/monst/char/5378/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "長薙ぎ払い （闇）",
-      "ss": "貫通タイプになり、ふれた敵で爆発し、周囲の敵を巻き込み大ダメージ 24ターン",
-      "rarity": 6,
-      "hp": 17890,
-      "attack": 17685,
-      "speed": 257.1,
-      "gaugeAbilities": [
-        "アンチブロック",
-        "SSターン短縮"
       ]
     }
   ]

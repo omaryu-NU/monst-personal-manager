@@ -3069,15 +3069,49 @@
       "speed": 270.13
     },
     {
+      "id": "530",
+      "name": "カエル怪人 フロッギー",
+      "attribute": "木",
+      "abilities": [
+        "幻獣キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/530.webp",
+      "source": "https://game.technophere.com/monst/char/530/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "魔族",
+      "friendship": "クロスレーザーS （木）",
+      "ss": "ガマオイルで自身のスピードがアップ 13ターン",
+      "rarity": 4,
+      "hp": 7561,
+      "attack": 6399,
+      "speed": 260.67
+    },
+    {
       "id": "531",
       "name": "フロッギー",
       "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/530/#f531",
+      "abilities": [
+        "アンチ魔法陣",
+        "幻獣キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/531.webp",
+      "source": "https://game.technophere.com/monst/char/530/",
       "evolution": "進化",
       "type": "貫通",
       "style": "スピード",
-      "race": "魔族"
+      "race": "魔族",
+      "friendship": "超強乱気弾 （木）",
+      "ss": "メカ化の力で自身のスピード＆パワーアップ 18ターン",
+      "rarity": 5,
+      "hp": 13202,
+      "attack": 9502,
+      "speed": 288.37,
+      "gaugeAbilities": [
+        "アンチ重力バリア",
+        "アンチワープ"
+      ]
     },
     {
       "id": "533",
@@ -3618,17 +3652,6 @@
       "evolution": "神化",
       "type": "反射",
       "style": "砲撃",
-      "race": "神"
-    },
-    {
-      "id": "716",
-      "name": "クリシュナ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/714/#f716",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
       "race": "神"
     }
   ]

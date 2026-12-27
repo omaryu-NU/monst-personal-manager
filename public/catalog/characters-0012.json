@@ -2,6 +2,55 @@
   "version": 1,
   "characters": [
     {
+      "id": "5377",
+      "name": "六道りんね",
+      "attribute": "光",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5377.webp",
+      "source": "https://game.technophere.com/monst/char/5377/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "衛星弾4 （光）",
+      "ss": "スピードとパワーがアップ＆アイテムが1段階成長 20ターン",
+      "rarity": 6,
+      "hp": 18238,
+      "attack": 16543,
+      "speed": 258.83,
+      "gaugeAbilities": [
+        "アンチワープ",
+        "連撃キラー"
+      ]
+    },
+    {
+      "id": "5378",
+      "name": "殺生丸",
+      "attribute": "闇",
+      "abilities": [
+        "マインスイーパー",
+        "亜人キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5378.webp",
+      "source": "https://game.technophere.com/monst/char/5378/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "長薙ぎ払い （闇）",
+      "ss": "貫通タイプになり、ふれた敵で爆発し、周囲の敵を巻き込み大ダメージ 24ターン",
+      "rarity": 6,
+      "hp": 17890,
+      "attack": 17685,
+      "speed": 257.1,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "SSターン短縮"
+      ]
+    },
+    {
       "id": "5380",
       "name": "運命の車輪を司る女神 フォルトゥナ",
       "attribute": "火",
@@ -1672,15 +1721,75 @@
       ]
     },
     {
+      "id": "5481",
+      "name": "無下限呪術の使い手 五条悟",
+      "attribute": "闇",
+      "abilities": [
+        "マインスイーパーL",
+        "超アンチダメージウォール",
+        "状態異常レジスト"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5481.webp",
+      "source": "https://game.technophere.com/monst/char/5480/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "グロウスフィア （無） 副友情 超強爆破拡散弾 （闇）",
+      "ss": "スピードとパワーが一定期間アップし、ダメージウォール、重力バリア、ワープ、地雷、ブロックを無効化＆停止時に領域展開し、敵の攻撃ターンを増加させる 16+8ターン",
+      "rarity": 6,
+      "hp": 17458,
+      "attack": 24728,
+      "speed": 363.13,
+      "gaugeAbilities": [
+        "アンチ減速壁",
+        "ソウルスティール"
+      ]
+    },
+    {
+      "id": "5482",
+      "name": "漏瑚",
+      "attribute": "火",
+      "abilities": [
+        "アンチ減速壁"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5482.webp",
+      "source": "https://game.technophere.com/monst/char/5482/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "race": "亜人",
+      "friendship": "超強ブレス （火）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 13795,
+      "attack": 15625,
+      "speed": 171.47
+    },
+    {
       "id": "5483",
       "name": "漏瑚",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5482/#f5483",
+      "abilities": [
+        "アンチ減速壁",
+        "木属性キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5483.webp",
+      "source": "https://game.technophere.com/monst/char/5482/",
       "evolution": "進化",
       "type": "反射",
       "style": "パワー",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "超強ブレス （火）",
+      "ss": "スピードとパワーがアップ＆領域展開し、すべての敵に攻撃 24ターン",
+      "rarity": 6,
+      "hp": 19105,
+      "attack": 20268,
+      "speed": 218.27,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "SSターン短縮"
+      ]
     },
     {
       "id": "5485",
@@ -3144,50 +3253,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "十刃"
-    },
-    {
-      "id": "5772",
-      "name": "ハリベル",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5771/#f5772",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "十刃"
-    },
-    {
-      "id": "5774",
-      "name": "スターク",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5773/#f5774",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "十刃"
-    },
-    {
-      "id": "5776",
-      "name": "グリムジョー",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5775/#f5776",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "十刃"
-    },
-    {
-      "id": "5777",
-      "name": "市丸ギン",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4060/#f5777",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "死神"
     }
   ]
 }

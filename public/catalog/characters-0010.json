@@ -2,6 +2,42 @@
   "version": 1,
   "characters": [
     {
+      "id": "4589",
+      "name": "アナザーワールド",
+      "attribute": "闇",
+      "abilities": [
+        "超アンチ重力バリア",
+        "重力バリアキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4589.webp",
+      "source": "https://game.technophere.com/monst/char/199/",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超バランス",
+      "race": "神",
+      "friendship": "超強ホーミング18 （闇） 副友情 扇形拡散弾10 （闇）",
+      "ss": "パワーがアップ＆ふれた敵の攻撃ターンを遅延させる 24+4ターン",
+      "rarity": 6,
+      "hp": 21919,
+      "attack": 23181,
+      "speed": 309.63,
+      "connectAbilities": [
+        "マインスイーパーM",
+        "SSターン短縮"
+      ]
+    },
+    {
+      "id": "4595",
+      "name": "嘴平伊之助",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4594/#f4595",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
       "id": "4597",
       "name": "我妻善逸",
       "attribute": "光",
@@ -2628,51 +2664,6 @@
       "hp": 14140,
       "attack": 18007,
       "speed": 202.57
-    },
-    {
-      "id": "5113",
-      "name": "シーラ",
-      "attribute": "水",
-      "abilities": [
-        "マインスイーパーM",
-        "友情ブースト（ラック）"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5113.webp",
-      "source": "https://game.technophere.com/monst/char/5112/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "ドラゴン",
-      "friendship": "超強貫通ホーミング18 （水）",
-      "ss": "反射タイプになり、ふれた敵に雷メテオで追い撃ち 30ターン",
-      "rarity": 6,
-      "hp": 18482,
-      "attack": 22350,
-      "speed": 209.63,
-      "gaugeAbilities": [
-        "アンチ減速壁",
-        "SSターン短縮"
-      ]
-    },
-    {
-      "id": "5114",
-      "name": "異界の総統 デスアーク",
-      "attribute": "火",
-      "abilities": [
-        "カウンターキラー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5114.webp",
-      "source": "https://game.technophere.com/monst/char/5114/",
-      "evolution": "進化前",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "魔族",
-      "friendship": "電撃 （無）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 15084,
-      "attack": 16038,
-      "speed": 285.63
     }
   ]
 }

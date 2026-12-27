@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "716",
+      "name": "クリシュナ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/714/#f716",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神"
+    },
+    {
       "id": "718",
       "name": "コニー",
       "attribute": "光",
@@ -2351,17 +2362,6 @@
       "type": "貫通",
       "style": "スピード",
       "race": "サムライ"
-    },
-    {
-      "id": "1370",
-      "name": "ハクア",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1369/#f1370",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ドラゴン"
     }
   ]
 }

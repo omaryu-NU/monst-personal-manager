@@ -2,6 +2,26 @@
   "version": 1,
   "characters": [
     {
+      "id": "2851",
+      "name": "カレン・ネイヴィス",
+      "attribute": "光",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2851.webp",
+      "source": "https://game.technophere.com/monst/char/2851/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "聖騎士",
+      "friendship": "貫通ロックオン衝撃波6 （無）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 16425,
+      "attack": 17134,
+      "speed": 243.83
+    },
+    {
       "id": "2852",
       "name": "勇壮なる提督 カレン・ネイヴィス",
       "attribute": "光",
@@ -2930,15 +2950,49 @@
       ]
     },
     {
+      "id": "3007",
+      "name": "レオリオ",
+      "attribute": "水",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3007.webp",
+      "source": "https://game.technophere.com/monst/char/3007/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "全敵ロックオン衝撃波3 （水）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 9495,
+      "attack": 9339,
+      "speed": 245.43
+    },
+    {
       "id": "3008",
       "name": "レオリオ",
       "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3007/#f3008",
+      "abilities": [
+        "マインスイーパー",
+        "リジェネ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3008.webp",
+      "source": "https://game.technophere.com/monst/char/3007/",
       "evolution": "進化",
       "type": "反射",
       "style": "砲撃",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "全敵ロックオン衝撃波3 （水）",
+      "ss": "狙った方向の一番近くの敵を念の拳でふっとばす 18ターン",
+      "rarity": 5,
+      "hp": 16450,
+      "attack": 11944,
+      "speed": 287.83,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "状態異常回復"
+      ]
     },
     {
       "id": "3017",
@@ -3596,28 +3650,6 @@
       "type": "反射",
       "style": "砲撃",
       "race": "ロボット"
-    },
-    {
-      "id": "3262",
-      "name": "アーチェラ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3260/#f3262",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔人"
-    },
-    {
-      "id": "3264",
-      "name": "スタンガンナー",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3263/#f3264",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "ドラゴン"
     }
   ]
 }

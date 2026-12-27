@@ -2,6 +2,137 @@
   "version": 1,
   "characters": [
     {
+      "id": "7569",
+      "name": "アスラン",
+      "attribute": "木",
+      "abilities": [
+        "超アンチダメージウォール",
+        "超マインスイーパーM",
+        "アンチ魔法陣",
+        "SSターンアクセル"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7569.webp",
+      "source": "https://game.technophere.com/monst/char/7568/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "ロボット",
+      "friendship": "ラウンドバースト （無） 副友情 超強壁バウンド弾 （木）",
+      "ss": "スピードとパワーがアップ＆停止後に最初にふれた敵を近接格闘攻撃 12+12ターン",
+      "rarity": 6,
+      "hp": 17669,
+      "attack": 22210,
+      "speed": 379.3,
+      "gaugeAbilities": [
+        "アンチ転送壁",
+        "連撃キラーM"
+      ]
+    },
+    {
+      "id": "7571",
+      "name": "キラ＆ラクス",
+      "attribute": "光",
+      "abilities": [
+        "超アンチ重力バリア",
+        "アンチ魔法陣",
+        "超アンチ転送壁",
+        "超レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7571.webp",
+      "source": "https://game.technophere.com/monst/char/7570/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ロボット",
+      "friendship": "タッチ貫通弾 （光） 副友情 ハイリレーションカッター （光）",
+      "ss": "スピードとパワーがアップ＆停止後にすべての敵を電撃で攻撃し、斬撃で攻撃 18+8ターン",
+      "rarity": 6,
+      "hp": 17174,
+      "attack": 24981,
+      "speed": 327.07,
+      "gaugeAbilities": [
+        "アンチワープ",
+        "バイタルキラー ソウルスティールM"
+      ]
+    },
+    {
+      "id": "7573",
+      "name": "シン",
+      "attribute": "闇",
+      "abilities": [
+        "超マインスイーパーM",
+        "アンチ転送壁",
+        "全属性耐性 無属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7573.webp",
+      "source": "https://game.technophere.com/monst/char/7572/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ロボット",
+      "friendship": "ツインインボリュートスフィア （闇） 副友情 防スピアップ （無）",
+      "ss": "分身して駆け回る＆停止後に近くの敵を攻撃 16+8ターン",
+      "rarity": 6,
+      "hp": 16481,
+      "attack": 23772,
+      "speed": 360.1,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "全属性キラー SSターン短縮"
+      ]
+    },
+    {
+      "id": "7574",
+      "name": "ムウ",
+      "attribute": "光",
+      "abilities": [
+        "超マインスイーパーL",
+        "アンチ魔法陣",
+        "超レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7574.webp",
+      "source": "https://game.technophere.com/monst/char/7574/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ロボット",
+      "friendship": "超強ラウンドスパーク （光） 副友情 超強グロウスフィア （無）",
+      "ss": "スピードとパワーがアップ＆一定期間、味方をかばう 16+8ターン",
+      "rarity": 6,
+      "hp": 20894,
+      "attack": 22652,
+      "speed": 279.73,
+      "gaugeAbilities": [
+        "超アンチ減速壁",
+        "カウンターキラー"
+      ]
+    },
+    {
+      "id": "7575",
+      "name": "シュラ",
+      "attribute": "火",
+      "abilities": [
+        "アンチダメージウォール",
+        "アンチ魔法陣",
+        "レフトポジションキラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7575.webp",
+      "source": "https://game.technophere.com/monst/char/7575/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "ロボット",
+      "friendship": "超強反射増殖弾 （火）",
+      "ss": "スピードとパワーがアップ＆停止後に近くの敵をヒート剣で攻撃 17ターン",
+      "rarity": 6,
+      "hp": 18575,
+      "attack": 17578,
+      "speed": 304.33,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
       "id": "7576",
       "name": "ダニエル",
       "attribute": "水",
@@ -4026,99 +4157,6 @@
       "hp": 22346,
       "attack": 22978,
       "speed": 246.47
-    },
-    {
-      "id": "7815",
-      "name": "葵＆ハルイチ",
-      "attribute": "火",
-      "abilities": [
-        "アンチダメージウォール",
-        "アンチワープ",
-        "マインスイーパー",
-        "状態異常回復"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7815.webp",
-      "source": "https://game.technophere.com/monst/char/7815/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "白爆発EL （無）",
-      "ss": "スピードとパワーがアップ＆ふれた敵の防御力を稀に一定期間ダウン 14ターン",
-      "rarity": 6,
-      "hp": 19843,
-      "attack": 20625,
-      "speed": 256.43
-    },
-    {
-      "id": "7816",
-      "name": "カフカ＆レノ",
-      "attribute": "光",
-      "abilities": [
-        "アンチワープ",
-        "マインスイーパー",
-        "アンチ減速壁"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7816.webp",
-      "source": "https://game.technophere.com/monst/char/7816/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "超強クロスレーザーEL （光）",
-      "ss": "スピードとパワーがアップ＆停止後に近くの敵に向かって再度走り出す 18ターン",
-      "rarity": 6,
-      "hp": 17801,
-      "attack": 18044,
-      "speed": 254.67,
-      "gaugeAbilities": [
-        "魔封じ 幻竜封じ"
-      ]
-    },
-    {
-      "id": "7817",
-      "name": "ラベンダー",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5013/#f7817",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超砲撃",
-      "race": "妖精"
-    },
-    {
-      "id": "7818",
-      "name": "怪獣10号",
-      "attribute": "光",
-      "abilities": [
-        "アンチダメージウォール",
-        "超マインスイーパー",
-        "超アンチ転送壁",
-        "無属性耐性M"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7818.webp",
-      "source": "https://game.technophere.com/monst/char/7818/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "獣",
-      "friendship": "ツインインボリュートスフィア （光）",
-      "ss": "スピードとパワーがアップ＆停止後に最初にふれた敵を殴る 22ターン",
-      "rarity": 6,
-      "hp": 19099,
-      "attack": 30541,
-      "speed": 228.53
-    },
-    {
-      "id": "7819",
-      "name": "アロンズロッド",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4525/#f7819",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "聖騎士"
     }
   ]
 }

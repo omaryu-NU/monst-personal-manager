@@ -2,6 +2,30 @@
   "version": 1,
   "characters": [
     {
+      "id": "2629",
+      "name": "仙水忍",
+      "attribute": "闇",
+      "abilities": [
+        "神キラー 妖精キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2629.webp",
+      "source": "https://game.technophere.com/monst/char/2626/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "リワインドブラスター （闇）",
+      "ss": "一定期間、自身の攻撃力と防御力がアップ 24ターン",
+      "rarity": 6,
+      "hp": 19682,
+      "attack": 15069,
+      "speed": 224.73,
+      "gaugeAbilities": [
+        "アンチワープ",
+        "魔族キラー"
+      ]
+    },
+    {
       "id": "2630",
       "name": "雪菜",
       "attribute": "水",
@@ -4336,26 +4360,6 @@
       "hp": 18617,
       "attack": 18286,
       "speed": 242.27
-    },
-    {
-      "id": "2851",
-      "name": "カレン・ネイヴィス",
-      "attribute": "光",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2851.webp",
-      "source": "https://game.technophere.com/monst/char/2851/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "race": "聖騎士",
-      "friendship": "貫通ロックオン衝撃波6 （無）",
-      "ss": "自身のスピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 16425,
-      "attack": 17134,
-      "speed": 243.83
     }
   ]
 }

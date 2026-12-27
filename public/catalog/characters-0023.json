@@ -2,6 +2,61 @@
   "version": 1,
   "characters": [
     {
+      "id": "9072",
+      "name": "ルビカンテ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/9072/#f9072",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔人"
+    },
+    {
+      "id": "9074",
+      "name": "めぐみん",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/9073/#f9074",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "9076",
+      "name": "アクア",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/9075/#f9076",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "神"
+    },
+    {
+      "id": "9078",
+      "name": "カズマ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/9077/#f9078",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "9080",
+      "name": "ダクネス",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/9079/#f9080",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
       "id": "9082",
       "name": "ウィズ",
       "attribute": "闇",
@@ -1905,12 +1960,28 @@
       "id": "9310",
       "name": "五条悟",
       "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5480/#f9310",
+      "abilities": [
+        "超アンチダメージウォール",
+        "マインスイーパーEL",
+        "アンチ減速床",
+        "全属性キラー 状態異常レジスト ロングスピードモード"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9310.webp",
+      "source": "https://game.technophere.com/monst/char/5480/",
       "evolution": "真獣神化",
       "type": "貫通",
       "style": "超バランス",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "超強グロウスフィア （無） 副友情 爆絶貫通拡散弾EL3 （闇）",
+      "ss": "一定期間、スピードとパワーがアップし、ダメージウォール/重力バリア/ワープ/地雷/ブロックを無効化＆停止後に領域展開し、敵の攻撃ターンを増加/防御力を一定期間ダウン＆近くの敵に向かって再度走り出す 16+8ターン",
+      "rarity": 6,
+      "hp": 19299,
+      "attack": 26308,
+      "speed": 373.17,
+      "gaugeAbilities": [
+        "アンチ減速壁",
+        "ソウルスティールL"
+      ]
     },
     {
       "id": "9311",
@@ -2403,70 +2474,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "妖精"
-    },
-    {
-      "id": "9363",
-      "name": "佐宗リザ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/9362/#f9363",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "神"
-    },
-    {
-      "id": "9366",
-      "name": "チルサマーナ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/9364/#f9366",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "9368",
-      "name": "ダルマツリン",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/9367/#f9368",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "ロボット"
-    },
-    {
-      "id": "9369",
-      "name": "ペリー",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3059/#f9369",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "9370",
-      "name": "麗夏映夢",
-      "attribute": "光",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9370.webp",
-      "source": "https://game.technophere.com/monst/char/9370/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "race": "幻妖",
-      "friendship": "SS短縮弾 （無）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 15463,
-      "attack": 21844,
-      "speed": 299.93
     }
   ]
 }
