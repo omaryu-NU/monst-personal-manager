@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "2854",
+      "name": "キャリック",
+      "attribute": "闇",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2854.webp",
+      "source": "https://game.technophere.com/monst/char/2854/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "超強反射拡散弾EL3 （闇）",
+      "ss": "狙った方向に、波動砲を放つ 18ターン",
+      "rarity": 5,
+      "hp": 16731,
+      "attack": 14133,
+      "speed": 244.6
+    },
+    {
+      "id": "2855",
+      "name": "キャリック",
+      "attribute": "闇",
+      "abilities": [
+        "アンチ減速壁",
+        "魔族キラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2855.webp",
+      "source": "https://game.technophere.com/monst/char/2854/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "超強反射拡散弾EL3 （闇）",
+      "ss": "狙った方向にレーザーを放ち、ホーミング弾で追い討ち 21ターン",
+      "rarity": 6,
+      "hp": 18124,
+      "attack": 13639,
+      "speed": 258.43,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
+    },
+    {
       "id": "2856",
       "name": "デーヴァダッタ",
       "attribute": "光",
@@ -2711,15 +2755,44 @@
       "speed": 282.47
     },
     {
+      "id": "3000",
+      "name": "ロゼ准尉",
+      "attribute": "闇",
+      "abilities": [
+        "弱点キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3000.webp",
+      "source": "https://game.technophere.com/monst/char/3000/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "斬撃 （無）",
+      "ss": "ふれた最初の敵を乱打し、ふっとばす 13ターン",
+      "rarity": 5,
+      "hp": 13242,
+      "attack": 13363,
+      "speed": 330.2
+    },
+    {
       "id": "3001",
       "name": "ロゼ",
       "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3000/#f3001",
+      "abilities": [
+        "弱点キラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3001.webp",
+      "source": "https://game.technophere.com/monst/char/3000/",
       "evolution": "進化",
       "type": "反射",
       "style": "砲撃",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "斬撃 （無）",
+      "ss": "ふれた最初の敵を乱打し、ふっとばす 13ターン",
+      "rarity": 6,
+      "hp": 16172,
+      "attack": 17314,
+      "speed": 298.13
     },
     {
       "id": "3006",
@@ -3500,39 +3573,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "サムライ"
-    },
-    {
-      "id": "3277",
-      "name": "法海",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3276/#f3277",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "3279",
-      "name": "お花見オラゴン",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3278/#f3279",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "ドラゴン"
-    },
-    {
-      "id": "3285",
-      "name": "アマイモン",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3283/#f3285",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "魔族"
     }
   ]
 }

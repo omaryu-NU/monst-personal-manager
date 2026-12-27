@@ -2,6 +2,40 @@
   "version": 1,
   "characters": [
     {
+      "id": "721",
+      "name": "炎輝神 アグナムート",
+      "attribute": "火",
+      "abilities": [
+        "ロボットキラーM 魔族キラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/721.webp",
+      "source": "https://game.technophere.com/monst/char/191/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "神",
+      "friendship": "白爆発L （無） 副友情 ホーミング12 （光）",
+      "ss": "触れた敵に、炎の流星群で強力な追撃 30ターン",
+      "rarity": 6,
+      "hp": 20583,
+      "attack": 22273,
+      "speed": 213.3,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
+    },
+    {
+      "id": "723",
+      "name": "アフロディーテ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/722/#f723",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "神"
+    },
+    {
       "id": "731",
       "name": "ヘルメス",
       "attribute": "光",
@@ -2328,28 +2362,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "ロボット"
-    },
-    {
-      "id": "1377",
-      "name": "PCG3",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1375/#f1377",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔王"
-    },
-    {
-      "id": "1379",
-      "name": "スイハンジャー",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1378/#f1379",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "聖騎士"
     }
   ]
 }

@@ -2924,26 +2924,86 @@
       "speed": 376.27
     },
     {
+      "id": "523",
+      "name": "黒瀬ゆずる",
+      "attribute": "闇",
+      "abilities": [
+        "飛行",
+        "ビットンブレイカー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/523.webp",
+      "source": "https://game.technophere.com/monst/char/523/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "聖騎士",
+      "friendship": "クロスレーザーS （闇）",
+      "ss": "美しき闇の力で自身のスピードがアップ 13ターン",
+      "rarity": 4,
+      "hp": 8768,
+      "attack": 7261,
+      "speed": 237.33
+    },
+    {
       "id": "524",
       "name": "黒瀬ゆずる",
       "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/523/#f524",
+      "abilities": [
+        "飛行",
+        "ビットンブレイカー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/524.webp",
+      "source": "https://game.technophere.com/monst/char/523/",
       "evolution": "進化",
       "type": "貫通",
       "style": "バランス",
-      "race": "聖騎士"
+      "race": "聖騎士",
+      "friendship": "全敵ロックオン衝撃波3 （闇）",
+      "ss": "華麗な闇の力で自身のスピード＆パワーアップ 18ターン",
+      "rarity": 5,
+      "hp": 15345,
+      "attack": 12707,
+      "speed": 277.3
+    },
+    {
+      "id": "525",
+      "name": "カニ怪人 クラブロン",
+      "attribute": "火",
+      "abilities": [
+        "魔族キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/525.webp",
+      "source": "https://game.technophere.com/monst/char/525/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔族",
+      "friendship": "拡散弾L2 （火）",
+      "ss": "カニの泡で自身がパワーアップ 13ターン",
+      "rarity": 4,
+      "hp": 7529,
+      "attack": 12835,
+      "speed": 150.8
     },
     {
       "id": "526",
       "name": "クラブロン",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/525/#f526",
+      "abilities": [
+        "魔族キラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/526.webp",
+      "source": "https://game.technophere.com/monst/char/525/",
       "evolution": "進化",
       "type": "反射",
       "style": "パワー",
-      "race": "魔族"
+      "race": "魔族",
+      "friendship": "オールレンジバレット （火）",
+      "ss": "ふれた仲間のパワーを、一定期間アップ 20ターン",
+      "rarity": 5,
+      "hp": 12897,
+      "attack": 18992,
+      "speed": 144.37
     },
     {
       "id": "529",
@@ -3540,40 +3600,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "LINE"
-    },
-    {
-      "id": "721",
-      "name": "炎輝神 アグナムート",
-      "attribute": "火",
-      "abilities": [
-        "ロボットキラーM 魔族キラーM"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/721.webp",
-      "source": "https://game.technophere.com/monst/char/191/",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "神",
-      "friendship": "白爆発L （無） 副友情 ホーミング12 （光）",
-      "ss": "触れた敵に、炎の流星群で強力な追撃 30ターン",
-      "rarity": 6,
-      "hp": 20583,
-      "attack": 22273,
-      "speed": 213.3,
-      "gaugeAbilities": [
-        "アンチダメージウォール"
-      ]
-    },
-    {
-      "id": "723",
-      "name": "アフロディーテ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/722/#f723",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "神"
     }
   ]
 }

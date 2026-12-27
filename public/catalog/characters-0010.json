@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "4609",
+      "name": "累",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4608/#f4609",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "魔族"
+    },
+    {
+      "id": "4612",
+      "name": "竈門禰豆子",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4610/#f4612",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔族"
+    },
+    {
+      "id": "4615",
+      "name": "ミュスカ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4614/#f4615",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "獣"
+    },
+    {
       "id": "4617",
       "name": "エリュシオン",
       "attribute": "光",
@@ -2697,71 +2730,6 @@
         "魔法陣ブースト",
         "ダッシュ"
       ]
-    },
-    {
-      "id": "5120",
-      "name": "イクシャーベ",
-      "attribute": "水",
-      "abilities": [
-        "マインスイーパー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5120.webp",
-      "source": "https://game.technophere.com/monst/char/5120/",
-      "evolution": "進化前",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "獣",
-      "friendship": "追従型貫通弾 （水）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 17697,
-      "attack": 10483,
-      "speed": 252.3
-    },
-    {
-      "id": "5121",
-      "name": "イクシャーベ",
-      "attribute": "水",
-      "abilities": [
-        "マインスイーパー",
-        "レーザーストップ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5121.webp",
-      "source": "https://game.technophere.com/monst/char/5120/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "獣",
-      "friendship": "追従型貫通弾 （水）",
-      "ss": "スピードとパワーが一定期間アップ 20ターン",
-      "rarity": 6,
-      "hp": 18316,
-      "attack": 16794,
-      "speed": 327.5,
-      "gaugeAbilities": [
-        "アンチ魔法陣",
-        "SSターン短縮"
-      ]
-    },
-    {
-      "id": "5122",
-      "name": "異界の悪魔女王 アスタロト",
-      "attribute": "木",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5122.webp",
-      "source": "https://game.technophere.com/monst/char/5122/",
-      "evolution": "進化前",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "魔族",
-      "friendship": "トライブパルス （無）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 16579,
-      "attack": 16132,
-      "speed": 265.1
     }
   ]
 }

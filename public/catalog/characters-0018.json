@@ -2,6 +2,85 @@
   "version": 1,
   "characters": [
     {
+      "id": "7583",
+      "name": "宝蔵院胤栄",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4572/#f7583",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "7584",
+      "name": "アウラ",
+      "attribute": "木",
+      "abilities": [
+        "アンチワープ",
+        "超マインスイーパー",
+        "バイタルキラー スピードモード"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7584.webp",
+      "source": "https://game.technophere.com/monst/char/7584/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "ロボット",
+      "friendship": "十字爆撃 （無）",
+      "ss": "スピードとパワーがアップ＆停止後にすべての敵をレクイエムで攻撃 16ターン",
+      "rarity": 6,
+      "hp": 19241,
+      "attack": 17862,
+      "speed": 237.97,
+      "gaugeAbilities": [
+        "超アンチ減速壁"
+      ]
+    },
+    {
+      "id": "7585",
+      "name": "ナッポリータ",
+      "attribute": "火",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7585.webp",
+      "source": "https://game.technophere.com/monst/char/7585/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "トライアングルボム （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 18504,
+      "attack": 19106,
+      "speed": 313.4
+    },
+    {
+      "id": "7586",
+      "name": "ナッポリータ",
+      "attribute": "火",
+      "abilities": [
+        "アンチ重力バリア（ラック）",
+        "アンチワープ",
+        "アンチブロック",
+        "友情コンボ×2"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7586.webp",
+      "source": "https://game.technophere.com/monst/char/7585/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "トライアングルボム （無）",
+      "ss": "スピードがアップ＆停止後にふれた敵の数に応じて防御力を一定期間ダウンさせる防御ダウンブラストで追い討ち 16ターン",
+      "rarity": 6,
+      "hp": 19352,
+      "attack": 20451,
+      "speed": 300.13
+    },
+    {
       "id": "7588",
       "name": "ユビレギリ",
       "attribute": "光",
@@ -3911,12 +3990,27 @@
       "id": "7824",
       "name": "マムル",
       "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7823/#f7824",
+      "abilities": [
+        "超アンチ重力バリア",
+        "アンチダメージウォール",
+        "マインスイーパー",
+        "超レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7824.webp",
+      "source": "https://game.technophere.com/monst/char/7823/",
       "evolution": "獣神化",
       "type": "貫通",
       "style": "スピード",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "攻スピアップ （無） 副友情 爆絶爆発 （無）",
+      "ss": "ふれた敵の弱点倍率を一定期間アップさせる 8+8ターン",
+      "rarity": 6,
+      "hp": 17910,
+      "attack": 20361,
+      "speed": 423.77,
+      "gaugeAbilities": [
+        "アップポジションキラーM 飛行付与"
+      ]
     },
     {
       "id": "7826",
@@ -3960,50 +4054,6 @@
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "魔人"
-    },
-    {
-      "id": "7835",
-      "name": "カジキラス",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7834/#f7835",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "ユニバース"
-    },
-    {
-      "id": "7837",
-      "name": "みかしば",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7836/#f7837",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "7838",
-      "name": "鄧艾",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4622/#f7838",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超パワー",
-      "race": "サムライ"
-    },
-    {
-      "id": "7840",
-      "name": "ネクタル",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7839/#f7840",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
       "race": "魔人"
     }
   ]

@@ -2,6 +2,52 @@
   "version": 1,
   "characters": [
     {
+      "id": "2633",
+      "name": "パック",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2633.webp",
+      "source": "https://game.technophere.com/monst/char/2633/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "race": "妖精",
+      "friendship": "十字レーザーM （水）",
+      "ss": "ふれた敵のレーザーバリアを3ターン消滅させる 8ターン",
+      "rarity": 5,
+      "hp": 14585,
+      "attack": 13399,
+      "speed": 391.43,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "2634",
+      "name": "妖精斥候 パック",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2634.webp",
+      "source": "https://game.technophere.com/monst/char/2633/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "妖精",
+      "friendship": "十字レーザーEL （水）",
+      "ss": "ふれた敵のレーザーバリアを3ターン消滅させる 8ターン",
+      "rarity": 6,
+      "hp": 18924,
+      "attack": 18270,
+      "speed": 398.87,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
       "id": "2635",
       "name": "いたずら妖精 パック",
       "attribute": "水",
@@ -4309,50 +4355,6 @@
       "gaugeAbilities": [
         "アンチブロック",
         "聖騎士キラー"
-      ]
-    },
-    {
-      "id": "2854",
-      "name": "キャリック",
-      "attribute": "闇",
-      "abilities": [
-        "アンチワープ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2854.webp",
-      "source": "https://game.technophere.com/monst/char/2854/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "超強反射拡散弾EL3 （闇）",
-      "ss": "狙った方向に、波動砲を放つ 18ターン",
-      "rarity": 5,
-      "hp": 16731,
-      "attack": 14133,
-      "speed": 244.6
-    },
-    {
-      "id": "2855",
-      "name": "キャリック",
-      "attribute": "闇",
-      "abilities": [
-        "アンチ減速壁",
-        "魔族キラーM"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2855.webp",
-      "source": "https://game.technophere.com/monst/char/2854/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "超強反射拡散弾EL3 （闇）",
-      "ss": "狙った方向にレーザーを放ち、ホーミング弾で追い討ち 21ターン",
-      "rarity": 6,
-      "hp": 18124,
-      "attack": 13639,
-      "speed": 258.43,
-      "gaugeAbilities": [
-        "アンチワープ"
       ]
     }
   ]

@@ -2,6 +2,28 @@
   "version": 1,
   "characters": [
     {
+      "id": "1996",
+      "name": "ダヴィンチX",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1995/#f1996",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "ユニバース"
+    },
+    {
+      "id": "1998",
+      "name": "鉄扇公主X",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1997/#f1998",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "魔人"
+    },
+    {
       "id": "2000",
       "name": "一寸法師X",
       "attribute": "闇",
@@ -2571,52 +2593,6 @@
       "speed": 242.67,
       "gaugeAbilities": [
         "アンチダメージウォール"
-      ]
-    },
-    {
-      "id": "2633",
-      "name": "パック",
-      "attribute": "水",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2633.webp",
-      "source": "https://game.technophere.com/monst/char/2633/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "スピード",
-      "race": "妖精",
-      "friendship": "十字レーザーM （水）",
-      "ss": "ふれた敵のレーザーバリアを3ターン消滅させる 8ターン",
-      "rarity": 5,
-      "hp": 14585,
-      "attack": 13399,
-      "speed": 391.43,
-      "gaugeAbilities": [
-        "アンチブロック"
-      ]
-    },
-    {
-      "id": "2634",
-      "name": "妖精斥候 パック",
-      "attribute": "水",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2634.webp",
-      "source": "https://game.technophere.com/monst/char/2633/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "妖精",
-      "friendship": "十字レーザーEL （水）",
-      "ss": "ふれた敵のレーザーバリアを3ターン消滅させる 8ターン",
-      "rarity": 6,
-      "hp": 18924,
-      "attack": 18270,
-      "speed": 398.87,
-      "gaugeAbilities": [
-        "アンチブロック"
       ]
     }
   ]

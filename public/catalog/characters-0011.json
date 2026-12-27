@@ -2,6 +2,71 @@
   "version": 1,
   "characters": [
     {
+      "id": "5120",
+      "name": "イクシャーベ",
+      "attribute": "水",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5120.webp",
+      "source": "https://game.technophere.com/monst/char/5120/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "獣",
+      "friendship": "追従型貫通弾 （水）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 17697,
+      "attack": 10483,
+      "speed": 252.3
+    },
+    {
+      "id": "5121",
+      "name": "イクシャーベ",
+      "attribute": "水",
+      "abilities": [
+        "マインスイーパー",
+        "レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5121.webp",
+      "source": "https://game.technophere.com/monst/char/5120/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "獣",
+      "friendship": "追従型貫通弾 （水）",
+      "ss": "スピードとパワーが一定期間アップ 20ターン",
+      "rarity": 6,
+      "hp": 18316,
+      "attack": 16794,
+      "speed": 327.5,
+      "gaugeAbilities": [
+        "アンチ魔法陣",
+        "SSターン短縮"
+      ]
+    },
+    {
+      "id": "5122",
+      "name": "異界の悪魔女王 アスタロト",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5122.webp",
+      "source": "https://game.technophere.com/monst/char/5122/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "魔族",
+      "friendship": "トライブパルス （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 16579,
+      "attack": 16132,
+      "speed": 265.1
+    },
+    {
       "id": "5123",
       "name": "木アスタロト",
       "attribute": "木",
@@ -4213,80 +4278,6 @@
       "hp": 17299,
       "attack": 24077,
       "speed": 446.93
-    },
-    {
-      "id": "5388",
-      "name": "新しき感性に目覚めし巨匠 モネ",
-      "attribute": "光",
-      "abilities": [
-        "超マインスイーパー",
-        "アンチワープ",
-        "レーザーバリアキラーL"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5388.webp",
-      "source": "https://game.technophere.com/monst/char/2953/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "亜人",
-      "friendship": "超絶全属性ホーミング15 （全） 副友情 超強全属性エナジーサークル （全）",
-      "ss": "ふれた敵の攻撃アップ、防御アップ、反撃モード、怒りを打ち消す 8+12ターン",
-      "rarity": 6,
-      "hp": 19271,
-      "attack": 24246,
-      "speed": 453.73
-    },
-    {
-      "id": "5389",
-      "name": "魂を連れ去りし魔笛奏者 ハーメルン",
-      "attribute": "闇",
-      "abilities": [
-        "マインスイーパー",
-        "超アンチウィンド"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5389.webp",
-      "source": "https://game.technophere.com/monst/char/469/",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超砲撃",
-      "race": "亜人",
-      "friendship": "全敵ロックオンレーザーEL （闇） 副友情 超絶爆発 （無）",
-      "ss": "スピードとパワーがアップ＆ふれた敵の重力バリアを一定期間消滅させる 8+8ターン",
-      "rarity": 6,
-      "hp": 22251,
-      "attack": 20981,
-      "speed": 295.07,
-      "gaugeAbilities": [
-        "状態異常回復"
-      ],
-      "connectAbilities": [
-        "アンチ重力バリア",
-        "条件: 亜人以外が2体以上"
-      ]
-    },
-    {
-      "id": "5391",
-      "name": "世界を描き消す者 イグノー",
-      "attribute": "光",
-      "abilities": [
-        "アンチ減速壁",
-        "状態異常回復 ゲージ倍率保持"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5391.webp",
-      "source": "https://game.technophere.com/monst/char/5390/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "幻妖",
-      "friendship": "超強ソリッドバレット （光） 副友情 超強攻撃ダウンブラスト （無）",
-      "ss": "スピードとパワーがアップ＆ふれた敵の防御力を一定ターンダウン 12+8ターン",
-      "rarity": 6,
-      "hp": 18816,
-      "attack": 14760,
-      "speed": 259.87,
-      "gaugeAbilities": [
-        "アンチブロック"
-      ]
     }
   ]
 }

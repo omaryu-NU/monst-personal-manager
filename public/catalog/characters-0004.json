@@ -2,6 +2,28 @@
   "version": 1,
   "characters": [
     {
+      "id": "1377",
+      "name": "PCG3",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1375/#f1377",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔王"
+    },
+    {
+      "id": "1379",
+      "name": "スイハンジャー",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1378/#f1379",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "聖騎士"
+    },
+    {
       "id": "1382",
       "name": "サテライト",
       "attribute": "闇",
@@ -2372,28 +2394,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "神"
-    },
-    {
-      "id": "1996",
-      "name": "ダヴィンチX",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1995/#f1996",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "ユニバース"
-    },
-    {
-      "id": "1998",
-      "name": "鉄扇公主X",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1997/#f1998",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "魔人"
     }
   ]
 }

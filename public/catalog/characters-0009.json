@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "3982",
+      "name": "トウマリー",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3981/#f3982",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "聖域の狩人"
+    },
+    {
+      "id": "3984",
+      "name": "ルウイン",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3983/#f3984",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "聖域の狩人"
+    },
+    {
+      "id": "3986",
+      "name": "ロッコウ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3985/#f3986",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "聖域の狩人"
+    },
+    {
       "id": "3988",
       "name": "タオダオ",
       "attribute": "闇",
@@ -2381,39 +2414,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "魔族"
-    },
-    {
-      "id": "4609",
-      "name": "累",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4608/#f4609",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "魔族"
-    },
-    {
-      "id": "4612",
-      "name": "竈門禰豆子",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4610/#f4612",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "4615",
-      "name": "ミュスカ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4614/#f4615",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "獣"
     }
   ]
 }

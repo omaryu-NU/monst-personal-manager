@@ -2,6 +2,80 @@
   "version": 1,
   "characters": [
     {
+      "id": "5388",
+      "name": "新しき感性に目覚めし巨匠 モネ",
+      "attribute": "光",
+      "abilities": [
+        "超マインスイーパー",
+        "アンチワープ",
+        "レーザーバリアキラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5388.webp",
+      "source": "https://game.technophere.com/monst/char/2953/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "超絶全属性ホーミング15 （全） 副友情 超強全属性エナジーサークル （全）",
+      "ss": "ふれた敵の攻撃アップ、防御アップ、反撃モード、怒りを打ち消す 8+12ターン",
+      "rarity": 6,
+      "hp": 19271,
+      "attack": 24246,
+      "speed": 453.73
+    },
+    {
+      "id": "5389",
+      "name": "魂を連れ去りし魔笛奏者 ハーメルン",
+      "attribute": "闇",
+      "abilities": [
+        "マインスイーパー",
+        "超アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5389.webp",
+      "source": "https://game.technophere.com/monst/char/469/",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超砲撃",
+      "race": "亜人",
+      "friendship": "全敵ロックオンレーザーEL （闇） 副友情 超絶爆発 （無）",
+      "ss": "スピードとパワーがアップ＆ふれた敵の重力バリアを一定期間消滅させる 8+8ターン",
+      "rarity": 6,
+      "hp": 22251,
+      "attack": 20981,
+      "speed": 295.07,
+      "gaugeAbilities": [
+        "状態異常回復"
+      ],
+      "connectAbilities": [
+        "アンチ重力バリア",
+        "条件: 亜人以外が2体以上"
+      ]
+    },
+    {
+      "id": "5391",
+      "name": "世界を描き消す者 イグノー",
+      "attribute": "光",
+      "abilities": [
+        "アンチ減速壁",
+        "状態異常回復 ゲージ倍率保持"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5391.webp",
+      "source": "https://game.technophere.com/monst/char/5390/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "幻妖",
+      "friendship": "超強ソリッドバレット （光） 副友情 超強攻撃ダウンブラスト （無）",
+      "ss": "スピードとパワーがアップ＆ふれた敵の防御力を一定ターンダウン 12+8ターン",
+      "rarity": 6,
+      "hp": 18816,
+      "attack": 14760,
+      "speed": 259.87,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
       "id": "5393",
       "name": "電王",
       "attribute": "火",
@@ -1409,15 +1483,49 @@
       ]
     },
     {
+      "id": "5476",
+      "name": "釘崎野薔薇",
+      "attribute": "木",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5476.webp",
+      "source": "https://game.technophere.com/monst/char/5476/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "クロススティンガー （木）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 10596,
+      "attack": 12224,
+      "speed": 218.9
+    },
+    {
       "id": "5477",
       "name": "釘崎野薔薇",
       "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5476/#f5477",
+      "abilities": [
+        "超マインスイーパーM",
+        "超アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5477.webp",
+      "source": "https://game.technophere.com/monst/char/5476/",
       "evolution": "進化",
       "type": "貫通",
       "style": "砲撃",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "クロススティンガー （木）",
+      "ss": "スピードとパワーがアップ＆最初にふれた敵に「共鳴り」で攻撃し、敵の防御力を一定ターンダウン 16ターン",
+      "rarity": 5,
+      "hp": 15654,
+      "attack": 14143,
+      "speed": 286.73,
+      "gaugeAbilities": [
+        "アンチ減速壁",
+        "底力M"
+      ]
     },
     {
       "id": "5483",
@@ -3027,50 +3135,6 @@
       "type": "貫通",
       "style": "砲撃",
       "race": "獣"
-    },
-    {
-      "id": "5795",
-      "name": "ワラビッカ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5794/#f5795",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "獣"
-    },
-    {
-      "id": "5798",
-      "name": "ヌビルベックス",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5796/#f5798",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "魔族"
-    },
-    {
-      "id": "5800",
-      "name": "ダウト",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5799/#f5800",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "幻妖"
-    },
-    {
-      "id": "5803",
-      "name": "エーテル",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5802/#f5803",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ユニバース"
     }
   ]
 }

@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "3277",
+      "name": "法海",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3276/#f3277",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
+      "id": "3279",
+      "name": "お花見オラゴン",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3278/#f3279",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "ドラゴン"
+    },
+    {
+      "id": "3285",
+      "name": "アマイモン",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3283/#f3285",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "魔族"
+    },
+    {
       "id": "3287",
       "name": "ダンタリオン",
       "attribute": "水",
@@ -2320,39 +2353,6 @@
       "type": "貫通",
       "style": "スピード",
       "race": "神獣"
-    },
-    {
-      "id": "3982",
-      "name": "トウマリー",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3981/#f3982",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "聖域の狩人"
-    },
-    {
-      "id": "3984",
-      "name": "ルウイン",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3983/#f3984",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "聖域の狩人"
-    },
-    {
-      "id": "3986",
-      "name": "ロッコウ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3985/#f3986",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "聖域の狩人"
     }
   ]
 }
