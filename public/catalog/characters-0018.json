@@ -2,6 +2,178 @@
   "version": 1,
   "characters": [
     {
+      "id": "7576",
+      "name": "ダニエル",
+      "attribute": "水",
+      "abilities": [
+        "アンチダメージウォール",
+        "レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7576.webp",
+      "source": "https://game.technophere.com/monst/char/7576/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "ロボット",
+      "friendship": "超強ヨーヨー弾 （水）",
+      "ss": "スピードとパワーがアップし、敵にふれる毎に剣で攻撃 12ターン",
+      "rarity": 6,
+      "hp": 18440,
+      "attack": 17988,
+      "speed": 252,
+      "gaugeAbilities": [
+        "アンチ重力バリア",
+        "アンチ減速壁",
+        "SSターン短縮"
+      ]
+    },
+    {
+      "id": "7577",
+      "name": "グリフィン",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア",
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7577.webp",
+      "source": "https://game.technophere.com/monst/char/7577/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "ロボット",
+      "friendship": "インボリュートスフィア （木）",
+      "ss": "ふれた最初の敵を剣で攻撃 16ターン",
+      "rarity": 6,
+      "hp": 17685,
+      "attack": 17455,
+      "speed": 310.33,
+      "gaugeAbilities": [
+        "アンチ転送壁",
+        "底力"
+      ]
+    },
+    {
+      "id": "7578",
+      "name": "リデラード",
+      "attribute": "光",
+      "abilities": [
+        "アンチワープ",
+        "マインスイーパーM",
+        "アンチウィンド",
+        "シールドブレイカー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7578.webp",
+      "source": "https://game.technophere.com/monst/char/7578/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "ロボット",
+      "friendship": "鋭角3方向追従型貫通弾 （光）",
+      "ss": "スピードとパワーがアップ＆停止後に一番遠くにいる敵にビームライフルを放つ 18ターン",
+      "rarity": 5,
+      "hp": 13583,
+      "attack": 13485,
+      "speed": 245.7
+    },
+    {
+      "id": "7579",
+      "name": "オルフェ",
+      "attribute": "光",
+      "abilities": [
+        "超アンチ重力バリア",
+        "アンチダメージウォール",
+        "アンチブロック"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7579.webp",
+      "source": "https://game.technophere.com/monst/char/7579/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ロボット",
+      "friendship": "ユナイトブリッツ （無）",
+      "ss": "スピードとパワーがアップ＆敵にふれる毎にドラグーンで攻撃 21ターン",
+      "rarity": 6,
+      "hp": 20029,
+      "attack": 18762,
+      "speed": 271.97,
+      "gaugeAbilities": [
+        "ライトポジションキラー 状態異常底力"
+      ]
+    },
+    {
+      "id": "7580",
+      "name": "リュー",
+      "attribute": "闇",
+      "abilities": [
+        "アンチ重力バリア",
+        "アンチブロック",
+        "状態異常回復"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7580.webp",
+      "source": "https://game.technophere.com/monst/char/7580/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "ロボット",
+      "friendship": "超強ウォールムービングバレット （闇）",
+      "ss": "スピードとパワーがアップ＆停止後に周囲の敵に3発のビームライフルを放つ 18ターン",
+      "rarity": 5,
+      "hp": 14545,
+      "attack": 11324,
+      "speed": 252.93,
+      "gaugeAbilities": [
+        "アンチ転送壁"
+      ]
+    },
+    {
+      "id": "7581",
+      "name": "ディアッカ",
+      "attribute": "木",
+      "abilities": [
+        "アンチダメージウォール",
+        "アンチ転送壁"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7581.webp",
+      "source": "https://game.technophere.com/monst/char/7581/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ロボット",
+      "friendship": "超強ワンウェイレーザーEL （木）",
+      "ss": "スピードとパワーがアップ＆停止後に最初にふれた敵をミーティアで攻撃 16ターン",
+      "rarity": 6,
+      "hp": 18062,
+      "attack": 17547,
+      "speed": 272.77,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "7582",
+      "name": "イザーク",
+      "attribute": "闇",
+      "abilities": [
+        "アンチダメージウォール",
+        "アンチ転送壁"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7582.webp",
+      "source": "https://game.technophere.com/monst/char/7582/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "ロボット",
+      "friendship": "貫通ターゲットロックオン衝撃波4 （闇）",
+      "ss": "スピードとパワーがアップ＆停止後に最初にふれた敵をミーティアで攻撃 16ターン",
+      "rarity": 6,
+      "hp": 17909,
+      "attack": 17915,
+      "speed": 279.1,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
       "id": "7583",
       "name": "宝蔵院胤栄",
       "attribute": "木",
@@ -3947,114 +4119,6 @@
       "type": "貫通",
       "style": "超バランス",
       "race": "聖騎士"
-    },
-    {
-      "id": "7820",
-      "name": "トール",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1566/#f7820",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "神"
-    },
-    {
-      "id": "7822",
-      "name": "コルロ",
-      "attribute": "光",
-      "abilities": [
-        "超アンチ重力バリア",
-        "アンチダメージウォール",
-        "超マインスイーパー",
-        "ゲージ倍率保持"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7822.webp",
-      "source": "https://game.technophere.com/monst/char/7821/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "幻妖",
-      "friendship": "超強ウォールボム （無） 副友情 SS短縮拡大爆破弾 （無）",
-      "ss": "スピードとパワーがアップ＆ふれた味方にガイドを付与する 12+8ターン",
-      "rarity": 6,
-      "hp": 20748,
-      "attack": 15156,
-      "speed": 254.47,
-      "gaugeAbilities": [
-        "アンチブロック",
-        "ソウルスティール"
-      ]
-    },
-    {
-      "id": "7824",
-      "name": "マムル",
-      "attribute": "水",
-      "abilities": [
-        "超アンチ重力バリア",
-        "アンチダメージウォール",
-        "マインスイーパー",
-        "超レーザーストップ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7824.webp",
-      "source": "https://game.technophere.com/monst/char/7823/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "亜人",
-      "friendship": "攻スピアップ （無） 副友情 爆絶爆発 （無）",
-      "ss": "ふれた敵の弱点倍率を一定期間アップさせる 8+8ターン",
-      "rarity": 6,
-      "hp": 17910,
-      "attack": 20361,
-      "speed": 423.77,
-      "gaugeAbilities": [
-        "アップポジションキラーM 飛行付与"
-      ]
-    },
-    {
-      "id": "7826",
-      "name": "ラクリィ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7825/#f7826",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "7828",
-      "name": "むーすたん",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7827/#f7828",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "獣"
-    },
-    {
-      "id": "7831",
-      "name": "スペラール",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7829/#f7831",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "ユニバース"
-    },
-    {
-      "id": "7833",
-      "name": "ボルカノザーラ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7832/#f7833",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔人"
     }
   ]
 }

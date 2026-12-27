@@ -3006,15 +3006,67 @@
       "speed": 144.37
     },
     {
+      "id": "527",
+      "name": "クィーンバタフライ",
+      "attribute": "水",
+      "abilities": [
+        "飛行",
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/527.webp",
+      "source": "https://game.technophere.com/monst/char/527/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔族",
+      "friendship": "クロスレーザーM （水）",
+      "ss": "水毒蝶の鱗粉で自身のスピード＆パワーアップ 18ターン",
+      "rarity": 5,
+      "hp": 14565,
+      "attack": 18488,
+      "speed": 313.8
+    },
+    {
+      "id": "528",
+      "name": "女帝クィーンバタフライ",
+      "attribute": "水",
+      "abilities": [
+        "飛行",
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/528.webp",
+      "source": "https://game.technophere.com/monst/char/527/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔族",
+      "friendship": "クロスレーザーL （水）",
+      "ss": "ふれた最初の敵を乱打し、拡散弾で追い討ち 15ターン",
+      "rarity": 6,
+      "hp": 17560,
+      "attack": 19813,
+      "speed": 257.67
+    },
+    {
       "id": "529",
       "name": "クィーンバタフライ",
       "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/527/#f529",
+      "abilities": [
+        "飛行",
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/529.webp",
+      "source": "https://game.technophere.com/monst/char/527/",
       "evolution": "神化",
       "type": "反射",
       "style": "バランス",
-      "race": "魔族"
+      "race": "魔族",
+      "friendship": "クロスレーザーL （水） 副友情 クロスレーザーS （木）",
+      "ss": "ふれた最初の敵を乱打し、拡散弾で追い討ち 15ターン",
+      "rarity": 6,
+      "hp": 18990,
+      "attack": 18943,
+      "speed": 270.13
     },
     {
       "id": "531",
@@ -3578,28 +3630,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "神"
-    },
-    {
-      "id": "718",
-      "name": "コニー",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/718/#f718",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "LINE"
-    },
-    {
-      "id": "720",
-      "name": "ブラウン",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/719/#f720",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "LINE"
     }
   ]
 }

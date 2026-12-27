@@ -2,6 +2,53 @@
   "version": 1,
   "characters": [
     {
+      "id": "2852",
+      "name": "勇壮なる提督 カレン・ネイヴィス",
+      "attribute": "光",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2852.webp",
+      "source": "https://game.technophere.com/monst/char/2851/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "聖騎士",
+      "friendship": "貫通ロックオン衝撃波6 （無）",
+      "ss": "貫通タイプになり、壁に触れると反射タイプに戻る 16ターン",
+      "rarity": 6,
+      "hp": 19059,
+      "attack": 16897,
+      "speed": 237.93,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
+    },
+    {
+      "id": "2853",
+      "name": "カレン",
+      "attribute": "光",
+      "abilities": [
+        "飛行"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2853.webp",
+      "source": "https://game.technophere.com/monst/char/2851/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "聖騎士",
+      "friendship": "貫通ホーミング8 （光） 副友情 ウェーブ （無）",
+      "ss": "ふれた最初の敵で爆発し、周囲の敵を巻き込み大ダメージ 21ターン",
+      "rarity": 6,
+      "hp": 17781,
+      "attack": 15937,
+      "speed": 266.63,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "聖騎士キラー"
+      ]
+    },
+    {
       "id": "2854",
       "name": "キャリック",
       "attribute": "闇",
@@ -2795,15 +2842,92 @@
       "speed": 298.13
     },
     {
+      "id": "3003",
+      "name": "アルマゲドン",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3003.webp",
+      "source": "https://game.technophere.com/monst/char/3003/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "魔王",
+      "friendship": "バーティカルレーザーL （水）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 14248,
+      "attack": 20643,
+      "speed": 164.67
+    },
+    {
+      "id": "3004",
+      "name": "世界の裁定者 アルマゲドン",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア",
+        "弱点キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3004.webp",
+      "source": "https://game.technophere.com/monst/char/3003/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "魔王",
+      "friendship": "ウォールセットレーザー （水） 副友情 スピードアップS （無）",
+      "ss": "狙った方向に、2本の波動砲を放つ 24ターン",
+      "rarity": 6,
+      "hp": 19589,
+      "attack": 27107,
+      "speed": 165.63,
+      "gaugeAbilities": [
+        "飛行"
+      ]
+    },
+    {
+      "id": "3005",
+      "name": "ビスケ",
+      "attribute": "火",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3005.webp",
+      "source": "https://game.technophere.com/monst/char/3005/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "スクランブルレーザーM （火）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 7063,
+      "attack": 9195,
+      "speed": 283.17
+    },
+    {
       "id": "3006",
       "name": "ビスケ",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3005/#f3006",
+      "abilities": [
+        "アンチ重力バリア",
+        "回復S"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3006.webp",
+      "source": "https://game.technophere.com/monst/char/3005/",
       "evolution": "進化",
       "type": "貫通",
       "style": "スピード",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "スクランブルレーザーM （火）",
+      "ss": "一定期間、真の姿になる 20ターン",
+      "rarity": 5,
+      "hp": 13583,
+      "attack": 13838,
+      "speed": 367.53,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
     },
     {
       "id": "3008",
@@ -3494,85 +3618,6 @@
       "type": "反射",
       "style": "パワー",
       "race": "ドラゴン"
-    },
-    {
-      "id": "3266",
-      "name": "パピー吠崎",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3265/#f3266",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "3267",
-      "name": "煌めく光明の太陽神 アポロ",
-      "attribute": "火",
-      "abilities": [
-        "マインスイーパーL",
-        "超アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3267.webp",
-      "source": "https://game.technophere.com/monst/char/260/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "コスモ",
-      "friendship": "エナジーサークルL （火） 副友情 超強乱気弾 （光）",
-      "ss": "ヒットしたボスの弱点を全て出現させる 16+8ターン",
-      "rarity": 6,
-      "hp": 19207,
-      "attack": 26086,
-      "speed": 333.13
-    },
-    {
-      "id": "3270",
-      "name": "煌めく光明の太陽神 アポロX",
-      "attribute": "木",
-      "abilities": [
-        "飛行",
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3270.webp",
-      "source": "https://game.technophere.com/monst/char/364/",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "コスモ",
-      "friendship": "ワンウェイレーザーEL （木） 副友情 超強爆発 （無）",
-      "ss": "自身のスピードとパワーがアップ＆友情ビットを展開 16+8ターン",
-      "rarity": 6,
-      "hp": 19420,
-      "attack": 19427,
-      "speed": 333.97,
-      "gaugeAbilities": [
-        "アンチ魔法陣",
-        "カウンターキラー"
-      ]
-    },
-    {
-      "id": "3273",
-      "name": "井伊直政",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3272/#f3273",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔人"
-    },
-    {
-      "id": "3275",
-      "name": "足利義教",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3274/#f3275",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "サムライ"
     }
   ]
 }

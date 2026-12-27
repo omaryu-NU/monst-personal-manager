@@ -2,6 +2,28 @@
   "version": 1,
   "characters": [
     {
+      "id": "1992",
+      "name": "スラッシュX",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1991/#f1992",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔王"
+    },
+    {
+      "id": "1994",
+      "name": "バステトX",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1993/#f1994",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "神"
+    },
+    {
       "id": "1996",
       "name": "ダヴィンチX",
       "attribute": "木",
@@ -2546,53 +2568,6 @@
       "gaugeAbilities": [
         "アンチワープ",
         "魔族キラー"
-      ]
-    },
-    {
-      "id": "2630",
-      "name": "雪菜",
-      "attribute": "水",
-      "abilities": [
-        "マインスイーパー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2630.webp",
-      "source": "https://game.technophere.com/monst/char/2630/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族",
-      "friendship": "氷塊 （無）",
-      "ss": "ふれた敵に氷メテオで追い討ち 24ターン",
-      "rarity": 5,
-      "hp": 12084,
-      "attack": 9930,
-      "speed": 218.17,
-      "gaugeAbilities": [
-        "アンチ重力バリア"
-      ]
-    },
-    {
-      "id": "2631",
-      "name": "ストアルイ",
-      "attribute": "水",
-      "abilities": [
-        "アンチ減速壁",
-        "火属性耐性"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2631.webp",
-      "source": "https://game.technophere.com/monst/char/2631/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "聖騎士",
-      "friendship": "ホーミング18 （水）",
-      "ss": "狙った方向に、波動砲を放つ 18ターン",
-      "rarity": 6,
-      "hp": 19086,
-      "attack": 15143,
-      "speed": 242.67,
-      "gaugeAbilities": [
-        "アンチダメージウォール"
       ]
     }
   ]

@@ -2,6 +2,53 @@
   "version": 1,
   "characters": [
     {
+      "id": "2630",
+      "name": "雪菜",
+      "attribute": "水",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2630.webp",
+      "source": "https://game.technophere.com/monst/char/2630/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔族",
+      "friendship": "氷塊 （無）",
+      "ss": "ふれた敵に氷メテオで追い討ち 24ターン",
+      "rarity": 5,
+      "hp": 12084,
+      "attack": 9930,
+      "speed": 218.17,
+      "gaugeAbilities": [
+        "アンチ重力バリア"
+      ]
+    },
+    {
+      "id": "2631",
+      "name": "ストアルイ",
+      "attribute": "水",
+      "abilities": [
+        "アンチ減速壁",
+        "火属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2631.webp",
+      "source": "https://game.technophere.com/monst/char/2631/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "聖騎士",
+      "friendship": "ホーミング18 （水）",
+      "ss": "狙った方向に、波動砲を放つ 18ターン",
+      "rarity": 6,
+      "hp": 19086,
+      "attack": 15143,
+      "speed": 242.67,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
+    },
+    {
       "id": "2633",
       "name": "パック",
       "attribute": "水",
@@ -4309,53 +4356,6 @@
       "hp": 16425,
       "attack": 17134,
       "speed": 243.83
-    },
-    {
-      "id": "2852",
-      "name": "勇壮なる提督 カレン・ネイヴィス",
-      "attribute": "光",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2852.webp",
-      "source": "https://game.technophere.com/monst/char/2851/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "聖騎士",
-      "friendship": "貫通ロックオン衝撃波6 （無）",
-      "ss": "貫通タイプになり、壁に触れると反射タイプに戻る 16ターン",
-      "rarity": 6,
-      "hp": 19059,
-      "attack": 16897,
-      "speed": 237.93,
-      "gaugeAbilities": [
-        "アンチワープ"
-      ]
-    },
-    {
-      "id": "2853",
-      "name": "カレン",
-      "attribute": "光",
-      "abilities": [
-        "飛行"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2853.webp",
-      "source": "https://game.technophere.com/monst/char/2851/",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "聖騎士",
-      "friendship": "貫通ホーミング8 （光） 副友情 ウェーブ （無）",
-      "ss": "ふれた最初の敵で爆発し、周囲の敵を巻き込み大ダメージ 21ターン",
-      "rarity": 6,
-      "hp": 17781,
-      "attack": 15937,
-      "speed": 266.63,
-      "gaugeAbilities": [
-        "アンチブロック",
-        "聖騎士キラー"
-      ]
     }
   ]
 }

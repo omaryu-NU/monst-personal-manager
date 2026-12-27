@@ -2,6 +2,125 @@
   "version": 1,
   "characters": [
     {
+      "id": "5380",
+      "name": "運命の車輪を司る女神 フォルトゥナ",
+      "attribute": "火",
+      "abilities": [
+        "マインスイーパーL",
+        "SSターンアクセル"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5380.webp",
+      "source": "https://game.technophere.com/monst/char/5379/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "神",
+      "friendship": "超絶斬撃 （無） 副友情 ウォールボム （無）",
+      "ss": "最初にふれた壁にスピードアップウォールを張る 16+8ターン",
+      "rarity": 6,
+      "hp": 17464,
+      "attack": 19214,
+      "speed": 431.7,
+      "gaugeAbilities": [
+        "アンチ減速壁",
+        "SSターンチャージ"
+      ]
+    },
+    {
+      "id": "5382",
+      "name": "智慧深き錬金術の神 メルクリウス",
+      "attribute": "水",
+      "abilities": [
+        "超アンチウィンド",
+        "カウンターキラーM 火属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5382.webp",
+      "source": "https://game.technophere.com/monst/char/5381/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "神",
+      "friendship": "超絶ホーミング12 （水） 副友情 超強防御ダウンブラスト （無）",
+      "ss": "ふれた最初の敵を乱打し、ふっとばす 8+12ターン",
+      "rarity": 6,
+      "hp": 19973,
+      "attack": 28668,
+      "speed": 261.7,
+      "gaugeAbilities": [
+        "アンチ減速壁"
+      ]
+    },
+    {
+      "id": "5384",
+      "name": "温和なる結婚の守護神 ユノー",
+      "attribute": "光",
+      "abilities": [
+        "マインスイーパーL",
+        "超アンチウィンド",
+        "弱点キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5384.webp",
+      "source": "https://game.technophere.com/monst/char/5383/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "神",
+      "friendship": "超強分裂貫通衝撃波3 （光） 副友情 超強拡大貫通ロックオン衝撃波 （無）",
+      "ss": "貫通タイプになり、敵を貫く＆アイテムが1段階成長 8+12ターン",
+      "rarity": 6,
+      "hp": 19957,
+      "attack": 20546,
+      "speed": 285.43,
+      "gaugeAbilities": [
+        "アンチ魔法陣",
+        "ダッシュ"
+      ]
+    },
+    {
+      "id": "5386",
+      "name": "天真爛漫の「天空神」 オニャンコポン",
+      "attribute": "光",
+      "abilities": [
+        "超アンチワープ",
+        "アンチ減速壁",
+        "闇属性キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5386.webp",
+      "source": "https://game.technophere.com/monst/char/5385/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "神",
+      "friendship": "オートジャベリン （光） 副友情 友スピアップ （無）",
+      "ss": "スピードがアップ＆敵にふれる毎にパワーがアップ 16+8ターン",
+      "rarity": 6,
+      "hp": 20176,
+      "attack": 31585,
+      "speed": 275.4
+    },
+    {
+      "id": "5387",
+      "name": "ボレボレの「救世神」 オニャンコポン",
+      "attribute": "光",
+      "abilities": [
+        "超マインスイーパーL",
+        "アンチ減速壁",
+        "弱点キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5387.webp",
+      "source": "https://game.technophere.com/monst/char/5385/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "神",
+      "friendship": "貫通弱点ロックオン衝撃波5 （光） 副友情 超強トライブパルス （無）",
+      "ss": "スピードとパワーがアップ＆ヒットした敵の弱点の効果をアップさせる 8+8ターン",
+      "rarity": 6,
+      "hp": 17299,
+      "attack": 24077,
+      "speed": 446.93
+    },
+    {
       "id": "5388",
       "name": "新しき感性に目覚めし巨匠 モネ",
       "attribute": "光",
@@ -1528,6 +1647,31 @@
       ]
     },
     {
+      "id": "5479",
+      "name": "十劃呪法の使い手 七海建人",
+      "attribute": "光",
+      "abilities": [
+        "超アンチダメージウォール",
+        "闇属性キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5479.webp",
+      "source": "https://game.technophere.com/monst/char/5478/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "超強オールレンジバレット （光） 副友情 超強プラズマ （光）",
+      "ss": "スピードとパワーがアップ＆十劃呪法で攻撃 14+8ターン",
+      "rarity": 6,
+      "hp": 17794,
+      "attack": 21365,
+      "speed": 334.83,
+      "gaugeAbilities": [
+        "アンチ魔法陣",
+        "SSターンチャージ"
+      ]
+    },
+    {
       "id": "5483",
       "name": "漏瑚",
       "attribute": "火",
@@ -3044,97 +3188,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "死神"
-    },
-    {
-      "id": "5779",
-      "name": "ウルキオラ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5778/#f5779",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "十刃"
-    },
-    {
-      "id": "5780",
-      "name": "平子真子",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5780/#f5780",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "仮面の軍勢"
-    },
-    {
-      "id": "5782",
-      "name": "藍染惣右介",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4064/#f5782",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "死神"
-    },
-    {
-      "id": "5783",
-      "name": "フレアミス",
-      "attribute": "火",
-      "abilities": [
-        "アンチ重力バリア",
-        "リジェネ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5783.webp",
-      "source": "https://game.technophere.com/monst/char/5438/",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "神",
-      "friendship": "白爆発EL （無） 副友情 スピードアップS （無）",
-      "ss": "壁に設置した3点のマーカーに囲まれた仲間のスピードとパワーを一定期間アップ 16ターン",
-      "rarity": 6,
-      "hp": 19410,
-      "attack": 17531,
-      "speed": 358.67,
-      "gaugeAbilities": [
-        "アンチ減速壁",
-        "ダッシュ"
-      ]
-    },
-    {
-      "id": "5785",
-      "name": "香り立つ幸福の妄想乙女 紫式部",
-      "attribute": "闇",
-      "abilities": [
-        "アンチダメージウォール",
-        "超マインスイーパーM",
-        "光属性キラー 光属性耐性"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5785.webp",
-      "source": "https://game.technophere.com/monst/char/2694/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "魔人",
-      "friendship": "攻スピアップ （無） 副友情 超強エナジーバースト6 （無）",
-      "ss": "スピードとパワーがアップ＆ふれた敵の攻撃ターンを増加させる 24+4ターン",
-      "rarity": 6,
-      "hp": 21172,
-      "attack": 36128,
-      "speed": 257
-    },
-    {
-      "id": "5793",
-      "name": "アルパキャーノ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5792/#f5793",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "獣"
     }
   ]
 }
