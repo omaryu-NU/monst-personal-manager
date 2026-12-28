@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "3209",
+      "name": "摩利支天廻",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1282/#f3209",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神"
+    },
+    {
+      "id": "3222",
+      "name": "ミノタウロス",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3221/#f3222",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "獣"
+    },
+    {
+      "id": "3224",
+      "name": "オケアノス",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3223/#f3224",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "幻獣"
+    },
+    {
       "id": "3229",
       "name": "ヘカトンケイル",
       "attribute": "光",
@@ -2331,39 +2364,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "神"
-    },
-    {
-      "id": "3912",
-      "name": "バクラ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3911/#f3912",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "3915",
-      "name": "フランボワーズ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3914/#f3915",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "魔族"
-    },
-    {
-      "id": "3917",
-      "name": "エキドナ（ストア）",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3225/#f3917",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔族"
     }
   ]
 }

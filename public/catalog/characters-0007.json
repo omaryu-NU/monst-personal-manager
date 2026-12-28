@@ -2,6 +2,49 @@
   "version": 1,
   "characters": [
     {
+      "id": "2846",
+      "name": "気高き海賊王女 アルビダ",
+      "attribute": "闇",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2846.webp",
+      "source": "https://game.technophere.com/monst/char/2844/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "聖騎士",
+      "friendship": "バーティカルレーザーEL （闇） 副友情 貫通ホーミング4 （水）",
+      "ss": "自身のスピードとパワーがアップ、敵の弱点ヒット時に大ダメージを与える 20ターン",
+      "rarity": 6,
+      "hp": 16903,
+      "attack": 20784,
+      "speed": 289.03,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
+    },
+    {
+      "id": "2847",
+      "name": "サン・カモメーノ",
+      "attribute": "火",
+      "abilities": [
+        "アンチ魔法陣"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2847.webp",
+      "source": "https://game.technophere.com/monst/char/2847/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "鳥",
+      "friendship": "バーティカルレーザーM （火）",
+      "ss": "ふれた最初の敵を乱打し、ふっとばす 12ターン",
+      "rarity": 4,
+      "hp": 7320,
+      "attack": 9351,
+      "speed": 210.47
+    },
+    {
       "id": "2848",
       "name": "サンカモメーノ",
       "attribute": "火",
@@ -3170,15 +3213,47 @@
       ]
     },
     {
+      "id": "3016",
+      "name": "マチ",
+      "attribute": "火",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3016.webp",
+      "source": "https://game.technophere.com/monst/char/3016/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "貫通ロックオン衝撃波3 （無）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 6702,
+      "attack": 9205,
+      "speed": 255.1
+    },
+    {
       "id": "3017",
       "name": "マチ",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3016/#f3017",
+      "abilities": [
+        "魔族キラー 妖精キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3017.webp",
+      "source": "https://game.technophere.com/monst/char/3016/",
       "evolution": "進化",
       "type": "反射",
       "style": "砲撃",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "貫通ロックオン衝撃波6 （無）",
+      "ss": "ふれた最初の敵を乱打し、念糸で追い討ち 20ターン",
+      "rarity": 5,
+      "hp": 11614,
+      "attack": 11352,
+      "speed": 254.97,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
     },
     {
       "id": "3019",
@@ -3704,39 +3779,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "妖精"
-    },
-    {
-      "id": "3209",
-      "name": "摩利支天廻",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1282/#f3209",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "神"
-    },
-    {
-      "id": "3222",
-      "name": "ミノタウロス",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3221/#f3222",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "獣"
-    },
-    {
-      "id": "3224",
-      "name": "オケアノス",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3223/#f3224",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "幻獣"
     }
   ]
 }

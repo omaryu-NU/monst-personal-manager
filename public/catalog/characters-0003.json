@@ -2,6 +2,28 @@
   "version": 1,
   "characters": [
     {
+      "id": "704",
+      "name": "チャンドラ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/703/#f704",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "神"
+    },
+    {
+      "id": "706",
+      "name": "アグニ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/705/#f706",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "神"
+    },
+    {
       "id": "708",
       "name": "ガルーダ",
       "attribute": "水",
@@ -895,12 +917,23 @@
       "id": "947",
       "name": "ストライクJr.",
       "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/537/#f947",
+      "abilities": [
+        "飛行",
+        "アンチダメージウォール",
+        "魔王キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/947.webp",
+      "source": "https://game.technophere.com/monst/char/537/",
       "evolution": "神化",
       "type": "反射",
       "style": "バランス",
-      "race": "神"
+      "race": "神",
+      "friendship": "8方向レーザーL （光） 副友情 ミギーの反撃 （無）",
+      "ss": "触れた最初の敵を乱打しレーザーで追い討ち 15ターン",
+      "rarity": 6,
+      "hp": 1071,
+      "attack": 16065,
+      "speed": 35.7
     },
     {
       "id": "948",
@@ -2340,28 +2373,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "ロボット"
-    },
-    {
-      "id": "1355",
-      "name": "木曽義仲",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1354/#f1355",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "サムライ"
-    },
-    {
-      "id": "1358",
-      "name": "平清盛",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1356/#f1358",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "サムライ"
     }
   ]
 }

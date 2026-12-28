@@ -2,6 +2,77 @@
   "version": 1,
   "characters": [
     {
+      "id": "5359",
+      "name": "モノノケ少女",
+      "attribute": "光",
+      "abilities": [
+        "超アンチワープ",
+        "超レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5359.webp",
+      "source": "https://game.technophere.com/monst/char/5358/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "魔人",
+      "friendship": "超強爆破拡散弾 （光） 副友情 超強スパークバレット",
+      "ss": "ふれた最初の敵を乱打し、ふっとばす 8+8ターン",
+      "rarity": 6,
+      "hp": 17855,
+      "attack": 19919,
+      "speed": 299.53,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "ソウルスティール"
+      ]
+    },
+    {
+      "id": "5360",
+      "name": "宇宙最高のロックバンド 背徳ピストルズ",
+      "attribute": "火",
+      "abilities": [
+        "超マインスイーパーL",
+        "アンチダメージウォール",
+        "リジェネM バイタルキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5360.webp",
+      "source": "https://game.technophere.com/monst/char/2746/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "魔王",
+      "friendship": "十字爆撃 （無） 副友情 超強中距離毒拡散弾9 （無）",
+      "ss": "ダメージウォール、重力バリア、ワープ、地雷を無効化する 8+16ターン",
+      "rarity": 6,
+      "hp": 20571,
+      "attack": 23125,
+      "speed": 351.2,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "底力M"
+      ]
+    },
+    {
+      "id": "5363",
+      "name": "プルーン",
+      "attribute": "闇",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5363.webp",
+      "source": "https://game.technophere.com/monst/char/5363/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "獣",
+      "friendship": "ワンウェイレーザーL （闇）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15657,
+      "attack": 14969,
+      "speed": 269.77
+    },
+    {
       "id": "5364",
       "name": "プルーン",
       "attribute": "闇",
@@ -2032,12 +2103,25 @@
       "id": "5494",
       "name": "パンダ",
       "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5494/#f5494",
+      "abilities": [
+        "アンチダメージウォール",
+        "弱点キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5494.webp",
+      "source": "https://game.technophere.com/monst/char/5494/",
       "evolution": "進化",
       "type": "貫通",
       "style": "バランス",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "超強拡大爆破弾 （無）",
+      "ss": "スピードとパワーがアップ＆ゴリラモード中はパワーがアップし、ふれた敵の防御アップを打ち消す 16ターン",
+      "rarity": 6,
+      "hp": 18342,
+      "attack": 17123,
+      "speed": 230.3,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
     },
     {
       "id": "5495",
@@ -3303,39 +3387,6 @@
       "type": "貫通",
       "style": "パワー",
       "race": "ドラゴン"
-    },
-    {
-      "id": "5746",
-      "name": "トヒーナ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5745/#f5746",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "妖精"
-    },
-    {
-      "id": "5749",
-      "name": "真ホルス",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5748/#f5749",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "神"
-    },
-    {
-      "id": "5751",
-      "name": "ロベリス",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5750/#f5751",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人"
     }
   ]
 }

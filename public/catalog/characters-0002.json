@@ -3216,6 +3216,47 @@
       "speed": 230.47
     },
     {
+      "id": "537",
+      "name": "ストライクJr.",
+      "attribute": "光",
+      "abilities": [
+        "魔王キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/537.webp",
+      "source": "https://game.technophere.com/monst/char/537/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "バーティカルレーザーL （光）",
+      "ss": "ふれた最初の敵を乱打し、レーザーで追い討ち 13ターン",
+      "rarity": 5,
+      "hp": 515,
+      "attack": 8755,
+      "speed": 17.17
+    },
+    {
+      "id": "538",
+      "name": "スーパーストライクJr.",
+      "attribute": "光",
+      "abilities": [
+        "飛行",
+        "カウンターキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/538.webp",
+      "source": "https://game.technophere.com/monst/char/537/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "8方向レーザーL （光）",
+      "ss": "ふれた最初の敵を乱打し、レーザーで追い討ち 14ターン",
+      "rarity": 6,
+      "hp": 1020,
+      "attack": 15300,
+      "speed": 34
+    },
+    {
       "id": "542",
       "name": "V龍",
       "attribute": "火",
@@ -3678,28 +3719,6 @@
       "type": "反射",
       "style": "パワー",
       "race": "幻獣"
-    },
-    {
-      "id": "704",
-      "name": "チャンドラ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/703/#f704",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "神"
-    },
-    {
-      "id": "706",
-      "name": "アグニ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/705/#f706",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "神"
     }
   ]
 }

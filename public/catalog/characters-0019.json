@@ -2,6 +2,48 @@
   "version": 1,
   "characters": [
     {
+      "id": "7802",
+      "name": "保科宗四郎",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7801/#f7802",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
+      "id": "7803",
+      "name": "亜白ミナ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7803/#f7803",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "7804",
+      "name": "フィリノソマ",
+      "attribute": "火",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7804.webp",
+      "source": "https://game.technophere.com/monst/char/7804/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "獣",
+      "friendship": "超絶クロスウェーブ （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 7983,
+      "attack": 7761,
+      "speed": 225.37
+    },
+    {
       "id": "7805",
       "name": "フィリノソマ",
       "attribute": "火",
@@ -604,12 +646,27 @@
       "id": "7844",
       "name": "ファンタオラゴン",
       "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7844/#f7844",
+      "abilities": [
+        "アンチ重力バリア",
+        "アンチダメージウォール",
+        "ライトポジションキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7844.webp",
+      "source": "https://game.technophere.com/monst/char/7844/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "ドラゴン"
+      "race": "ドラゴン",
+      "friendship": "超絶全属性ホーミング25 （全）",
+      "ss": "スピードとパワーがアップ＆敵にふれる毎に貫通弾を周囲に放つ 20ターン",
+      "rarity": 6,
+      "hp": 15680,
+      "attack": 15165,
+      "speed": 258.2,
+      "gaugeAbilities": [
+        "アンチ減速壁",
+        "回復"
+      ]
     },
     {
       "id": "7845",
@@ -678,15 +735,50 @@
       "race": "幻妖"
     },
     {
+      "id": "7852",
+      "name": "ユーフリィム",
+      "attribute": "木",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7852.webp",
+      "source": "https://game.technophere.com/monst/char/7852/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ユニバース",
+      "friendship": "ヘキサゴンボム （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 22729,
+      "attack": 25426,
+      "speed": 275.87
+    },
+    {
       "id": "7853",
       "name": "ユーフリィム",
       "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7852/#f7853",
+      "abilities": [
+        "アンチダメージウォール",
+        "飛行",
+        "アンチブロック"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7853.webp",
+      "source": "https://game.technophere.com/monst/char/7852/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "ユニバース"
+      "race": "ユニバース",
+      "friendship": "ヘキサゴンボム （無）",
+      "ss": "貫通タイプになり、スピードとパワーがアップ＆壁にふれると反射タイプに戻る 12ターン",
+      "rarity": 6,
+      "hp": 19401,
+      "attack": 17357,
+      "speed": 280.07,
+      "gaugeAbilities": [
+        "アンチ転送壁",
+        "ダウンポジションキラー"
+      ]
     },
     {
       "id": "7855",
@@ -2592,50 +2684,6 @@
       "evolution": "獣神化",
       "type": "反射",
       "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "8116",
-      "name": "アカイ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8115/#f8116",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "亜人"
-    },
-    {
-      "id": "8118",
-      "name": "アオヌマ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8117/#f8118",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "8120",
-      "name": "チャチャ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8119/#f8120",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "8122",
-      "name": "アイ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8121/#f8122",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
       "race": "亜人"
     }
   ]

@@ -2,6 +2,28 @@
   "version": 1,
   "characters": [
     {
+      "id": "1978",
+      "name": "ミロ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1978/#f1978",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "黄金聖闘士"
+    },
+    {
+      "id": "1979",
+      "name": "シュラ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1979/#f1979",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "黄金聖闘士"
+    },
+    {
       "id": "1981",
       "name": "カミュ",
       "attribute": "水",
@@ -2479,49 +2501,6 @@
       "speed": 270.37,
       "gaugeAbilities": [
         "アンチブロック"
-      ]
-    },
-    {
-      "id": "2624",
-      "name": "巻原定男",
-      "attribute": "光",
-      "abilities": [
-        "アンチワープ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2624.webp",
-      "source": "https://game.technophere.com/monst/char/2624/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "パワー",
-      "race": "亜人",
-      "friendship": "大爆発 （無）",
-      "ss": "自身のスピードがアップ 12ターン",
-      "rarity": 4,
-      "hp": 8837,
-      "attack": 13542,
-      "speed": 168.87
-    },
-    {
-      "id": "2625",
-      "name": "巻原定男",
-      "attribute": "光",
-      "abilities": [
-        "マインスイーパー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2625.webp",
-      "source": "https://game.technophere.com/monst/char/2624/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "魔族",
-      "friendship": "斬撃 （無）",
-      "ss": "狙った方向に、爪を伸ばして攻撃 16ターン",
-      "rarity": 5,
-      "hp": 13552,
-      "attack": 8976,
-      "speed": 194.03,
-      "gaugeAbilities": [
-        "アンチワープ"
       ]
     }
   ]

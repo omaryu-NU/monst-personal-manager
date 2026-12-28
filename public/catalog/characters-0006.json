@@ -2,6 +2,49 @@
   "version": 1,
   "characters": [
     {
+      "id": "2624",
+      "name": "巻原定男",
+      "attribute": "光",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2624.webp",
+      "source": "https://game.technophere.com/monst/char/2624/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "race": "亜人",
+      "friendship": "大爆発 （無）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 8837,
+      "attack": 13542,
+      "speed": 168.87
+    },
+    {
+      "id": "2625",
+      "name": "巻原定男",
+      "attribute": "光",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2625.webp",
+      "source": "https://game.technophere.com/monst/char/2624/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "魔族",
+      "friendship": "斬撃 （無）",
+      "ss": "狙った方向に、爪を伸ばして攻撃 16ターン",
+      "rarity": 5,
+      "hp": 13552,
+      "attack": 8976,
+      "speed": 194.03,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
+    },
+    {
       "id": "2626",
       "name": "仙水ミノル",
       "attribute": "闇",
@@ -4319,49 +4362,6 @@
       "gaugeAbilities": [
         "アンチブロック"
       ]
-    },
-    {
-      "id": "2846",
-      "name": "気高き海賊王女 アルビダ",
-      "attribute": "闇",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2846.webp",
-      "source": "https://game.technophere.com/monst/char/2844/",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "聖騎士",
-      "friendship": "バーティカルレーザーEL （闇） 副友情 貫通ホーミング4 （水）",
-      "ss": "自身のスピードとパワーがアップ、敵の弱点ヒット時に大ダメージを与える 20ターン",
-      "rarity": 6,
-      "hp": 16903,
-      "attack": 20784,
-      "speed": 289.03,
-      "gaugeAbilities": [
-        "アンチダメージウォール"
-      ]
-    },
-    {
-      "id": "2847",
-      "name": "サン・カモメーノ",
-      "attribute": "火",
-      "abilities": [
-        "アンチ魔法陣"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2847.webp",
-      "source": "https://game.technophere.com/monst/char/2847/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "race": "鳥",
-      "friendship": "バーティカルレーザーM （火）",
-      "ss": "ふれた最初の敵を乱打し、ふっとばす 12ターン",
-      "rarity": 4,
-      "hp": 7320,
-      "attack": 9351,
-      "speed": 210.47
     }
   ]
 }
