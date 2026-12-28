@@ -2,6 +2,98 @@
   "version": 1,
   "characters": [
     {
+      "id": "7811",
+      "name": "トリコネフィラ",
+      "attribute": "光",
+      "abilities": [
+        "アンチ重力バリア",
+        "アンチブロック",
+        "アンチ魔法陣",
+        "弱点キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7811.webp",
+      "source": "https://game.technophere.com/monst/char/7810/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "獣",
+      "friendship": "超絶バラージショットガン （光）",
+      "ss": "スピードとパワーがアップ＆停止後に近くの敵を噛みつき攻撃 14ターン",
+      "rarity": 5,
+      "hp": 13972,
+      "attack": 13497,
+      "speed": 276.13
+    },
+    {
+      "id": "7812",
+      "name": "プレオンダクティル",
+      "attribute": "闇",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7812.webp",
+      "source": "https://game.technophere.com/monst/char/7812/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "獣",
+      "friendship": "超絶乱気弾 （闇）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 14389,
+      "attack": 14027,
+      "speed": 302.73
+    },
+    {
+      "id": "7813",
+      "name": "プレオンダクティル",
+      "attribute": "闇",
+      "abilities": [
+        "アンチダメージウォール",
+        "飛行",
+        "弱点キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7813.webp",
+      "source": "https://game.technophere.com/monst/char/7812/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "獣",
+      "friendship": "超絶乱気弾 （闇）",
+      "ss": "スピードとパワーがアップ＆停止後に近くの敵に爆破攻撃 16ターン",
+      "rarity": 6,
+      "hp": 19575,
+      "attack": 17659,
+      "speed": 240.63,
+      "gaugeAbilities": [
+        "アンチ減速壁",
+        "ビットンブレイカー"
+      ]
+    },
+    {
+      "id": "7814",
+      "name": "怪獣9号",
+      "attribute": "闇",
+      "abilities": [
+        "超アンチ重力バリア",
+        "超アンチダメージウォール（ラック）",
+        "アンチブロック",
+        "弱点キラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7814.webp",
+      "source": "https://game.technophere.com/monst/char/7814/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "獣",
+      "friendship": "超絶貫通ホーミング12 （闇）",
+      "ss": "スピードとパワーがアップ＆停止後に発射攻撃 21ターン",
+      "rarity": 6,
+      "hp": 22346,
+      "attack": 22978,
+      "speed": 246.47
+    },
+    {
       "id": "7815",
       "name": "葵＆ハルイチ",
       "attribute": "火",
@@ -208,15 +300,75 @@
       "speed": 311.1
     },
     {
+      "id": "7829",
+      "name": "スペラール",
+      "attribute": "火",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7829.webp",
+      "source": "https://game.technophere.com/monst/char/7829/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "race": "ユニバース",
+      "friendship": "超絶貫通毒ロックオン衝撃波6 （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15595,
+      "attack": 11497,
+      "speed": 298.8
+    },
+    {
+      "id": "7830",
+      "name": "究極宇宙生命体 スペラール",
+      "attribute": "火",
+      "abilities": [
+        "アンチ重力バリア",
+        "マインスイーパー",
+        "パワーモード"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7830.webp",
+      "source": "https://game.technophere.com/monst/char/7829/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "ユニバース",
+      "friendship": "超絶貫通毒ロックオン衝撃波6 （無）",
+      "ss": "スピードとパワーがアップ＆停止後に一定期間、回復フィールドを展開する 16ターン",
+      "rarity": 6,
+      "hp": 16880,
+      "attack": 17855,
+      "speed": 324.23,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
+    },
+    {
       "id": "7831",
       "name": "スペラール",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7829/#f7831",
+      "abilities": [
+        "アンチダメージウォール",
+        "アンチワープ",
+        "友情ブーストM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7831.webp",
+      "source": "https://game.technophere.com/monst/char/7829/",
       "evolution": "神化",
       "type": "貫通",
       "style": "砲撃",
-      "race": "ユニバース"
+      "race": "ユニバース",
+      "friendship": "グリッターボール （火） 副友情 パワードライブ （闇）",
+      "ss": "スピードとパワーがアップ＆停止後に最初にふれた味方に巨大バリアを付与 20ターン",
+      "rarity": 6,
+      "hp": 18919,
+      "attack": 17212,
+      "speed": 261.3,
+      "gaugeAbilities": [
+        "アンチ減速壁",
+        "ダッシュ"
+      ]
     },
     {
       "id": "7833",
@@ -2398,72 +2550,6 @@
       "type": "貫通",
       "style": "超バランス",
       "race": "聖騎士"
-    },
-    {
-      "id": "8133",
-      "name": "レビィ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4698/#f8133",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "聖騎士"
-    },
-    {
-      "id": "8135",
-      "name": "ナイトメアα",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8134/#f8135",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "8137",
-      "name": "オデュッセイアα",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8136/#f8137",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "8139",
-      "name": "塚原卜伝α",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8138/#f8139",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "聖騎士"
-    },
-    {
-      "id": "8142",
-      "name": "赤馬乃もみ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8140/#f8142",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "サムライ"
-    },
-    {
-      "id": "8144",
-      "name": "プレビット",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8143/#f8144",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "ユニバース"
     }
   ]
 }

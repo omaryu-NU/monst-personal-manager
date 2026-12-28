@@ -2,6 +2,29 @@
   "version": 1,
   "characters": [
     {
+      "id": "2628",
+      "name": "気硬銃の使い手 仙水カズヤ",
+      "attribute": "闇",
+      "abilities": [
+        "魔人キラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2628.webp",
+      "source": "https://game.technophere.com/monst/char/2626/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "反射レーザーL4 （闇）",
+      "ss": "狙った方向に気硬銃を放つ 16ターン",
+      "rarity": 6,
+      "hp": 19467,
+      "attack": 11967,
+      "speed": 212.1,
+      "gaugeAbilities": [
+        "アンチ重力バリア"
+      ]
+    },
+    {
       "id": "2629",
       "name": "仙水忍",
       "attribute": "闇",
@@ -4340,26 +4363,6 @@
       "hp": 15536,
       "attack": 15664,
       "speed": 239.2
-    },
-    {
-      "id": "2850",
-      "name": "リーベ",
-      "attribute": "水",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2850.webp",
-      "source": "https://game.technophere.com/monst/char/2849/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "エナジーサークルM （水）",
-      "ss": "自身のスピードとパワーがアップ＆ブロックを無効化する 16ターン",
-      "rarity": 6,
-      "hp": 18617,
-      "attack": 18286,
-      "speed": 242.27
     }
   ]
 }

@@ -3114,15 +3114,44 @@
       ]
     },
     {
+      "id": "532",
+      "name": "ドクター・ゾルゲ",
+      "attribute": "光",
+      "abilities": [
+        "ユニオンキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/532.webp",
+      "source": "https://game.technophere.com/monst/char/532/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔族",
+      "friendship": "ホーミング6 （光）",
+      "ss": "ふれた最初の敵で爆発し、周囲の敵を巻き込みダメージ 18ターン",
+      "rarity": 4,
+      "hp": 6250,
+      "attack": 7541,
+      "speed": 253.07
+    },
+    {
       "id": "533",
       "name": "ゾルゲ",
       "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/532/#f533",
+      "abilities": [
+        "ユニオンキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/533.webp",
+      "source": "https://game.technophere.com/monst/char/532/",
       "evolution": "進化",
       "type": "貫通",
       "style": "バランス",
-      "race": "魔族"
+      "race": "魔族",
+      "friendship": "ホーミング8 （光）",
+      "ss": "ふれた最初の敵で爆発し、周囲の敵を巻き込み大ダメージ 20ターン",
+      "rarity": 5,
+      "hp": 10940,
+      "attack": 10745,
+      "speed": 252.23
     },
     {
       "id": "536",
@@ -3641,17 +3670,6 @@
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "神"
-    },
-    {
-      "id": "713",
-      "name": "ヴィシュヌ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/711/#f713",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "砲撃",
       "race": "神"
     }
   ]

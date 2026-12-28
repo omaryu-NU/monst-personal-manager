@@ -2,6 +2,95 @@
   "version": 1,
   "characters": [
     {
+      "id": "7564",
+      "name": "ルナマリア＆ゲルググメナース",
+      "attribute": "火",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7564.webp",
+      "source": "https://game.technophere.com/monst/char/7564/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "race": "ロボット",
+      "friendship": "超絶貫通ホーミング4 （火）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 7620,
+      "attack": 11030,
+      "speed": 292.97
+    },
+    {
+      "id": "7565",
+      "name": "ルナマリア",
+      "attribute": "火",
+      "abilities": [
+        "超アンチワープ",
+        "アンチ魔法陣",
+        "友情ブーストL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7565.webp",
+      "source": "https://game.technophere.com/monst/char/7564/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "ロボット",
+      "friendship": "超絶貫通ホーミング6 （火）",
+      "ss": "スピードとパワーがアップ＆最初にふれた敵をビームライフルで攻撃 14ターン",
+      "rarity": 5,
+      "hp": 14661,
+      "attack": 14280,
+      "speed": 380.33,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "ウォールブースト"
+      ]
+    },
+    {
+      "id": "7566",
+      "name": "マリュー＆アークエンジェル",
+      "attribute": "水",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7566.webp",
+      "source": "https://game.technophere.com/monst/char/7566/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "ロボット",
+      "friendship": "ヘキサゴンボム （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 9062,
+      "attack": 9372,
+      "speed": 262.23
+    },
+    {
+      "id": "7567",
+      "name": "マリュー",
+      "attribute": "水",
+      "abilities": [
+        "超マインスイーパーM",
+        "アンチ魔法陣",
+        "アンチ転送壁",
+        "超レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7567.webp",
+      "source": "https://game.technophere.com/monst/char/7566/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "ロボット",
+      "friendship": "ヘキサゴンボム （無）",
+      "ss": "スピードとパワーがアップ＆停止後に最初にふれた敵に全火力一斉射撃 10ターン",
+      "rarity": 5,
+      "hp": 15707,
+      "attack": 16209,
+      "speed": 307.53
+    },
+    {
       "id": "7569",
       "name": "アスラン",
       "attribute": "木",
@@ -4065,98 +4154,6 @@
       "hp": 7983,
       "attack": 6630,
       "speed": 236.33
-    },
-    {
-      "id": "7811",
-      "name": "トリコネフィラ",
-      "attribute": "光",
-      "abilities": [
-        "アンチ重力バリア",
-        "アンチブロック",
-        "アンチ魔法陣",
-        "弱点キラー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7811.webp",
-      "source": "https://game.technophere.com/monst/char/7810/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "獣",
-      "friendship": "超絶バラージショットガン （光）",
-      "ss": "スピードとパワーがアップ＆停止後に近くの敵を噛みつき攻撃 14ターン",
-      "rarity": 5,
-      "hp": 13972,
-      "attack": 13497,
-      "speed": 276.13
-    },
-    {
-      "id": "7812",
-      "name": "プレオンダクティル",
-      "attribute": "闇",
-      "abilities": [
-        "アンチダメージウォール"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7812.webp",
-      "source": "https://game.technophere.com/monst/char/7812/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "race": "獣",
-      "friendship": "超絶乱気弾 （闇）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 14389,
-      "attack": 14027,
-      "speed": 302.73
-    },
-    {
-      "id": "7813",
-      "name": "プレオンダクティル",
-      "attribute": "闇",
-      "abilities": [
-        "アンチダメージウォール",
-        "飛行",
-        "弱点キラー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7813.webp",
-      "source": "https://game.technophere.com/monst/char/7812/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "獣",
-      "friendship": "超絶乱気弾 （闇）",
-      "ss": "スピードとパワーがアップ＆停止後に近くの敵に爆破攻撃 16ターン",
-      "rarity": 6,
-      "hp": 19575,
-      "attack": 17659,
-      "speed": 240.63,
-      "gaugeAbilities": [
-        "アンチ減速壁",
-        "ビットンブレイカー"
-      ]
-    },
-    {
-      "id": "7814",
-      "name": "怪獣9号",
-      "attribute": "闇",
-      "abilities": [
-        "超アンチ重力バリア",
-        "超アンチダメージウォール（ラック）",
-        "アンチブロック",
-        "弱点キラーM"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7814.webp",
-      "source": "https://game.technophere.com/monst/char/7814/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "獣",
-      "friendship": "超絶貫通ホーミング12 （闇）",
-      "ss": "スピードとパワーがアップ＆停止後に発射攻撃 21ターン",
-      "rarity": 6,
-      "hp": 22346,
-      "attack": 22978,
-      "speed": 246.47
     }
   ]
 }

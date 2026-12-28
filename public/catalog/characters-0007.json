@@ -2,6 +2,26 @@
   "version": 1,
   "characters": [
     {
+      "id": "2850",
+      "name": "リーベ",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2850.webp",
+      "source": "https://game.technophere.com/monst/char/2849/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "エナジーサークルM （水）",
+      "ss": "自身のスピードとパワーがアップ＆ブロックを無効化する 16ターン",
+      "rarity": 6,
+      "hp": 18617,
+      "attack": 18286,
+      "speed": 242.27
+    },
+    {
       "id": "2851",
       "name": "カレン・ネイヴィス",
       "attribute": "光",
@@ -2995,6 +3015,51 @@
       ]
     },
     {
+      "id": "3009",
+      "name": "クラピカ",
+      "attribute": "木",
+      "abilities": [
+        "アンチワープ",
+        "水属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3009.webp",
+      "source": "https://game.technophere.com/monst/char/3009/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "スピードアップ （無）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 12492,
+      "attack": 15141,
+      "speed": 331.4
+    },
+    {
+      "id": "3010",
+      "name": "緋の目 クラピカ",
+      "attribute": "木",
+      "abilities": [
+        "アンチワープ",
+        "水属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3010.webp",
+      "source": "https://game.technophere.com/monst/char/3009/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "スピードアップ （無）",
+      "ss": "一定期間、絶対時間状態になる 24ターン",
+      "rarity": 6,
+      "hp": 19650,
+      "attack": 21980,
+      "speed": 344.73,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
       "id": "3017",
       "name": "マチ",
       "attribute": "火",
@@ -3617,39 +3682,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "亜人"
-    },
-    {
-      "id": "3240",
-      "name": "闇ドラえもん",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3238/#f3240",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "ロボット"
-    },
-    {
-      "id": "3246",
-      "name": "カタストロフィ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3245/#f3246",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔王"
-    },
-    {
-      "id": "3259",
-      "name": "ジャジャーン",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3258/#f3259",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "ロボット"
     }
   ]
 }

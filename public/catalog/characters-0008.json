@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "3240",
+      "name": "闇ドラえもん",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3238/#f3240",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "ロボット"
+    },
+    {
+      "id": "3246",
+      "name": "カタストロフィ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3245/#f3246",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔王"
+    },
+    {
+      "id": "3259",
+      "name": "ジャジャーン",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3258/#f3259",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "ロボット"
+    },
+    {
       "id": "3262",
       "name": "アーチェラ",
       "attribute": "木",
@@ -2330,39 +2363,6 @@
       "evolution": "進化",
       "type": "貫通",
       "style": "パワー",
-      "race": "亜人"
-    },
-    {
-      "id": "3940",
-      "name": "水しずか",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3939/#f3940",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "3942",
-      "name": "木ドラえもん",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3941/#f3942",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "ロボット"
-    },
-    {
-      "id": "3944",
-      "name": "光スネ夫",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3943/#f3944",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
       "race": "亜人"
     }
   ]
