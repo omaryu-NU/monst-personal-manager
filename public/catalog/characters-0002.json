@@ -3154,15 +3154,66 @@
       "speed": 252.23
     },
     {
+      "id": "534",
+      "name": "デスアーク",
+      "attribute": "闇",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/534.webp",
+      "source": "https://game.technophere.com/monst/char/534/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔族",
+      "friendship": "大々爆発 （無）",
+      "ss": "ふれた最初の敵を乱打する 17ターン",
+      "rarity": 5,
+      "hp": 15080,
+      "attack": 16774,
+      "speed": 279.13
+    },
+    {
+      "id": "535",
+      "name": "暗黒総統 デスアーク",
+      "attribute": "闇",
+      "abilities": [
+        "アンチ重力バリア",
+        "鳥獣封じL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/535.webp",
+      "source": "https://game.technophere.com/monst/char/534/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔族",
+      "friendship": "防御ダウンブラスト （無）",
+      "ss": "ふれた最初の敵を乱打し、レーザーで追い討ち 13ターン",
+      "rarity": 6,
+      "hp": 19045,
+      "attack": 27962,
+      "speed": 225.6
+    },
+    {
       "id": "536",
       "name": "デスアーク",
       "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/534/#f536",
+      "abilities": [
+        "アンチ重力バリア",
+        "アンチ減速壁"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/536.webp",
+      "source": "https://game.technophere.com/monst/char/534/",
       "evolution": "神化",
       "type": "反射",
       "style": "パワー",
-      "race": "魔族"
+      "race": "魔族",
+      "friendship": "超強爆発 （無） 副友情 ダブルエナジーサークルS （水）",
+      "ss": "ふれた最初の敵を乱打し、レーザーで追い討ち 13ターン",
+      "rarity": 6,
+      "hp": 20012,
+      "attack": 27196,
+      "speed": 230.47
     },
     {
       "id": "542",
@@ -3648,28 +3699,6 @@
       "evolution": "進化",
       "type": "反射",
       "style": "パワー",
-      "race": "神"
-    },
-    {
-      "id": "708",
-      "name": "ガルーダ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/707/#f708",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "幻獣"
-    },
-    {
-      "id": "710",
-      "name": "カーマ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/709/#f710",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
       "race": "神"
     }
   ]

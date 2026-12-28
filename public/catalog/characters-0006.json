@@ -2,6 +2,49 @@
   "version": 1,
   "characters": [
     {
+      "id": "2626",
+      "name": "仙水ミノル",
+      "attribute": "闇",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2626.webp",
+      "source": "https://game.technophere.com/monst/char/2626/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "全方位ショットガン （闇）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 12876,
+      "attack": 10042,
+      "speed": 309.73
+    },
+    {
+      "id": "2627",
+      "name": "霊光裂蹴拳の使い手 仙水ミノル",
+      "attribute": "闇",
+      "abilities": [
+        "魔人キラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2627.webp",
+      "source": "https://game.technophere.com/monst/char/2626/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "全方位ショットガン （闇）",
+      "ss": "裂蹴紫炎弾を放ち敵を攻撃する 20ターン",
+      "rarity": 6,
+      "hp": 16703,
+      "attack": 12838,
+      "speed": 311.67,
+      "gaugeAbilities": [
+        "アンチ重力バリア"
+      ]
+    },
+    {
       "id": "2628",
       "name": "気硬銃の使い手 仙水カズヤ",
       "attribute": "闇",
@@ -4319,50 +4362,6 @@
       "hp": 7320,
       "attack": 9351,
       "speed": 210.47
-    },
-    {
-      "id": "2848",
-      "name": "サンカモメーノ",
-      "attribute": "火",
-      "abilities": [
-        "アンチ魔法陣",
-        "レーザーストップ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2848.webp",
-      "source": "https://game.technophere.com/monst/char/2847/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "鳥",
-      "friendship": "ツインバーティカルレーザーL （火）",
-      "ss": "ふれた最初の敵を乱打し、ふっとばす 12ターン",
-      "rarity": 5,
-      "hp": 12686,
-      "attack": 11679,
-      "speed": 207.83,
-      "gaugeAbilities": [
-        "アンチダメージウォール"
-      ]
-    },
-    {
-      "id": "2849",
-      "name": "リーベ",
-      "attribute": "水",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2849.webp",
-      "source": "https://game.technophere.com/monst/char/2849/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "エナジーサークルS （水）",
-      "ss": "自身のスピードがアップ＆ブロックを無効化する 12ターン",
-      "rarity": 5,
-      "hp": 15536,
-      "attack": 15664,
-      "speed": 239.2
     }
   ]
 }

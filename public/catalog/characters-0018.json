@@ -2,6 +2,131 @@
   "version": 1,
   "characters": [
     {
+      "id": "7557",
+      "name": "ファイト",
+      "attribute": "火",
+      "abilities": [
+        "アンチ重力バリア",
+        "アンチ転送壁",
+        "弱点キラー ゲージ倍率保持"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7557.webp",
+      "source": "https://game.technophere.com/monst/char/7556/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "亜人",
+      "friendship": "超強クロス分身弾 （火） 副友情 攻防アップ （無）",
+      "ss": "壁をすり抜けふれた最初の敵を乱打し、ふっとばす 8ターン",
+      "rarity": 6,
+      "hp": 19816,
+      "attack": 21738,
+      "speed": 199.67,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "7558",
+      "name": "西施",
+      "attribute": "木",
+      "abilities": [
+        "アンチブロック",
+        "弱点キラー 回復M"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7558.webp",
+      "source": "https://game.technophere.com/monst/char/5337/",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超バランス",
+      "race": "亜人",
+      "friendship": "友スピアップ （無） 副友情 爆絶爆発 （無）",
+      "ss": "仙女の力で味方を動かし敵へ撃ちこむ 12+12ターン",
+      "rarity": 6,
+      "hp": 20438,
+      "attack": 27699,
+      "speed": 367.13,
+      "connectAbilities": [
+        "アンチワープ",
+        "マインスイーパーM",
+        "水属性キラー 条件: 亜人以外が2体以上／バランス型以外が2体以上"
+      ]
+    },
+    {
+      "id": "7560",
+      "name": "月下老人",
+      "attribute": "水",
+      "abilities": [
+        "超アンチダメージウォール",
+        "超アンチワープ",
+        "超マインスイーパーM",
+        "魔王キラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7560.webp",
+      "source": "https://game.technophere.com/monst/char/7559/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "神",
+      "friendship": "全敵貫通分裂弾 （水） 副友情 バウンドチャージ （無）",
+      "ss": "縁結びの魔法で味方を動かし敵へ撃ちこむ＆ふれた敵の弱点を一定期間、すべて出現させる 16+8ターン",
+      "rarity": 6,
+      "hp": 18657,
+      "attack": 20952,
+      "speed": 419.57,
+      "gaugeAbilities": [
+        "ユニバキラーM バリア付与 SSターン短縮"
+      ]
+    },
+    {
+      "id": "7561",
+      "name": "オニャンコポン",
+      "attribute": "光",
+      "abilities": [
+        "超マインスイーパーL",
+        "アンチ減速壁",
+        "闇属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7561.webp",
+      "source": "https://game.technophere.com/monst/char/5385/",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超パワー",
+      "race": "神",
+      "friendship": "オートジャベリンバースト （光） 副友情 友スピアップ （無）",
+      "ss": "スピードとパワーがアップ＆敵に触れる毎にパワーがアップ 16+8ターン",
+      "rarity": 6,
+      "hp": 21725,
+      "attack": 35664,
+      "speed": 314.43,
+      "connectAbilities": [
+        "超アンチワープ",
+        "闇属性キラー ソウルスティールM 条件: 神以外が2体以上／パワー型以外が2体以上"
+      ]
+    },
+    {
+      "id": "7562",
+      "name": "佐々木小次郎",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1855/#f7562",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超バランス",
+      "race": "サムライ"
+    },
+    {
+      "id": "7563",
+      "name": "ベルスター",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2011/#f7563",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超パワー",
+      "race": "魔人"
+    },
+    {
       "id": "7564",
       "name": "ルナマリア＆ゲルググメナース",
       "attribute": "火",
@@ -4022,138 +4147,6 @@
       "hp": 7983,
       "attack": 7761,
       "speed": 225.37
-    },
-    {
-      "id": "7805",
-      "name": "フィリノソマ",
-      "attribute": "火",
-      "abilities": [
-        "アンチダメージウォール",
-        "アンチワープ",
-        "マインスイーパー",
-        "ライトポジションキラー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7805.webp",
-      "source": "https://game.technophere.com/monst/char/7804/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "獣",
-      "friendship": "超絶クロスウェーブ （無）",
-      "ss": "スピードとパワーがアップ＆停止後に近くの敵に突進し、ふっとばす 15ターン",
-      "rarity": 5,
-      "hp": 13973,
-      "attack": 13584,
-      "speed": 263.37
-    },
-    {
-      "id": "7806",
-      "name": "プリミジニウス",
-      "attribute": "水",
-      "abilities": [
-        "アンチ転送壁"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7806.webp",
-      "source": "https://game.technophere.com/monst/char/7806/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "パワー",
-      "race": "獣",
-      "friendship": "超強ブーメラン （無）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 16675,
-      "attack": 17178,
-      "speed": 227.13
-    },
-    {
-      "id": "7807",
-      "name": "プリミジニウス",
-      "attribute": "水",
-      "abilities": [
-        "アンチダメージウォール",
-        "アンチブロック",
-        "アンチ転送壁",
-        "レーザーストップ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7807.webp",
-      "source": "https://game.technophere.com/monst/char/7806/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "獣",
-      "friendship": "超強ブーメラン （無）",
-      "ss": "ふれた最初の敵を攻撃し、ふっとばす 16ターン",
-      "rarity": 6,
-      "hp": 21631,
-      "attack": 26676,
-      "speed": 228.53
-    },
-    {
-      "id": "7808",
-      "name": "ミクソガステロ",
-      "attribute": "木",
-      "abilities": [
-        "マインスイーパー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7808.webp",
-      "source": "https://game.technophere.com/monst/char/7808/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "獣",
-      "friendship": "ラウンドスパーク （木）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 19269,
-      "attack": 18947,
-      "speed": 264.07
-    },
-    {
-      "id": "7809",
-      "name": "ミクソガステロ",
-      "attribute": "木",
-      "abilities": [
-        "マインスイーパー",
-        "アンチ転送壁",
-        "無属性耐性"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7809.webp",
-      "source": "https://game.technophere.com/monst/char/7808/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "獣",
-      "friendship": "ラウンドスパーク （木）",
-      "ss": "スピードとパワーがアップ＆停止後に無数の余獣で攻撃 14ターン",
-      "rarity": 6,
-      "hp": 20405,
-      "attack": 17935,
-      "speed": 260.67,
-      "gaugeAbilities": [
-        "アンチブロック",
-        "シールドブレイカー"
-      ]
-    },
-    {
-      "id": "7810",
-      "name": "トリコネフィラ",
-      "attribute": "光",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7810.webp",
-      "source": "https://game.technophere.com/monst/char/7810/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "race": "獣",
-      "friendship": "超絶バラージショットガン （光）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 4,
-      "hp": 7983,
-      "attack": 6630,
-      "speed": 236.33
     }
   ]
 }

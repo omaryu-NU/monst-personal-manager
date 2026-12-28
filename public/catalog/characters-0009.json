@@ -2,6 +2,61 @@
   "version": 1,
   "characters": [
     {
+      "id": "3928",
+      "name": "コソドロンパ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3927/#f3928",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "ユニバース"
+    },
+    {
+      "id": "3930",
+      "name": "ダスティル",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3929/#f3930",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ユニバース"
+    },
+    {
+      "id": "3932",
+      "name": "ノコギレックス",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3931/#f3932",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "ドラゴン"
+    },
+    {
+      "id": "3935",
+      "name": "ジュラザリナ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3933/#f3935",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "ドラゴン"
+    },
+    {
+      "id": "3938",
+      "name": "火ジャイアン",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3937/#f3938",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "亜人"
+    },
+    {
       "id": "3940",
       "name": "水しずか",
       "attribute": "水",
@@ -1850,12 +1905,26 @@
       "id": "4440",
       "name": "ゴン",
       "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3011/#f4440",
+      "abilities": [
+        "超アンチダメージウォール",
+        "全属性耐性 カウンターキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4440.webp",
+      "source": "https://game.technophere.com/monst/char/3011/",
       "evolution": "獣神化",
       "type": "反射",
       "style": "バランス",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "全敵貫通ロックオン衝撃波3 （光） 副友情 気弾 （闇）",
+      "ss": "ふれた最初の敵にジャジャン拳を放ち、大爆発を起こす 20+4ターン",
+      "rarity": 6,
+      "hp": 15474,
+      "attack": 25820,
+      "speed": 380.13,
+      "gaugeAbilities": [
+        "アンチ魔法陣",
+        "底力M"
+      ]
     },
     {
       "id": "4441",
@@ -2357,75 +2426,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "魔人"
-    },
-    {
-      "id": "4568",
-      "name": "神秘なる花ノ国の精 水仙",
-      "attribute": "木",
-      "abilities": [
-        "アンチウィンド",
-        "水属性耐性 亜人キラーL"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4568.webp",
-      "source": "https://game.technophere.com/monst/char/2729/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "妖精",
-      "friendship": "ボムスロー （無） 副友情 防御アップ （無）",
-      "ss": "反射タイプになり、縦横無尽に駆けまわる 8+8ターン",
-      "rarity": 6,
-      "hp": 18655,
-      "attack": 20792,
-      "speed": 320.83,
-      "gaugeAbilities": [
-        "飛行",
-        "アンチダメージウォール"
-      ]
-    },
-    {
-      "id": "4569",
-      "name": "ケサランパサラン（ストア）",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2589/#f4569",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "ユニバース"
-    },
-    {
-      "id": "4578",
-      "name": "東洲斎写楽",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4576/#f4578",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔人"
-    },
-    {
-      "id": "4580",
-      "name": "わび爺さび爺",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4579/#f4580",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "4582",
-      "name": "TAMAYA",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4581/#f4582",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "ロボット"
     }
   ]
 }

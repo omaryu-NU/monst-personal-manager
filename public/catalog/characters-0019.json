@@ -2,6 +2,138 @@
   "version": 1,
   "characters": [
     {
+      "id": "7805",
+      "name": "フィリノソマ",
+      "attribute": "火",
+      "abilities": [
+        "アンチダメージウォール",
+        "アンチワープ",
+        "マインスイーパー",
+        "ライトポジションキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7805.webp",
+      "source": "https://game.technophere.com/monst/char/7804/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "獣",
+      "friendship": "超絶クロスウェーブ （無）",
+      "ss": "スピードとパワーがアップ＆停止後に近くの敵に突進し、ふっとばす 15ターン",
+      "rarity": 5,
+      "hp": 13973,
+      "attack": 13584,
+      "speed": 263.37
+    },
+    {
+      "id": "7806",
+      "name": "プリミジニウス",
+      "attribute": "水",
+      "abilities": [
+        "アンチ転送壁"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7806.webp",
+      "source": "https://game.technophere.com/monst/char/7806/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "race": "獣",
+      "friendship": "超強ブーメラン （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 16675,
+      "attack": 17178,
+      "speed": 227.13
+    },
+    {
+      "id": "7807",
+      "name": "プリミジニウス",
+      "attribute": "水",
+      "abilities": [
+        "アンチダメージウォール",
+        "アンチブロック",
+        "アンチ転送壁",
+        "レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7807.webp",
+      "source": "https://game.technophere.com/monst/char/7806/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "獣",
+      "friendship": "超強ブーメラン （無）",
+      "ss": "ふれた最初の敵を攻撃し、ふっとばす 16ターン",
+      "rarity": 6,
+      "hp": 21631,
+      "attack": 26676,
+      "speed": 228.53
+    },
+    {
+      "id": "7808",
+      "name": "ミクソガステロ",
+      "attribute": "木",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7808.webp",
+      "source": "https://game.technophere.com/monst/char/7808/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "獣",
+      "friendship": "ラウンドスパーク （木）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 19269,
+      "attack": 18947,
+      "speed": 264.07
+    },
+    {
+      "id": "7809",
+      "name": "ミクソガステロ",
+      "attribute": "木",
+      "abilities": [
+        "マインスイーパー",
+        "アンチ転送壁",
+        "無属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7809.webp",
+      "source": "https://game.technophere.com/monst/char/7808/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "獣",
+      "friendship": "ラウンドスパーク （木）",
+      "ss": "スピードとパワーがアップ＆停止後に無数の余獣で攻撃 14ターン",
+      "rarity": 6,
+      "hp": 20405,
+      "attack": 17935,
+      "speed": 260.67,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "シールドブレイカー"
+      ]
+    },
+    {
+      "id": "7810",
+      "name": "トリコネフィラ",
+      "attribute": "光",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7810.webp",
+      "source": "https://game.technophere.com/monst/char/7810/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "獣",
+      "friendship": "超絶バラージショットガン （光）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 7983,
+      "attack": 6630,
+      "speed": 236.33
+    },
+    {
       "id": "7811",
       "name": "トリコネフィラ",
       "attribute": "光",
@@ -371,15 +503,47 @@
       ]
     },
     {
+      "id": "7832",
+      "name": "ボルカノザーラ",
+      "attribute": "光",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7832.webp",
+      "source": "https://game.technophere.com/monst/char/7832/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔人",
+      "friendship": "ワンウェイレーザーL （光）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 21491,
+      "attack": 24348,
+      "speed": 299.9
+    },
+    {
       "id": "7833",
       "name": "ボルカノザーラ",
       "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7832/#f7833",
+      "abilities": [
+        "アンチダメージウォール",
+        "マインスイーパー",
+        "アンチ転送壁",
+        "レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7833.webp",
+      "source": "https://game.technophere.com/monst/char/7832/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "魔人"
+      "race": "魔人",
+      "friendship": "超強ワンウェイレーザーEL （光）",
+      "ss": "スピードとパワーがアップ＆ふれた敵をふっとばす 20ターン",
+      "rarity": 6,
+      "hp": 19392,
+      "attack": 20385,
+      "speed": 276.67
     },
     {
       "id": "7835",
@@ -2473,83 +2637,6 @@
       "type": "反射",
       "style": "パワー",
       "race": "亜人"
-    },
-    {
-      "id": "8123",
-      "name": "ミズキ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8123/#f8123",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "8125",
-      "name": "クロサワ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8124/#f8125",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "鉱物"
-    },
-    {
-      "id": "8127",
-      "name": "夜桜七悪",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8126/#f8127",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "8128",
-      "name": "茶々",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2125/#f8128",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "8129",
-      "name": "皮下真",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8129/#f8129",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "8131",
-      "name": "ゼーレ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8130/#f8131",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "魔王"
-    },
-    {
-      "id": "8132",
-      "name": "珊瑚",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2280/#f8132",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "聖騎士"
     }
   ]
 }

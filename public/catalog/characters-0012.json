@@ -2,6 +2,85 @@
   "version": 1,
   "characters": [
     {
+      "id": "5364",
+      "name": "プルーン",
+      "attribute": "闇",
+      "abilities": [
+        "アンチ重力バリア",
+        "回復"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5364.webp",
+      "source": "https://game.technophere.com/monst/char/5363/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "獣",
+      "friendship": "ツインワンウェイレーザーEL （闇）",
+      "ss": "ふれた仲間の友情コンボ威力を一定期間アップ 16ターン",
+      "rarity": 6,
+      "hp": 18349,
+      "attack": 17294,
+      "speed": 258.93,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "5366",
+      "name": "テイネモシリ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5365/#f5366",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "5367",
+      "name": "物語を束ねしパペットマスター イソップ",
+      "attribute": "水",
+      "abilities": [
+        "マインスイーパーM",
+        "アンチダメージウォール",
+        "超アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5367.webp",
+      "source": "https://game.technophere.com/monst/char/2688/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "超強拡大爆破弾 （無） 副友情 超強毒フレア （無）",
+      "ss": "DWにふれる毎にパワーがアップ 12+8ターン",
+      "rarity": 6,
+      "hp": 19690,
+      "attack": 25863,
+      "speed": 355.77
+    },
+    {
+      "id": "5370",
+      "name": "早乙女乱馬",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5368/#f5370",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
+      "id": "5372",
+      "name": "ラム",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5371/#f5372",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ユニバース"
+    },
+    {
       "id": "5374",
       "name": "犬夜叉",
       "attribute": "光",
@@ -1883,15 +1962,49 @@
       ]
     },
     {
+      "id": "5486",
+      "name": "花御",
+      "attribute": "木",
+      "abilities": [
+        "アンチ魔法陣"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5486.webp",
+      "source": "https://game.technophere.com/monst/char/5486/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "四反射分裂弾 （木）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 14294,
+      "attack": 12802,
+      "speed": 311.27
+    },
+    {
       "id": "5487",
       "name": "花御",
       "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5486/#f5487",
+      "abilities": [
+        "アンチ魔法陣",
+        "アンチ減速壁",
+        "亜人キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5487.webp",
+      "source": "https://game.technophere.com/monst/char/5486/",
       "evolution": "進化",
       "type": "反射",
       "style": "スピード",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "四反射分裂弾 （木）",
+      "ss": "スピードとパワーがアップ＆呪いの種子を四方八方に放つ 20ターン",
+      "rarity": 6,
+      "hp": 18543,
+      "attack": 17097,
+      "speed": 313.2,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
     },
     {
       "id": "5489",
@@ -3223,72 +3336,6 @@
       "type": "貫通",
       "style": "砲撃",
       "race": "亜人"
-    },
-    {
-      "id": "5754",
-      "name": "キュウキ廻",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4164/#f5754",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "幻獣"
-    },
-    {
-      "id": "5756",
-      "name": "日番谷冬獅郎",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4043/#f5756",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "死神"
-    },
-    {
-      "id": "5757",
-      "name": "朽木ルキア",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4047/#f5757",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "死神"
-    },
-    {
-      "id": "5758",
-      "name": "黒崎一護",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4049/#f5758",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "死神"
-    },
-    {
-      "id": "5760",
-      "name": "浦原喜助",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5759/#f5760",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "死神"
-    },
-    {
-      "id": "5762",
-      "name": "松本乱菊",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5761/#f5762",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "死神"
     }
   ]
 }
