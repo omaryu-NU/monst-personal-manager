@@ -2,6 +2,28 @@
   "version": 1,
   "characters": [
     {
+      "id": "690",
+      "name": "スラッシュ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/689/#f690",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔王"
+    },
+    {
+      "id": "702",
+      "name": "ハヌマーン",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/701/#f702",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "幻獣"
+    },
+    {
       "id": "704",
       "name": "チャンドラ",
       "attribute": "闇",
@@ -2351,28 +2373,6 @@
       "type": "貫通",
       "style": "スピード",
       "race": "聖騎士"
-    },
-    {
-      "id": "1345",
-      "name": "鞍馬天狗",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1344/#f1345",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "魔人"
-    },
-    {
-      "id": "1350",
-      "name": "藤原秀衡",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1349/#f1350",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "ロボット"
     }
   ]
 }

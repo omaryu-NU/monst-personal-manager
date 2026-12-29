@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "3204",
+      "name": "マター",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3203/#f3204",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "ユニバース"
+    },
+    {
+      "id": "3206",
+      "name": "赤穂浪士47",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1721/#f3206",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "サムライ"
+    },
+    {
+      "id": "3208",
+      "name": "アプリコット",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3207/#f3208",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "妖精"
+    },
+    {
       "id": "3209",
       "name": "摩利支天廻",
       "attribute": "木",
@@ -2331,39 +2364,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "ロボット"
-    },
-    {
-      "id": "3905",
-      "name": "ペガサス",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3904/#f3905",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "3907",
-      "name": "インセクター羽蛾",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3906/#f3907",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "3910",
-      "name": "マリク",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3908/#f3910",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "神"
     }
   ]
 }

@@ -2,6 +2,77 @@
   "version": 1,
   "characters": [
     {
+      "id": "7550",
+      "name": "赤兎馬",
+      "attribute": "木",
+      "abilities": [
+        "アンチダメージウォール",
+        "アンチウィンド",
+        "友情ブースト"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7550.webp",
+      "source": "https://game.technophere.com/monst/char/7548/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "サムライ",
+      "friendship": "パワードライブ （木） 副友情 超絶拡大貫通ロックオン衝撃波 （無）",
+      "ss": "スピードとパワーがアップ＆停止後に周りにパワーフィールドを展開する 12ターン",
+      "rarity": 6,
+      "hp": 17933,
+      "attack": 18083,
+      "speed": 256.93,
+      "gaugeAbilities": [
+        "アンチワープ",
+        "アンチ転送壁"
+      ]
+    },
+    {
+      "id": "7551",
+      "name": "青海波",
+      "attribute": "闇",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7551.webp",
+      "source": "https://game.technophere.com/monst/char/7551/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "サムライ",
+      "friendship": "超強ウォールムービングバレット （闇）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15054,
+      "attack": 22315,
+      "speed": 318.07
+    },
+    {
+      "id": "7552",
+      "name": "青海波",
+      "attribute": "闇",
+      "abilities": [
+        "アンチダメージウォール",
+        "アンチ魔法陣",
+        "ダウンポジションキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7552.webp",
+      "source": "https://game.technophere.com/monst/char/7551/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "サムライ",
+      "friendship": "超強ウォールムービングバレット （闇）",
+      "ss": "貫通タイプになり、スピードとパワーがアップ＆壁にふれると反射タイプに戻る 8ターン",
+      "rarity": 6,
+      "hp": 17662,
+      "attack": 18015,
+      "speed": 278.83,
+      "gaugeAbilities": [
+        "アンチ転送壁"
+      ]
+    },
+    {
       "id": "7554",
       "name": "タルタロス",
       "attribute": "木",
@@ -4128,60 +4199,6 @@
       "gaugeAbilities": [
         "アンチ魔法陣"
       ]
-    },
-    {
-      "id": "7797",
-      "name": "古橋伊春",
-      "attribute": "木",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7797.webp",
-      "source": "https://game.technophere.com/monst/char/7797/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人",
-      "friendship": "ラウンドバースト （無）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 4,
-      "hp": 7717,
-      "attack": 11061,
-      "speed": 278.67
-    },
-    {
-      "id": "7798",
-      "name": "古橋伊春",
-      "attribute": "木",
-      "abilities": [
-        "超アンチ重力バリア",
-        "アンチ魔法陣",
-        "アンチ転送壁",
-        "パワーオーラ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7798.webp",
-      "source": "https://game.technophere.com/monst/char/7797/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人",
-      "friendship": "ラウンドバースト （無）",
-      "ss": "スピードとパワーがアップ＆停止後に近くの敵を発雷弾で攻撃 12ターン",
-      "rarity": 5,
-      "hp": 14848,
-      "attack": 16654,
-      "speed": 361.77
-    },
-    {
-      "id": "7800",
-      "name": "四ノ宮キコル",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7799/#f7800",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
     }
   ]
 }

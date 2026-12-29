@@ -2,6 +2,49 @@
   "version": 1,
   "characters": [
     {
+      "id": "2844",
+      "name": "アルビダ",
+      "attribute": "闇",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2844.webp",
+      "source": "https://game.technophere.com/monst/char/2844/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "聖騎士",
+      "friendship": "貫通ホーミング6 （闇）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 12380,
+      "attack": 18071,
+      "speed": 211.93
+    },
+    {
+      "id": "2845",
+      "name": "伝説の女海賊 アルビダ",
+      "attribute": "闇",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2845.webp",
+      "source": "https://game.technophere.com/monst/char/2844/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "聖騎士",
+      "friendship": "超強貫通ホーミング8 （闇）",
+      "ss": "仲間たちを率いて敵へ撃ちこむ 24ターン",
+      "rarity": 6,
+      "hp": 18125,
+      "attack": 19308,
+      "speed": 282.77,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
       "id": "2846",
       "name": "気高き海賊王女 アルビダ",
       "attribute": "闇",
@@ -3256,15 +3299,46 @@
       ]
     },
     {
+      "id": "3018",
+      "name": "ネフェルピトー",
+      "attribute": "水",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3018.webp",
+      "source": "https://game.technophere.com/monst/char/3018/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "friendship": "リワインドブラスター （水）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 16182,
+      "attack": 10371,
+      "speed": 266.57
+    },
+    {
       "id": "3019",
       "name": "ネフェルピトー",
       "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3018/#f3019",
+      "abilities": [
+        "マインスイーパーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3019.webp",
+      "source": "https://game.technophere.com/monst/char/3018/",
       "evolution": "進化",
       "type": "反射",
       "style": "スピード",
-      "race": "キメラアント"
+      "race": "キメラアント",
+      "friendship": "リワインドブラスター （水）",
+      "ss": "スピードとパワーがアップ＆一定範囲の仲間と自分のHPと状態異常を回復 20ターン",
+      "rarity": 6,
+      "hp": 17609,
+      "attack": 16234,
+      "speed": 322.63,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
     },
     {
       "id": "3023",
@@ -3746,39 +3820,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "ユニバース"
-    },
-    {
-      "id": "3204",
-      "name": "マター",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3203/#f3204",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "ユニバース"
-    },
-    {
-      "id": "3206",
-      "name": "赤穂浪士47",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1721/#f3206",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "3208",
-      "name": "アプリコット",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3207/#f3208",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "妖精"
     }
   ]
 }

@@ -2,6 +2,49 @@
   "version": 1,
   "characters": [
     {
+      "id": "2622",
+      "name": "樹",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2622.webp",
+      "source": "https://game.technophere.com/monst/char/2622/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔族",
+      "friendship": "貫通ホーミング6 （木）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 13475,
+      "attack": 13600,
+      "speed": 257.73
+    },
+    {
+      "id": "2623",
+      "name": "樹",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2623.webp",
+      "source": "https://game.technophere.com/monst/char/2622/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔族",
+      "friendship": "貫通ホーミング8 （木）",
+      "ss": "狙った方向に影の手を放ち、当たった敵に裏男で攻撃 24ターン",
+      "rarity": 6,
+      "hp": 15770,
+      "attack": 15112,
+      "speed": 270.37,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
       "id": "2624",
       "name": "巻原定男",
       "attribute": "光",
@@ -4318,49 +4361,6 @@
       "gaugeAbilities": [
         "アンチワープ",
         "回復"
-      ]
-    },
-    {
-      "id": "2844",
-      "name": "アルビダ",
-      "attribute": "闇",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2844.webp",
-      "source": "https://game.technophere.com/monst/char/2844/",
-      "evolution": "進化前",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "聖騎士",
-      "friendship": "貫通ホーミング6 （闇）",
-      "ss": "自身のスピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 12380,
-      "attack": 18071,
-      "speed": 211.93
-    },
-    {
-      "id": "2845",
-      "name": "伝説の女海賊 アルビダ",
-      "attribute": "闇",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2845.webp",
-      "source": "https://game.technophere.com/monst/char/2844/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "聖騎士",
-      "friendship": "超強貫通ホーミング8 （闇）",
-      "ss": "仲間たちを率いて敵へ撃ちこむ 24ターン",
-      "rarity": 6,
-      "hp": 18125,
-      "attack": 19308,
-      "speed": 282.77,
-      "gaugeAbilities": [
-        "アンチブロック"
       ]
     }
   ]

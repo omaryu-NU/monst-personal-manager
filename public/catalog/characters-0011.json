@@ -2,6 +2,69 @@
   "version": 1,
   "characters": [
     {
+      "id": "5094",
+      "name": "悪を正す冥界の王子 閻魔",
+      "attribute": "闇",
+      "abilities": [
+        "超マインスイーパー",
+        "アンチ重力バリア",
+        "超SSターンアクセル"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5094.webp",
+      "source": "https://game.technophere.com/monst/char/5093/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔王",
+      "friendship": "攻防アップ （無）",
+      "ss": "自身の減速率を一定期間緩和する 24ターン",
+      "rarity": 6,
+      "hp": 13122,
+      "attack": 35550,
+      "speed": 355.77,
+      "gaugeAbilities": [
+        "アンチ減速壁",
+        "ダッシュM ソウルスティールM"
+      ]
+    },
+    {
+      "id": "5095",
+      "name": "罪を裁く冥界の主 閻魔大王",
+      "attribute": "闇",
+      "abilities": [
+        "アンチ重力バリア",
+        "アンチダメージウォール",
+        "レーザーバリアキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5095.webp",
+      "source": "https://game.technophere.com/monst/char/5093/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "魔王",
+      "friendship": "グリッターボール （闇） 副友情 超絶ホーミング12 （闇）",
+      "ss": "スピードとパワーがアップ＆ヒットした敵の弱点の効果を大アップさせる 24ターン",
+      "rarity": 6,
+      "hp": 20961,
+      "attack": 22105,
+      "speed": 331.53,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "SSターン短縮"
+      ]
+    },
+    {
+      "id": "5096",
+      "name": "金剛夜叉明王廻",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3422/#f5096",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "ロボット"
+    },
+    {
       "id": "5098",
       "name": "星焔の機巧烈姫 ヒナタ",
       "attribute": "火",
@@ -4254,61 +4317,6 @@
       "hp": 15099,
       "attack": 20296,
       "speed": 198.17
-    },
-    {
-      "id": "5355",
-      "name": "豪掘之重鬼 掘朔",
-      "attribute": "闇",
-      "abilities": [
-        "アンチワープ",
-        "友情コンボ×2"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5355.webp",
-      "source": "https://game.technophere.com/monst/char/5354/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "ロボット",
-      "friendship": "チップソー （無）",
-      "ss": "ふれた最初の敵を乱打＆敵の数が多いほど大ダメージ 24ターン",
-      "rarity": 6,
-      "hp": 19235,
-      "attack": 26284,
-      "speed": 182.73
-    },
-    {
-      "id": "5356",
-      "name": "掘朔",
-      "attribute": "闇",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5356.webp",
-      "source": "https://game.technophere.com/monst/char/5354/",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔人",
-      "friendship": "超強毒拡散16 （無） 副友情 白爆発S （無）",
-      "ss": "スピードとパワーがアップ＆ふれた敵のレーザーバリアを一定期間消滅させる 12ターン",
-      "rarity": 6,
-      "hp": 17789,
-      "attack": 16743,
-      "speed": 267.67,
-      "gaugeAbilities": [
-        "アンチワープ"
-      ]
-    },
-    {
-      "id": "5357",
-      "name": "カイメイジュウ廻",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4036/#f5357",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "神"
     }
   ]
 }

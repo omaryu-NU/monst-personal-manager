@@ -3257,15 +3257,64 @@
       "speed": 34
     },
     {
+      "id": "539",
+      "name": "V龍",
+      "attribute": "木",
+      "abilities": [
+        "魔王キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/539.webp",
+      "source": "https://game.technophere.com/monst/char/539/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "race": "ドラゴン",
+      "friendship": "VレーザーS （木）",
+      "ss": "ふれた最初の敵を乱打し、レーザーで追い討ち 12ターン",
+      "rarity": 4,
+      "hp": 8175,
+      "attack": 14001,
+      "speed": 116.33
+    },
+    {
+      "id": "540",
+      "name": "灼熱のV龍",
+      "attribute": "火",
+      "abilities": [
+        "魔王キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/540.webp",
+      "source": "https://game.technophere.com/monst/char/539/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "ドラゴン",
+      "friendship": "VレーザーM （火）",
+      "ss": "ふれた最初の敵を乱打し、レーザーで追い打ち 14ターン",
+      "rarity": 5,
+      "hp": 14005,
+      "attack": 24781,
+      "speed": 128.4
+    },
+    {
       "id": "542",
       "name": "V龍",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/539/#f542",
+      "abilities": [
+        "魔王キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/542.webp",
+      "source": "https://game.technophere.com/monst/char/539/",
       "evolution": "神化",
       "type": "反射",
       "style": "パワー",
-      "race": "ドラゴン"
+      "race": "ドラゴン",
+      "friendship": "VレーザーM （火） 副友情 VレーザーS （火）",
+      "ss": "狙った方向に、属性レーザーを放つ 22ターン",
+      "rarity": 5,
+      "hp": 14284,
+      "attack": 24905,
+      "speed": 130.93
     },
     {
       "id": "565",
@@ -3697,28 +3746,6 @@
       "gaugeAbilities": [
         "魔王キラー"
       ]
-    },
-    {
-      "id": "690",
-      "name": "スラッシュ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/689/#f690",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔王"
-    },
-    {
-      "id": "702",
-      "name": "ハヌマーン",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/701/#f702",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "幻獣"
     }
   ]
 }
