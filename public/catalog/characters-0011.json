@@ -2,6 +2,61 @@
   "version": 1,
   "characters": [
     {
+      "id": "5075",
+      "name": "ライナー",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5074/#f5075",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "巨人"
+    },
+    {
+      "id": "5077",
+      "name": "巨人ユミル",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5076/#f5077",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "巨人"
+    },
+    {
+      "id": "5079",
+      "name": "ジーク",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5078/#f5079",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "巨人"
+    },
+    {
+      "id": "5081",
+      "name": "アニ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5080/#f5081",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "巨人"
+    },
+    {
+      "id": "5083",
+      "name": "ケニー",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5082/#f5083",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
       "id": "5084",
       "name": "ヒストリア",
       "attribute": "木",
@@ -4192,121 +4247,6 @@
       "speed": 318.73,
       "gaugeAbilities": [
         "アンチワープ"
-      ]
-    },
-    {
-      "id": "5339",
-      "name": "呉国籠絡の美女 西施",
-      "attribute": "木",
-      "abilities": [
-        "マインスイーパー",
-        "アンチブロック"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5339.webp",
-      "source": "https://game.technophere.com/monst/char/5337/",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "スピードアップ （無） 副友情 大爆発 （無）",
-      "ss": "ふれた最初の敵を乱打＆ふれた仲間が多いほど大ダメージ 16ターン",
-      "rarity": 6,
-      "hp": 18309,
-      "attack": 21133,
-      "speed": 324.7,
-      "gaugeAbilities": [
-        "回復 水属性キラー"
-      ]
-    },
-    {
-      "id": "5340",
-      "name": "天地を魅了せし美貌の仙女 西施",
-      "attribute": "木",
-      "abilities": [
-        "マインスイーパーM",
-        "アンチワープ",
-        "水属性キラー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5340.webp",
-      "source": "https://game.technophere.com/monst/char/5337/",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "スピードアップ （無） 副友情 超絶爆発 （無）",
-      "ss": "仙女の力で味方を動かし敵へ撃ちこむ 16+8ターン",
-      "rarity": 6,
-      "hp": 19114,
-      "attack": 26825,
-      "speed": 336.27
-    },
-    {
-      "id": "5341",
-      "name": "弓虎姫",
-      "attribute": "火",
-      "abilities": [
-        "マインスイーパー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5341.webp",
-      "source": "https://game.technophere.com/monst/char/5341/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "パワー",
-      "race": "サムライ",
-      "friendship": "トライデントレーザーM （火）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 15866,
-      "attack": 19568,
-      "speed": 173.8
-    },
-    {
-      "id": "5342",
-      "name": "弓虎姫",
-      "attribute": "火",
-      "abilities": [
-        "マインスイーパー",
-        "アンチワープ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5342.webp",
-      "source": "https://game.technophere.com/monst/char/5341/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "サムライ",
-      "friendship": "トライデントレーザーEL （火）",
-      "ss": "スピードとパワーがアップ＆敵にふれる毎に溜めたパワーを放出する 20ターン",
-      "rarity": 6,
-      "hp": 19477,
-      "attack": 23780,
-      "speed": 200.13,
-      "gaugeAbilities": [
-        "ダッシュ ソウルスティール"
-      ]
-    },
-    {
-      "id": "5345",
-      "name": "閃巧廃鬼団の新米 十文字雷葉",
-      "attribute": "水",
-      "abilities": [
-        "アンチダメージウォール",
-        "幻妖キラーM"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5345.webp",
-      "source": "https://game.technophere.com/monst/char/5344/",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "サムライ",
-      "friendship": "スナイプバレット （水） 副友情 シャイニングピラー （無）",
-      "ss": "ヒットした敵の弱点を全て出現させる 16+8ターン",
-      "rarity": 6,
-      "hp": 18894,
-      "attack": 20544,
-      "speed": 302.43,
-      "gaugeAbilities": [
-        "アンチワープ",
-        "SSターン短縮"
       ]
     }
   ]

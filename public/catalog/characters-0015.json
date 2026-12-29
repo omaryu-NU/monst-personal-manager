@@ -2,6 +2,61 @@
   "version": 1,
   "characters": [
     {
+      "id": "6537",
+      "name": "プルケ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/6536/#f6537",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "妖精"
+    },
+    {
+      "id": "6539",
+      "name": "スピリタス",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/6538/#f6539",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "妖精"
+    },
+    {
+      "id": "6541",
+      "name": "アセナ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/6540/#f6541",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "獣"
+    },
+    {
+      "id": "6543",
+      "name": "ミズチ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/6542/#f6543",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "魔族"
+    },
+    {
+      "id": "6546",
+      "name": "アバドン",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/6544/#f6546",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔王"
+    },
+    {
       "id": "6547",
       "name": "パンデモニウム",
       "attribute": "火",
@@ -2392,76 +2447,6 @@
       "type": "反射",
       "style": "超バランス",
       "race": "サムライ"
-    },
-    {
-      "id": "6902",
-      "name": "織田信長",
-      "attribute": "闇",
-      "abilities": [
-        "超アンチダメージウォール",
-        "超マインスイーパー",
-        "レーザーストップ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6902.webp",
-      "source": "https://game.technophere.com/monst/char/311/",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "サムライ",
-      "friendship": "貫通ターゲットロックオン衝撃波4 （闇） 副友情 爆絶斬撃 （無）",
-      "ss": "5人に分身＆天下一のカリスマで仲間たちを率いて敵へ撃ちこむ 16+8ターン",
-      "rarity": 6,
-      "hp": 18697,
-      "attack": 29679,
-      "speed": 309.4,
-      "connectAbilities": [
-        "魔法陣ブースト",
-        "カウンターキラー 条件: サムライ以外が2体以上／貫通が2体以上"
-      ]
-    },
-    {
-      "id": "6903",
-      "name": "織田信長（バレンタイン）",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3180/#f6903",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "6904",
-      "name": "ダイヤモンド",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1694/#f6904",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "聖騎士"
-    },
-    {
-      "id": "6905",
-      "name": "シズ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6905/#f6905",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "6906",
-      "name": "ゴブタ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6906/#f6906",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
     }
   ]
 }

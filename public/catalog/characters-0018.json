@@ -2,6 +2,73 @@
   "version": 1,
   "characters": [
     {
+      "id": "7534",
+      "name": "真人",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5490/#f7534",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
+      "id": "7535",
+      "name": "シェイクスピア",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2254/#f7535",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "7536",
+      "name": "孫尚香",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2336/#f7536",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超砲撃",
+      "race": "サムライ"
+    },
+    {
+      "id": "7537",
+      "name": "モヘンジョダロ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4928/#f7537",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超砲撃",
+      "race": "魔王"
+    },
+    {
+      "id": "7538",
+      "name": "デルモステル",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア",
+        "超アンチウィンド",
+        "アンチ減速壁",
+        "バイタルキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7538.webp",
+      "source": "https://game.technophere.com/monst/char/7538/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "聖騎士",
+      "friendship": "ハイクロススティンガー （水） 副友情 超絶貫通拡散弾EL5 （水）",
+      "ss": "壁にふれる毎にパワーがアップ 20+8ターン",
+      "rarity": 6,
+      "hp": 18975,
+      "attack": 26819,
+      "speed": 190.23
+    },
+    {
       "id": "7539",
       "name": "コルティーナ",
       "attribute": "闇",
@@ -4090,114 +4157,6 @@
       "hp": 18173,
       "attack": 17058,
       "speed": 272.43
-    },
-    {
-      "id": "7784",
-      "name": "ネルウェレス",
-      "attribute": "水",
-      "abilities": [
-        "アンチ重力バリア",
-        "アンチワープ",
-        "ライトポジションキラー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7784.webp",
-      "source": "https://game.technophere.com/monst/char/7783/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔人",
-      "friendship": "超絶爆発 （無）",
-      "ss": "スピードとパワーがアップ＆ふれた味方のSSターンを一定ターン短縮する 16ターン",
-      "rarity": 6,
-      "hp": 19600,
-      "attack": 18154,
-      "speed": 290.4,
-      "gaugeAbilities": [
-        "アンチブロック"
-      ]
-    },
-    {
-      "id": "7785",
-      "name": "絹高ゆいな",
-      "attribute": "闇",
-      "abilities": [
-        "アンチワープ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7785.webp",
-      "source": "https://game.technophere.com/monst/char/7785/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "貫通ターゲットロックオン衝撃波4 （闇）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 16478,
-      "attack": 19020,
-      "speed": 286.63
-    },
-    {
-      "id": "7786",
-      "name": "式場を創出せし花嫁 絹高ゆいな",
-      "attribute": "闇",
-      "abilities": [
-        "アンチワープ",
-        "アンチ魔法陣",
-        "光属性耐性"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7786.webp",
-      "source": "https://game.technophere.com/monst/char/7785/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "貫通ターゲットロックオン衝撃波4 （闇）",
-      "ss": "スピードとパワーがアップ＆味方にふれるとHPと状態異常を回復 16ターン",
-      "rarity": 6,
-      "hp": 20106,
-      "attack": 18207,
-      "speed": 289.5,
-      "gaugeAbilities": [
-        "アンチ転送壁",
-        "カウンターキラー"
-      ]
-    },
-    {
-      "id": "7787",
-      "name": "絹高ゆいな",
-      "attribute": "闇",
-      "abilities": [
-        "アンチ重力バリア",
-        "アンチダメージウォール",
-        "レーザーストップ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7787.webp",
-      "source": "https://game.technophere.com/monst/char/7785/",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "亜人",
-      "friendship": "超強攻撃ダウンブラスト （無） 副友情 スピードアップS （無）",
-      "ss": "スピードとパワーがアップ＆アイテムが1段階成長 16ターン",
-      "rarity": 6,
-      "hp": 20661,
-      "attack": 16787,
-      "speed": 358.73,
-      "gaugeAbilities": [
-        "アンチブロック",
-        "SSターン短縮"
-      ]
-    },
-    {
-      "id": "7788",
-      "name": "ギルガメッシュ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/974/#f7788",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超パワー",
-      "race": "神"
     }
   ]
 }
