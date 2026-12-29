@@ -2,6 +2,73 @@
   "version": 1,
   "characters": [
     {
+      "id": "2841",
+      "name": "エドワード・ティーチ",
+      "attribute": "水",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2841.webp",
+      "source": "https://game.technophere.com/monst/char/2841/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "魔族",
+      "friendship": "ロックオン衝撃波6 （無）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 12119,
+      "attack": 15613,
+      "speed": 235.87
+    },
+    {
+      "id": "2842",
+      "name": "黒髭 エドワード・ティーチ",
+      "attribute": "水",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2842.webp",
+      "source": "https://game.technophere.com/monst/char/2841/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "魔族",
+      "friendship": "拡大貫通ロックオン衝撃波 （無）",
+      "ss": "ダメージウォール、バリア、ワープ、地雷を無効化する 25ターン",
+      "rarity": 6,
+      "hp": 17172,
+      "attack": 19710,
+      "speed": 296.1,
+      "gaugeAbilities": [
+        "アンチ魔法陣"
+      ]
+    },
+    {
+      "id": "2843",
+      "name": "稀代の大海賊 エドワード・ティーチ",
+      "attribute": "水",
+      "abilities": [
+        "魔族耐性 魔族キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2843.webp",
+      "source": "https://game.technophere.com/monst/char/2841/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "超強貫通拡散弾EL3 （水） 副友情 エナジーサークルS （闇）",
+      "ss": "貫通タイプになり、敵を貫く 18ターン",
+      "rarity": 6,
+      "hp": 18315,
+      "attack": 17614,
+      "speed": 303.57,
+      "gaugeAbilities": [
+        "アンチワープ",
+        "回復"
+      ]
+    },
+    {
       "id": "2844",
       "name": "アルビダ",
       "attribute": "闇",
@@ -3341,6 +3408,48 @@
       ]
     },
     {
+      "id": "3020",
+      "name": "メルエム",
+      "attribute": "木",
+      "abilities": [
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3020.webp",
+      "source": "https://game.technophere.com/monst/char/3020/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "friendship": "三反射分裂弾 （木）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 13791,
+      "attack": 16925,
+      "speed": 270.83
+    },
+    {
+      "id": "3021",
+      "name": "キメラアントの王 メルエム",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア（ラック）",
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3021.webp",
+      "source": "https://game.technophere.com/monst/char/3020/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "friendship": "三反射分裂弾 （木）",
+      "ss": "スピードアップ＆自身のラックに応じてパワーがアップ 22ターン",
+      "rarity": 6,
+      "hp": 18044,
+      "attack": 17610,
+      "speed": 252.33,
+      "gaugeAbilities": [
+        "カウンターキラー"
+      ]
+    },
+    {
       "id": "3023",
       "name": "ヒソカ",
       "attribute": "光",
@@ -3765,61 +3874,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "幻獣"
-    },
-    {
-      "id": "3173",
-      "name": "サポテンダー",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3173/#f3173",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "race": "妖精"
-    },
-    {
-      "id": "3183",
-      "name": "ココア",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3182/#f3183",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "ユニバース"
-    },
-    {
-      "id": "3185",
-      "name": "ドルチェ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3184/#f3185",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "魔族"
-    },
-    {
-      "id": "3200",
-      "name": "ノヴァリオン",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3199/#f3200",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ユニバース"
-    },
-    {
-      "id": "3202",
-      "name": "バルジーロ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3201/#f3202",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ユニバース"
     }
   ]
 }

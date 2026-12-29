@@ -2,6 +2,61 @@
   "version": 1,
   "characters": [
     {
+      "id": "3173",
+      "name": "サポテンダー",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3173/#f3173",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "妖精"
+    },
+    {
+      "id": "3183",
+      "name": "ココア",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3182/#f3183",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "ユニバース"
+    },
+    {
+      "id": "3185",
+      "name": "ドルチェ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3184/#f3185",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "魔族"
+    },
+    {
+      "id": "3200",
+      "name": "ノヴァリオン",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3199/#f3200",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ユニバース"
+    },
+    {
+      "id": "3202",
+      "name": "バルジーロ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3201/#f3202",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ユニバース"
+    },
+    {
       "id": "3204",
       "name": "マター",
       "attribute": "闇",
@@ -1059,6 +1114,30 @@
       "type": "反射",
       "style": "バランス",
       "race": "妖精"
+    },
+    {
+      "id": "3517",
+      "name": "不可能なき英雄大帝 ナポレオン",
+      "attribute": "水",
+      "abilities": [
+        "マインスイーパーM",
+        "神キラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3517.webp",
+      "source": "https://game.technophere.com/monst/char/559/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "聖騎士",
+      "friendship": "中距離拡散弾9 （水） 副友情 超強爆発 （無）",
+      "ss": "仲間たちを率いて敵へ撃ち込む 12+12ターン",
+      "rarity": 6,
+      "hp": 19288,
+      "attack": 19650,
+      "speed": 324.43,
+      "gaugeAbilities": [
+        "アンチ重力バリア"
+      ]
     },
     {
       "id": "3529",
@@ -2298,72 +2377,6 @@
       "type": "貫通",
       "style": "スピード",
       "race": "サムライ"
-    },
-    {
-      "id": "3881",
-      "name": "小早川秀秋",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3880/#f3881",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "3883",
-      "name": "キャラメリゼ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3882/#f3883",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "神"
-    },
-    {
-      "id": "3885",
-      "name": "タルト&トルテ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3884/#f3885",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "聖騎士"
-    },
-    {
-      "id": "3896",
-      "name": "孔雀舞",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3895/#f3896",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "鳥"
-    },
-    {
-      "id": "3898",
-      "name": "真崎杏子",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3897/#f3898",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "3903",
-      "name": "キース",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3902/#f3903",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ロボット"
     }
   ]
 }

@@ -2,6 +2,88 @@
   "version": 1,
   "characters": [
     {
+      "id": "4522",
+      "name": "イデア",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4521/#f4522",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "幻妖"
+    },
+    {
+      "id": "4530",
+      "name": "ハッツヒノディ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4529/#f4530",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "妖精"
+    },
+    {
+      "id": "4532",
+      "name": "ネンガのジョージ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4531/#f4532",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "4535",
+      "name": "御門マツ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4533/#f4535",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "4537",
+      "name": "音志田まこ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4536/#f4537",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "4540",
+      "name": "真炎の女神 アグナムート",
+      "attribute": "火",
+      "abilities": [
+        "ロボットキラーM 魔封じM 幻竜封じM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4540.webp",
+      "source": "https://game.technophere.com/monst/char/191/",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超パワー",
+      "race": "神",
+      "friendship": "超絶ホーミング6 （火） 副友情 拡大爆破弾 （無）",
+      "ss": "ふれた敵に炎の流星群で強力な追撃 20+4ターン",
+      "rarity": 6,
+      "hp": 21576,
+      "attack": 25503,
+      "speed": 262.87,
+      "gaugeAbilities": [
+        "超アンチワープ",
+        "ダッシュM"
+      ],
+      "connectAbilities": [
+        "アンチ魔法陣"
+      ]
+    },
+    {
       "id": "4541",
       "name": "真炎の女神 アグナムートX",
       "attribute": "火",
@@ -1771,6 +1853,34 @@
       "race": "神"
     },
     {
+      "id": "4947",
+      "name": "異世界の魔法皇帝 ナポレオン",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア",
+        "毒キラーM 友情ブースト"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4947.webp",
+      "source": "https://game.technophere.com/monst/char/559/",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超バランス",
+      "race": "聖騎士",
+      "friendship": "チップソー （無） 副友情 超絶爆発 （無）",
+      "ss": "仲間たちを率いて敵へ撃ちこむ 12+12ターン",
+      "rarity": 6,
+      "hp": 20281,
+      "attack": 22369,
+      "speed": 335,
+      "gaugeAbilities": [
+        "状態異常回復"
+      ],
+      "connectAbilities": [
+        "超マインスイーパー",
+        "SSターン短縮 条件: 聖騎士以外が2体以上／合計ラック100以上"
+      ]
+    },
+    {
       "id": "4960",
       "name": "煙花",
       "attribute": "水",
@@ -2412,155 +2522,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "亜人"
-    },
-    {
-      "id": "5084",
-      "name": "ヒストリア",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5084/#f5084",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "5085",
-      "name": "ハンジ",
-      "attribute": "闇",
-      "abilities": [
-        "アンチウィンド",
-        "アンチ減速壁"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5085.webp",
-      "source": "https://game.technophere.com/monst/char/5085/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "超強分裂貫通衝撃波3 （闇）",
-      "ss": "スピードとパワーがアップ＆最初にふれた敵に雷槍をセットし停止時に爆発させる 20ターン",
-      "rarity": 6,
-      "hp": 17298,
-      "attack": 17434,
-      "speed": 243.1,
-      "gaugeAbilities": [
-        "立体機動装置"
-      ]
-    },
-    {
-      "id": "5086",
-      "name": "坂本龍馬",
-      "attribute": "火",
-      "abilities": [
-        "マインスイーパー",
-        "超アンチウィンド"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5086.webp",
-      "source": "https://game.technophere.com/monst/char/484/",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "サムライ",
-      "friendship": "超強スパークバレット （火） 副友情 跳弾 （無）",
-      "ss": "龍の力で仲間たちを率いて敵へ撃ちこむ 22+4ターン",
-      "rarity": 6,
-      "hp": 20951,
-      "attack": 24302,
-      "speed": 357.6,
-      "gaugeAbilities": [
-        "木属性キラー SSターン短縮"
-      ],
-      "connectAbilities": [
-        "超アンチ重力バリア",
-        "木属性耐性 条件: バランス型以外が2体以上／合計ラック100以上"
-      ]
-    },
-    {
-      "id": "5087",
-      "name": "坂本龍馬MV",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2355/#f5087",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "5089",
-      "name": "ハーレー",
-      "attribute": "闇",
-      "abilities": [
-        "アンチダメージウォール",
-        "アンチウィンド",
-        "弱点キラーM"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5089.webp",
-      "source": "https://game.technophere.com/monst/char/256/",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超パワー",
-      "race": "魔族",
-      "friendship": "貫通弱点ロックオン衝撃波5 （闇） 副友情 超強爆発 （無）",
-      "ss": "スピードがアップ＆敵の弱点ヒット時に大ダメージを与える 12+8ターン",
-      "rarity": 6,
-      "hp": 18733,
-      "attack": 35003,
-      "speed": 249.5,
-      "connectAbilities": [
-        "マインスイーパーM",
-        "全属性耐性 条件: パワー型以外が2体以上"
-      ]
-    },
-    {
-      "id": "5090",
-      "name": "ハーレーX",
-      "attribute": "闇",
-      "abilities": [
-        "魔法陣ブースト",
-        "友情ブースト"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5090.webp",
-      "source": "https://game.technophere.com/monst/char/257/",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超パワー",
-      "race": "魔族",
-      "friendship": "ランページレーザーEL （闇） 副友情 超強フレア （無）",
-      "ss": "スピードとパワーがアップ＆敵にふれる毎に溜めたパワーを放出する 20+8ターン",
-      "rarity": 6,
-      "hp": 23159,
-      "attack": 37454,
-      "speed": 278.63,
-      "gaugeAbilities": [
-        "アンチブロック",
-        "ドレイン"
-      ],
-      "connectAbilities": [
-        "超アンチ重力バリア",
-        "ダッシュ 条件: 魔族以外が3体"
-      ]
-    },
-    {
-      "id": "5093",
-      "name": "閻魔",
-      "attribute": "闇",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5093.webp",
-      "source": "https://game.technophere.com/monst/char/5093/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔王",
-      "friendship": "攻防アップ （無）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 10152,
-      "attack": 27484,
-      "speed": 273.9
     }
   ]
 }

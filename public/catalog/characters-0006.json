@@ -2,6 +2,69 @@
   "version": 1,
   "characters": [
     {
+      "id": "2619",
+      "name": "刃霧要",
+      "attribute": "火",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2619.webp",
+      "source": "https://game.technophere.com/monst/char/2618/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "貫通ロックオン衝撃波6 （無）",
+      "ss": "ふれた敵に気を込めた弾で追い討ち 30ターン",
+      "rarity": 6,
+      "hp": 18904,
+      "attack": 13942,
+      "speed": 305.07,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "2620",
+      "name": "天沼月人",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2620.webp",
+      "source": "https://game.technophere.com/monst/char/2620/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "ワンウェイレーザーM （水）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 5599,
+      "attack": 7670,
+      "speed": 192.9
+    },
+    {
+      "id": "2621",
+      "name": "天沼月人",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2621.webp",
+      "source": "https://game.technophere.com/monst/char/2620/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "ワンウェイレーザーL （水）",
+      "ss": "味方を動かし敵へ撃ちこむ 24ターン",
+      "rarity": 5,
+      "hp": 9799,
+      "attack": 9401,
+      "speed": 225.4
+    },
+    {
       "id": "2622",
       "name": "樹",
       "attribute": "木",
@@ -4295,73 +4358,6 @@
       "hp": 17952,
       "attack": 26055,
       "speed": 286.5
-    },
-    {
-      "id": "2841",
-      "name": "エドワード・ティーチ",
-      "attribute": "水",
-      "abilities": [
-        "アンチワープ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2841.webp",
-      "source": "https://game.technophere.com/monst/char/2841/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "魔族",
-      "friendship": "ロックオン衝撃波6 （無）",
-      "ss": "自身のスピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 12119,
-      "attack": 15613,
-      "speed": 235.87
-    },
-    {
-      "id": "2842",
-      "name": "黒髭 エドワード・ティーチ",
-      "attribute": "水",
-      "abilities": [
-        "アンチワープ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2842.webp",
-      "source": "https://game.technophere.com/monst/char/2841/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "魔族",
-      "friendship": "拡大貫通ロックオン衝撃波 （無）",
-      "ss": "ダメージウォール、バリア、ワープ、地雷を無効化する 25ターン",
-      "rarity": 6,
-      "hp": 17172,
-      "attack": 19710,
-      "speed": 296.1,
-      "gaugeAbilities": [
-        "アンチ魔法陣"
-      ]
-    },
-    {
-      "id": "2843",
-      "name": "稀代の大海賊 エドワード・ティーチ",
-      "attribute": "水",
-      "abilities": [
-        "魔族耐性 魔族キラー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2843.webp",
-      "source": "https://game.technophere.com/monst/char/2841/",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "超強貫通拡散弾EL3 （水） 副友情 エナジーサークルS （闇）",
-      "ss": "貫通タイプになり、敵を貫く 18ターン",
-      "rarity": 6,
-      "hp": 18315,
-      "attack": 17614,
-      "speed": 303.57,
-      "gaugeAbilities": [
-        "アンチワープ",
-        "回復"
-      ]
     }
   ]
 }

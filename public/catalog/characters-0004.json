@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "1338",
+      "name": "クィーンバタフライRD",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1338/#f1338",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔族"
+    },
+    {
+      "id": "1339",
+      "name": "デスアークRD",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1339/#f1339",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔族"
+    },
+    {
+      "id": "1340",
+      "name": "ミラージュ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1340/#f1340",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "聖騎士"
+    },
+    {
       "id": "1345",
       "name": "鞍馬天狗",
       "attribute": "水",
@@ -2361,39 +2394,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "青銅聖闘士"
-    },
-    {
-      "id": "1972",
-      "name": "瞬",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1971/#f1972",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "青銅聖闘士"
-    },
-    {
-      "id": "1973",
-      "name": "アルデバラン",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1973/#f1973",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "黄金聖闘士"
-    },
-    {
-      "id": "1974",
-      "name": "デスマスク",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1974/#f1974",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "黄金聖闘士"
     }
   ]
 }

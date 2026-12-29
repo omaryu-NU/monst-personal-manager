@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "1972",
+      "name": "瞬",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1971/#f1972",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "青銅聖闘士"
+    },
+    {
+      "id": "1973",
+      "name": "アルデバラン",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1973/#f1973",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "黄金聖闘士"
+    },
+    {
+      "id": "1974",
+      "name": "デスマスク",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1974/#f1974",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "黄金聖闘士"
+    },
+    {
       "id": "1975",
       "name": "アイオリア",
       "attribute": "光",
@@ -2418,69 +2451,6 @@
       "hp": 17519,
       "attack": 13214,
       "speed": 262.27
-    },
-    {
-      "id": "2619",
-      "name": "刃霧要",
-      "attribute": "火",
-      "abilities": [
-        "アンチダメージウォール"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2619.webp",
-      "source": "https://game.technophere.com/monst/char/2618/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人",
-      "friendship": "貫通ロックオン衝撃波6 （無）",
-      "ss": "ふれた敵に気を込めた弾で追い討ち 30ターン",
-      "rarity": 6,
-      "hp": 18904,
-      "attack": 13942,
-      "speed": 305.07,
-      "gaugeAbilities": [
-        "アンチブロック"
-      ]
-    },
-    {
-      "id": "2620",
-      "name": "天沼月人",
-      "attribute": "水",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2620.webp",
-      "source": "https://game.technophere.com/monst/char/2620/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人",
-      "friendship": "ワンウェイレーザーM （水）",
-      "ss": "自身のスピードがアップ 12ターン",
-      "rarity": 4,
-      "hp": 5599,
-      "attack": 7670,
-      "speed": 192.9
-    },
-    {
-      "id": "2621",
-      "name": "天沼月人",
-      "attribute": "水",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2621.webp",
-      "source": "https://game.technophere.com/monst/char/2620/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人",
-      "friendship": "ワンウェイレーザーL （水）",
-      "ss": "味方を動かし敵へ撃ちこむ 24ターン",
-      "rarity": 5,
-      "hp": 9799,
-      "attack": 9401,
-      "speed": 225.4
     }
   ]
 }
