@@ -2,6 +2,28 @@
   "version": 1,
   "characters": [
     {
+      "id": "3853",
+      "name": "冴羽リョウ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3852/#f3853",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "3855",
+      "name": "野上冴子",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3854/#f3855",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
       "id": "3857",
       "name": "海坊主&美樹",
       "attribute": "木",
@@ -2371,28 +2393,6 @@
       "type": "貫通",
       "style": "スピード",
       "race": "ユニバース"
-    },
-    {
-      "id": "4496",
-      "name": "ホイップ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4495/#f4496",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "獣"
-    },
-    {
-      "id": "4498",
-      "name": "エア",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4497/#f4498",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
     }
   ]
 }

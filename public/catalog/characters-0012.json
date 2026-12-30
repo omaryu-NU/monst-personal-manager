@@ -2,6 +2,51 @@
   "version": 1,
   "characters": [
     {
+      "id": "5337",
+      "name": "西施",
+      "attribute": "木",
+      "abilities": [
+        "マインスイーパー",
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5337.webp",
+      "source": "https://game.technophere.com/monst/char/5337/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "分裂貫通衝撃波3 （木）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 11377,
+      "attack": 15576,
+      "speed": 312.37
+    },
+    {
+      "id": "5338",
+      "name": "呉王ハンター 西施",
+      "attribute": "木",
+      "abilities": [
+        "マインスイーパーM",
+        "弱点キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5338.webp",
+      "source": "https://game.technophere.com/monst/char/5337/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "分裂貫通衝撃波3 （木）",
+      "ss": "魅惑の力で味方を動かし敵へ撃ちこむ 24ターン",
+      "rarity": 6,
+      "hp": 19172,
+      "attack": 21633,
+      "speed": 318.73,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
+    },
+    {
       "id": "5339",
       "name": "呉国籠絡の美女 西施",
       "attribute": "木",
@@ -2575,6 +2620,31 @@
       "speed": 188.97
     },
     {
+      "id": "5503",
+      "name": "ミラ：フロム・スターダスト",
+      "attribute": "水",
+      "abilities": [
+        "アンチ魔法陣",
+        "全属性耐性 無属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5503.webp",
+      "source": "https://game.technophere.com/monst/char/5502/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "幻獣",
+      "friendship": "衛星弾8 （水） 副友情 超絶爆発 （無）",
+      "ss": "スピードとパワーがアップ＆ヒットした敵の弱点の効果を大アップさせる 16+8ターン",
+      "rarity": 6,
+      "hp": 18640,
+      "attack": 19825,
+      "speed": 338.87,
+      "gaugeAbilities": [
+        "超アンチ重力バリア",
+        "聖騎士キラーL"
+      ]
+    },
+    {
       "id": "5509",
       "name": "モスマン",
       "attribute": "火",
@@ -3541,39 +3611,6 @@
       "type": "貫通",
       "style": "砲撃",
       "race": "獣"
-    },
-    {
-      "id": "5709",
-      "name": "サージョンキリー",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5708/#f5709",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "5710",
-      "name": "ルガッサ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5710/#f5710",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "獣"
-    },
-    {
-      "id": "5711",
-      "name": "ベリンダ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5711/#f5711",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "魔王"
     }
   ]
 }

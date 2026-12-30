@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "674",
+      "name": "イヌガミ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/673/#f674",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
       "id": "676",
       "name": "ツナデ",
       "attribute": "水",
@@ -2354,26 +2365,6 @@
       "type": "反射",
       "style": "パワー",
       "race": "サムライ"
-    },
-    {
-      "id": "1333",
-      "name": "退廃の黒薔薇 ハーレー",
-      "attribute": "闇",
-      "abilities": [
-        "マインスイーパーL"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1333.webp",
-      "source": "https://game.technophere.com/monst/char/256/",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔族",
-      "friendship": "超爆発 （無） 副友情 ホーミング8 （闇）",
-      "ss": "敵の弱点にヒットした際に超ダメージを与える 20ターン",
-      "rarity": 6,
-      "hp": 18250,
-      "attack": 27742,
-      "speed": 230.23
     }
   ]
 }

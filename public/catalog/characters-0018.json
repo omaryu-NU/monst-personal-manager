@@ -2,6 +2,79 @@
   "version": 1,
   "characters": [
     {
+      "id": "7531",
+      "name": "疱瘡神",
+      "attribute": "闇",
+      "abilities": [
+        "アンチダメージウォール",
+        "アンチワープ",
+        "レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7531.webp",
+      "source": "https://game.technophere.com/monst/char/7530/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "超絶貫通毒ロックオン衝撃波6 （無）",
+      "ss": "スピードとパワーがアップ＆停止後にHPが多い敵を攻撃 20ターン",
+      "rarity": 6,
+      "hp": 19073,
+      "attack": 17063,
+      "speed": 263.2,
+      "gaugeAbilities": [
+        "アンチ減速壁"
+      ]
+    },
+    {
+      "id": "7532",
+      "name": "庵歌姫",
+      "attribute": "火",
+      "abilities": [
+        "アンチダメージウォール",
+        "アンチブロック",
+        "アンチ魔法陣",
+        "SSターン短縮"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7532.webp",
+      "source": "https://game.technophere.com/monst/char/7532/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "超強攻撃アップ （無）",
+      "ss": "スピードとパワーがアップ＆アイテムが1段階成長 16ターン",
+      "rarity": 6,
+      "hp": 18647,
+      "attack": 21089,
+      "speed": 268.67
+    },
+    {
+      "id": "7533",
+      "name": "家入硝子",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア",
+        "アンチ魔法陣",
+        "状態異常回復"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7533.webp",
+      "source": "https://game.technophere.com/monst/char/7533/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "超強ウォールスルーバレット （木）",
+      "ss": "スピードとパワーがアップ＆ふれた味方のHPを回復する 12ターン",
+      "rarity": 6,
+      "hp": 18540,
+      "attack": 17449,
+      "speed": 284.03,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
+    },
+    {
       "id": "7534",
       "name": "真人",
       "attribute": "光",
@@ -4092,71 +4165,6 @@
       "hp": 24435,
       "attack": 25348,
       "speed": 259.9
-    },
-    {
-      "id": "7781",
-      "name": "ダルーズ",
-      "attribute": "火",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7781.webp",
-      "source": "https://game.technophere.com/monst/char/7781/",
-      "evolution": "進化前",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "魔人",
-      "friendship": "超強ソリッドバレット （火）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 15570,
-      "attack": 17013,
-      "speed": 300
-    },
-    {
-      "id": "7782",
-      "name": "ダルーズ",
-      "attribute": "火",
-      "abilities": [
-        "アンチ重力バリア",
-        "アンチワープ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7782.webp",
-      "source": "https://game.technophere.com/monst/char/7781/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "魔人",
-      "friendship": "超絶ソリッドバレット （火）",
-      "ss": "スピードとパワーがアップ＆ふれた味方にガイドを付与する 16ターン",
-      "rarity": 6,
-      "hp": 19369,
-      "attack": 17470,
-      "speed": 349.27,
-      "gaugeAbilities": [
-        "アンチ減速壁",
-        "状態異常底力"
-      ]
-    },
-    {
-      "id": "7783",
-      "name": "ネルウェレス",
-      "attribute": "水",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7783.webp",
-      "source": "https://game.technophere.com/monst/char/7783/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔人",
-      "friendship": "大々爆発 （無）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 18173,
-      "attack": 17058,
-      "speed": 272.43
     }
   ]
 }

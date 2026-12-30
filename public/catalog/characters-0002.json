@@ -3424,15 +3424,50 @@
       ]
     },
     {
+      "id": "564",
+      "name": "フレイヤ",
+      "attribute": "火",
+      "abilities": [
+        "ビットンブレイカー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/564.webp",
+      "source": "https://game.technophere.com/monst/char/564/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "神",
+      "friendship": "ホーミング8 （火）",
+      "ss": "美しき神の力で自身のスピードがアップ 13ターン",
+      "rarity": 4,
+      "hp": 9373,
+      "attack": 9003,
+      "speed": 271.03
+    },
+    {
       "id": "565",
       "name": "フレイヤ",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/564/#f565",
+      "abilities": [
+        "超アンチダメージウォール",
+        "飛行",
+        "ダブルブレイカー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/565.webp",
+      "source": "https://game.technophere.com/monst/char/564/",
       "evolution": "進化",
       "type": "反射",
       "style": "砲撃",
-      "race": "神"
+      "race": "神",
+      "friendship": "ハイプラズマ （火）",
+      "ss": "母神の力でスピードとパワーがアップ＆周囲の敵を斬りつける 18ターン",
+      "rarity": 5,
+      "hp": 16403,
+      "attack": 13551,
+      "speed": 316.63,
+      "gaugeAbilities": [
+        "アンチ転送壁",
+        "アンチ減速床"
+      ]
     },
     {
       "id": "573",
@@ -3772,17 +3807,6 @@
       "source": "https://game.technophere.com/monst/char/668/#f669",
       "evolution": "進化",
       "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "674",
-      "name": "イヌガミ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/673/#f674",
-      "evolution": "進化",
-      "type": "貫通",
       "style": "バランス",
       "race": "亜人"
     }

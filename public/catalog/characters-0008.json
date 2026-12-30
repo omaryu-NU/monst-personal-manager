@@ -2,6 +2,25 @@
   "version": 1,
   "characters": [
     {
+      "id": "3155",
+      "name": "ケフカ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3154/#f3155",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "魔人"
+    },
+    {
+      "id": "3157",
+      "name": "ジェクト",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3156/#f3157",
+      "evolution": "進化"
+    },
+    {
       "id": "3159",
       "name": "シャントット",
       "attribute": "木",
@@ -2355,28 +2374,6 @@
       "type": "反射",
       "style": "パワー",
       "race": "鉱物"
-    },
-    {
-      "id": "3853",
-      "name": "冴羽リョウ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3852/#f3853",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "3855",
-      "name": "野上冴子",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3854/#f3855",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
     }
   ]
 }

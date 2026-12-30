@@ -2,6 +2,71 @@
   "version": 1,
   "characters": [
     {
+      "id": "7781",
+      "name": "ダルーズ",
+      "attribute": "火",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7781.webp",
+      "source": "https://game.technophere.com/monst/char/7781/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "魔人",
+      "friendship": "超強ソリッドバレット （火）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15570,
+      "attack": 17013,
+      "speed": 300
+    },
+    {
+      "id": "7782",
+      "name": "ダルーズ",
+      "attribute": "火",
+      "abilities": [
+        "アンチ重力バリア",
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7782.webp",
+      "source": "https://game.technophere.com/monst/char/7781/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "魔人",
+      "friendship": "超絶ソリッドバレット （火）",
+      "ss": "スピードとパワーがアップ＆ふれた味方にガイドを付与する 16ターン",
+      "rarity": 6,
+      "hp": 19369,
+      "attack": 17470,
+      "speed": 349.27,
+      "gaugeAbilities": [
+        "アンチ減速壁",
+        "状態異常底力"
+      ]
+    },
+    {
+      "id": "7783",
+      "name": "ネルウェレス",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7783.webp",
+      "source": "https://game.technophere.com/monst/char/7783/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔人",
+      "friendship": "大々爆発 （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 18173,
+      "attack": 17058,
+      "speed": 272.43
+    },
+    {
       "id": "7784",
       "name": "ネルウェレス",
       "attribute": "水",
@@ -1263,15 +1328,47 @@
       "speed": 350.17
     },
     {
+      "id": "7867",
+      "name": "黒川あかね",
+      "attribute": "水",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7867.webp",
+      "source": "https://game.technophere.com/monst/char/7867/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "乱SS短縮弾 （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 7952,
+      "attack": 10487,
+      "speed": 295.83
+    },
+    {
       "id": "7868",
       "name": "黒川あかね",
       "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7867/#f7868",
+      "abilities": [
+        "超アンチダメージウォール",
+        "超アンチワープ",
+        "マインスイーパー",
+        "アンチブロック"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7868.webp",
+      "source": "https://game.technophere.com/monst/char/7867/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "乱SS短縮弾 （無）",
+      "ss": "スピードとパワーがアップ＆ふれた敵を一定期間、アクセラレータ状態にする 18ターン",
+      "rarity": 5,
+      "hp": 13785,
+      "attack": 18136,
+      "speed": 347
     },
     {
       "id": "7872",
@@ -2824,69 +2921,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "亜人"
-    },
-    {
-      "id": "8079",
-      "name": "楊セン",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2036/#f8079",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "神"
-    },
-    {
-      "id": "8080",
-      "name": "ティターニア",
-      "attribute": "光",
-      "abilities": [
-        "超アンチウィンド",
-        "アンチ転送壁",
-        "闇属性耐性"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8080.webp",
-      "source": "https://game.technophere.com/monst/char/2636/",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超砲撃",
-      "race": "妖精",
-      "friendship": "爆絶ブレス （光） 副友情 防友アップ （無）",
-      "ss": "ふれた最初の敵を乱打＆一定期間、反撃モードになる 8+8ターン",
-      "rarity": 6,
-      "hp": 22547,
-      "attack": 21598,
-      "speed": 311.27,
-      "gaugeAbilities": [
-        "アンチブロック",
-        "SSターンチャージ"
-      ],
-      "connectAbilities": [
-        "超アンチワープ",
-        "カウンターキラーM 条件: 砲撃型以外が2体以上／貫通が2体以上"
-      ]
-    },
-    {
-      "id": "8082",
-      "name": "ビリミスク",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8081/#f8082",
-      "evolution": "真獣神化",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "幻妖"
-    },
-    {
-      "id": "8084",
-      "name": "サワロ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8083/#f8084",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "妖精"
     }
   ]
 }
