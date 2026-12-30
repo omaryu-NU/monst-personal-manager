@@ -2,6 +2,76 @@
   "version": 1,
   "characters": [
     {
+      "id": "2833",
+      "name": "ビーチの魔法少女 レンブラント",
+      "attribute": "光",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2833.webp",
+      "source": "https://game.technophere.com/monst/char/2833/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "スピードアップ （無）",
+      "ss": "スピードとパワーがUP、最初に触れた敵種族に大ダメージ 20ターン",
+      "rarity": 6,
+      "hp": 19370,
+      "attack": 18185,
+      "speed": 412,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
+    },
+    {
+      "id": "2834",
+      "name": "ビーチの夜警隊長 レンブラント",
+      "attribute": "光",
+      "abilities": [
+        "魔人キラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2834.webp",
+      "source": "https://game.technophere.com/monst/char/2833/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "斬撃 （無） 副友情 スピードアップS （無）",
+      "ss": "仲間たちを率いて敵へ撃ちこむ 12ターン",
+      "rarity": 6,
+      "hp": 19015,
+      "attack": 18270,
+      "speed": 399.2,
+      "gaugeAbilities": [
+        "アンチ重力バリア"
+      ]
+    },
+    {
+      "id": "2835",
+      "name": "浴衣の大聖女 ジャンヌ・ダルク",
+      "attribute": "闇",
+      "abilities": [
+        "アンチ重力バリア",
+        "リジェネ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2835.webp",
+      "source": "https://game.technophere.com/monst/char/2835/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "聖騎士",
+      "friendship": "エナジーサークルL （闇） 副友情 攻撃アップ （無）",
+      "ss": "貫通タイプになり敵を貫く＆アイテムが1段階成長 16+8ターン",
+      "rarity": 6,
+      "hp": 22142,
+      "attack": 21883,
+      "speed": 263.27,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
+    },
+    {
       "id": "2836",
       "name": "終極天魔王 ノブナガ",
       "attribute": "闇",
@@ -3645,15 +3715,48 @@
       "speed": 238
     },
     {
+      "id": "3026",
+      "name": "クロロ",
+      "attribute": "闇",
+      "abilities": [
+        "ロボットキラー 魔王キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3026.webp",
+      "source": "https://game.technophere.com/monst/char/3026/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "ブレス （闇）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 12939,
+      "attack": 15127,
+      "speed": 238.87
+    },
+    {
       "id": "3027",
       "name": "クロロ",
       "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3026/#f3027",
+      "abilities": [
+        "ロボットキラーM 魔王キラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3027.webp",
+      "source": "https://game.technophere.com/monst/char/3026/",
       "evolution": "進化",
       "type": "貫通",
       "style": "バランス",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "ブレス （闇）",
+      "ss": "スピードアップ＆最初にふれた仲間の有利属性の敵に特大ダメージ 12ターン",
+      "rarity": 6,
+      "hp": 17744,
+      "attack": 16584,
+      "speed": 307.43,
+      "gaugeAbilities": [
+        "アンチダメージウォール",
+        "幻獣キラーM"
+      ]
     },
     {
       "id": "3041",
@@ -3929,50 +4032,6 @@
       "type": "貫通",
       "style": "砲撃",
       "race": "幻獣"
-    },
-    {
-      "id": "3147",
-      "name": "ユウナ&ティーダ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3145/#f3147",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "3149",
-      "name": "ジタン",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3148/#f3149",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "幻獣"
-    },
-    {
-      "id": "3151",
-      "name": "セシル",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3150/#f3151",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "聖騎士"
-    },
-    {
-      "id": "3153",
-      "name": "ノクティス",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3152/#f3153",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人"
     }
   ]
 }

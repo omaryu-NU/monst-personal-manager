@@ -3470,6 +3470,72 @@
       ]
     },
     {
+      "id": "566",
+      "name": "ヴェルダンディ",
+      "attribute": "水",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/566.webp",
+      "source": "https://game.technophere.com/monst/char/566/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "大々爆発 （無）",
+      "ss": "姉妹の力で自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 13663,
+      "attack": 14609,
+      "speed": 240.3
+    },
+    {
+      "id": "567",
+      "name": "運命の女神ヴェルダンディ",
+      "attribute": "水",
+      "abilities": [
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/567.webp",
+      "source": "https://game.technophere.com/monst/char/566/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "超爆発 （無）",
+      "ss": "貫通タイプになり、敵を貫く 18ターン",
+      "rarity": 6,
+      "hp": 21611,
+      "attack": 19069,
+      "speed": 273.93,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
+    },
+    {
+      "id": "568",
+      "name": "生成神 ヴェルダンディ",
+      "attribute": "水",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/568.webp",
+      "source": "https://game.technophere.com/monst/char/566/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "神",
+      "friendship": "反射クロスレーザーL （水） 副友情 バーティカルレーザーM （光）",
+      "ss": "貫通タイプになり、敵を貫く 18ターン",
+      "rarity": 6,
+      "hp": 19091,
+      "attack": 20088,
+      "speed": 285.77,
+      "gaugeAbilities": [
+        "アンチ重力バリア"
+      ]
+    },
+    {
       "id": "573",
       "name": "バルドル",
       "attribute": "光",
@@ -3776,39 +3842,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "怪獣"
-    },
-    {
-      "id": "659",
-      "name": "スペースゴジラ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/658/#f659",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "怪獣"
-    },
-    {
-      "id": "667",
-      "name": "百地三太夫",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/666/#f667",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "亜人"
-    },
-    {
-      "id": "669",
-      "name": "早乙女シュリ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/668/#f669",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
     }
   ]
 }

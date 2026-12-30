@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "1959",
+      "name": "ゼブライザー",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1958/#f1959",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "獣"
+    },
+    {
+      "id": "1961",
+      "name": "ヤマトタケル零",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1960/#f1961",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "聖騎士"
+    },
+    {
+      "id": "1963",
+      "name": "一輝",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1962/#f1963",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "青銅聖闘士"
+    },
+    {
       "id": "1965",
       "name": "氷河",
       "attribute": "水",
@@ -2356,70 +2389,6 @@
       "type": "反射",
       "style": "砲撃",
       "race": "魔族"
-    },
-    {
-      "id": "2613",
-      "name": "雷禅",
-      "attribute": "光",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2613.webp",
-      "source": "https://game.technophere.com/monst/char/2613/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族",
-      "friendship": "超強メテオ （無）",
-      "ss": "自身のスピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 13441,
-      "attack": 15597,
-      "speed": 237.17
-    },
-    {
-      "id": "2614",
-      "name": "雷禅&幽助",
-      "attribute": "光",
-      "abilities": [
-        "超アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2614.webp",
-      "source": "https://game.technophere.com/monst/char/2613/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族",
-      "friendship": "超強メテオ （無）",
-      "ss": "雷禅と幽助で駆け回り、近くの敵に妖丸を放つ 22ターン",
-      "rarity": 6,
-      "hp": 19599,
-      "attack": 20031,
-      "speed": 275.47
-    },
-    {
-      "id": "2615",
-      "name": "雷禅",
-      "attribute": "光",
-      "abilities": [
-        "アンチダメージウォール",
-        "魔族キラー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2615.webp",
-      "source": "https://game.technophere.com/monst/char/2613/",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "魔族",
-      "friendship": "バラージショットガン （光） 副友情 超強メテオ （無）",
-      "ss": "多数の拳を放ち敵を攻撃し、狙った方向の敵1体を追撃 21ターン",
-      "rarity": 6,
-      "hp": 20500,
-      "attack": 25625,
-      "speed": 214.5,
-      "gaugeAbilities": [
-        "闇属性キラー"
-      ]
     }
   ]
 }

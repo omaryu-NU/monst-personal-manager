@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "1328",
+      "name": "ケンネル巡査",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1327/#f1328",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "獣"
+    },
+    {
+      "id": "1330",
+      "name": "マダムゼニー",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1329/#f1330",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔人"
+    },
+    {
+      "id": "1332",
+      "name": "悪代官",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1331/#f1332",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "サムライ"
+    },
+    {
       "id": "1333",
       "name": "退廃の黒薔薇 ハーレー",
       "attribute": "闇",
@@ -2382,39 +2415,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "獣"
-    },
-    {
-      "id": "1959",
-      "name": "ゼブライザー",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1958/#f1959",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "獣"
-    },
-    {
-      "id": "1961",
-      "name": "ヤマトタケル零",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1960/#f1961",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "聖騎士"
-    },
-    {
-      "id": "1963",
-      "name": "一輝",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1962/#f1963",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "青銅聖闘士"
     }
   ]
 }

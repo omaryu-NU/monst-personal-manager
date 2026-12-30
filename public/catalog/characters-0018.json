@@ -2,6 +2,141 @@
   "version": 1,
   "characters": [
     {
+      "id": "7525",
+      "name": "粟坂二良",
+      "attribute": "木",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7525.webp",
+      "source": "https://game.technophere.com/monst/char/7525/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "剛毒メテオ （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 8016,
+      "attack": 7746,
+      "speed": 215.67
+    },
+    {
+      "id": "7526",
+      "name": "粟坂二良",
+      "attribute": "木",
+      "abilities": [
+        "アンチダメージウォール",
+        "アンチウィンド",
+        "アンチ転送壁"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7526.webp",
+      "source": "https://game.technophere.com/monst/char/7525/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "剛毒メテオ （無）",
+      "ss": "スピードとパワーがアップ＆停止後に一定期間あべこべ状態になる 12ターン",
+      "rarity": 5,
+      "hp": 14029,
+      "attack": 11659,
+      "speed": 252.03,
+      "gaugeAbilities": [
+        "バイタルキラー"
+      ]
+    },
+    {
+      "id": "7527",
+      "name": "伏黒甚爾",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア（ラック）",
+        "マインスイーパーM",
+        "超アンチ減速壁"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7527.webp",
+      "source": "https://game.technophere.com/monst/char/7527/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "防スピアップ （無）",
+      "ss": "スピードとパワーがアップ＆停止後に近くの敵に「游雲」で攻撃 17ターン",
+      "rarity": 6,
+      "hp": 16740,
+      "attack": 20182,
+      "speed": 295.67,
+      "gaugeAbilities": [
+        "ダッシュ ウォールブースト"
+      ]
+    },
+    {
+      "id": "7528",
+      "name": "重面春太",
+      "attribute": "光",
+      "abilities": [
+        "アンチ魔法陣"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7528.webp",
+      "source": "https://game.technophere.com/monst/char/7528/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "超強ブーメラン （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 6195,
+      "attack": 7356,
+      "speed": 252.47
+    },
+    {
+      "id": "7529",
+      "name": "重面春太",
+      "attribute": "光",
+      "abilities": [
+        "アンチ魔法陣",
+        "アンチ減速壁",
+        "友情ブースト シールドモード"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7529.webp",
+      "source": "https://game.technophere.com/monst/char/7528/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "超強ブーメラン （無）",
+      "ss": "スピードとパワーがアップ＆停止後に弱った敵に剣が落ちてくる 12ターン",
+      "rarity": 5,
+      "hp": 10738,
+      "attack": 9071,
+      "speed": 252.37,
+      "gaugeAbilities": [
+        "連撃キラーM"
+      ]
+    },
+    {
+      "id": "7530",
+      "name": "疱瘡神",
+      "attribute": "闇",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7530.webp",
+      "source": "https://game.technophere.com/monst/char/7530/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "超絶貫通毒ロックオン衝撃波6 （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 16951,
+      "attack": 14635,
+      "speed": 215.53
+    },
+    {
       "id": "7531",
       "name": "疱瘡神",
       "attribute": "闇",
@@ -4020,151 +4155,6 @@
         "アンチ魔法陣",
         "超SSターン短縮"
       ]
-    },
-    {
-      "id": "7772",
-      "name": "ナイトメア",
-      "attribute": "木",
-      "abilities": [
-        "超アンチダメージウォール",
-        "超マインスイーパーM",
-        "アンチ減速壁",
-        "ファーストキラー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7772.webp",
-      "source": "https://game.technophere.com/monst/char/7770/",
-      "evolution": "真獣神化",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "魔族",
-      "friendship": "超強ハイクロススティンガー （木） 副友情 超絶分裂貫通衝撃波3 （木）",
-      "ss": "スピードとパワーがアップし、ふれた敵を一定期間、毒状態にする＆弱点ヒット時に大ダメージを与える 8+8ターン",
-      "rarity": 6,
-      "hp": 20802,
-      "attack": 22173,
-      "speed": 346.57,
-      "gaugeAbilities": [
-        "アンチブロック",
-        "ソウルスティールM"
-      ]
-    },
-    {
-      "id": "7773",
-      "name": "ソーマ",
-      "attribute": "水",
-      "abilities": [
-        "マインスイーパー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7773.webp",
-      "source": "https://game.technophere.com/monst/char/7773/",
-      "evolution": "進化前",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔人",
-      "friendship": "超絶ブレス （水）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 19226,
-      "attack": 19921,
-      "speed": 233.57
-    },
-    {
-      "id": "7774",
-      "name": "ソーマ",
-      "attribute": "水",
-      "abilities": [
-        "アンチワープ",
-        "マインスイーパーM",
-        "超レーザーストップ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7774.webp",
-      "source": "https://game.technophere.com/monst/char/7773/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔人",
-      "friendship": "超絶ブレス （水）",
-      "ss": "スピードとパワーが一定期間アップ 16ターン",
-      "rarity": 6,
-      "hp": 20316,
-      "attack": 16629,
-      "speed": 230.07,
-      "gaugeAbilities": [
-        "アンチブロック",
-        "ダッシュ"
-      ]
-    },
-    {
-      "id": "7776",
-      "name": "ダルタニャンα",
-      "attribute": "木",
-      "abilities": [
-        "アンチダメージウォール",
-        "超アンチワープ",
-        "超マインスイーパーM",
-        "アンチ魔法陣"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7776.webp",
-      "source": "https://game.technophere.com/monst/char/7775/",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "超強3方向追従型貫通弾 （木） 副友情 爆絶爆発 （無）",
-      "ss": "ふれた敵の攻撃ターンを増加させる 16+8ターン",
-      "rarity": 6,
-      "hp": 19752,
-      "attack": 21104,
-      "speed": 318.53,
-      "gaugeAbilities": [
-        "回復M SSターンチャージL"
-      ]
-    },
-    {
-      "id": "7778",
-      "name": "モスコミュールα",
-      "attribute": "光",
-      "abilities": [
-        "アンチ重力バリア",
-        "超アンチワープ",
-        "マインスイーパーM",
-        "神王封じEL"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7778.webp",
-      "source": "https://game.technophere.com/monst/char/7777/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "妖精",
-      "friendship": "攻防アップ （無） 副友情 白爆発EL （無）",
-      "ss": "スピードとパワーがアップ＆ふれた敵の弱点倍率を一定期間アップさせる 16+8ターン",
-      "rarity": 6,
-      "hp": 20717,
-      "attack": 40764,
-      "speed": 202.83
-    },
-    {
-      "id": "7780",
-      "name": "モンゴルフィエ姉妹α",
-      "attribute": "闇",
-      "abilities": [
-        "アンチブロック",
-        "アンチ魔法陣",
-        "アンチ転送壁",
-        "状態異常レジスト"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7780.webp",
-      "source": "https://game.technophere.com/monst/char/7779/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人",
-      "friendship": "超絶スナイプバレット （闇） 副友情 超強全敵貫通ロックオン衝撃波3 （闇）",
-      "ss": "スピードとパワーがアップ＆ふれた味方の状態異常回復と魔法陣効果を解除 8+8ターン",
-      "rarity": 6,
-      "hp": 24435,
-      "attack": 25348,
-      "speed": 259.9
     }
   ]
 }
