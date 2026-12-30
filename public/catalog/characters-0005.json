@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "1953",
+      "name": "コアラス",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1951/#f1953",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "獣"
+    },
+    {
+      "id": "1955",
+      "name": "ガゼルボルト",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1954/#f1955",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "獣"
+    },
+    {
+      "id": "1957",
+      "name": "カピバリッチ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1956/#f1957",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "獣"
+    },
+    {
       "id": "1959",
       "name": "ゼブライザー",
       "attribute": "闇",
@@ -2355,39 +2388,6 @@
       "evolution": "神化",
       "type": "貫通",
       "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "2608",
-      "name": "躯",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2607/#f2608",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "魔族"
-    },
-    {
-      "id": "2610",
-      "name": "コエンマ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2609/#f2610",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "聖騎士"
-    },
-    {
-      "id": "2612",
-      "name": "黄泉蔵馬",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2611/#f2612",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
       "race": "魔族"
     }
   ]

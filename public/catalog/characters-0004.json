@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "1306",
+      "name": "ペンペン",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1306/#f1306",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "鳥"
+    },
+    {
+      "id": "1323",
+      "name": "ワイアットアープ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1321/#f1323",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "1326",
+      "name": "ゼニガタ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1324/#f1326",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ロボット"
+    },
+    {
       "id": "1328",
       "name": "ケンネル巡査",
       "attribute": "木",
@@ -2379,39 +2412,6 @@
       "abilities": [],
       "source": "https://game.technophere.com/monst/char/1948/#f1950",
       "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "獣"
-    },
-    {
-      "id": "1953",
-      "name": "コアラス",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1951/#f1953",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "獣"
-    },
-    {
-      "id": "1955",
-      "name": "ガゼルボルト",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1954/#f1955",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "獣"
-    },
-    {
-      "id": "1957",
-      "name": "カピバリッチ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1956/#f1957",
-      "evolution": "進化",
       "type": "反射",
       "style": "バランス",
       "race": "獣"

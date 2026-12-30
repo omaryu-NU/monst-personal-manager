@@ -2,6 +2,153 @@
   "version": 1,
   "characters": [
     {
+      "id": "5323",
+      "name": "エネドラ",
+      "attribute": "闇",
+      "abilities": [
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5323.webp",
+      "source": "https://game.technophere.com/monst/char/5323/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "friendship": "中距離毒拡散弾9 （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 9729,
+      "attack": 10687,
+      "speed": 281.1
+    },
+    {
+      "id": "5324",
+      "name": "エネドラ",
+      "attribute": "闇",
+      "abilities": [
+        "アンチウィンド",
+        "光属性キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5324.webp",
+      "source": "https://game.technophere.com/monst/char/5323/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "近界民",
+      "friendship": "中距離毒拡散弾9 （無）",
+      "ss": "狙った方向にいるすべての敵に、「泥の王」で攻撃 17ターン",
+      "rarity": 5,
+      "hp": 11942,
+      "attack": 10241,
+      "speed": 291.13,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "5325",
+      "name": "嵐山隊",
+      "attribute": "火",
+      "abilities": [
+        "マインスイーパー",
+        "回復"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5325.webp",
+      "source": "https://game.technophere.com/monst/char/5325/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "ボーダー隊員",
+      "friendship": "超強ショットガン （火）",
+      "ss": "嵐山、木虎、時枝が駆け回り、停止後に近くの敵に佐鳥が攻撃 20ターン",
+      "rarity": 6,
+      "hp": 16788,
+      "attack": 16291,
+      "speed": 316.6,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "5326",
+      "name": "風間隊",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5326/#f5326",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ボーダー隊員"
+    },
+    {
+      "id": "5327",
+      "name": "木崎＆烏丸",
+      "attribute": "木",
+      "abilities": [
+        "アンチダメージウォール",
+        "無属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5327.webp",
+      "source": "https://game.technophere.com/monst/char/5327/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ボーダー隊員",
+      "friendship": "スナイプマシンガン （木）",
+      "ss": "「ガイスト」でスピードとパワーがアップ＆停止後に近くの敵に「全武装」を放つ 18ターン",
+      "rarity": 6,
+      "hp": 18383,
+      "attack": 17488,
+      "speed": 250.2,
+      "gaugeAbilities": [
+        "アンチ魔法陣",
+        "アンチ減速壁"
+      ]
+    },
+    {
+      "id": "5328",
+      "name": "太刀川慶",
+      "attribute": "闇",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5328.webp",
+      "source": "https://game.technophere.com/monst/char/5328/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "friendship": "超強次元斬 （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 16906,
+      "attack": 15078,
+      "speed": 292.4
+    },
+    {
+      "id": "5329",
+      "name": "太刀川慶",
+      "attribute": "闇",
+      "abilities": [
+        "アンチダメージウォール",
+        "弱点キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5329.webp",
+      "source": "https://game.technophere.com/monst/char/5328/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "ボーダー隊員",
+      "friendship": "超強次元斬 （無）",
+      "ss": "スピードとパワーがアップ＆停止後に近くにいる敵2体に旋空孤月で攻撃 17ターン",
+      "rarity": 6,
+      "hp": 18648,
+      "attack": 17111,
+      "speed": 282.9,
+      "gaugeAbilities": [
+        "アンチ魔法陣",
+        "アンチ減速壁"
+      ]
+    },
+    {
       "id": "5330",
       "name": "最終決戦型駆逐娘 ヤークトパンター",
       "attribute": "木",
@@ -2770,6 +2917,28 @@
       ]
     },
     {
+      "id": "5507",
+      "name": "レグルス：フロム・スターダスト",
+      "attribute": "光",
+      "abilities": [
+        "マインスイーパーL",
+        "アンチ重力バリア",
+        "状態異常回復"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5507.webp",
+      "source": "https://game.technophere.com/monst/char/5506/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "獣",
+      "friendship": "反射衝撃波12 （光） 副友情 超強ラウンドフラッシュ （無）",
+      "ss": "ふれると友情コンボが発動する分身を、最初にふれた敵にセットする 8+12ターン",
+      "rarity": 6,
+      "hp": 19276,
+      "attack": 24328,
+      "speed": 252.1
+    },
+    {
       "id": "5509",
       "name": "モスマン",
       "attribute": "火",
@@ -3582,94 +3751,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "サムライ"
-    },
-    {
-      "id": "5681",
-      "name": "項燕",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5680/#f5681",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "サムライ"
-    },
-    {
-      "id": "5683",
-      "name": "昌平君",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5682/#f5683",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "サムライ"
-    },
-    {
-      "id": "5685",
-      "name": "三毛乃",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5684/#f5685",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "5687",
-      "name": "火天狗",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5686/#f5687",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔人"
-    },
-    {
-      "id": "5689",
-      "name": "バローニャ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5688/#f5689",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "聖騎士"
-    },
-    {
-      "id": "5691",
-      "name": "アルウェル",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5690/#f5691",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "5693",
-      "name": "水かまいたち",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5692/#f5693",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "獣"
-    },
-    {
-      "id": "5695",
-      "name": "ルミル",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5694/#f5695",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "聖騎士"
     }
   ]
 }

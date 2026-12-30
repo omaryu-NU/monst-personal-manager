@@ -2,6 +2,93 @@
   "version": 1,
   "characters": [
     {
+      "id": "4455",
+      "name": "清純なるマーメイドディーヴァ ローレライ",
+      "attribute": "水",
+      "abilities": [
+        "マインスイーパー",
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4455.webp",
+      "source": "https://game.technophere.com/monst/char/462/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "超強貫通ホーミング18 （水） 副友情 超氷塊 （無）",
+      "ss": "ふれた敵に人魚の歌声が降り注ぎ、眠らせる 26+4ターン",
+      "rarity": 6,
+      "hp": 16547,
+      "attack": 18400,
+      "speed": 251.7
+    },
+    {
+      "id": "4465",
+      "name": "銀ぺん組",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4464/#f4465",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "鳥"
+    },
+    {
+      "id": "4467",
+      "name": "カマクライアン",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4466/#f4467",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "ロボット"
+    },
+    {
+      "id": "4469",
+      "name": "うどん狸",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4468/#f4469",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "獣"
+    },
+    {
+      "id": "4473",
+      "name": "猛火炎熱の巨獣王 ウォッカ",
+      "attribute": "火",
+      "abilities": [
+        "マインスイーパーM",
+        "アンチワープ",
+        "カウンターキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4473.webp",
+      "source": "https://game.technophere.com/monst/char/437/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "妖精",
+      "friendship": "超強貫通ホーミング12 （火） 副友情 超強メテオ （無）",
+      "ss": "スピードとパワーがアップ＆敵の弱点ヒット時に大ダメージを与える 12+8ターン",
+      "rarity": 6,
+      "hp": 19163,
+      "attack": 26128,
+      "speed": 362.87
+    },
+    {
+      "id": "4475",
+      "name": "真アマテラス",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4474/#f4475",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神"
+    },
+    {
       "id": "4480",
       "name": "霊王獲神 ハンターキング",
       "attribute": "木",
@@ -1119,6 +1206,28 @@
         "アンチブロック",
         "SSターン短縮"
       ]
+    },
+    {
+      "id": "4743",
+      "name": "安寧を願いし世界樹神 ユグドラシル",
+      "attribute": "木",
+      "abilities": [
+        "マインスイーパーL",
+        "アンチダメージウォール",
+        "超アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4743.webp",
+      "source": "https://game.technophere.com/monst/char/569/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "妖精",
+      "friendship": "超強トライブパルス （無） 副友情 超絶爆発 （無）",
+      "ss": "スピードとパワーがアップ＆停止後にふれた敵を木の枝で追い討ち 16+8ターン",
+      "rarity": 6,
+      "hp": 20119,
+      "attack": 28029,
+      "speed": 389.07
     },
     {
       "id": "4744",
@@ -2461,96 +2570,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "ドラゴン"
-    },
-    {
-      "id": "5031",
-      "name": "パーフェクトジャスティス戦士 P-47",
-      "attribute": "闇",
-      "abilities": [
-        "飛行",
-        "アンチウィンド",
-        "アクシスキラーM"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5031.webp",
-      "source": "https://game.technophere.com/monst/char/2672/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "friendship": "超強バラージショットガン （闇） 副友情 超強フレア （無）",
-      "ss": "ふれた最初の敵でフレアを放ち、周囲の敵を巻き込み大ダメージ 16+8ターン",
-      "rarity": 6,
-      "hp": 20809,
-      "attack": 19616,
-      "speed": 299.6,
-      "gaugeAbilities": [
-        "アンチブロック"
-      ]
-    },
-    {
-      "id": "5037",
-      "name": "紅蓮",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5036/#f5037",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "5039",
-      "name": "暁",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5038/#f5039",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "亜人"
-    },
-    {
-      "id": "5040",
-      "name": "疑心暗鬼（ストア）",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3406/#f5040",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "魔族"
-    },
-    {
-      "id": "5043",
-      "name": "フラナナ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5042/#f5043",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "5045",
-      "name": "フラパモリアーティ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4224/#f5045",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔人"
-    },
-    {
-      "id": "5046",
-      "name": "フラパ蓬莱",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2402/#f5046",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "神"
     }
   ]
 }

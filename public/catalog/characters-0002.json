@@ -3536,6 +3536,70 @@
       ]
     },
     {
+      "id": "569",
+      "name": "ユグドラシル",
+      "attribute": "木",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/569.webp",
+      "source": "https://game.technophere.com/monst/char/569/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "妖精",
+      "friendship": "大々爆発 （無）",
+      "ss": "ふれた敵すべてに、雷で追い討ち 26ターン",
+      "rarity": 5,
+      "hp": 9161,
+      "attack": 13521,
+      "speed": 303.73
+    },
+    {
+      "id": "570",
+      "name": "世界樹神 ユグドラシル",
+      "attribute": "木",
+      "abilities": [
+        "マインスイーパーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/570.webp",
+      "source": "https://game.technophere.com/monst/char/569/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "妖精",
+      "friendship": "超強爆発 （無）",
+      "ss": "ふれた敵に毒メテオで追い討ち 30ターン",
+      "rarity": 6,
+      "hp": 18166,
+      "attack": 25777,
+      "speed": 373.23,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
+    },
+    {
+      "id": "571",
+      "name": "宇宙樹神 ユグドラシル",
+      "attribute": "木",
+      "abilities": [
+        "アンチダメージウォール",
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/571.webp",
+      "source": "https://game.technophere.com/monst/char/569/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "妖精",
+      "friendship": "トライブパルス （無） 副友情 大爆発 （無）",
+      "ss": "ふれた敵すべてに、宇宙樹の雷で追い討ち 24ターン",
+      "rarity": 6,
+      "hp": 19900,
+      "attack": 26644,
+      "speed": 316.07
+    },
+    {
       "id": "573",
       "name": "バルドル",
       "attribute": "光",
@@ -3807,39 +3871,6 @@
       "source": "https://game.technophere.com/monst/char/650/#f651",
       "evolution": "進化",
       "type": "貫通",
-      "style": "バランス",
-      "race": "怪獣"
-    },
-    {
-      "id": "653",
-      "name": "メカゴジラ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/652/#f653",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "怪獣"
-    },
-    {
-      "id": "655",
-      "name": "モスラ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/654/#f655",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "怪獣"
-    },
-    {
-      "id": "657",
-      "name": "キングギドラ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/656/#f657",
-      "evolution": "進化",
-      "type": "反射",
       "style": "バランス",
       "race": "怪獣"
     }

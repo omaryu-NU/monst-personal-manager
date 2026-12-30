@@ -2,6 +2,201 @@
   "version": 1,
   "characters": [
     {
+      "id": "7516",
+      "name": "日下部篤也",
+      "attribute": "光",
+      "abilities": [
+        "アンチブロック"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7516.webp",
+      "source": "https://game.technophere.com/monst/char/7516/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "3方向追撃貫通弾 （光）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 8009,
+      "attack": 10121,
+      "speed": 297.23
+    },
+    {
+      "id": "7517",
+      "name": "日下部篤也",
+      "attribute": "光",
+      "abilities": [
+        "超アンチダメージウォール",
+        "超マインスイーパーM",
+        "アンチブロック",
+        "友情ブースト"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7517.webp",
+      "source": "https://game.technophere.com/monst/char/7516/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "3方向追撃貫通弾 （光）",
+      "ss": "スピードとパワーがアップ＆停止後に近くの敵に「抜刀」で攻撃 18ターン",
+      "rarity": 5,
+      "hp": 13883,
+      "attack": 17503,
+      "speed": 348.67
+    },
+    {
+      "id": "7518",
+      "name": "猪野琢真",
+      "attribute": "闇",
+      "abilities": [
+        "アンチ減速壁"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7518.webp",
+      "source": "https://game.technophere.com/monst/char/7518/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "フェロー拡大爆破弾 （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 8067,
+      "attack": 11126,
+      "speed": 162.23
+    },
+    {
+      "id": "7519",
+      "name": "猪野琢真",
+      "attribute": "闇",
+      "abilities": [
+        "超アンチワープ",
+        "超マインスイーパーM",
+        "アンチ減速壁",
+        "弱点キラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7519.webp",
+      "source": "https://game.technophere.com/monst/char/7518/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "フェロー拡大爆破弾 （無）",
+      "ss": "スピードとパワーがアップ＆停止後に「獬豸」で攻撃 18ターン",
+      "rarity": 5,
+      "hp": 13100,
+      "attack": 17216,
+      "speed": 309.27
+    },
+    {
+      "id": "7520",
+      "name": "五条＆夏油",
+      "attribute": "光",
+      "abilities": [
+        "アンチワープ",
+        "超マインスイーパーL",
+        "アンチ魔法陣",
+        "全属性キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7520.webp",
+      "source": "https://game.technophere.com/monst/char/7520/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "超絶全方位ショットガン （光） 副友情 超強放電 （無）",
+      "ss": "貫通タイプになり、スピードとパワーがアップ＆停止後に近くの敵に向かって再度走り出し、最初にふれた敵に攻撃 20+4ターン",
+      "rarity": 6,
+      "hp": 17872,
+      "attack": 27270,
+      "speed": 340.27
+    },
+    {
+      "id": "7521",
+      "name": "脹相",
+      "attribute": "火",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7521.webp",
+      "source": "https://game.technophere.com/monst/char/7521/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "3方向追従型貫通弾 （火）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 14459,
+      "attack": 13854,
+      "speed": 292.97
+    },
+    {
+      "id": "7522",
+      "name": "脹相",
+      "attribute": "火",
+      "abilities": [
+        "アンチ重力バリア",
+        "アンチダメージウォール",
+        "アンチ減速壁",
+        "友情ブースト"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7522.webp",
+      "source": "https://game.technophere.com/monst/char/7521/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "3方向追従型貫通弾 （火）",
+      "ss": "スピードとパワーがアップ＆停止後に「百斂」「穿血」で攻撃 14ターン",
+      "rarity": 6,
+      "hp": 18756,
+      "attack": 21516,
+      "speed": 294.77
+    },
+    {
+      "id": "7523",
+      "name": "陀艮",
+      "attribute": "水",
+      "abilities": [
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7523.webp",
+      "source": "https://game.technophere.com/monst/char/7523/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "race": "亜人",
+      "friendship": "十字レーザーM （水）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 17786,
+      "attack": 20617,
+      "speed": 167.33
+    },
+    {
+      "id": "7524",
+      "name": "陀艮",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア",
+        "アンチウィンド",
+        "アンチ魔法陣",
+        "火属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7524.webp",
+      "source": "https://game.technophere.com/monst/char/7523/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "亜人",
+      "friendship": "超強十字レーザーEL （水）",
+      "ss": "スピードとパワーがアップ＆停止後に領域展開し、すべての敵を攻撃 16ターン",
+      "rarity": 6,
+      "hp": 22150,
+      "attack": 25621,
+      "speed": 213.9
+    },
+    {
       "id": "7525",
       "name": "粟坂二良",
       "attribute": "木",
@@ -3946,214 +4141,6 @@
       "gaugeAbilities": [
         "アンチワープ",
         "回復"
-      ]
-    },
-    {
-      "id": "7763",
-      "name": "シデッド",
-      "attribute": "木",
-      "abilities": [
-        "アンチ重力バリア",
-        "アンチ魔法陣",
-        "アンチ減速壁",
-        "状態異常回復"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7763.webp",
-      "source": "https://game.technophere.com/monst/char/7763/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔王",
-      "friendship": "インクリーススフィア （無）",
-      "ss": "ふれた味方のパワーとスピードを一定期間アップ 16ターン",
-      "rarity": 6,
-      "hp": 18200,
-      "attack": 18675,
-      "speed": 265.6,
-      "gaugeAbilities": [
-        "アンチブロック",
-        "ソウルスティールM"
-      ]
-    },
-    {
-      "id": "7764",
-      "name": "ファルデ",
-      "attribute": "光",
-      "abilities": [
-        "アンチダメージウォール",
-        "マインスイーパーM",
-        "ダウンポジションキラー 闇属性耐性"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7764.webp",
-      "source": "https://game.technophere.com/monst/char/7764/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "魔王",
-      "friendship": "超強貫通弱点ロックオン衝撃波5 （光）",
-      "ss": "スピードとパワーがアップ＆ふれた敵の弱点倍率を一定期間アップさせる 18ターン",
-      "rarity": 6,
-      "hp": 20165,
-      "attack": 17728,
-      "speed": 295.63,
-      "gaugeAbilities": [
-        "アンチ減速壁"
-      ]
-    },
-    {
-      "id": "7765",
-      "name": "グリア",
-      "attribute": "闇",
-      "abilities": [
-        "マインスイーパーM",
-        "アンチ転送壁",
-        "弱点キラー ノーダメヒール"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7765.webp",
-      "source": "https://game.technophere.com/monst/char/7765/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔人",
-      "friendship": "超強ウォールセットトライデントレーザー （闇）",
-      "ss": "スピードとパワーがアップ＆弱点ヒットで敵がマヒ 20ターン",
-      "rarity": 6,
-      "hp": 19119,
-      "attack": 18128,
-      "speed": 278.13,
-      "gaugeAbilities": [
-        "アンチブロック",
-        "SSターン短縮"
-      ]
-    },
-    {
-      "id": "7766",
-      "name": "アレスター",
-      "attribute": "火",
-      "abilities": [
-        "アンチウィンド"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7766.webp",
-      "source": "https://game.technophere.com/monst/char/7766/",
-      "evolution": "真獣神化前",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "幻妖",
-      "friendship": "貫通ターゲットロックオン衝撃波8 （火）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 6,
-      "hp": 19060,
-      "attack": 14832,
-      "speed": 205.87
-    },
-    {
-      "id": "7767",
-      "name": "アレスター",
-      "attribute": "火",
-      "abilities": [
-        "超アンチ重力バリア",
-        "超アンチウィンド",
-        "アンチ転送壁",
-        "プロテクション"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7767.webp",
-      "source": "https://game.technophere.com/monst/char/7766/",
-      "evolution": "真獣神化",
-      "type": "反射",
-      "style": "超砲撃",
-      "race": "幻妖",
-      "friendship": "貫通ターゲットロックオン衝撃波8 （火） 副友情 超絶オールレンジバレット （火）",
-      "ss": "スピードとパワーがアップ＆壁をすり抜け、すり抜けた壁面数に応じてパワーがアップ 16+8ターン",
-      "rarity": 6,
-      "hp": 21045,
-      "attack": 16033,
-      "speed": 230.73,
-      "gaugeAbilities": [
-        "アンチ減速壁"
-      ]
-    },
-    {
-      "id": "7768",
-      "name": "デトリタス",
-      "attribute": "水",
-      "abilities": [
-        "マインスイーパーM",
-        "アンチ転送壁",
-        "バブリーモード"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7768.webp",
-      "source": "https://game.technophere.com/monst/char/7768/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔人",
-      "friendship": "プラズマ弾 （水）",
-      "ss": "スピードがアップ＆最初にふれた敵種族に大ダメージ 8ターン",
-      "rarity": 6,
-      "hp": 19004,
-      "attack": 24366,
-      "speed": 215.2,
-      "gaugeAbilities": [
-        "超アンチ減速壁（ラック）",
-        "連撃キラー"
-      ]
-    },
-    {
-      "id": "7769",
-      "name": "ハイビスカス",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4153/#f7769",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超砲撃",
-      "race": "妖精"
-    },
-    {
-      "id": "7770",
-      "name": "ナイトメア",
-      "attribute": "木",
-      "abilities": [
-        "アンチ転送壁"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7770.webp",
-      "source": "https://game.technophere.com/monst/char/7770/",
-      "evolution": "真獣神化前",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "魔族",
-      "friendship": "超強ラウンドスパーク （木）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 6,
-      "hp": 19090,
-      "attack": 23248,
-      "speed": 436.13
-    },
-    {
-      "id": "7771",
-      "name": "ナイトメア：ドリームスタイル",
-      "attribute": "木",
-      "abilities": [
-        "超アンチワープ",
-        "超アンチ転送壁",
-        "バイタルキラー バリアM"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7771.webp",
-      "source": "https://game.technophere.com/monst/char/7770/",
-      "evolution": "真獣神化",
-      "type": "貫通",
-      "style": "超スピード",
-      "race": "魔族",
-      "friendship": "超強ラウンドスパーク （木） 副友情 超絶四反射分裂弾 （木）",
-      "ss": "パワーがアップ＆ふれた味方のパワーを一定期間アップ 20+4ターン",
-      "rarity": 6,
-      "hp": 20531,
-      "attack": 20995,
-      "speed": 455.4,
-      "gaugeAbilities": [
-        "アンチブロック",
-        "アンチ魔法陣",
-        "超SSターン短縮"
       ]
     }
   ]
