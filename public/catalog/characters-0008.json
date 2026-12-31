@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "3058",
+      "name": "銀だこオラゴン",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3057/#f3058",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ドラゴン"
+    },
+    {
+      "id": "3069",
+      "name": "原田左之助",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3068/#f3069",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "サムライ"
+    },
+    {
+      "id": "3072",
+      "name": "永倉新八",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3070/#f3072",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "サムライ"
+    },
+    {
       "id": "3074",
       "name": "山南敬助",
       "attribute": "光",
@@ -2319,52 +2352,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "鉱物"
-    },
-    {
-      "id": "3738",
-      "name": "タキシード仮面",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3737/#f3738",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "3742",
-      "name": "光ムラサメ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/958/#f3742",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "妖精"
-    },
-    {
-      "id": "3743",
-      "name": "アリス×セーラームーン",
-      "attribute": "闇",
-      "abilities": [
-        "超アンチダメージウォール",
-        "回復M"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3743.webp",
-      "source": "https://game.technophere.com/monst/char/510/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "妖精",
-      "friendship": "超強貫通ホーミング18 （闇） 副友情 バラージショットガン （闇）",
-      "ss": "自身のスピードとパワーがアップ＆最初にふれた的に貫通弾を放つ 16+8ターン",
-      "rarity": 6,
-      "hp": 21042,
-      "attack": 26851,
-      "speed": 381.27,
-      "gaugeAbilities": [
-        "状態異常回復"
-      ]
     }
   ]
 }

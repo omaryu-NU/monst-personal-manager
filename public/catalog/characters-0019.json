@@ -2,6 +2,98 @@
   "version": 1,
   "characters": [
     {
+      "id": "7742",
+      "name": "兵馬俑坑",
+      "attribute": "火",
+      "abilities": [
+        "アンチワープ",
+        "アンチ魔法陣",
+        "スピードモード"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7742.webp",
+      "source": "https://game.technophere.com/monst/char/7741/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "サムライ",
+      "friendship": "エナジーボール （火）",
+      "ss": "スピードがアップ＆シールドンとビットンに大ダメージ 8ターン",
+      "rarity": 6,
+      "hp": 18603,
+      "attack": 17730,
+      "speed": 352.93,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "SSターンチャージ"
+      ]
+    },
+    {
+      "id": "7743",
+      "name": "蝉丸",
+      "attribute": "火",
+      "abilities": [
+        "ダウンポジションキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7743.webp",
+      "source": "https://game.technophere.com/monst/char/7743/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "race": "亜人",
+      "friendship": "貫通扇形拡散弾10 （火）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 19929,
+      "attack": 23445,
+      "speed": 243.3
+    },
+    {
+      "id": "7744",
+      "name": "蝉丸",
+      "attribute": "火",
+      "abilities": [
+        "アンチ重力バリア",
+        "アンチ減速壁",
+        "ダウンポジションキラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7744.webp",
+      "source": "https://game.technophere.com/monst/char/7743/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "亜人",
+      "friendship": "貫通扇形拡散弾10 （火）",
+      "ss": "スピードとパワーがアップ＆敵にふれる毎に溜めたパワーを放出する 20ターン",
+      "rarity": 6,
+      "hp": 21200,
+      "attack": 23730,
+      "speed": 233.6,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "SSターン短縮"
+      ]
+    },
+    {
+      "id": "7745",
+      "name": "異界の看守長 エレボス",
+      "attribute": "水",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7745.webp",
+      "source": "https://game.technophere.com/monst/char/7745/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔王",
+      "friendship": "超絶乱気弾 （水）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 21898,
+      "attack": 14375,
+      "speed": 257.13
+    },
+    {
       "id": "7746",
       "name": "水エレボス",
       "attribute": "水",
@@ -2231,15 +2323,50 @@
       ]
     },
     {
+      "id": "7876",
+      "name": "夏涼み 有馬かな",
+      "attribute": "火",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7876.webp",
+      "source": "https://game.technophere.com/monst/char/7876/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "トライアングルボム （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 17347,
+      "attack": 19050,
+      "speed": 317.4
+    },
+    {
       "id": "7877",
       "name": "有馬かな",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7876/#f7877",
+      "abilities": [
+        "アンチダメージウォール",
+        "アンチワープ",
+        "友情コンボ×2"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7877.webp",
+      "source": "https://game.technophere.com/monst/char/7876/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "トライアングルボム （無）",
+      "ss": "スピードとパワーがアップ＆ふれた味方の友情コンボ威力を一定期間アップ 20ターン",
+      "rarity": 6,
+      "hp": 18454,
+      "attack": 17883,
+      "speed": 278.27,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "SSターン短縮"
+      ]
     },
     {
       "id": "7879",
@@ -3302,77 +3429,6 @@
       "type": "貫通",
       "style": "超砲撃",
       "race": "亜人"
-    },
-    {
-      "id": "8012",
-      "name": "太公望α",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4484/#f8012",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "神"
-    },
-    {
-      "id": "8013",
-      "name": "グングニルα",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4486/#f8013",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "妖精"
-    },
-    {
-      "id": "8014",
-      "name": "ハーメルン",
-      "attribute": "闇",
-      "abilities": [
-        "アンチ重力バリア",
-        "超マインスイーパー",
-        "アンチ魔法陣",
-        "状態異常回復"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8014.webp",
-      "source": "https://game.technophere.com/monst/char/469/",
-      "evolution": "真獣神化",
-      "type": "反射",
-      "style": "超砲撃",
-      "race": "亜人",
-      "friendship": "超強全敵貫通ロックオン衝撃波3 （闇） 副友情 爆絶爆発 （無）",
-      "ss": "スピードとパワーがアップ＆停止後に一定期間、アクセラレータ状態になる 8+8ターン",
-      "rarity": 6,
-      "hp": 22781,
-      "attack": 21865,
-      "speed": 301.7,
-      "gaugeAbilities": [
-        "アンチブロック",
-        "敵少底力"
-      ]
-    },
-    {
-      "id": "8015",
-      "name": "バナージ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6761/#f8015",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "ロボット"
-    },
-    {
-      "id": "8016",
-      "name": "キラ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6763/#f8016",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超スピード",
-      "race": "ロボット"
     }
   ]
 }

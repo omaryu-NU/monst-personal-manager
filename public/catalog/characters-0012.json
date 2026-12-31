@@ -2,6 +2,65 @@
   "version": 1,
   "characters": [
     {
+      "id": "5304",
+      "name": "ヘイムダル",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2556/#f5304",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "神"
+    },
+    {
+      "id": "5306",
+      "name": "玉狛第１エースアタッカー 小南桐絵",
+      "attribute": "火",
+      "abilities": [
+        "超アンチダメージウォール",
+        "弱点キラー 友情コンボ×2"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5306.webp",
+      "source": "https://game.technophere.com/monst/char/5305/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "friendship": "超強拡大貫通ロックオン衝撃波 （無） 副友情 超強クロスウェーブ （無）",
+      "ss": "スピードとパワーがアップし周囲の敵を斬りつける＆近くの敵に連結させた「双月」で攻撃 20+4ターン",
+      "rarity": 6,
+      "hp": 17696,
+      "attack": 22146,
+      "speed": 330,
+      "gaugeAbilities": [
+        "アンチ減速壁"
+      ]
+    },
+    {
+      "id": "5308",
+      "name": "実力派エリート 迅悠一",
+      "attribute": "水",
+      "abilities": [
+        "超アンチ重力バリア",
+        "超アンチウィンド",
+        "無属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5308.webp",
+      "source": "https://game.technophere.com/monst/char/5307/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "friendship": "トライアングルボム （無） 副友情 ブーメラン （無）",
+      "ss": "スピードとパワーがアップ＆停止後に最初にふれた敵を「風刃」で攻撃 12+12ターン",
+      "rarity": 6,
+      "hp": 19141,
+      "attack": 21500,
+      "speed": 319.03,
+      "gaugeAbilities": [
+        "アンチワープ",
+        "状態異常回復"
+      ]
+    },
+    {
       "id": "5309",
       "name": "三雲修",
       "attribute": "木",
@@ -3340,15 +3399,47 @@
       ]
     },
     {
+      "id": "5513",
+      "name": "ニャミニャミ",
+      "attribute": "闇",
+      "abilities": [
+        "神キラー 聖騎士キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5513.webp",
+      "source": "https://game.technophere.com/monst/char/5513/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "ユニバース",
+      "friendship": "超強反射拡散弾EL3 （闇）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 16947,
+      "attack": 20232,
+      "speed": 229.43
+    },
+    {
       "id": "5514",
       "name": "ニャミニャミ",
       "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5513/#f5514",
+      "abilities": [
+        "神キラーM 聖騎士キラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5514.webp",
+      "source": "https://game.technophere.com/monst/char/5513/",
       "evolution": "進化",
       "type": "反射",
       "style": "砲撃",
-      "race": "ユニバース"
+      "race": "ユニバース",
+      "friendship": "超強反射拡散弾EL5 （闇）",
+      "ss": "スピードで敵を幻惑し、敵の弾を無効化する 8ターン",
+      "rarity": 6,
+      "hp": 19416,
+      "attack": 16981,
+      "speed": 219.73,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
     },
     {
       "id": "5517",
@@ -3882,50 +3973,6 @@
       "type": "貫通",
       "style": "砲撃",
       "race": "亜人"
-    },
-    {
-      "id": "5649",
-      "name": "アバン",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5649/#f5649",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "5650",
-      "name": "少年ダイ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5650/#f5650",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "5651",
-      "name": "ドラゴン",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5651/#f5651",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ドラゴン"
-    },
-    {
-      "id": "5652",
-      "name": "ヒドラ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5652/#f5652",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "ドラゴン"
     }
   ]
 }

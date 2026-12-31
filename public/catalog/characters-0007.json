@@ -2,6 +2,48 @@
   "version": 1,
   "characters": [
     {
+      "id": "2823",
+      "name": "八九寺真宵",
+      "attribute": "木",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2823.webp",
+      "source": "https://game.technophere.com/monst/char/2823/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "砲撃",
+      "friendship": "超強ホーミング4 （木）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 16664,
+      "attack": 9326,
+      "speed": 288.67
+    },
+    {
+      "id": "2824",
+      "name": "八九寺真宵",
+      "attribute": "木",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2824.webp",
+      "source": "https://game.technophere.com/monst/char/2823/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "怪異",
+      "friendship": "超強ホーミング8 （木）",
+      "ss": "最初に触れた壁にヒーリングウォールを張る 19ターン",
+      "rarity": 6,
+      "hp": 20353,
+      "attack": 12083,
+      "speed": 260.57,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
       "id": "2825",
       "name": "忍野忍",
       "attribute": "光",
@@ -4136,15 +4178,47 @@
       ]
     },
     {
+      "id": "3040",
+      "name": "グラフィティ・G",
+      "attribute": "火",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3040.webp",
+      "source": "https://game.technophere.com/monst/char/3040/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔族",
+      "friendship": "ワンウェイレーザーM （火）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 7789,
+      "attack": 12821,
+      "speed": 147.93
+    },
+    {
       "id": "3041",
       "name": "グラフィティG",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3040/#f3041",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3041.webp",
+      "source": "https://game.technophere.com/monst/char/3040/",
       "evolution": "進化",
       "type": "反射",
       "style": "パワー",
-      "race": "魔族"
+      "race": "魔族",
+      "friendship": "ワンウェイレーザーL （火）",
+      "ss": "敵にふれるたびに、巨大化し敵をなぎ倒す 24ターン",
+      "rarity": 5,
+      "hp": 13343,
+      "attack": 16201,
+      "speed": 163.2,
+      "gaugeAbilities": [
+        "鳥キラーM"
+      ]
     },
     {
       "id": "3043",
@@ -4189,39 +4263,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "妖精"
-    },
-    {
-      "id": "3058",
-      "name": "銀だこオラゴン",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3057/#f3058",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ドラゴン"
-    },
-    {
-      "id": "3069",
-      "name": "原田左之助",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3068/#f3069",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "サムライ"
-    },
-    {
-      "id": "3072",
-      "name": "永倉新八",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3070/#f3072",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "サムライ"
     }
   ]
 }

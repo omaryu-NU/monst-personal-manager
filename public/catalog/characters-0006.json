@@ -2,6 +2,28 @@
   "version": 1,
   "characters": [
     {
+      "id": "2597",
+      "name": "ニコラス",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2596/#f2597",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "亜人"
+    },
+    {
+      "id": "2599",
+      "name": "ソソノ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2598/#f2599",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
       "id": "2600",
       "name": "流星の大魔術師 マーリン",
       "attribute": "木",
@@ -4251,48 +4273,6 @@
       "speed": 291.67,
       "gaugeAbilities": [
         "えにゃじードレイン"
-      ]
-    },
-    {
-      "id": "2823",
-      "name": "八九寺真宵",
-      "attribute": "木",
-      "abilities": [
-        "アンチワープ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2823.webp",
-      "source": "https://game.technophere.com/monst/char/2823/",
-      "evolution": "進化前",
-      "type": "貫通",
-      "style": "砲撃",
-      "friendship": "超強ホーミング4 （木）",
-      "ss": "自身のスピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 16664,
-      "attack": 9326,
-      "speed": 288.67
-    },
-    {
-      "id": "2824",
-      "name": "八九寺真宵",
-      "attribute": "木",
-      "abilities": [
-        "アンチワープ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2824.webp",
-      "source": "https://game.technophere.com/monst/char/2823/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "怪異",
-      "friendship": "超強ホーミング8 （木）",
-      "ss": "最初に触れた壁にヒーリングウォールを張る 19ターン",
-      "rarity": 6,
-      "hp": 20353,
-      "attack": 12083,
-      "speed": 260.57,
-      "gaugeAbilities": [
-        "アンチブロック"
       ]
     }
   ]

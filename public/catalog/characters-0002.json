@@ -3703,15 +3703,67 @@
       ]
     },
     {
+      "id": "577",
+      "name": "スルト",
+      "attribute": "火",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/577.webp",
+      "source": "https://game.technophere.com/monst/char/577/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "race": "魔王",
+      "friendship": "大々爆発 （無）",
+      "ss": "ふれた最初の敵を乱打し、灼熱の焔で追い討ち 14ターン",
+      "rarity": 5,
+      "hp": 14040,
+      "attack": 9365,
+      "speed": 331.63
+    },
+    {
+      "id": "578",
+      "name": "灼熱の巨人 スルト",
+      "attribute": "火",
+      "abilities": [
+        "妖精キラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/578.webp",
+      "source": "https://game.technophere.com/monst/char/577/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "魔王",
+      "friendship": "超爆発 （無）",
+      "ss": "狙った方向に、炎の刃を放つ 18ターン",
+      "rarity": 6,
+      "hp": 22480,
+      "attack": 12124,
+      "speed": 280.83,
+      "gaugeAbilities": [
+        "アンチ重力バリア"
+      ]
+    },
+    {
       "id": "579",
       "name": "スルト",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/577/#f579",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/579.webp",
+      "source": "https://game.technophere.com/monst/char/577/",
       "evolution": "神化",
       "type": "反射",
       "style": "スピード",
-      "race": "魔王"
+      "race": "魔王",
+      "friendship": "超爆発 （無） 副友情 拡散弾L2 （闇）",
+      "ss": "狙った方向に、滅びの焔を放つ 18ターン",
+      "rarity": 6,
+      "hp": 22038,
+      "attack": 13840,
+      "speed": 306.43
     },
     {
       "id": "581",
@@ -3898,28 +3950,6 @@
       "evolution": "神化",
       "type": "反射",
       "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "639",
-      "name": "ベリアル",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/638/#f639",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "641",
-      "name": "メフィスト",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/640/#f641",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
       "race": "魔族"
     }
   ]

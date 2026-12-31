@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "5649",
+      "name": "アバン",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5649/#f5649",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "5650",
+      "name": "少年ダイ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5650/#f5650",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "5651",
+      "name": "ドラゴン",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5651/#f5651",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ドラゴン"
+    },
+    {
+      "id": "5652",
+      "name": "ヒドラ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5652/#f5652",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "ドラゴン"
+    },
+    {
       "id": "5653",
       "name": "ライオンヘッド",
       "attribute": "火",
@@ -2457,50 +2501,6 @@
       "abilities": [],
       "source": "https://game.technophere.com/monst/char/6086/#f6086",
       "evolution": "獣神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "ボーダー隊員"
-    },
-    {
-      "id": "6088",
-      "name": "生駒隊",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6087/#f6088",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ボーダー隊員"
-    },
-    {
-      "id": "6090",
-      "name": "王子隊",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6089/#f6090",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "ボーダー隊員"
-    },
-    {
-      "id": "6092",
-      "name": "鈴鳴第一",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6091/#f6092",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "ボーダー隊員"
-    },
-    {
-      "id": "6094",
-      "name": "那須隊",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6093/#f6094",
-      "evolution": "進化",
       "type": "貫通",
       "style": "砲撃",
       "race": "ボーダー隊員"

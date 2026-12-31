@@ -2,6 +2,28 @@
   "version": 1,
   "characters": [
     {
+      "id": "639",
+      "name": "ベリアル",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/638/#f639",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔族"
+    },
+    {
+      "id": "641",
+      "name": "メフィスト",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/640/#f641",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "魔族"
+    },
+    {
       "id": "643",
       "name": "サマエル",
       "attribute": "闇",
@@ -2343,28 +2365,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "妖精"
-    },
-    {
-      "id": "1285",
-      "name": "国宝",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1284/#f1285",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "聖騎士"
-    },
-    {
-      "id": "1293",
-      "name": "マリ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1292/#f1293",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "エヴァパイロット"
     }
   ]
 }
