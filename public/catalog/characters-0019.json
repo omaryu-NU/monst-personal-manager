@@ -2,6 +2,254 @@
   "version": 1,
   "characters": [
     {
+      "id": "7746",
+      "name": "水エレボス",
+      "attribute": "水",
+      "abilities": [
+        "アンチダメージウォール",
+        "アンチワープ",
+        "アンチ魔法陣",
+        "火属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7746.webp",
+      "source": "https://game.technophere.com/monst/char/7745/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔王",
+      "friendship": "超絶乱気弾 （水）",
+      "ss": "スピードとパワーがアップ＆停止後に一定期間、アクセラレータ状態になる 12ターン",
+      "rarity": 6,
+      "hp": 20415,
+      "attack": 21862,
+      "speed": 289.77
+    },
+    {
+      "id": "7747",
+      "name": "ナンマドール",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7747.webp",
+      "source": "https://game.technophere.com/monst/char/7747/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "魔人",
+      "friendship": "剛落雷 （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 17945,
+      "attack": 18085,
+      "speed": 251.23
+    },
+    {
+      "id": "7748",
+      "name": "ナンマドール",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア",
+        "マインスイーパーM",
+        "友情コンボ×2"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7748.webp",
+      "source": "https://game.technophere.com/monst/char/7747/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "魔人",
+      "friendship": "剛落雷 （無）",
+      "ss": "スピードとパワーがアップ＆ふれた敵の防御力を一定期間ダウン 16ターン",
+      "rarity": 6,
+      "hp": 19141,
+      "attack": 17782,
+      "speed": 282.17,
+      "gaugeAbilities": [
+        "アンチ減速壁",
+        "回復"
+      ]
+    },
+    {
+      "id": "7749",
+      "name": "藤原定家",
+      "attribute": "水",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7749.webp",
+      "source": "https://game.technophere.com/monst/char/7749/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "鋭角3方向追従型貫通弾 （水）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 19697,
+      "attack": 25903,
+      "speed": 322.5
+    },
+    {
+      "id": "7750",
+      "name": "藤原定家",
+      "attribute": "水",
+      "abilities": [
+        "アンチワープ",
+        "アンチ減速壁"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7750.webp",
+      "source": "https://game.technophere.com/monst/char/7749/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "鋭角3方向追従型貫通弾 （水）",
+      "ss": "スピードとパワーが一定期間アップ 16ターン",
+      "rarity": 6,
+      "hp": 20200,
+      "attack": 17961,
+      "speed": 297.47,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "アンチ転送壁"
+      ]
+    },
+    {
+      "id": "7751",
+      "name": "異界の巨神 ヘカトンケイル",
+      "attribute": "木",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7751.webp",
+      "source": "https://game.technophere.com/monst/char/7751/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "鉱物",
+      "friendship": "コピー （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 22664,
+      "attack": 19832,
+      "speed": 272.17
+    },
+    {
+      "id": "7752",
+      "name": "木ヘカトンケイル",
+      "attribute": "木",
+      "abilities": [
+        "アンチダメージウォール",
+        "マインスイーパー",
+        "アンチ減速壁",
+        "水属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7752.webp",
+      "source": "https://game.technophere.com/monst/char/7751/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "鉱物",
+      "friendship": "コピー （無）",
+      "ss": "スピードとパワーがアップ＆敵にふれる毎に電撃を放つ 16ターン",
+      "rarity": 6,
+      "hp": 21422,
+      "attack": 21128,
+      "speed": 284.77
+    },
+    {
+      "id": "7753",
+      "name": "吉野ケ里",
+      "attribute": "木",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7753.webp",
+      "source": "https://game.technophere.com/monst/char/7753/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "聖騎士",
+      "friendship": "ハイクロススティンガー （木）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 17382,
+      "attack": 19165,
+      "speed": 270.5
+    },
+    {
+      "id": "7754",
+      "name": "吉野ケ里",
+      "attribute": "木",
+      "abilities": [
+        "アンチワープ",
+        "マインスイーパーM",
+        "アンチブロック"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7754.webp",
+      "source": "https://game.technophere.com/monst/char/7753/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "聖騎士",
+      "friendship": "ハイクロススティンガー （木）",
+      "ss": "スピードがアップ＆ワープの数に応じてパワーがアップする 16ターン",
+      "rarity": 6,
+      "hp": 20293,
+      "attack": 18022,
+      "speed": 277.7,
+      "gaugeAbilities": [
+        "カウンターキラー"
+      ]
+    },
+    {
+      "id": "7755",
+      "name": "パルテノン",
+      "attribute": "光",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7755.webp",
+      "source": "https://game.technophere.com/monst/char/7755/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "ラウンドスパーク （光）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 17113,
+      "attack": 18742,
+      "speed": 268.23
+    },
+    {
+      "id": "7756",
+      "name": "パルテノン",
+      "attribute": "光",
+      "abilities": [
+        "アンチダメージウォール",
+        "アンチ転送壁",
+        "パワーモード"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7756.webp",
+      "source": "https://game.technophere.com/monst/char/7755/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "ラウンドスパーク （光）",
+      "ss": "スピードとパワーがアップ＆ふれた味方の数に応じてパワーがアップする 24ターン",
+      "rarity": 6,
+      "hp": 19831,
+      "attack": 18361,
+      "speed": 276.83,
+      "gaugeAbilities": [
+        "アンチ魔法陣",
+        "SSターン短縮"
+      ]
+    },
+    {
       "id": "7757",
       "name": "赤染衛門",
       "attribute": "光",
@@ -1960,12 +2208,27 @@
       "id": "7875",
       "name": "アイ",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7875/#f7875",
+      "abilities": [
+        "アンチ魔法陣",
+        "全属性キラーM 全属性耐性 ノーダメヒール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7875.webp",
+      "source": "https://game.technophere.com/monst/char/7875/",
       "evolution": "獣神化",
       "type": "反射",
       "style": "砲撃",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "ハイエナジーサークル （火） 副友情 超絶攻撃ダウンブラスト （無）",
+      "ss": "スピードとパワーがアップし、一定期間、無敵状態になる＆ふれた味方のHPを回復し、パワーを一定期間アップ＆停止後に敵の攻撃ターンを増加させる 20+4ターン",
+      "rarity": 6,
+      "hp": 17717,
+      "attack": 24487,
+      "speed": 302,
+      "gaugeAbilities": [
+        "超アンチワープ",
+        "アンチブロック",
+        "バリア付与"
+      ]
     },
     {
       "id": "7877",
@@ -3109,127 +3372,6 @@
       "evolution": "獣神化・改",
       "type": "反射",
       "style": "超スピード",
-      "race": "ロボット"
-    },
-    {
-      "id": "8017",
-      "name": "アムロ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6767/#f8017",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "ロボット"
-    },
-    {
-      "id": "8019",
-      "name": "ドモン",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8018/#f8019",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ロボット"
-    },
-    {
-      "id": "8021",
-      "name": "ウッソ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8020/#f8021",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "ロボット"
-    },
-    {
-      "id": "8023",
-      "name": "スレッタ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8022/#f8023",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ロボット"
-    },
-    {
-      "id": "8025",
-      "name": "コウウラキ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8024/#f8025",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ロボット"
-    },
-    {
-      "id": "8027",
-      "name": "シーブック",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8026/#f8027",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "ロボット"
-    },
-    {
-      "id": "8028",
-      "name": "クワトロ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8028/#f8028",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "ロボット"
-    },
-    {
-      "id": "8030",
-      "name": "鉄仮面",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8029/#f8030",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "ロボット"
-    },
-    {
-      "id": "8032",
-      "name": "ノリス",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8031/#f8032",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ロボット"
-    },
-    {
-      "id": "8034",
-      "name": "ガトー",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8033/#f8034",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ロボット"
-    },
-    {
-      "id": "8036",
-      "name": "ミリアルド",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8035/#f8036",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
       "race": "ロボット"
     }
   ]

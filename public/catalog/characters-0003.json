@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "643",
+      "name": "サマエル",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/642/#f643",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔族"
+    },
+    {
+      "id": "645",
+      "name": "デストロイア",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/644/#f645",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "怪獣"
+    },
+    {
+      "id": "647",
+      "name": "ガイガン",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/646/#f647",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "怪獣"
+    },
+    {
       "id": "651",
       "name": "ラドン",
       "attribute": "火",
@@ -2332,39 +2365,6 @@
       "type": "反射",
       "style": "砲撃",
       "race": "エヴァパイロット"
-    },
-    {
-      "id": "1297",
-      "name": "渚カヲル",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1296/#f1297",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "エヴァパイロット"
-    },
-    {
-      "id": "1299",
-      "name": "第6使徒",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1298/#f1299",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "使徒"
-    },
-    {
-      "id": "1301",
-      "name": "第9使徒",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1300/#f1301",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "使徒"
     }
   ]
 }

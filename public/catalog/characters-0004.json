@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "1297",
+      "name": "渚カヲル",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1296/#f1297",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "エヴァパイロット"
+    },
+    {
+      "id": "1299",
+      "name": "第6使徒",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1298/#f1299",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "使徒"
+    },
+    {
+      "id": "1301",
+      "name": "第9使徒",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1300/#f1301",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "使徒"
+    },
+    {
       "id": "1305",
       "name": "第13号機",
       "attribute": "水",
@@ -2370,51 +2403,6 @@
       "type": "貫通",
       "style": "スピード",
       "race": "獣"
-    },
-    {
-      "id": "1930",
-      "name": "闇へ導く魔笛 ハーメルン",
-      "attribute": "闇",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1930.webp",
-      "source": "https://game.technophere.com/monst/char/469/",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人",
-      "friendship": "超強爆発 （無） 副友情 8方向レーザーL （火）",
-      "ss": "ふれた敵の重力バリアを一定ターン消滅させる 8+8ターン",
-      "rarity": 6,
-      "hp": 21258,
-      "attack": 20434,
-      "speed": 282.93,
-      "gaugeAbilities": [
-        "状態異常回復"
-      ]
-    },
-    {
-      "id": "1933",
-      "name": "エウロパ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1933/#f1933",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ユニバース"
-    },
-    {
-      "id": "1935",
-      "name": "ファルファレルロ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1934/#f1935",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "魔族"
     }
   ]
 }

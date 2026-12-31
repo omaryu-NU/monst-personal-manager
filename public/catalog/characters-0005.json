@@ -2,6 +2,51 @@
   "version": 1,
   "characters": [
     {
+      "id": "1930",
+      "name": "闇へ導く魔笛 ハーメルン",
+      "attribute": "闇",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1930.webp",
+      "source": "https://game.technophere.com/monst/char/469/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "超強爆発 （無） 副友情 8方向レーザーL （火）",
+      "ss": "ふれた敵の重力バリアを一定ターン消滅させる 8+8ターン",
+      "rarity": 6,
+      "hp": 21258,
+      "attack": 20434,
+      "speed": 282.93,
+      "gaugeAbilities": [
+        "状態異常回復"
+      ]
+    },
+    {
+      "id": "1933",
+      "name": "エウロパ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1933/#f1933",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ユニバース"
+    },
+    {
+      "id": "1935",
+      "name": "ファルファレルロ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1934/#f1935",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "魔族"
+    },
+    {
       "id": "1950",
       "name": "ジラフィーヌ",
       "attribute": "火",
@@ -365,6 +410,29 @@
       "type": "反射",
       "style": "バランス",
       "race": "鉱物"
+    },
+    {
+      "id": "2026",
+      "name": "世界を閉じる者 ロキ",
+      "attribute": "闇",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2026.webp",
+      "source": "https://game.technophere.com/monst/char/574/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "神",
+      "friendship": "ワンウェイレーザーEL （闇） 副友情 超爆発 （無）",
+      "ss": "ふれた最初の敵を打撃し、レーザーで追い討ち 14+4ターン",
+      "rarity": 6,
+      "hp": 17464,
+      "attack": 16767,
+      "speed": 289.47,
+      "gaugeAbilities": [
+        "魔王キラー"
+      ]
     },
     {
       "id": "2028",
@@ -2309,86 +2377,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "亜人"
-    },
-    {
-      "id": "2600",
-      "name": "流星の大魔術師 マーリン",
-      "attribute": "木",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2600.webp",
-      "source": "https://game.technophere.com/monst/char/286/",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "魔王",
-      "friendship": "反射レーザーEL4 （木） 副友情 メテオ （無）",
-      "ss": "ヒットしたボスの弱点を全て出現させる 20+4ターン",
-      "rarity": 6,
-      "hp": 18233,
-      "attack": 17144,
-      "speed": 262.3,
-      "gaugeAbilities": [
-        "回復"
-      ]
-    },
-    {
-      "id": "2601",
-      "name": "星光の機巧闘姫 ヒカリ",
-      "attribute": "光",
-      "abilities": [
-        "マインスイーパーM",
-        "アンチ重力バリア",
-        "回復"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2601.webp",
-      "source": "https://game.technophere.com/monst/char/330/",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "ロボット",
-      "friendship": "超強全属性エナジーサークル （全） 副友情 超絶全属性ホーミング15 （全）",
-      "ss": "貫通タイプになり、ふれた敵に雷メテオで追い討ち 16+8ターン",
-      "rarity": 6,
-      "hp": 19337,
-      "attack": 20405,
-      "speed": 430.07,
-      "gaugeAbilities": [
-        "ダッシュ SSターンチャージ"
-      ]
-    },
-    {
-      "id": "2604",
-      "name": "おとぎの魔法少女 赤ずきんノンノ",
-      "attribute": "火",
-      "abilities": [
-        "マインスイーパーEL",
-        "アンチウィンド"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2604.webp",
-      "source": "https://game.technophere.com/monst/char/459/",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人",
-      "friendship": "ツインワンウェイレーザーEL （火） 副友情 全敵メテオ （無）",
-      "ss": "自身のスピードとパワーがアップ＆最初にふれた敵の位置に移動 12+12ターン",
-      "rarity": 6,
-      "hp": 19647,
-      "attack": 26142,
-      "speed": 279.13
-    },
-    {
-      "id": "2605",
-      "name": "浦飯幽助",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2305/#f2605",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
     }
   ]
 }

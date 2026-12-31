@@ -2,6 +2,93 @@
   "version": 1,
   "characters": [
     {
+      "id": "2825",
+      "name": "忍野忍",
+      "attribute": "光",
+      "abilities": [
+        "アンチダメージウォール",
+        "エナジードレイン"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2825.webp",
+      "source": "https://game.technophere.com/monst/char/2825/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "friendship": "エナジーバースト4 （無）",
+      "ss": "自身のスピードとパワーがアップ＆弱点ヒットで敵がマヒ 24ターン",
+      "rarity": 5,
+      "hp": 13779,
+      "attack": 17412,
+      "speed": 274.77
+    },
+    {
+      "id": "2826",
+      "name": "阿良々木暦&忍野忍",
+      "attribute": "光",
+      "abilities": [
+        "アンチダメージウォール",
+        "エナジードレイン"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2826.webp",
+      "source": "https://game.technophere.com/monst/char/2825/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "friendship": "エナジーバースト4 （無）",
+      "ss": "自身のスピードとパワーがアップ＆弱点ヒットで敵がマヒ 28ターン",
+      "rarity": 6,
+      "hp": 18028,
+      "attack": 18117,
+      "speed": 255.97,
+      "gaugeAbilities": [
+        "弱点キラー SSターン短縮"
+      ]
+    },
+    {
+      "id": "2827",
+      "name": "忍野忍",
+      "attribute": "光",
+      "abilities": [
+        "アンチワープ",
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2827.webp",
+      "source": "https://game.technophere.com/monst/char/2825/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "怪異",
+      "friendship": "エナジーバースト4 （無） 副友情 エナジーサークルS （闇）",
+      "ss": "仲間たちを率いて敵へ撃ち込む 24ターン",
+      "rarity": 6,
+      "hp": 19557,
+      "attack": 18485,
+      "speed": 224,
+      "gaugeAbilities": [
+        "エナジードレイン"
+      ]
+    },
+    {
+      "id": "2828",
+      "name": "千石撫子",
+      "attribute": "闇",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2828.webp",
+      "source": "https://game.technophere.com/monst/char/2828/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "反射レーザーM3 （闇）",
+      "ss": "自身のスピード＆パワーがアップ＆反撃モードになる 16ターン",
+      "rarity": 5,
+      "hp": 14520,
+      "attack": 14384,
+      "speed": 247.43
+    },
+    {
       "id": "2829",
       "name": "蛇に巻き憑かれた少女 千石撫子",
       "attribute": "闇",
@@ -3983,6 +4070,72 @@
       ]
     },
     {
+      "id": "3037",
+      "name": "リバティ",
+      "attribute": "光",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3037.webp",
+      "source": "https://game.technophere.com/monst/char/3037/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "貫通拡散弾EL3 （光）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 14687,
+      "attack": 16655,
+      "speed": 218
+    },
+    {
+      "id": "3038",
+      "name": "NYのいたずら魔女 リバティ",
+      "attribute": "光",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3038.webp",
+      "source": "https://game.technophere.com/monst/char/3037/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "短距離毒拡散弾9 （無）",
+      "ss": "貫通タイプになり、敵を貫く＆ブロックを無効化する 4ターン",
+      "rarity": 6,
+      "hp": 21153,
+      "attack": 19334,
+      "speed": 269.73,
+      "gaugeAbilities": [
+        "回復M"
+      ]
+    },
+    {
+      "id": "3039",
+      "name": "眠らない街の魔女 リバティ",
+      "attribute": "光",
+      "abilities": [
+        "マインスイーパーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3039.webp",
+      "source": "https://game.technophere.com/monst/char/3037/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "反射衝撃波6 （光） 副友情 エナジーサークルS （闇）",
+      "ss": "ふれた敵にメテオで追い討ち 20ターン",
+      "rarity": 6,
+      "hp": 17874,
+      "attack": 21877,
+      "speed": 303.77,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
+    },
+    {
       "id": "3041",
       "name": "グラフィティG",
       "attribute": "火",
@@ -4069,83 +4222,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "サムライ"
-    },
-    {
-      "id": "3074",
-      "name": "山南敬助",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3073/#f3074",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "3076",
-      "name": "藤堂平助",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3075/#f3076",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "サムライ"
-    },
-    {
-      "id": "3078",
-      "name": "阿修羅廻",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1037/#f3078",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "ロボット"
-    },
-    {
-      "id": "3085",
-      "name": "モチモチンナ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3084/#f3085",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "妖精"
-    },
-    {
-      "id": "3094",
-      "name": "シバミィ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3093/#f3094",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "獣"
-    },
-    {
-      "id": "3097",
-      "name": "エスカトロジー（新春）",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3095/#f3097",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔王"
-    },
-    {
-      "id": "3098",
-      "name": "ミスタイプ（ストア）",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1926/#f3098",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "アクシス"
     }
   ]
 }

@@ -2,6 +2,206 @@
   "version": 1,
   "characters": [
     {
+      "id": "5309",
+      "name": "三雲修",
+      "attribute": "木",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5309.webp",
+      "source": "https://game.technophere.com/monst/char/5309/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "friendship": "スピードアップS （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 10418,
+      "attack": 13619,
+      "speed": 167.57
+    },
+    {
+      "id": "5310",
+      "name": "三雲修",
+      "attribute": "木",
+      "abilities": [
+        "超アンチダメージウォール",
+        "アンチ魔法陣"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5310.webp",
+      "source": "https://game.technophere.com/monst/char/5309/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "ボーダー隊員",
+      "friendship": "スピードアップ （無）",
+      "ss": "ふれた仲間のパワーとスピードを一定期間アップさせ、敵へ撃ちこむ 16ターン",
+      "rarity": 5,
+      "hp": 15393,
+      "attack": 14036,
+      "speed": 319.27,
+      "gaugeAbilities": [
+        "アンチワープ",
+        "シールドブレイカー"
+      ]
+    },
+    {
+      "id": "5311",
+      "name": "雨取千佳",
+      "attribute": "光",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5311.webp",
+      "source": "https://game.technophere.com/monst/char/5311/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "friendship": "ウォールボム （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 6790,
+      "attack": 9369,
+      "speed": 194.43
+    },
+    {
+      "id": "5312",
+      "name": "雨取千佳",
+      "attribute": "光",
+      "abilities": [
+        "アンチダメージウォール",
+        "超レーザーストップ 友情ブーストM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5312.webp",
+      "source": "https://game.technophere.com/monst/char/5311/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "ボーダー隊員",
+      "friendship": "ウォールボム （無）",
+      "ss": "狙った方向に、「アイビス」で狙撃 12ターン",
+      "rarity": 5,
+      "hp": 12655,
+      "attack": 11174,
+      "speed": 239.7,
+      "gaugeAbilities": [
+        "アンチ魔法陣",
+        "状態異常回復"
+      ]
+    },
+    {
+      "id": "5314",
+      "name": "異世界からの来訪者 空閑遊真",
+      "attribute": "闇",
+      "abilities": [
+        "超アンチダメージウォール",
+        "アンチ魔法陣",
+        "友情ブースト"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5314.webp",
+      "source": "https://game.technophere.com/monst/char/5313/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "スピード",
+      "friendship": "コピー （無） 副友情 スピードアップ （無）",
+      "ss": "スピードとパワーがアップ＆停止後に黒トリガーで攻撃 18+4ターン",
+      "rarity": 6,
+      "hp": 17006,
+      "attack": 20549,
+      "speed": 403.1,
+      "gaugeAbilities": [
+        "アンチブロック",
+        "カウンターキラー"
+      ]
+    },
+    {
+      "id": "5315",
+      "name": "ランバネイン",
+      "attribute": "火",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5315.webp",
+      "source": "https://game.technophere.com/monst/char/5315/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "friendship": "リワインドブラスター （火）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 7652,
+      "attack": 9592,
+      "speed": 248.7
+    },
+    {
+      "id": "5316",
+      "name": "ランバネイン",
+      "attribute": "火",
+      "abilities": [
+        "マインスイーパー",
+        "レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5316.webp",
+      "source": "https://game.technophere.com/monst/char/5315/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "近界民",
+      "friendship": "超強リワインドブラスター （火）",
+      "ss": "スピードとパワーがアップ＆すべての敵に「雷の羽」で攻撃 20ターン",
+      "rarity": 5,
+      "hp": 13262,
+      "attack": 11829,
+      "speed": 248.57,
+      "gaugeAbilities": [
+        "魔人キラー レーザーバリアキラー"
+      ]
+    },
+    {
+      "id": "5317",
+      "name": "ハイレイン",
+      "attribute": "水",
+      "abilities": [
+        "アンチ魔法陣"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5317.webp",
+      "source": "https://game.technophere.com/monst/char/5317/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "friendship": "反射クロスレーザーM （水）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15476,
+      "attack": 16065,
+      "speed": 266.27
+    },
+    {
+      "id": "5318",
+      "name": "ハイレイン",
+      "attribute": "水",
+      "abilities": [
+        "アンチ魔法陣",
+        "魔族キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5318.webp",
+      "source": "https://game.technophere.com/monst/char/5317/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "近界民",
+      "friendship": "反射クロスレーザーEL （水）",
+      "ss": "スピードとパワガーアップ＆すべての敵に「卵の冠」で攻撃 20ターン",
+      "rarity": 6,
+      "hp": 18866,
+      "attack": 17670,
+      "speed": 268.53,
+      "gaugeAbilities": [
+        "アンチワープ",
+        "アンチブロック"
+      ]
+    },
+    {
       "id": "5319",
       "name": "ヴィザ",
       "attribute": "木",
@@ -3071,15 +3271,73 @@
       ]
     },
     {
+      "id": "5510",
+      "name": "チュパカブラ",
+      "attribute": "木",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5510.webp",
+      "source": "https://game.technophere.com/monst/char/5510/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "ユニバース",
+      "friendship": "気弾 （木）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 17865,
+      "attack": 20331,
+      "speed": 263.53
+    },
+    {
+      "id": "5511",
+      "name": "銀河の吸血美女 チュパカブラ",
+      "attribute": "木",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5511.webp",
+      "source": "https://game.technophere.com/monst/char/5510/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "ユニバース",
+      "friendship": "超強気弾 （木）",
+      "ss": "ふれた敵をHP吸収状態にする 24ターン",
+      "rarity": 6,
+      "hp": 19223,
+      "attack": 17559,
+      "speed": 250.83,
+      "gaugeAbilities": [
+        "アンチ魔法陣",
+        "SSターン短縮"
+      ]
+    },
+    {
       "id": "5512",
       "name": "チュパカブラ",
       "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5510/#f5512",
+      "abilities": [
+        "マインスイーパー",
+        "サムライキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5512.webp",
+      "source": "https://game.technophere.com/monst/char/5510/",
       "evolution": "神化",
       "type": "反射",
       "style": "パワー",
-      "race": "ユニバース"
+      "race": "ユニバース",
+      "friendship": "超強扇形拡散弾10 （木） 副友情 反射衝撃波6 （闇）",
+      "ss": "スピードとパワーが一定期間アップ 12ターン",
+      "rarity": 6,
+      "hp": 18862,
+      "attack": 22631,
+      "speed": 166.47,
+      "gaugeAbilities": [
+        "アンチダメージウォール",
+        "亜人キラー"
+      ]
     },
     {
       "id": "5514",
@@ -3668,127 +3926,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "ドラゴン"
-    },
-    {
-      "id": "5653",
-      "name": "ライオンヘッド",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5653/#f5653",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "獣"
-    },
-    {
-      "id": "5654",
-      "name": "魔のサソリ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5654/#f5654",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "5655",
-      "name": "鉄球デーモン",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5655/#f5655",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔族"
-    },
-    {
-      "id": "5656",
-      "name": "はぐれメタル",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5656/#f5656",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "鉱物"
-    },
-    {
-      "id": "5657",
-      "name": "オーク",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5657/#f5657",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "獣"
-    },
-    {
-      "id": "5658",
-      "name": "フレイム",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5658/#f5658",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "魔族"
-    },
-    {
-      "id": "5659",
-      "name": "ブリザード",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5659/#f5659",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "魔族"
-    },
-    {
-      "id": "5660",
-      "name": "スライム",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5660/#f5660",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "5661",
-      "name": "ガーゴイル",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5661/#f5661",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "魔人"
-    },
-    {
-      "id": "5662",
-      "name": "がいこつ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5662/#f5662",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "5663",
-      "name": "ミイラおとこ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5663/#f5663",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔人"
     }
   ]
 }

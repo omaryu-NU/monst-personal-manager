@@ -2,6 +2,111 @@
   "version": 1,
   "characters": [
     {
+      "id": "4438",
+      "name": "モラウ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4437/#f4438",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "4439",
+      "name": "クラピカ",
+      "attribute": "木",
+      "abilities": [
+        "超アンチワープ",
+        "水属性耐性 無属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4439.webp",
+      "source": "https://game.technophere.com/monst/char/3009/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "ランページレーザーEL （木） 副友情 スピードアップ （無）",
+      "ss": "一定期間、絶対時間状態になる 16+8ターン",
+      "rarity": 6,
+      "hp": 20337,
+      "attack": 22419,
+      "speed": 358.53,
+      "gaugeAbilities": [
+        "アンチダメージウォール",
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "4440",
+      "name": "ゴン",
+      "attribute": "光",
+      "abilities": [
+        "超アンチダメージウォール",
+        "全属性耐性 カウンターキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4440.webp",
+      "source": "https://game.technophere.com/monst/char/3011/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "全敵貫通ロックオン衝撃波3 （光） 副友情 気弾 （闇）",
+      "ss": "ふれた最初の敵にジャジャン拳を放ち、大爆発を起こす 20+4ターン",
+      "rarity": 6,
+      "hp": 15474,
+      "attack": 25820,
+      "speed": 380.13,
+      "gaugeAbilities": [
+        "アンチ魔法陣",
+        "底力M"
+      ]
+    },
+    {
+      "id": "4441",
+      "name": "キルア",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3014/#f4441",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "亜人"
+    },
+    {
+      "id": "4443",
+      "name": "モントゥトゥユピー",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4442/#f4443",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "キメラアント"
+    },
+    {
+      "id": "4445",
+      "name": "ゲンスルー",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4444/#f4445",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "4447",
+      "name": "イルミ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4446/#f4447",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
       "id": "4449",
       "name": "シャウアプフ",
       "attribute": "光",
@@ -1521,6 +1626,35 @@
       "race": "神"
     },
     {
+      "id": "4778",
+      "name": "狡知なる九世界の支配者 ロキ",
+      "attribute": "闇",
+      "abilities": [
+        "アンチダメージウォール",
+        "神王封じM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4778.webp",
+      "source": "https://game.technophere.com/monst/char/574/",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超砲撃",
+      "race": "神",
+      "friendship": "ツインワンウェイレーザーEL （闇） 副友情 超絶爆発 （無）",
+      "ss": "スピードとパワーがアップ＆友情ビットを展開 16+8ターン",
+      "rarity": 6,
+      "hp": 18458,
+      "attack": 21705,
+      "speed": 301.8,
+      "gaugeAbilities": [
+        "アンチ減速壁",
+        "SSターン短縮"
+      ],
+      "connectAbilities": [
+        "超マインスイーパーM",
+        "友情底力L 条件: 神以外が2体以上／合計HPが10.5万以上"
+      ]
+    },
+    {
       "id": "4780",
       "name": "ノクターン",
       "attribute": "水",
@@ -2449,141 +2583,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "亜人"
-    },
-    {
-      "id": "5002",
-      "name": "波動ねじれ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5002/#f5002",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "5003",
-      "name": "通形ミリオ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5003/#f5003",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "5004",
-      "name": "天喰環",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5004/#f5004",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "5006",
-      "name": "増長天",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5005/#f5006",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "神"
-    },
-    {
-      "id": "5007",
-      "name": "マーリン",
-      "attribute": "木",
-      "abilities": [
-        "アンチ減速壁",
-        "回復"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5007.webp",
-      "source": "https://game.technophere.com/monst/char/286/",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超砲撃",
-      "race": "魔王",
-      "friendship": "ツイン反射レーザーEL4 （木） 副友情 クロススティンガー （光）",
-      "ss": "ヒットした敵の弱点を全て出現させる 16+8ターン",
-      "rarity": 6,
-      "hp": 19226,
-      "attack": 17673,
-      "speed": 275.27,
-      "gaugeAbilities": [
-        "アンチブロック"
-      ],
-      "connectAbilities": [
-        "アンチ重力バリア",
-        "SSターン短縮 条件: 攻撃力2.7万以上が2体以上／合計ラック100以上"
-      ]
-    },
-    {
-      "id": "5008",
-      "name": "マーリン（夏限定）",
-      "attribute": "木",
-      "abilities": [
-        "アンチ減速壁",
-        "回復"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5008.webp",
-      "source": "https://game.technophere.com/monst/char/2832/",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超砲撃",
-      "race": "魔王",
-      "friendship": "ツイン反射レーザーEL4 （木） 副友情 クロススティンガー （光）",
-      "ss": "ヒットした敵の弱点を全て出現させる 16+8ターン",
-      "rarity": 6,
-      "hp": 19226,
-      "attack": 17673,
-      "speed": 275.27,
-      "gaugeAbilities": [
-        "アンチブロック"
-      ],
-      "connectAbilities": [
-        "アンチ重力バリア",
-        "SSターン短縮 条件: 攻撃力2.7万以上が2体以上／合計ラック100以上"
-      ]
-    },
-    {
-      "id": "5009",
-      "name": "富と名声に溢れし幸福神 ガネーシャ",
-      "attribute": "光",
-      "abilities": [
-        "マインスイーパーM",
-        "超アンチダメージウォール"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5009.webp",
-      "source": "https://game.technophere.com/monst/char/2869/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "神",
-      "friendship": "トライデントレーザーEL （光） 副友情 超強爆発 （無）",
-      "ss": "ダメージウォール、バリア、ワープ、地雷を無効化する 10+14ターン",
-      "rarity": 6,
-      "hp": 20116,
-      "attack": 21382,
-      "speed": 353.57,
-      "gaugeAbilities": [
-        "状態異常回復 SSターン短縮"
-      ]
-    },
-    {
-      "id": "5011",
-      "name": "アリア",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5010/#f5011",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "幻妖"
     }
   ]
 }

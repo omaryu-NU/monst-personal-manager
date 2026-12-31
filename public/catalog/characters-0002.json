@@ -3640,6 +3640,69 @@
       "speed": 383.27
     },
     {
+      "id": "574",
+      "name": "ロキ",
+      "attribute": "闇",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/574.webp",
+      "source": "https://game.technophere.com/monst/char/574/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "神",
+      "friendship": "バーティカルレーザーL （闇）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 13331,
+      "attack": 11654,
+      "speed": 232.47
+    },
+    {
+      "id": "575",
+      "name": "狡知の神 ロキ",
+      "attribute": "闇",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/575.webp",
+      "source": "https://game.technophere.com/monst/char/574/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "神",
+      "friendship": "ワンウェイレーザーEL （闇）",
+      "ss": "ふれた最初の敵を乱打し、レーザーで追い討ち 13ターン",
+      "rarity": 6,
+      "hp": 17464,
+      "attack": 18521,
+      "speed": 264.97
+    },
+    {
+      "id": "576",
+      "name": "トリックスター ロキ",
+      "attribute": "闇",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/576.webp",
+      "source": "https://game.technophere.com/monst/char/574/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "超爆発 （無） 副友情 ワンウェイレーザーM （水）",
+      "ss": "ふれた最初の敵を乱打し、レーザーで追い討ち 15ターン",
+      "rarity": 6,
+      "hp": 20138,
+      "attack": 19165,
+      "speed": 322.87,
+      "gaugeAbilities": [
+        "魔王キラー"
+      ]
+    },
+    {
       "id": "579",
       "name": "スルト",
       "attribute": "火",
@@ -3858,39 +3921,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "魔族"
-    },
-    {
-      "id": "643",
-      "name": "サマエル",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/642/#f643",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "645",
-      "name": "デストロイア",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/644/#f645",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "怪獣"
-    },
-    {
-      "id": "647",
-      "name": "ガイガン",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/646/#f647",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "怪獣"
     }
   ]
 }
