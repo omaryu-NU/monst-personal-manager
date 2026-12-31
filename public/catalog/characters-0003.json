@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "651",
+      "name": "ラドン",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/650/#f651",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "怪獣"
+    },
+    {
       "id": "653",
       "name": "メカゴジラ",
       "attribute": "水",
@@ -2353,17 +2364,6 @@
       "evolution": "進化",
       "type": "反射",
       "style": "スピード",
-      "race": "使徒"
-    },
-    {
-      "id": "1305",
-      "name": "第13号機",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1304/#f1305",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
       "race": "使徒"
     }
   ]

@@ -2,6 +2,72 @@
   "version": 1,
   "characters": [
     {
+      "id": "7191",
+      "name": "藻之花",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7191/#f7191",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "魔族"
+    },
+    {
+      "id": "7192",
+      "name": "煙々羅",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7192/#f7192",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "魔族"
+    },
+    {
+      "id": "7195",
+      "name": "サトリ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7193/#f7195",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "7196",
+      "name": "オオサカ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3918/#f7196",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "魔人"
+    },
+    {
+      "id": "7197",
+      "name": "オスカー",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4298/#f7197",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超パワー",
+      "race": "聖騎士"
+    },
+    {
+      "id": "7201",
+      "name": "シノンα",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7200/#f7201",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "妖精"
+    },
+    {
       "id": "7203",
       "name": "アリスα",
       "attribute": "木",
@@ -2773,127 +2839,6 @@
       "type": "反射",
       "style": "超砲撃",
       "race": "聖騎士"
-    },
-    {
-      "id": "7504",
-      "name": "エリクサー",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7503/#f7504",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔人"
-    },
-    {
-      "id": "7505",
-      "name": "変若水",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7505/#f7505",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔人"
-    },
-    {
-      "id": "7506",
-      "name": "メイ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2404/#f7506",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "7507",
-      "name": "黒き閃光の一撃 虎杖悠仁",
-      "attribute": "火",
-      "abilities": [
-        "超アンチ重力バリア",
-        "アンチダメージウォール",
-        "毒無効"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7507.webp",
-      "source": "https://game.technophere.com/monst/char/5472/",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "亜人",
-      "friendship": "超強反射衝撃波6 （火） 副友情 超強貫通弱点ロックオン衝撃波5 （火）",
-      "ss": "ふれた最初の敵に黒閃で攻撃＆ゾーンに入るとパワーが一定期間アップ 20+4ターン",
-      "rarity": 6,
-      "hp": 18884,
-      "attack": 25100,
-      "speed": 359.77,
-      "gaugeAbilities": [
-        "アンチブロック",
-        "ダッシュ"
-      ],
-      "connectAbilities": [
-        "超アンチ減速壁",
-        "超レーザーストップ SSターン短縮 条件: バランス型以外が2体以上／貫通が1体以上"
-      ]
-    },
-    {
-      "id": "7508",
-      "name": "静かなる怒り 七海建人",
-      "attribute": "光",
-      "abilities": [
-        "アンチ重力バリア",
-        "超アンチダメージウォール"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7508.webp",
-      "source": "https://game.technophere.com/monst/char/5478/",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超砲撃",
-      "race": "亜人",
-      "friendship": "超絶オールレンジバレット （光） 副友情 ハイプラズマ （光）",
-      "ss": "スピードとパワーがアップ＆停止後に十劃呪法で攻撃 14+8ターン",
-      "rarity": 6,
-      "hp": 18788,
-      "attack": 22497,
-      "speed": 345.17,
-      "gaugeAbilities": [
-        "シールドブレイカー SSターンチャージ"
-      ],
-      "connectAbilities": [
-        "アンチ魔法陣",
-        "闇属性キラー 条件: 亜人以外が3体／砲撃型以外が3体"
-      ]
-    },
-    {
-      "id": "7509",
-      "name": "現代最強の呪術師 五条悟",
-      "attribute": "闇",
-      "abilities": [
-        "マインスイーパーEL",
-        "アンチ魔法陣",
-        "状態異常レジスト"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7509.webp",
-      "source": "https://game.technophere.com/monst/char/5480/",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "亜人",
-      "friendship": "超強グロウスフィア （無） 副友情 超絶爆破拡散弾 （闇）",
-      "ss": "スピードとパワーが一定期間アップし、ダメージウォール/重カバリア/ワープ/地雷/ブロックを無効化＆停止後に「茈」で攻撃し、敵の攻撃ターンを増加させる 18+8ターン",
-      "rarity": 6,
-      "hp": 18629,
-      "attack": 26283,
-      "speed": 372.83,
-      "gaugeAbilities": [
-        "アンチ減速壁",
-        "ソウルスティールM"
-      ],
-      "connectAbilities": [
-        "超アンチダメージウォール",
-        "弱点キラー ロングスピードモード 条件: バランス型以外が1体以上＆スピード450以上が1体以上"
-      ]
     }
   ]
 }

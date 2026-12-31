@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "1305",
+      "name": "第13号機",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1304/#f1305",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "使徒"
+    },
+    {
       "id": "1306",
       "name": "ペンペン",
       "attribute": "光",
@@ -2404,17 +2415,6 @@
       "type": "反射",
       "style": "スピード",
       "race": "魔族"
-    },
-    {
-      "id": "1950",
-      "name": "ジラフィーヌ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1948/#f1950",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "獣"
     }
   ]
 }

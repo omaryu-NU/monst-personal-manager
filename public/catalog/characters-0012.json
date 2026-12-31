@@ -2,6 +2,94 @@
   "version": 1,
   "characters": [
     {
+      "id": "5319",
+      "name": "ヴィザ",
+      "attribute": "木",
+      "abilities": [
+        "アンチ減速壁"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5319.webp",
+      "source": "https://game.technophere.com/monst/char/5319/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "friendship": "長薙ぎ払い （木）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15444,
+      "attack": 11487,
+      "speed": 262.97
+    },
+    {
+      "id": "5320",
+      "name": "ヴィザ",
+      "attribute": "木",
+      "abilities": [
+        "アンチ減速壁",
+        "リジェネ（ラック）"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5320.webp",
+      "source": "https://game.technophere.com/monst/char/5319/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "近界民",
+      "friendship": "長薙ぎ払い （木）",
+      "ss": "スピードとパワーがアップ＆停止後に周囲の敵を「星の杖」で攻撃 18ターン",
+      "rarity": 6,
+      "hp": 18630,
+      "attack": 18661,
+      "speed": 245.93,
+      "gaugeAbilities": [
+        "超アンチワープ（ラック）",
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "5321",
+      "name": "ヒュース",
+      "attribute": "光",
+      "abilities": [
+        "アンチダメージウォール",
+        "レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5321.webp",
+      "source": "https://game.technophere.com/monst/char/5321/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "friendship": "クロススティンガー （光）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 13887,
+      "attack": 17405,
+      "speed": 229.87
+    },
+    {
+      "id": "5322",
+      "name": "アフトクラトル ヒュース",
+      "attribute": "光",
+      "abilities": [
+        "アンチダメージウォール",
+        "レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5322.webp",
+      "source": "https://game.technophere.com/monst/char/5321/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "friendship": "クロススティンガー （光）",
+      "ss": "「蝶の楯」をまとってスピードとパワーがアップし無敵状態になる＆停止後に近くの敵を攻撃 19ターン",
+      "rarity": 6,
+      "hp": 18155,
+      "attack": 17902,
+      "speed": 246.6,
+      "gaugeAbilities": [
+        "アンチ減速壁",
+        "SSターン短縮"
+      ]
+    },
+    {
       "id": "5323",
       "name": "エネドラ",
       "attribute": "闇",
@@ -2939,15 +3027,48 @@
       "speed": 252.1
     },
     {
+      "id": "5508",
+      "name": "モスマン",
+      "attribute": "火",
+      "abilities": [
+        "飛行"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5508.webp",
+      "source": "https://game.technophere.com/monst/char/5508/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ユニバース",
+      "friendship": "ランページレーザーL （火）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 16356,
+      "attack": 18473,
+      "speed": 244.93
+    },
+    {
       "id": "5509",
       "name": "モスマン",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5508/#f5509",
+      "abilities": [
+        "飛行",
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5509.webp",
+      "source": "https://game.technophere.com/monst/char/5508/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "ユニバース"
+      "race": "ユニバース",
+      "friendship": "ランページレーザーEL （火）",
+      "ss": "スピードがアップ＆敵の弱点ヒット時に大ダメージを与える 16ターン",
+      "rarity": 6,
+      "hp": 19620,
+      "attack": 17475,
+      "speed": 247.07,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
     },
     {
       "id": "5512",
@@ -3668,89 +3789,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "魔人"
-    },
-    {
-      "id": "5664",
-      "name": "アレキサンドライト",
-      "attribute": "火",
-      "abilities": [
-        "アンチ重力バリア",
-        "超アンチダメージウォール",
-        "アンチウィンド"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5664.webp",
-      "source": "https://game.technophere.com/monst/char/2984/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "幻獣",
-      "friendship": "トライデントレーザーEL （火） 副友情 超絶爆発 （無）",
-      "ss": "彩光なる一角の力でスピードとパワーがアップ 16+8ターン",
-      "rarity": 6,
-      "hp": 13553,
-      "attack": 24906,
-      "speed": 394.53,
-      "gaugeAbilities": [
-        "状態異常底力M ダッシュM SSターン短縮"
-      ]
-    },
-    {
-      "id": "5665",
-      "name": "バラン",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5639/#f5665",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "ドラゴン"
-    },
-    {
-      "id": "5666",
-      "name": "平和を護りし天才軍師 竹中半兵衛",
-      "attribute": "木",
-      "abilities": [
-        "アンチ重力バリア",
-        "超アンチウィンド",
-        "幻竜封じL ゲージ倍率保持"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5666.webp",
-      "source": "https://game.technophere.com/monst/char/2794/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "サムライ",
-      "friendship": "超絶斬撃 （無） 副友情 超絶爆発 （無）",
-      "ss": "スピードとパワーがアップ＆ふれた敵の攻撃力を吸収する 8+12ターン",
-      "rarity": 6,
-      "hp": 20887,
-      "attack": 24735,
-      "speed": 247.97,
-      "gaugeAbilities": [
-        "アンチブロック"
-      ]
-    },
-    {
-      "id": "5670",
-      "name": "アストラル",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5669/#f5670",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "ユニバース"
-    },
-    {
-      "id": "5679",
-      "name": "李牧",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5677/#f5679",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "サムライ"
     }
   ]
 }

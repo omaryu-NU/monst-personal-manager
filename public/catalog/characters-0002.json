@@ -3600,15 +3600,44 @@
       "speed": 316.07
     },
     {
+      "id": "572",
+      "name": "バルドル",
+      "attribute": "光",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/572.webp",
+      "source": "https://game.technophere.com/monst/char/572/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "神",
+      "friendship": "貫通ホーミング4 （光）",
+      "ss": "ふれた最初の敵を乱打し、拡散弾で追い討ち 13ターン",
+      "rarity": 4,
+      "hp": 7463,
+      "attack": 6797,
+      "speed": 346.43
+    },
+    {
       "id": "573",
       "name": "バルドル",
       "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/572/#f573",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/573.webp",
+      "source": "https://game.technophere.com/monst/char/572/",
       "evolution": "進化",
       "type": "貫通",
       "style": "スピード",
-      "race": "神"
+      "race": "神",
+      "friendship": "貫通ホーミング6 （光）",
+      "ss": "ふれた最初の敵を乱打し、拡散弾で追い討ち 13ターン",
+      "rarity": 5,
+      "hp": 13031,
+      "attack": 10186,
+      "speed": 383.27
     },
     {
       "id": "579",
@@ -3860,17 +3889,6 @@
       "source": "https://game.technophere.com/monst/char/646/#f647",
       "evolution": "進化",
       "type": "反射",
-      "style": "バランス",
-      "race": "怪獣"
-    },
-    {
-      "id": "651",
-      "name": "ラドン",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/650/#f651",
-      "evolution": "進化",
-      "type": "貫通",
       "style": "バランス",
       "race": "怪獣"
     }

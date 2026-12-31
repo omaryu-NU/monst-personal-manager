@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "2606",
+      "name": "飛影",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2312/#f2606",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔族"
+    },
+    {
       "id": "2608",
       "name": "躯",
       "attribute": "火",
@@ -4290,29 +4301,6 @@
       "hp": 14520,
       "attack": 14384,
       "speed": 247.43
-    },
-    {
-      "id": "2829",
-      "name": "蛇に巻き憑かれた少女 千石撫子",
-      "attribute": "闇",
-      "abilities": [
-        "レーザーストップ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2829.webp",
-      "source": "https://game.technophere.com/monst/char/2828/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "神",
-      "friendship": "反射レーザーL4 （闇）",
-      "ss": "自身のスピード＆パワーがアップ＆反撃モードになる 16ターン",
-      "rarity": 6,
-      "hp": 17700,
-      "attack": 15821,
-      "speed": 249.57,
-      "gaugeAbilities": [
-        "アンチワープ"
-      ]
     }
   ]
 }

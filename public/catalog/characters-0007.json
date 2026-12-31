@@ -2,6 +2,29 @@
   "version": 1,
   "characters": [
     {
+      "id": "2829",
+      "name": "蛇に巻き憑かれた少女 千石撫子",
+      "attribute": "闇",
+      "abilities": [
+        "レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2829.webp",
+      "source": "https://game.technophere.com/monst/char/2828/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "神",
+      "friendship": "反射レーザーL4 （闇）",
+      "ss": "自身のスピード＆パワーがアップ＆反撃モードになる 16ターン",
+      "rarity": 6,
+      "hp": 17700,
+      "attack": 15821,
+      "speed": 249.57,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
+    },
+    {
       "id": "2830",
       "name": "決せし真夏の騎士 ランスロットX",
       "attribute": "火",
@@ -3892,6 +3915,74 @@
       "speed": 388.13
     },
     {
+      "id": "3034",
+      "name": "ミスターエンパイア",
+      "attribute": "水",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3034.webp",
+      "source": "https://game.technophere.com/monst/char/3034/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "バラージショットガン （水）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 13333,
+      "attack": 19236,
+      "speed": 238.33
+    },
+    {
+      "id": "3035",
+      "name": "ニンジャ戦士 ミスターエンパイア",
+      "attribute": "水",
+      "abilities": [
+        "マインスイーパー",
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3035.webp",
+      "source": "https://game.technophere.com/monst/char/3034/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "バラージショットガン （水）",
+      "ss": "自身のスピードとパワーが一定期間アップ 21ターン",
+      "rarity": 6,
+      "hp": 19281,
+      "attack": 20421,
+      "speed": 295.07,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
+    },
+    {
+      "id": "3036",
+      "name": "ワイルドヒーロー ミスターエンパイア",
+      "attribute": "水",
+      "abilities": [
+        "飛行",
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3036.webp",
+      "source": "https://game.technophere.com/monst/char/3034/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "超強貫通ロックオン衝撃波6 （無） 副友情 ロックオン毒衝撃波3 （無）",
+      "ss": "仲間たちを率いて敵へ撃ちこむ 12ターン",
+      "rarity": 6,
+      "hp": 17850,
+      "attack": 20074,
+      "speed": 395,
+      "gaugeAbilities": [
+        "回復"
+      ]
+    },
+    {
       "id": "3041",
       "name": "グラフィティG",
       "attribute": "火",
@@ -4055,50 +4146,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "アクシス"
-    },
-    {
-      "id": "3110",
-      "name": "おちせ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3108/#f3110",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "妖精"
-    },
-    {
-      "id": "3112",
-      "name": "雪垣匠之助",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3111/#f3112",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "ロボット"
-    },
-    {
-      "id": "3114",
-      "name": "須東ブル美",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3113/#f3114",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "ロボット"
-    },
-    {
-      "id": "3116",
-      "name": "宝船",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3115/#f3116",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
     }
   ]
 }

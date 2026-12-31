@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "1950",
+      "name": "ジラフィーヌ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1948/#f1950",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "獣"
+    },
+    {
       "id": "1953",
       "name": "コアラス",
       "attribute": "水",
@@ -2376,17 +2387,6 @@
       "source": "https://game.technophere.com/monst/char/2305/#f2605",
       "evolution": "神化",
       "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "2606",
-      "name": "飛影",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2312/#f2606",
-      "evolution": "神化",
-      "type": "貫通",
       "style": "バランス",
       "race": "魔族"
     }

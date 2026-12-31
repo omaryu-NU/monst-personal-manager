@@ -2,6 +2,83 @@
   "version": 1,
   "characters": [
     {
+      "id": "8369",
+      "name": "フュンフ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8368/#f8369",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "ロボット"
+    },
+    {
+      "id": "8370",
+      "name": "ネフティス",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2502/#f8370",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超バランス",
+      "race": "神"
+    },
+    {
+      "id": "8371",
+      "name": "ヨグソトース",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4820/#f8371",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超パワー",
+      "race": "幻妖"
+    },
+    {
+      "id": "8373",
+      "name": "源為朝α",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8372/#f8373",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "サムライ"
+    },
+    {
+      "id": "8375",
+      "name": "フーコーα",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8374/#f8375",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "8377",
+      "name": "ラファエルα",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8376/#f8377",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "妖精"
+    },
+    {
+      "id": "8380",
+      "name": "西井原つるみ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/8378/#f8380",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "魔人"
+    },
+    {
       "id": "8382",
       "name": "逢坂関丸",
       "attribute": "光",
@@ -2487,98 +2564,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "ユニバース"
-    },
-    {
-      "id": "8673",
-      "name": "カモノドン",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8672/#f8673",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "幻獣"
-    },
-    {
-      "id": "8676",
-      "name": "うーぱる",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8674/#f8676",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ユニバース"
-    },
-    {
-      "id": "8677",
-      "name": "エルマルー",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5582/#f8677",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超パワー",
-      "race": "聖騎士"
-    },
-    {
-      "id": "8678",
-      "name": "ドロシー",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1517/#f8678",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "8679",
-      "name": "ドラギニャッツォ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8679/#f8679",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔人"
-    },
-    {
-      "id": "8682",
-      "name": "エリス",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/8680/#f8682",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "神"
-    },
-    {
-      "id": "8683",
-      "name": "フェルメール",
-      "attribute": "火",
-      "abilities": [
-        "超アンチ重力バリア",
-        "超アンチワープ",
-        "マインスイーパーM",
-        "友情コンボ×2"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8683.webp",
-      "source": "https://game.technophere.com/monst/char/2947/",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超パワー",
-      "race": "亜人",
-      "friendship": "超強全敵反射衝撃波 （火） 副友情 超絶毒メテオ （無）",
-      "ss": "狙った方向に一定期間、ふれた敵の弱点をすべて出現させ、弱点倍率をアップさせる攻撃を放つ 22+8ターン",
-      "rarity": 6,
-      "hp": 20732,
-      "attack": 33596,
-      "speed": 287.67,
-      "connectAbilities": [
-        "ロボットキラーEL 神キラーEL 魔族キラーEL 条件: 亜人以外が2体以上＆パワー型が他に1体以上"
-      ]
     }
   ]
 }
