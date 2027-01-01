@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "637",
+      "name": "リリス",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/635/#f637",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔族"
+    },
+    {
       "id": "639",
       "name": "ベリアル",
       "attribute": "木",
@@ -2354,17 +2365,6 @@
       "type": "反射",
       "style": "パワー",
       "race": "亜人"
-    },
-    {
-      "id": "1281",
-      "name": "マール",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1280/#f1281",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "妖精"
     }
   ]
 }

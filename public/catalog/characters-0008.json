@@ -2,6 +2,28 @@
   "version": 1,
   "characters": [
     {
+      "id": "3054",
+      "name": "栗栖マミ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3053/#f3054",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "聖騎士"
+    },
+    {
+      "id": "3056",
+      "name": "キャロル",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3055/#f3056",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "妖精"
+    },
+    {
       "id": "3058",
       "name": "銀だこオラゴン",
       "attribute": "光",
@@ -2329,28 +2351,6 @@
       "evolution": "進化",
       "type": "貫通",
       "style": "バランス",
-      "race": "鉱物"
-    },
-    {
-      "id": "3734",
-      "name": "クンツァイト",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3733/#f3734",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "鉱物"
-    },
-    {
-      "id": "3736",
-      "name": "クインベリル",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3735/#f3736",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
       "race": "鉱物"
     }
   ]

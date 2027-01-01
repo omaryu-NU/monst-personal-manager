@@ -2,6 +2,29 @@
   "version": 1,
   "characters": [
     {
+      "id": "2822",
+      "name": "羽川翼",
+      "attribute": "水",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2822.webp",
+      "source": "https://game.technophere.com/monst/char/2821/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "怪異",
+      "friendship": "プラズマ （水）",
+      "ss": "自身のスピードとパワーがアップ 18ターン",
+      "rarity": 6,
+      "hp": 17026,
+      "attack": 15252,
+      "speed": 291.67,
+      "gaugeAbilities": [
+        "えにゃじードレイン"
+      ]
+    },
+    {
       "id": "2823",
       "name": "八九寺真宵",
       "attribute": "木",
@@ -4221,15 +4244,48 @@
       ]
     },
     {
+      "id": "3042",
+      "name": "マキシマムターキー",
+      "attribute": "木",
+      "abilities": [
+        "聖騎士キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3042.webp",
+      "source": "https://game.technophere.com/monst/char/3042/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "鳥",
+      "friendship": "反射レーザーM3 （木）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15925,
+      "attack": 15555,
+      "speed": 161.73
+    },
+    {
       "id": "3043",
       "name": "ターキー",
       "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3042/#f3043",
+      "abilities": [
+        "聖騎士キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3043.webp",
+      "source": "https://game.technophere.com/monst/char/3042/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "鳥"
+      "race": "鳥",
+      "friendship": "反射レーザーL4 （木）",
+      "ss": "ふれた敵で爆発し、周囲の敵を巻き込み大ダメージ 24ターン",
+      "rarity": 6,
+      "hp": 18159,
+      "attack": 16896,
+      "speed": 167.43,
+      "gaugeAbilities": [
+        "飛行",
+        "ダッシュ"
+      ]
     },
     {
       "id": "3046",
@@ -4241,28 +4297,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "魔人"
-    },
-    {
-      "id": "3054",
-      "name": "栗栖マミ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3053/#f3054",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "聖騎士"
-    },
-    {
-      "id": "3056",
-      "name": "キャロル",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3055/#f3056",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "妖精"
     }
   ]
 }

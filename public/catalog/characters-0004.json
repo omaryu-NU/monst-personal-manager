@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "1281",
+      "name": "マール",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1280/#f1281",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "妖精"
+    },
+    {
       "id": "1285",
       "name": "国宝",
       "attribute": "光",
@@ -2391,17 +2402,6 @@
       "evolution": "進化",
       "type": "反射",
       "style": "パワー",
-      "race": "獣"
-    },
-    {
-      "id": "1920",
-      "name": "カメレオンテープ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1919/#f1920",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
       "race": "獣"
     }
   ]

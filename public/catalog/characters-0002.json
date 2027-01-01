@@ -3766,15 +3766,47 @@
       "speed": 306.43
     },
     {
+      "id": "580",
+      "name": "ヨルムンガンド",
+      "attribute": "水",
+      "abilities": [
+        "神キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/580.webp",
+      "source": "https://game.technophere.com/monst/char/580/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "幻獣",
+      "friendship": "ワンウェイレーザーM （水）",
+      "ss": "世界蛇の邪気で自身のスピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 8261,
+      "attack": 8103,
+      "speed": 162.8
+    },
+    {
       "id": "581",
       "name": "ヨルムンガンド",
       "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/580/#f581",
+      "abilities": [
+        "神キラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/581.webp",
+      "source": "https://game.technophere.com/monst/char/580/",
       "evolution": "進化",
       "type": "反射",
       "style": "砲撃",
-      "race": "幻獣"
+      "race": "幻獣",
+      "friendship": "ワンウェイレーザーL （水）",
+      "ss": "触れた敵に、ミッドガルドの雨が降り注ぐ 28ターン",
+      "rarity": 5,
+      "hp": 14459,
+      "attack": 12196,
+      "speed": 165.5,
+      "gaugeAbilities": [
+        "アンチ重力バリア"
+      ]
     },
     {
       "id": "583",
@@ -3936,17 +3968,6 @@
       "attribute": "火",
       "abilities": [],
       "source": "https://game.technophere.com/monst/char/632/#f634",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "637",
-      "name": "リリス",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/635/#f637",
       "evolution": "神化",
       "type": "反射",
       "style": "バランス",

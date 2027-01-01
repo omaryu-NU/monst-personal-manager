@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "2595",
+      "name": "アンジェリア",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2594/#f2595",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "妖精"
+    },
+    {
       "id": "2597",
       "name": "ニコラス",
       "attribute": "木",
@@ -4251,29 +4262,6 @@
       "hp": 12927,
       "attack": 13985,
       "speed": 296.23
-    },
-    {
-      "id": "2822",
-      "name": "羽川翼",
-      "attribute": "水",
-      "abilities": [
-        "アンチダメージウォール"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2822.webp",
-      "source": "https://game.technophere.com/monst/char/2821/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "怪異",
-      "friendship": "プラズマ （水）",
-      "ss": "自身のスピードとパワーがアップ 18ターン",
-      "rarity": 6,
-      "hp": 17026,
-      "attack": 15252,
-      "speed": 291.67,
-      "gaugeAbilities": [
-        "えにゃじードレイン"
-      ]
     }
   ]
 }
