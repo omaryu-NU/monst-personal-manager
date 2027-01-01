@@ -2,6 +2,114 @@
   "version": 1,
   "characters": [
     {
+      "id": "3042",
+      "name": "マキシマムターキー",
+      "attribute": "木",
+      "abilities": [
+        "聖騎士キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3042.webp",
+      "source": "https://game.technophere.com/monst/char/3042/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "鳥",
+      "friendship": "反射レーザーM3 （木）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15925,
+      "attack": 15555,
+      "speed": 161.73
+    },
+    {
+      "id": "3043",
+      "name": "ターキー",
+      "attribute": "木",
+      "abilities": [
+        "聖騎士キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3043.webp",
+      "source": "https://game.technophere.com/monst/char/3042/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "鳥",
+      "friendship": "反射レーザーL4 （木）",
+      "ss": "ふれた敵で爆発し、周囲の敵を巻き込み大ダメージ 24ターン",
+      "rarity": 6,
+      "hp": 18159,
+      "attack": 16896,
+      "speed": 167.43,
+      "gaugeAbilities": [
+        "飛行",
+        "ダッシュ"
+      ]
+    },
+    {
+      "id": "3044",
+      "name": "ゴッサム",
+      "attribute": "光",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3044.webp",
+      "source": "https://game.technophere.com/monst/char/3044/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔族",
+      "friendship": "貫通ロックオン衝撃波6 （無）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 16068,
+      "attack": 16105,
+      "speed": 256.87
+    },
+    {
+      "id": "3045",
+      "name": "呼び覚まされし邪念 ゴッサム",
+      "attribute": "光",
+      "abilities": [
+        "飛行"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3045.webp",
+      "source": "https://game.technophere.com/monst/char/3044/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔族",
+      "friendship": "超強貫通ロックオン衝撃波6 （無）",
+      "ss": "ふれた敵すべてを、ふっとばす 21ターン",
+      "rarity": 6,
+      "hp": 18711,
+      "attack": 16846,
+      "speed": 245.03,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
+    },
+    {
+      "id": "3046",
+      "name": "ゴッサム",
+      "attribute": "光",
+      "abilities": [
+        "アンチダメージウォール",
+        "サムライキラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3046.webp",
+      "source": "https://game.technophere.com/monst/char/3044/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔人",
+      "friendship": "反射クロスレーザーL （光） 副友情 毒拡散8 （無）",
+      "ss": "ふれた最初の敵を乱打しふっとばす＆HPを回復 16ターン",
+      "rarity": 6,
+      "hp": 17875,
+      "attack": 19501,
+      "speed": 230.33
+    },
+    {
       "id": "3054",
       "name": "栗栖マミ",
       "attribute": "火",
@@ -2297,61 +2405,6 @@
       "type": "反射",
       "style": "砲撃",
       "race": "亜人"
-    },
-    {
-      "id": "3723",
-      "name": "セーラーヴィーナス",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3722/#f3723",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "3726",
-      "name": "セーラームーン",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3724/#f3726",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "3728",
-      "name": "ジェダイト",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3727/#f3728",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "鉱物"
-    },
-    {
-      "id": "3730",
-      "name": "ゾイサイト",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3729/#f3730",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "鉱物"
-    },
-    {
-      "id": "3732",
-      "name": "ネフライト",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3731/#f3732",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "鉱物"
     }
   ]
 }

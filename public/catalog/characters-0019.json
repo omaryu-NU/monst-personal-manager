@@ -2,6 +2,72 @@
   "version": 1,
   "characters": [
     {
+      "id": "7723",
+      "name": "ジャヒー",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7722/#f7723",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "妖精"
+    },
+    {
+      "id": "7725",
+      "name": "タローマティ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7724/#f7725",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "妖精"
+    },
+    {
+      "id": "7727",
+      "name": "サルワ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7726/#f7727",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "妖精"
+    },
+    {
+      "id": "7729",
+      "name": "アナーヒター",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7728/#f7729",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "神"
+    },
+    {
+      "id": "7731",
+      "name": "フシャスラ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7730/#f7731",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神"
+    },
+    {
+      "id": "7734",
+      "name": "スプンタマンユ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/7732/#f7734",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "神"
+    },
+    {
       "id": "7736",
       "name": "星霜",
       "attribute": "闇",
@@ -2544,15 +2610,46 @@
       ]
     },
     {
+      "id": "7880",
+      "name": "夏夜の撮影会 アクア",
+      "attribute": "木",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7880.webp",
+      "source": "https://game.technophere.com/monst/char/7880/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "チップソー （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 7768,
+      "attack": 6972,
+      "speed": 241.17
+    },
+    {
       "id": "7881",
       "name": "アクア",
       "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7880/#f7881",
+      "abilities": [
+        "アンチワープ",
+        "アンチ減速壁",
+        "ライトポジションキラー 友情コンボ×2"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7881.webp",
+      "source": "https://game.technophere.com/monst/char/7880/",
       "evolution": "進化",
       "type": "貫通",
       "style": "砲撃",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "チップソー （無）",
+      "ss": "スピードとパワーがアップ＆ふれた味方を一定期間、リジェネ状態にする 12ターン",
+      "rarity": 5,
+      "hp": 14280,
+      "attack": 13816,
+      "speed": 253.63
     },
     {
       "id": "7882",
@@ -3405,102 +3502,6 @@
       "type": "反射",
       "style": "超砲撃",
       "race": "サムライ"
-    },
-    {
-      "id": "7995",
-      "name": "トート",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/2505/#f7995",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超砲撃",
-      "race": "神"
-    },
-    {
-      "id": "7997",
-      "name": "アブピッシャー",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7996/#f7997",
-      "evolution": "真獣神化",
-      "type": "反射",
-      "style": "超パワー",
-      "race": "幻妖"
-    },
-    {
-      "id": "7998",
-      "name": "ウェザエモン",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7989/#f7998",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "8000",
-      "name": "ワンワン",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/7999/#f8000",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "獣"
-    },
-    {
-      "id": "8001",
-      "name": "背徳ピストルズ",
-      "attribute": "火",
-      "abilities": [
-        "アンチ魔法陣",
-        "バイタルキラー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8001.webp",
-      "source": "https://game.technophere.com/monst/char/2746/",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超砲撃",
-      "race": "魔王",
-      "friendship": "超絶貫通ホーミング18 （火） 副友情 全敵超強毒メテオ （無）",
-      "ss": "ダメージウォール/重力バリア/ワープ/地雷を無効化＆停止後に一定期間、アクセラレータ状態になる 8+16ターン",
-      "rarity": 6,
-      "hp": 22508,
-      "attack": 24615,
-      "speed": 382.33,
-      "gaugeAbilities": [
-        "アンチブロック",
-        "底力M"
-      ],
-      "connectAbilities": [
-        "超アンチダメージウォール",
-        "超マインスイーパーL",
-        "リジェネM 条件: 魔王以外が2体以上／砲撃型以外が2体以上"
-      ]
-    },
-    {
-      "id": "8002",
-      "name": "背徳ピストルズ（フラパ）",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3445/#f8002",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超砲撃",
-      "race": "魔王"
-    },
-    {
-      "id": "8004",
-      "name": "ウリエル",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/929/#f8004",
-      "evolution": "真獣神化",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "妖精"
     }
   ]
 }

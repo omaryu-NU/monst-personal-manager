@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "620",
+      "name": "アスモデウス",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/619/#f620",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔族"
+    },
+    {
+      "id": "622",
+      "name": "レヴィアタン",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/621/#f622",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔族"
+    },
+    {
+      "id": "634",
+      "name": "アスタロト",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/632/#f634",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔族"
+    },
+    {
       "id": "637",
       "name": "リリス",
       "attribute": "水",
@@ -2331,39 +2364,6 @@
       "evolution": "進化",
       "type": "反射",
       "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "1274",
-      "name": "チタン元帥",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1272/#f1274",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "ロボット"
-    },
-    {
-      "id": "1276",
-      "name": "ニッケル伍長",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1275/#f1276",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "獣"
-    },
-    {
-      "id": "1279",
-      "name": "バースト",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1277/#f1279",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "パワー",
       "race": "亜人"
     }
   ]

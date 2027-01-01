@@ -3809,26 +3809,109 @@
       ]
     },
     {
+      "id": "582",
+      "name": "フレズベルク",
+      "attribute": "木",
+      "abilities": [
+        "飛行",
+        "鉱物キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/582.webp",
+      "source": "https://game.technophere.com/monst/char/582/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "幻獣",
+      "friendship": "大爆発 （無）",
+      "ss": "不吉な風で自身のスピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 6624,
+      "attack": 7779,
+      "speed": 241.7
+    },
+    {
       "id": "583",
       "name": "フレズベルク",
       "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/582/#f583",
+      "abilities": [
+        "飛行",
+        "鉱物キラーL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/583.webp",
+      "source": "https://game.technophere.com/monst/char/582/",
       "evolution": "進化",
       "type": "貫通",
       "style": "スピード",
-      "race": "幻獣"
+      "race": "幻獣",
+      "friendship": "大々爆発 （無）",
+      "ss": "不吉な風で自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 11591,
+      "attack": 13615,
+      "speed": 282.37
+    },
+    {
+      "id": "584",
+      "name": "フェンリル",
+      "attribute": "光",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/584.webp",
+      "source": "https://game.technophere.com/monst/char/584/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "幻獣",
+      "friendship": "ホーミング12 （光）",
+      "ss": "邪悪な光の力で自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 13861,
+      "attack": 14778,
+      "speed": 212
+    },
+    {
+      "id": "585",
+      "name": "邪狼 フェンリル",
+      "attribute": "光",
+      "abilities": [
+        "アンチワープ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/585.webp",
+      "source": "https://game.technophere.com/monst/char/584/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "幻獣",
+      "friendship": "ホーミング18 （光）",
+      "ss": "ふれた最初の敵を乱打し、狼牙で追い討ち 16ターン",
+      "rarity": 6,
+      "hp": 17840,
+      "attack": 18333,
+      "speed": 219.67,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
     },
     {
       "id": "586",
       "name": "フェンリル",
       "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/584/#f586",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/586.webp",
+      "source": "https://game.technophere.com/monst/char/584/",
       "evolution": "神化",
       "type": "反射",
       "style": "バランス",
-      "race": "幻獣"
+      "race": "幻獣",
+      "friendship": "ホーミング18 （光） 副友情 拡散弾L2 （火）",
+      "ss": "ふれた最初の敵を乱打し、狼牙で追い討ち 16ターン",
+      "rarity": 6,
+      "hp": 19874,
+      "attack": 19728,
+      "speed": 209.87
     },
     {
       "id": "588",
@@ -3939,39 +4022,6 @@
       "type": "反射",
       "style": "砲撃",
       "race": "亜人"
-    },
-    {
-      "id": "620",
-      "name": "アスモデウス",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/619/#f620",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔族"
-    },
-    {
-      "id": "622",
-      "name": "レヴィアタン",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/621/#f622",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
-    },
-    {
-      "id": "634",
-      "name": "アスタロト",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/632/#f634",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "魔族"
     }
   ]
 }
