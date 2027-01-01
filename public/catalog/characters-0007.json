@@ -2,6 +2,29 @@
   "version": 1,
   "characters": [
     {
+      "id": "2818",
+      "name": "サーティワンオラゴン",
+      "attribute": "木",
+      "abilities": [
+        "水属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2818.webp",
+      "source": "https://game.technophere.com/monst/char/2817/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "ドラゴン",
+      "friendship": "クロスレーザーL （木）",
+      "ss": "4人に分身して、駆け回る 21ターン",
+      "rarity": 6,
+      "hp": 15131,
+      "attack": 12706,
+      "speed": 295.77,
+      "gaugeAbilities": [
+        "アンチ重力バリア"
+      ]
+    },
+    {
       "id": "2819",
       "name": "戦場ヶ原ひたぎ",
       "attribute": "火",
@@ -4282,29 +4305,6 @@
       "hp": 7789,
       "attack": 12821,
       "speed": 147.93
-    },
-    {
-      "id": "3041",
-      "name": "グラフィティG",
-      "attribute": "火",
-      "abilities": [
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3041.webp",
-      "source": "https://game.technophere.com/monst/char/3040/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔族",
-      "friendship": "ワンウェイレーザーL （火）",
-      "ss": "敵にふれるたびに、巨大化し敵をなぎ倒す 24ターン",
-      "rarity": 5,
-      "hp": 13343,
-      "attack": 16201,
-      "speed": 163.2,
-      "gaugeAbilities": [
-        "鳥キラーM"
-      ]
     }
   ]
 }

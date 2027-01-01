@@ -2,6 +2,118 @@
   "version": 1,
   "characters": [
     {
+      "id": "5291",
+      "name": "グラウソン",
+      "attribute": "木",
+      "abilities": [
+        "回復S"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5291.webp",
+      "source": "https://game.technophere.com/monst/char/5291/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "獣",
+      "friendship": "中距離毒拡散弾9 （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 16426,
+      "attack": 17435,
+      "speed": 240.83
+    },
+    {
+      "id": "5292",
+      "name": "グラウソン",
+      "attribute": "木",
+      "abilities": [
+        "アンチワープ",
+        "回復S"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5292.webp",
+      "source": "https://game.technophere.com/monst/char/5291/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "獣",
+      "friendship": "中距離毒拡散弾9 （無）",
+      "ss": "ふれた最初の敵を乱打し、ふっとばす＆HPを回復 20ターン",
+      "rarity": 6,
+      "hp": 19236,
+      "attack": 16302,
+      "speed": 224.43,
+      "gaugeAbilities": [
+        "アンチ減速壁"
+      ]
+    },
+    {
+      "id": "5293",
+      "name": "テレシー＆パレシー",
+      "attribute": "光",
+      "abilities": [
+        "アンチ魔法陣"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5293.webp",
+      "source": "https://game.technophere.com/monst/char/5293/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "スピード",
+      "race": "魔人",
+      "friendship": "クロス炸裂弾 （光）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 10499,
+      "attack": 13748,
+      "speed": 250.63
+    },
+    {
+      "id": "5294",
+      "name": "デモニック・シスターズ テレシー＆パレシー",
+      "attribute": "光",
+      "abilities": [
+        "アンチ魔法陣",
+        "闇属性耐性"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5294.webp",
+      "source": "https://game.technophere.com/monst/char/5293/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "魔人",
+      "friendship": "クロス炸裂弾 （光）",
+      "ss": "スピードとパワーがアップ＆反撃モードになる 12ターン",
+      "rarity": 6,
+      "hp": 16605,
+      "attack": 16259,
+      "speed": 320.33,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
+      "id": "5295",
+      "name": "魔性のパフォーマー テレシー＆パレシー",
+      "attribute": "光",
+      "abilities": [
+        "アンチブロック",
+        "リジェネ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5295.webp",
+      "source": "https://game.technophere.com/monst/char/5293/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔人",
+      "friendship": "十字炸裂弾 （光） 副友情 超メテオ （無）",
+      "ss": "スピードとパワーがアップ＆シールドンとビットンに大ダメージ 18ターン",
+      "rarity": 6,
+      "hp": 15291,
+      "attack": 17185,
+      "speed": 282.93,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
+    },
+    {
       "id": "5296",
       "name": "ミハネ",
       "attribute": "火",
@@ -3715,6 +3827,56 @@
       ]
     },
     {
+      "id": "5525",
+      "name": "「魍魎殺し」 バサラ",
+      "attribute": "火",
+      "abilities": [
+        "超アンチ重力バリア",
+        "アンチウィンド",
+        "無属性耐性M"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5525.webp",
+      "source": "https://game.technophere.com/monst/char/5524/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "サムライ",
+      "friendship": "3方向追従型貫通弾 （火） 副友情 超強ソリッドバレット （火）",
+      "ss": "パワーがアップ＆ふれた敵の数に応じて毒の威力が増すメテオで追い討ち 16+8ターン",
+      "rarity": 6,
+      "hp": 17121,
+      "attack": 22077,
+      "speed": 429.93,
+      "gaugeAbilities": [
+        "アンチワープ",
+        "バリア付与"
+      ]
+    },
+    {
+      "id": "5526",
+      "name": "「金剛召喚」 バサラ",
+      "attribute": "火",
+      "abilities": [
+        "超アンチ重力バリア",
+        "木属性キラー パワーモード"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5526.webp",
+      "source": "https://game.technophere.com/monst/char/5524/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "サムライ",
+      "friendship": "超強スパークバレット （火） 副友情 貫通弱点ロックオン衝撃波5 （火）",
+      "ss": "スピードで敵を幻惑し、一定期間、敵の弾を無効化する 8+12ターン",
+      "rarity": 6,
+      "hp": 18201,
+      "attack": 23854,
+      "speed": 285.93,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
+    },
+    {
       "id": "5528",
       "name": "コクウ",
       "attribute": "闇",
@@ -3984,113 +4146,6 @@
       "speed": 282.93,
       "gaugeAbilities": [
         "アンチダメージウォール"
-      ]
-    },
-    {
-      "id": "5600",
-      "name": "ドットツクヨミ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/972/#f5600",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "神"
-    },
-    {
-      "id": "5603",
-      "name": "フラッグユニティル",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5602/#f5603",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "5607",
-      "name": "終末運命共同隊",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5606/#f5607",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "5618",
-      "name": "追憶なる花ノ国の精 紫苑",
-      "attribute": "火",
-      "abilities": [
-        "アンチダメージウォール",
-        "飛行",
-        "ユニバキラーL 木属性耐性"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5618.webp",
-      "source": "https://game.technophere.com/monst/char/2726/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "妖精",
-      "friendship": "放電 （無） 副友情 電撃弾 （無）",
-      "ss": "スピードとパワーがアップ＆ふれた味方のSSターンを一定ターン短縮する 12+8ターン",
-      "rarity": 6,
-      "hp": 19466,
-      "attack": 22258,
-      "speed": 333.73,
-      "gaugeAbilities": [
-        "超アンチワープ",
-        "回復"
-      ]
-    },
-    {
-      "id": "5619",
-      "name": "服部半蔵",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/660/#f5619",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "5620",
-      "name": "服部半蔵MV",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3644/#f5620",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超スピード",
-      "race": "亜人"
-    },
-    {
-      "id": "5622",
-      "name": "仲間という財宝を守る海賊女王 アルビダ",
-      "attribute": "闇",
-      "abilities": [
-        "アンチ重力バリア",
-        "アンチダメージウォール",
-        "鉱物キラーL ゲージ倍率保持"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5622.webp",
-      "source": "https://game.technophere.com/monst/char/2844/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "聖騎士",
-      "friendship": "衛星弾8 （闇） 副友情 超強毒フレア （無）",
-      "ss": "仲間たちを率いて敵へ撃ちこむ 16+8ターン",
-      "rarity": 6,
-      "hp": 18125,
-      "attack": 21752,
-      "speed": 359.1,
-      "gaugeAbilities": [
-        "アンチブロック",
-        "SSターン短縮"
       ]
     }
   ]

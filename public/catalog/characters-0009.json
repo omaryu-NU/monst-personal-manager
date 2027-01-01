@@ -2,6 +2,61 @@
   "version": 1,
   "characters": [
     {
+      "id": "3711",
+      "name": "むっすびぃ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3710/#f3711",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "妖精"
+    },
+    {
+      "id": "3714",
+      "name": "ヴィーラ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3713/#f3714",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "幻妖"
+    },
+    {
+      "id": "3717",
+      "name": "セーラーマーズ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3716/#f3717",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "3719",
+      "name": "セーラーマーキュリー",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3718/#f3719",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "3721",
+      "name": "セーラージュピター",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3720/#f3721",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
       "id": "3723",
       "name": "セーラーヴィーナス",
       "attribute": "光",
@@ -1632,12 +1687,22 @@
       "id": "4217",
       "name": "ネオン（ストア）",
       "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3047/#f4217",
+      "abilities": [
+        "アンチ重力バリア",
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4217.webp",
+      "source": "https://game.technophere.com/monst/char/3047/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "トライデントレーザーL （闇）",
+      "ss": "4人に分身して、駆け回る 21ターン",
+      "rarity": 6,
+      "hp": 19344,
+      "attack": 17945,
+      "speed": 204.83
     },
     {
       "id": "4228",
@@ -2283,61 +2348,6 @@
       "type": "貫通",
       "style": "パワー",
       "race": "サムライ"
-    },
-    {
-      "id": "4404",
-      "name": "井上源三郎",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4403/#f4404",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "4406",
-      "name": "伊東甲子太郎",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4405/#f4406",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "サムライ"
-    },
-    {
-      "id": "4408",
-      "name": "山崎丞",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4407/#f4408",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "サムライ"
-    },
-    {
-      "id": "4411",
-      "name": "ウサフィーヌ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4410/#f4411",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "妖精"
-    },
-    {
-      "id": "4413",
-      "name": "シロイノ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4412/#f4413",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "妖精"
     }
   ]
 }

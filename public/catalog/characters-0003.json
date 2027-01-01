@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "618",
+      "name": "かぐや姫LW",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/617/#f618",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
       "id": "620",
       "name": "アスモデウス",
       "attribute": "火",
@@ -2353,17 +2364,6 @@
       "evolution": "進化",
       "type": "反射",
       "style": "パワー",
-      "race": "亜人"
-    },
-    {
-      "id": "1271",
-      "name": "マンガン軍曹",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1270/#f1271",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
       "race": "亜人"
     }
   ]

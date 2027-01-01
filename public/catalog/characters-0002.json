@@ -3914,15 +3914,45 @@
       "speed": 209.87
     },
     {
+      "id": "587",
+      "name": "ヘル",
+      "attribute": "闇",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/587.webp",
+      "source": "https://game.technophere.com/monst/char/587/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神",
+      "friendship": "ロックオン衝撃波3 （無）",
+      "ss": "冥界の力で自身のスピードがアップ 13ターン",
+      "rarity": 4,
+      "hp": 7758,
+      "attack": 7657,
+      "speed": 227.87
+    },
+    {
       "id": "588",
       "name": "ヘル",
       "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/587/#f588",
+      "abilities": [
+        "アンチダメージウォール",
+        "アンチ減速床"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/588.webp",
+      "source": "https://game.technophere.com/monst/char/587/",
       "evolution": "進化",
       "type": "反射",
       "style": "バランス",
-      "race": "神"
+      "race": "神",
+      "friendship": "インクリーススフィア （無）",
+      "ss": "自身のスピードとパワーがアップ＆シールドンに大ダメージ 18ターン",
+      "rarity": 5,
+      "hp": 13577,
+      "attack": 13402,
+      "speed": 266.27
     },
     {
       "id": "596",
@@ -4011,17 +4041,6 @@
       "type": "反射",
       "style": "砲撃",
       "race": "神"
-    },
-    {
-      "id": "618",
-      "name": "かぐや姫LW",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/617/#f618",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人"
     }
   ]
 }

@@ -2,6 +2,29 @@
   "version": 1,
   "characters": [
     {
+      "id": "3041",
+      "name": "グラフィティG",
+      "attribute": "火",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3041.webp",
+      "source": "https://game.technophere.com/monst/char/3040/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔族",
+      "friendship": "ワンウェイレーザーL （火）",
+      "ss": "敵にふれるたびに、巨大化し敵をなぎ倒す 24ターン",
+      "rarity": 5,
+      "hp": 13343,
+      "attack": 16201,
+      "speed": 163.2,
+      "gaugeAbilities": [
+        "鳥キラーM"
+      ]
+    },
+    {
       "id": "3042",
       "name": "マキシマムターキー",
       "attribute": "木",
@@ -108,6 +131,91 @@
       "hp": 17875,
       "attack": 19501,
       "speed": 230.33
+    },
+    {
+      "id": "3047",
+      "name": "ネオン",
+      "attribute": "闇",
+      "abilities": [
+        "アンチ重力バリア",
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3047.webp",
+      "source": "https://game.technophere.com/monst/char/3047/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "ワンウェイレーザーL （闇）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 15920,
+      "attack": 15209,
+      "speed": 213.13
+    },
+    {
+      "id": "3048",
+      "name": "ミュージカルスター ネオン",
+      "attribute": "闇",
+      "abilities": [
+        "アンチ重力バリア",
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3048.webp",
+      "source": "https://game.technophere.com/monst/char/3047/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "トライデントレーザーL （闇）",
+      "ss": "4人に分身して、駆け回る 21ターン",
+      "rarity": 6,
+      "hp": 19344,
+      "attack": 17945,
+      "speed": 204.83
+    },
+    {
+      "id": "3050",
+      "name": "焔摩天",
+      "attribute": "火",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3050.webp",
+      "source": "https://game.technophere.com/monst/char/3050/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "魔王",
+      "friendship": "バーティカルレーザーL （火）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 17900,
+      "attack": 26277,
+      "speed": 171.73
+    },
+    {
+      "id": "3051",
+      "name": "南方守護 焔摩天",
+      "attribute": "火",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3051.webp",
+      "source": "https://game.technophere.com/monst/char/3050/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "魔王",
+      "friendship": "ツインバーティカルレーザーEL （火）",
+      "ss": "ふれた最初の敵を乱打＆敵の数が多いほど大ダメージ 24ターン",
+      "rarity": 6,
+      "hp": 17670,
+      "attack": 21295,
+      "speed": 175.23,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
     },
     {
       "id": "3054",
@@ -2350,61 +2458,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "獣"
-    },
-    {
-      "id": "3711",
-      "name": "むっすびぃ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3710/#f3711",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "妖精"
-    },
-    {
-      "id": "3714",
-      "name": "ヴィーラ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3713/#f3714",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "幻妖"
-    },
-    {
-      "id": "3717",
-      "name": "セーラーマーズ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3716/#f3717",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "3719",
-      "name": "セーラーマーキュリー",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3718/#f3719",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "3721",
-      "name": "セーラージュピター",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3720/#f3721",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人"
     }
   ]
 }

@@ -2,6 +2,61 @@
   "version": 1,
   "characters": [
     {
+      "id": "4975",
+      "name": "韋駄天廻",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3297/#f4975",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "ロボット"
+    },
+    {
+      "id": "4977",
+      "name": "爆豪勝己",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4188/#f4977",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "4978",
+      "name": "轟焦凍",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4190/#f4978",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "4979",
+      "name": "緑谷出久",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4194/#f4979",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超パワー",
+      "race": "亜人"
+    },
+    {
+      "id": "4981",
+      "name": "切島鋭児郎",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4980/#f4981",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "亜人"
+    },
+    {
       "id": "4983",
       "name": "蛙吹梅雨",
       "attribute": "水",
@@ -3855,118 +3910,6 @@
       "speed": 305.33,
       "gaugeAbilities": [
         "アンチ減速壁"
-      ]
-    },
-    {
-      "id": "5291",
-      "name": "グラウソン",
-      "attribute": "木",
-      "abilities": [
-        "回復S"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5291.webp",
-      "source": "https://game.technophere.com/monst/char/5291/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "獣",
-      "friendship": "中距離毒拡散弾9 （無）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 16426,
-      "attack": 17435,
-      "speed": 240.83
-    },
-    {
-      "id": "5292",
-      "name": "グラウソン",
-      "attribute": "木",
-      "abilities": [
-        "アンチワープ",
-        "回復S"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5292.webp",
-      "source": "https://game.technophere.com/monst/char/5291/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "獣",
-      "friendship": "中距離毒拡散弾9 （無）",
-      "ss": "ふれた最初の敵を乱打し、ふっとばす＆HPを回復 20ターン",
-      "rarity": 6,
-      "hp": 19236,
-      "attack": 16302,
-      "speed": 224.43,
-      "gaugeAbilities": [
-        "アンチ減速壁"
-      ]
-    },
-    {
-      "id": "5293",
-      "name": "テレシー＆パレシー",
-      "attribute": "光",
-      "abilities": [
-        "アンチ魔法陣"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5293.webp",
-      "source": "https://game.technophere.com/monst/char/5293/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "スピード",
-      "race": "魔人",
-      "friendship": "クロス炸裂弾 （光）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 10499,
-      "attack": 13748,
-      "speed": 250.63
-    },
-    {
-      "id": "5294",
-      "name": "デモニック・シスターズ テレシー＆パレシー",
-      "attribute": "光",
-      "abilities": [
-        "アンチ魔法陣",
-        "闇属性耐性"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5294.webp",
-      "source": "https://game.technophere.com/monst/char/5293/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "魔人",
-      "friendship": "クロス炸裂弾 （光）",
-      "ss": "スピードとパワーがアップ＆反撃モードになる 12ターン",
-      "rarity": 6,
-      "hp": 16605,
-      "attack": 16259,
-      "speed": 320.33,
-      "gaugeAbilities": [
-        "アンチブロック"
-      ]
-    },
-    {
-      "id": "5295",
-      "name": "魔性のパフォーマー テレシー＆パレシー",
-      "attribute": "光",
-      "abilities": [
-        "アンチブロック",
-        "リジェネ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5295.webp",
-      "source": "https://game.technophere.com/monst/char/5293/",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔人",
-      "friendship": "十字炸裂弾 （光） 副友情 超メテオ （無）",
-      "ss": "スピードとパワーがアップ＆シールドンとビットンに大ダメージ 18ターン",
-      "rarity": 6,
-      "hp": 15291,
-      "attack": 17185,
-      "speed": 282.93,
-      "gaugeAbilities": [
-        "アンチダメージウォール"
       ]
     }
   ]

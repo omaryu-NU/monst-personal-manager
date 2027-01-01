@@ -2,6 +2,17 @@
   "version": 1,
   "characters": [
     {
+      "id": "2585",
+      "name": "ツチノコ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2584/#f2585",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ユニバース"
+    },
+    {
       "id": "2588",
       "name": "ギャラクシーサーペント",
       "attribute": "水",
@@ -4209,29 +4220,6 @@
       "hp": 11280,
       "attack": 10737,
       "speed": 269.87
-    },
-    {
-      "id": "2818",
-      "name": "サーティワンオラゴン",
-      "attribute": "木",
-      "abilities": [
-        "水属性耐性"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2818.webp",
-      "source": "https://game.technophere.com/monst/char/2817/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "ドラゴン",
-      "friendship": "クロスレーザーL （木）",
-      "ss": "4人に分身して、駆け回る 21ターン",
-      "rarity": 6,
-      "hp": 15131,
-      "attack": 12706,
-      "speed": 295.77,
-      "gaugeAbilities": [
-        "アンチ重力バリア"
-      ]
     }
   ]
 }

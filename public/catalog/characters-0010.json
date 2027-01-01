@@ -2,6 +2,61 @@
   "version": 1,
   "characters": [
     {
+      "id": "4404",
+      "name": "井上源三郎",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4403/#f4404",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "サムライ"
+    },
+    {
+      "id": "4406",
+      "name": "伊東甲子太郎",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4405/#f4406",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "サムライ"
+    },
+    {
+      "id": "4408",
+      "name": "山崎丞",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4407/#f4408",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "サムライ"
+    },
+    {
+      "id": "4411",
+      "name": "ウサフィーヌ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4410/#f4411",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "妖精"
+    },
+    {
+      "id": "4413",
+      "name": "シロイノ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4412/#f4413",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "妖精"
+    },
+    {
       "id": "4415",
       "name": "アンゴルモア",
       "attribute": "木",
@@ -1902,12 +1957,24 @@
       "id": "4832",
       "name": "焔摩天廻",
       "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3050/#f4832",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4832.webp",
+      "source": "https://game.technophere.com/monst/char/3050/",
       "evolution": "神化",
       "type": "貫通",
       "style": "パワー",
-      "race": "魔王"
+      "race": "魔王",
+      "friendship": "ツインバーティカルレーザーEL （火）",
+      "ss": "ふれた最初の敵を乱打＆敵の数が多いほど大ダメージ 24ターン",
+      "rarity": 6,
+      "hp": 17670,
+      "attack": 21295,
+      "speed": 175.23,
+      "gaugeAbilities": [
+        "アンチブロック"
+      ]
     },
     {
       "id": "4834",
@@ -2541,61 +2608,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "魔人"
-    },
-    {
-      "id": "4975",
-      "name": "韋駄天廻",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3297/#f4975",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "ロボット"
-    },
-    {
-      "id": "4977",
-      "name": "爆豪勝己",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4188/#f4977",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "4978",
-      "name": "轟焦凍",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4190/#f4978",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "4979",
-      "name": "緑谷出久",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4194/#f4979",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超パワー",
-      "race": "亜人"
-    },
-    {
-      "id": "4981",
-      "name": "切島鋭児郎",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4980/#f4981",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "亜人"
     }
   ]
 }
