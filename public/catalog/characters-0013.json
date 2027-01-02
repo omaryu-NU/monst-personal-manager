@@ -2,6 +2,96 @@
   "version": 1,
   "characters": [
     {
+      "id": "5590",
+      "name": "ティップ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5588/#f5590",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔王"
+    },
+    {
+      "id": "5592",
+      "name": "ロンカ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5591/#f5592",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "聖騎士"
+    },
+    {
+      "id": "5594",
+      "name": "ザグマス",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/5593/#f5594",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "魔族"
+    },
+    {
+      "id": "5596",
+      "name": "ドットシュリンガーラ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3462/#f5596",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "幻妖"
+    },
+    {
+      "id": "5597",
+      "name": "ドットニライカナイ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1740/#f5597",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ドラゴン"
+    },
+    {
+      "id": "5598",
+      "name": "ドット風魔小太郎",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3877/#f5598",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "砲撃",
+      "race": "亜人"
+    },
+    {
+      "id": "5599",
+      "name": "ドットテレシー＆パレシー",
+      "attribute": "光",
+      "abilities": [
+        "アンチブロック",
+        "リジェネ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5599.webp",
+      "source": "https://game.technophere.com/monst/char/5293/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "魔人",
+      "friendship": "十字炸裂弾 （光） 副友情 超メテオ （無）",
+      "ss": "スピードとパワーがアップ＆シールドンとビットンに大ダメージ 18ターン",
+      "rarity": 6,
+      "hp": 15291,
+      "attack": 17185,
+      "speed": 282.93,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
+    },
+    {
       "id": "5600",
       "name": "ドットツクヨミ",
       "attribute": "闇",
@@ -2386,83 +2476,6 @@
       "type": "反射",
       "style": "パワー",
       "race": "魔王"
-    },
-    {
-      "id": "6024",
-      "name": "ヴォーパルソードα",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6023/#f6024",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "聖騎士"
-    },
-    {
-      "id": "6027",
-      "name": "餅突鬼＆練鬼",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6025/#f6027",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔人"
-    },
-    {
-      "id": "6029",
-      "name": "モチカ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6028/#f6029",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "妖精"
-    },
-    {
-      "id": "6031",
-      "name": "カドマティ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6030/#f6031",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "獣"
-    },
-    {
-      "id": "6032",
-      "name": "ロミオ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1191/#f6032",
-      "evolution": "獣神化・改",
-      "type": "反射",
-      "style": "超砲撃",
-      "race": "魔王"
-    },
-    {
-      "id": "6034",
-      "name": "チャクラ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6033/#f6034",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ユニバース"
-    },
-    {
-      "id": "6036",
-      "name": "乙骨憂太",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/6035/#f6036",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
     }
   ]
 }

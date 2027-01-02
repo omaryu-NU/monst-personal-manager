@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "2567",
+      "name": "アングルボザ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2566/#f2567",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "魔王"
+    },
+    {
+      "id": "2569",
+      "name": "ハル",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2568/#f2569",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "2571",
+      "name": "パワプロクイバタ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2571/#f2571",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "魔族"
+    },
+    {
       "id": "2585",
       "name": "ツチノコ",
       "attribute": "火",
@@ -4157,69 +4190,6 @@
       "gaugeAbilities": [
         "アンチ重力バリア"
       ]
-    },
-    {
-      "id": "2815",
-      "name": "クィーン・スプラティア",
-      "attribute": "光",
-      "abilities": [
-        "ドラゴンキラー ロボットキラー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2815.webp",
-      "source": "https://game.technophere.com/monst/char/2815/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人",
-      "friendship": "エナジーサークルS （光）",
-      "ss": "自身のスピード＆パワーがアップ＆反撃モードになる 16ターン",
-      "rarity": 5,
-      "hp": 13555,
-      "attack": 9854,
-      "speed": 297.27
-    },
-    {
-      "id": "2816",
-      "name": "クィーンスプラティア",
-      "attribute": "光",
-      "abilities": [
-        "ドラゴンキラーM ロボットキラーM"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2816.webp",
-      "source": "https://game.technophere.com/monst/char/2815/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人",
-      "friendship": "エナジーサークルM （光）",
-      "ss": "自身のスピード＆パワーがアップ＆反撃モードになる 16ターン",
-      "rarity": 6,
-      "hp": 17584,
-      "attack": 13160,
-      "speed": 299.13,
-      "gaugeAbilities": [
-        "アンチブロック"
-      ]
-    },
-    {
-      "id": "2817",
-      "name": "サーティワン・オラゴン",
-      "attribute": "木",
-      "abilities": [
-        "水属性耐性"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2817.webp",
-      "source": "https://game.technophere.com/monst/char/2817/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "スピード",
-      "race": "ドラゴン",
-      "friendship": "クロスレーザーM （木）",
-      "ss": "自身のスピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 11280,
-      "attack": 10737,
-      "speed": 269.87
     }
   ]
 }

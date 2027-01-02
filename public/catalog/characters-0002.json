@@ -3955,6 +3955,70 @@
       "speed": 266.27
     },
     {
+      "id": "589",
+      "name": "オシリス",
+      "attribute": "火",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/589.webp",
+      "source": "https://game.technophere.com/monst/char/589/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "race": "神",
+      "friendship": "バーティカルレーザーL （火）",
+      "ss": "長男の力で自身のスピード＆パワーアップ 18ターン",
+      "rarity": 5,
+      "hp": 12878,
+      "attack": 19947,
+      "speed": 157.73
+    },
+    {
+      "id": "590",
+      "name": "エジプト神 オシリス",
+      "attribute": "火",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/590.webp",
+      "source": "https://game.technophere.com/monst/char/589/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "神",
+      "friendship": "バーティカルレーザーL （火）",
+      "ss": "壁にバウンドすればするほど、攻撃力がアップする 22ターン",
+      "rarity": 6,
+      "hp": 18471,
+      "attack": 26922,
+      "speed": 216.13,
+      "gaugeAbilities": [
+        "アンチダメージウォール",
+        "SSターン短縮"
+      ]
+    },
+    {
+      "id": "591",
+      "name": "冥界神 オシリス",
+      "attribute": "火",
+      "abilities": [
+        "超アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/591.webp",
+      "source": "https://game.technophere.com/monst/char/589/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "神",
+      "friendship": "超強貫通ホーミング8 （火） 副友情 スピードアップS （無）",
+      "ss": "壁にバウンドすればするほど、攻撃力がアップする 22ターン",
+      "rarity": 6,
+      "hp": 17616,
+      "attack": 27827,
+      "speed": 204.37
+    },
+    {
       "id": "596",
       "name": "イシス",
       "attribute": "木",
@@ -4007,39 +4071,6 @@
       "evolution": "神化",
       "type": "貫通",
       "style": "バランス",
-      "race": "神"
-    },
-    {
-      "id": "610",
-      "name": "ハトホル",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/609/#f610",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "神"
-    },
-    {
-      "id": "613",
-      "name": "バステト",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/611/#f613",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "神"
-    },
-    {
-      "id": "616",
-      "name": "マリーミーLW",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/615/#f616",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
       "race": "神"
     }
   ]

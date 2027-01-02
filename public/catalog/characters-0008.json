@@ -2,6 +2,72 @@
   "version": 1,
   "characters": [
     {
+      "id": "3038",
+      "name": "NYのいたずら魔女 リバティ",
+      "attribute": "光",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3038.webp",
+      "source": "https://game.technophere.com/monst/char/3037/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "短距離毒拡散弾9 （無）",
+      "ss": "貫通タイプになり、敵を貫く＆ブロックを無効化する 4ターン",
+      "rarity": 6,
+      "hp": 21153,
+      "attack": 19334,
+      "speed": 269.73,
+      "gaugeAbilities": [
+        "回復M"
+      ]
+    },
+    {
+      "id": "3039",
+      "name": "眠らない街の魔女 リバティ",
+      "attribute": "光",
+      "abilities": [
+        "マインスイーパーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3039.webp",
+      "source": "https://game.technophere.com/monst/char/3037/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "反射衝撃波6 （光） 副友情 エナジーサークルS （闇）",
+      "ss": "ふれた敵にメテオで追い討ち 20ターン",
+      "rarity": 6,
+      "hp": 17874,
+      "attack": 21877,
+      "speed": 303.77,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
+    },
+    {
+      "id": "3040",
+      "name": "グラフィティ・G",
+      "attribute": "火",
+      "abilities": [
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3040.webp",
+      "source": "https://game.technophere.com/monst/char/3040/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "パワー",
+      "race": "魔族",
+      "friendship": "ワンウェイレーザーM （火）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 4,
+      "hp": 7789,
+      "attack": 12821,
+      "speed": 147.93
+    },
+    {
       "id": "3041",
       "name": "グラフィティG",
       "attribute": "火",
@@ -218,15 +284,49 @@
       ]
     },
     {
-      "id": "3054",
+      "id": "3053",
       "name": "栗栖マミ",
       "attribute": "火",
       "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3053/#f3054",
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3053.webp",
+      "source": "https://game.technophere.com/monst/char/3053/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "貫通ホーミング6 （火）",
+      "ss": "狙った方向に、波動砲を放つ 18ターン",
+      "rarity": 5,
+      "hp": 16675,
+      "attack": 11430,
+      "speed": 255.3,
+      "gaugeAbilities": [
+        "アンチ魔法陣"
+      ]
+    },
+    {
+      "id": "3054",
+      "name": "栗栖マミ",
+      "attribute": "火",
+      "abilities": [
+        "飛行",
+        "ロボットキラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3054.webp",
+      "source": "https://game.technophere.com/monst/char/3053/",
       "evolution": "進化",
       "type": "反射",
       "style": "砲撃",
-      "race": "聖騎士"
+      "race": "聖騎士",
+      "friendship": "貫通ホーミング8 （火）",
+      "ss": "狙った方向にレーザーを放ち、ホーミング弾で追い討ち 21ターン",
+      "rarity": 6,
+      "hp": 18276,
+      "attack": 15674,
+      "speed": 236.5,
+      "gaugeAbilities": [
+        "アンチ魔法陣"
+      ]
     },
     {
       "id": "3056",
@@ -2414,50 +2514,6 @@
       "type": "貫通",
       "style": "バランス",
       "race": "ドラゴン"
-    },
-    {
-      "id": "3691",
-      "name": "ローゼンクロイツ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3690/#f3691",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "ロボット"
-    },
-    {
-      "id": "3692",
-      "name": "モン玉リドラ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3692/#f3692",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ドラゴン"
-    },
-    {
-      "id": "3707",
-      "name": "ナギサ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3706/#f3707",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "妖精"
-    },
-    {
-      "id": "3709",
-      "name": "渇血狸",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3708/#f3709",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "獣"
     }
   ]
 }

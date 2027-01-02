@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "1253",
+      "name": "ギルド・パラディン",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1252/#f1253",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "聖騎士"
+    },
+    {
+      "id": "1267",
+      "name": "雲母大佐",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1265/#f1267",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ロボット"
+    },
+    {
+      "id": "1269",
+      "name": "ビスマス中尉",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/1268/#f1269",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "亜人"
+    },
+    {
       "id": "1271",
       "name": "マンガン軍曹",
       "attribute": "木",
@@ -2370,39 +2403,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "亜人"
-    },
-    {
-      "id": "1883",
-      "name": "光ドラえもん",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1882/#f1883",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "ロボット"
-    },
-    {
-      "id": "1896",
-      "name": "ペペロン",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1895/#f1896",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "妖精"
-    },
-    {
-      "id": "1899",
-      "name": "ブルーロブスター",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1897/#f1899",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "幻獣"
     }
   ]
 }

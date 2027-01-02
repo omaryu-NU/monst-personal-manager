@@ -2,6 +2,126 @@
   "version": 1,
   "characters": [
     {
+      "id": "5281",
+      "name": "絆を繋ぎし大魔法少女 赤ずきんノンノ",
+      "attribute": "火",
+      "abilities": [
+        "マインスイーパーEL",
+        "アンチダメージウォール",
+        "超レーザーストップ"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5281.webp",
+      "source": "https://game.technophere.com/monst/char/459/",
+      "evolution": "獣神化・改",
+      "type": "反射",
+      "style": "超砲撃",
+      "race": "亜人",
+      "friendship": "ツインワンウェイレーザーEL （火） 副友情 全敵超メテオ （無）",
+      "ss": "スピードとパワーがアップ＆最初にふれた敵の位置に移動 12+12ターン",
+      "rarity": 6,
+      "hp": 20640,
+      "attack": 26667,
+      "speed": 290.53,
+      "connectAbilities": [
+        "超アンチウィンド",
+        "毒キラーM 友情ブーストM 条件: 亜人以外が1体以上／合計ラック100以上"
+      ]
+    },
+    {
+      "id": "5286",
+      "name": "パスカル",
+      "attribute": "木",
+      "abilities": [
+        "超アンチダメージウォール",
+        "超アンチウィンド",
+        "友情ブーストL"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5286.webp",
+      "source": "https://game.technophere.com/monst/char/5285/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "亜人",
+      "friendship": "超絶ホーミング12 （木） 副友情 スピードアップ （無）",
+      "ss": "DWにふれる毎にパワーがアップ 12+8ターン",
+      "rarity": 6,
+      "hp": 20263,
+      "attack": 29654,
+      "speed": 259.93,
+      "gaugeAbilities": [
+        "アンチ重力バリア"
+      ]
+    },
+    {
+      "id": "5288",
+      "name": "サイエンス☆プリンセスの電撃個性 フランクリン",
+      "attribute": "闇",
+      "abilities": [
+        "マインスイーパーL",
+        "友情コンボ×2"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5288.webp",
+      "source": "https://game.technophere.com/monst/char/5287/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "超強電撃 （無） 副友情 超落雷 （無）",
+      "ss": "スピードがアップ＆周りに電気攻撃 8+20ターン",
+      "rarity": 6,
+      "hp": 17404,
+      "attack": 20481,
+      "speed": 425.03,
+      "gaugeAbilities": [
+        "アンチ減速壁",
+        "ダッシュ"
+      ]
+    },
+    {
+      "id": "5289",
+      "name": "テレック・キーネス",
+      "attribute": "水",
+      "abilities": [
+        "魔族キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5289.webp",
+      "source": "https://game.technophere.com/monst/char/5289/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "魔王",
+      "friendship": "クロスウェーブ （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 17859,
+      "attack": 17860,
+      "speed": 294.67
+    },
+    {
+      "id": "5290",
+      "name": "テレックキーネス",
+      "attribute": "水",
+      "abilities": [
+        "アンチ魔法陣",
+        "魔族キラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5290.webp",
+      "source": "https://game.technophere.com/monst/char/5289/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "魔王",
+      "friendship": "クロスウェーブ （無）",
+      "ss": "最初にふれた壁にスピードアップウォールを張る 16ターン",
+      "rarity": 6,
+      "hp": 19184,
+      "attack": 16386,
+      "speed": 305.33,
+      "gaugeAbilities": [
+        "アンチ減速壁"
+      ]
+    },
+    {
       "id": "5291",
       "name": "グラウソン",
       "attribute": "木",
@@ -3877,15 +3997,73 @@
       ]
     },
     {
+      "id": "5527",
+      "name": "コクウ",
+      "attribute": "闇",
+      "abilities": [
+        "マインスイーパー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5527.webp",
+      "source": "https://game.technophere.com/monst/char/5527/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "コピー （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 14093,
+      "attack": 15613,
+      "speed": 247.83
+    },
+    {
       "id": "5528",
       "name": "コクウ",
       "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5527/#f5528",
+      "abilities": [
+        "マインスイーパーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5528.webp",
+      "source": "https://game.technophere.com/monst/char/5527/",
       "evolution": "進化",
       "type": "貫通",
       "style": "バランス",
-      "race": "亜人"
+      "race": "亜人",
+      "friendship": "コピー （無）",
+      "ss": "スピードとパワーがアップ＆最初にふれた敵に貫通弾を放つ 16ターン",
+      "rarity": 6,
+      "hp": 18562,
+      "attack": 17421,
+      "speed": 259.97,
+      "gaugeAbilities": [
+        "アンチ減速壁",
+        "バイタルキラー"
+      ]
+    },
+    {
+      "id": "5531",
+      "name": "不老不死を司る妖精 アブドゥーグ",
+      "attribute": "火",
+      "abilities": [
+        "超アンチダメージウォール",
+        "魔人キラー 幻竜封じM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5531.webp",
+      "source": "https://game.technophere.com/monst/char/5530/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "神",
+      "friendship": "インボリュートスフィア （火） 副友情 全敵超メテオ （無）",
+      "ss": "スピードとパワーがアップ＆周りにパワーフィールドを展開する 12+8ターン",
+      "rarity": 6,
+      "hp": 19012,
+      "attack": 20401,
+      "speed": 367.53,
+      "gaugeAbilities": [
+        "アンチワープ",
+        "ダッシュ"
+      ]
     },
     {
       "id": "5537",
@@ -4056,96 +4234,6 @@
       "gaugeAbilities": [
         "アンチワープ",
         "獣キラーEL"
-      ]
-    },
-    {
-      "id": "5590",
-      "name": "ティップ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5588/#f5590",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔王"
-    },
-    {
-      "id": "5592",
-      "name": "ロンカ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5591/#f5592",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "聖騎士"
-    },
-    {
-      "id": "5594",
-      "name": "ザグマス",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5593/#f5594",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "魔族"
-    },
-    {
-      "id": "5596",
-      "name": "ドットシュリンガーラ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3462/#f5596",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "幻妖"
-    },
-    {
-      "id": "5597",
-      "name": "ドットニライカナイ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1740/#f5597",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ドラゴン"
-    },
-    {
-      "id": "5598",
-      "name": "ドット風魔小太郎",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3877/#f5598",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "5599",
-      "name": "ドットテレシー＆パレシー",
-      "attribute": "光",
-      "abilities": [
-        "アンチブロック",
-        "リジェネ"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5599.webp",
-      "source": "https://game.technophere.com/monst/char/5293/",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "魔人",
-      "friendship": "十字炸裂弾 （光） 副友情 超メテオ （無）",
-      "ss": "スピードとパワーがアップ＆シールドンとビットンに大ダメージ 18ターン",
-      "rarity": 6,
-      "hp": 15291,
-      "attack": 17185,
-      "speed": 282.93,
-      "gaugeAbilities": [
-        "アンチダメージウォール"
       ]
     }
   ]
