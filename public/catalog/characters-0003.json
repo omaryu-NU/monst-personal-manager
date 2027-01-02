@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "603",
+      "name": "セト",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/602/#f603",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "神"
+    },
+    {
+      "id": "605",
+      "name": "アメン",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/604/#f605",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "神"
+    },
+    {
+      "id": "608",
+      "name": "セルケト",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/606/#f608",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "神"
+    },
+    {
       "id": "610",
       "name": "ハトホル",
       "attribute": "光",
@@ -2332,39 +2365,6 @@
       "type": "反射",
       "style": "砲撃",
       "race": "魔人"
-    },
-    {
-      "id": "1243",
-      "name": "銀角",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1242/#f1243",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "獣"
-    },
-    {
-      "id": "1245",
-      "name": "金角",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1244/#f1245",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "獣"
-    },
-    {
-      "id": "1248",
-      "name": "牛魔王",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/1246/#f1248",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "魔王"
     }
   ]
 }

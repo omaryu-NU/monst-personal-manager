@@ -2,6 +2,123 @@
   "version": 1,
   "characters": [
     {
+      "id": "5275",
+      "name": "祈願ノ巫女 えまり",
+      "attribute": "木",
+      "abilities": [
+        "亜人キラーM 魔族キラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5275.webp",
+      "source": "https://game.technophere.com/monst/char/5274/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "神",
+      "friendship": "ランページウォールボム （無）",
+      "ss": "自身の状態異常を回復し、スピードとパワーがアップ 12ターン",
+      "rarity": 6,
+      "hp": 19736,
+      "attack": 21528,
+      "speed": 177.33,
+      "gaugeAbilities": [
+        "アンチワープ",
+        "ダッシュ"
+      ]
+    },
+    {
+      "id": "5276",
+      "name": "えまり",
+      "attribute": "木",
+      "abilities": [
+        "アンチ重力バリア",
+        "回復M"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5276.webp",
+      "source": "https://game.technophere.com/monst/char/5274/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "神",
+      "friendship": "全敵貫通ロックオン衝撃波3 （木） 副友情 超絶トライブパルス （無）",
+      "ss": "スピードとパワーがアップ＆停止後にふれた敵に貫通弾で追い討ち 20ターン",
+      "rarity": 6,
+      "hp": 18759,
+      "attack": 16370,
+      "speed": 262,
+      "gaugeAbilities": [
+        "アンチ減速壁"
+      ]
+    },
+    {
+      "id": "5277",
+      "name": "ヤッコ",
+      "attribute": "闇",
+      "abilities": [
+        "回復S"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5277.webp",
+      "source": "https://game.technophere.com/monst/char/5277/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "拡大貫通ロックオン衝撃波 （無）",
+      "ss": "スピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 16947,
+      "attack": 14714,
+      "speed": 199.5
+    },
+    {
+      "id": "5278",
+      "name": "ヤッコ",
+      "attribute": "闇",
+      "abilities": [
+        "アンチウィンド",
+        "回復"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5278.webp",
+      "source": "https://game.technophere.com/monst/char/5277/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "拡大貫通ロックオン衝撃波 （無）",
+      "ss": "貫通タイプになり、敵を貫く＆ブロックを無効化する 12ターン",
+      "rarity": 6,
+      "hp": 19416,
+      "attack": 14766,
+      "speed": 308.1,
+      "gaugeAbilities": [
+        "飛行"
+      ]
+    },
+    {
+      "id": "5279",
+      "name": "サプライズを届けるいたずら魔女 リバティ",
+      "attribute": "光",
+      "abilities": [
+        "マインスイーパーL",
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5279.webp",
+      "source": "https://game.technophere.com/monst/char/3037/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "反射衝撃波12 （光） 副友情 中距離毒拡散弾9 （無）",
+      "ss": "ふれた敵にHIT数に応じて威力が増すメテオで追い討ち 20+8ターン",
+      "rarity": 6,
+      "hp": 21287,
+      "attack": 22765,
+      "speed": 307.4,
+      "gaugeAbilities": [
+        "アンチ減速壁",
+        "回復M"
+      ]
+    },
+    {
       "id": "5281",
       "name": "絆を繋ぎし大魔法少女 赤ずきんノンノ",
       "attribute": "火",
@@ -4066,6 +4183,31 @@
       ]
     },
     {
+      "id": "5533",
+      "name": "飛躍せし妖精姫 ベネット",
+      "attribute": "木",
+      "abilities": [
+        "マインスイーパーM",
+        "友情ブースト"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5533.webp",
+      "source": "https://game.technophere.com/monst/char/5532/",
+      "evolution": "獣神化",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "妖精",
+      "friendship": "ツインワンウェイレーザーEL （木） 副友情 トライデントレーザーEL （闇）",
+      "ss": "ヒットした弱点を全て出現させる 16+8ターン",
+      "rarity": 6,
+      "hp": 18179,
+      "attack": 19731,
+      "speed": 294.33,
+      "gaugeAbilities": [
+        "アンチ重力バリア",
+        "SSターンチャージM"
+      ]
+    },
+    {
       "id": "5537",
       "name": "胡木",
       "attribute": "水",
@@ -4154,87 +4296,6 @@
       "type": "貫通",
       "style": "スピード",
       "race": "魔族"
-    },
-    {
-      "id": "5562",
-      "name": "マリーアンジュ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5560/#f5562",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人"
-    },
-    {
-      "id": "5563",
-      "name": "ジョカ廻",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4084/#f5563",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "神"
-    },
-    {
-      "id": "5565",
-      "name": "真近藤勇",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5564/#f5565",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "サムライ"
-    },
-    {
-      "id": "5578",
-      "name": "ディーヴァ/アイドル",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5577/#f5578",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "妖精"
-    },
-    {
-      "id": "5580",
-      "name": "Two for all/アイドル",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/5579/#f5580",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "5581",
-      "name": "絆を描く赤光の魔術師 フェルメール",
-      "attribute": "火",
-      "abilities": [
-        "アンチ重力バリア",
-        "アンチウィンド",
-        "神キラーEL"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5581.webp",
-      "source": "https://game.technophere.com/monst/char/2947/",
-      "evolution": "獣神化",
-      "type": "貫通",
-      "style": "砲撃",
-      "race": "亜人",
-      "friendship": "反射衝撃波12 （火） 副友情 防友アップ （無）",
-      "ss": "スピードとパワーがアップ＆ふれた敵の重力バリアを一定期間消滅させる 12+8ターン",
-      "rarity": 6,
-      "hp": 19285,
-      "attack": 25161,
-      "speed": 263.63,
-      "gaugeAbilities": [
-        "アンチワープ",
-        "獣キラーEL"
-      ]
     }
   ]
 }

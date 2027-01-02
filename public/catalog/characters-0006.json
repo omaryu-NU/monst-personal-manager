@@ -2,6 +2,39 @@
   "version": 1,
   "characters": [
     {
+      "id": "2561",
+      "name": "ユミル",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2559/#f2561",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "鉱物"
+    },
+    {
+      "id": "2563",
+      "name": "ヨトゥン",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2562/#f2563",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "パワー",
+      "race": "ロボット"
+    },
+    {
+      "id": "2565",
+      "name": "ガルム",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/2564/#f2565",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "幻獣"
+    },
+    {
       "id": "2567",
       "name": "アングルボザ",
       "attribute": "闇",
@@ -4124,72 +4157,6 @@
       "hp": 5373,
       "attack": 5357,
       "speed": 198
-    },
-    {
-      "id": "2811",
-      "name": "小豆あらい",
-      "attribute": "光",
-      "abilities": [
-        "幻獣キラーM"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2811.webp",
-      "source": "https://game.technophere.com/monst/char/2810/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "ロボット",
-      "friendship": "ワンウェイレーザーL （光）",
-      "ss": "ふれた最初の敵を乱打し、レーザーで追い討ち 12ターン",
-      "rarity": 5,
-      "hp": 9406,
-      "attack": 8065,
-      "speed": 231.37,
-      "gaugeAbilities": [
-        "アンチワープ"
-      ]
-    },
-    {
-      "id": "2813",
-      "name": "マツリ",
-      "attribute": "火",
-      "abilities": [
-        "魔人キラー 亜人キラー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2813.webp",
-      "source": "https://game.technophere.com/monst/char/2813/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "バランス",
-      "race": "妖精",
-      "friendship": "ホライゾンレーザーL （火）",
-      "ss": "ふれた最初の敵を乱打し、レーザーで追い討ち 12ターン",
-      "rarity": 5,
-      "hp": 14429,
-      "attack": 17820,
-      "speed": 226.33
-    },
-    {
-      "id": "2814",
-      "name": "マツリ",
-      "attribute": "火",
-      "abilities": [
-        "魔人キラー 亜人キラー"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2814.webp",
-      "source": "https://game.technophere.com/monst/char/2813/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "妖精",
-      "friendship": "ホライゾンレーザーL （火）",
-      "ss": "ふれた最初の敵を乱打し、レーザーで追い討ち 12ターン",
-      "rarity": 6,
-      "hp": 18863,
-      "attack": 15762,
-      "speed": 242.73,
-      "gaugeAbilities": [
-        "アンチ重力バリア"
-      ]
     }
   ]
 }

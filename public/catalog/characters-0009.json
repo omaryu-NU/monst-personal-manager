@@ -2,6 +2,50 @@
   "version": 1,
   "characters": [
     {
+      "id": "3682",
+      "name": "テニカ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3682/#f3682",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神"
+    },
+    {
+      "id": "3683",
+      "name": "バーディ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3683/#f3683",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "神"
+    },
+    {
+      "id": "3687",
+      "name": "トリッキィ",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3686/#f3687",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "魔王"
+    },
+    {
+      "id": "3689",
+      "name": "レイレイ",
+      "attribute": "光",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/3688/#f3689",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "ドラゴン"
+    },
+    {
       "id": "3691",
       "name": "ローゼンクロイツ",
       "attribute": "闇",
@@ -685,6 +729,28 @@
       "type": "貫通",
       "style": "スピード",
       "race": "魔族"
+    },
+    {
+      "id": "3916",
+      "name": "神聖なる冥界の大神官 アヌビス",
+      "attribute": "水",
+      "abilities": [
+        "超アンチダメージウォール",
+        "魔法陣ブースト",
+        "回復"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3916.webp",
+      "source": "https://game.technophere.com/monst/char/592/",
+      "evolution": "獣神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "神",
+      "friendship": "超強貫通ホーミング18 （水） 副友情 超強防御ダウンブラスト （無）",
+      "ss": "大神官の力で自身のスピードとパワーがアップ 16+8ターン",
+      "rarity": 6,
+      "hp": 17284,
+      "attack": 25145,
+      "speed": 444.47
     },
     {
       "id": "3917",
@@ -2283,61 +2349,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "妖怪"
-    },
-    {
-      "id": "4362",
-      "name": "オロチ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4361/#f4362",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "妖怪"
-    },
-    {
-      "id": "4363",
-      "name": "エンマ大王",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4363/#f4363",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "妖怪"
-    },
-    {
-      "id": "4376",
-      "name": "キャンディ",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4375/#f4376",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "4378",
-      "name": "ヴァンプキッド",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4377/#f4378",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "4380",
-      "name": "タピルウ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4379/#f4380",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "妖精"
     }
   ]
 }

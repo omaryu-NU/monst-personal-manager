@@ -4019,6 +4019,69 @@
       "speed": 204.37
     },
     {
+      "id": "592",
+      "name": "アヌビス",
+      "attribute": "水",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/592.webp",
+      "source": "https://game.technophere.com/monst/char/592/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "神",
+      "friendship": "ホーミング6 （水）",
+      "ss": "狼の力でスピードアップ 12ターン",
+      "rarity": 5,
+      "hp": 9069,
+      "attack": 11478,
+      "speed": 328.17
+    },
+    {
+      "id": "593",
+      "name": "水狼神 アヌビス",
+      "attribute": "水",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/593.webp",
+      "source": "https://game.technophere.com/monst/char/592/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "神",
+      "friendship": "貫通ホーミング8 （水）",
+      "ss": "水狼神の力で自身のスピード＆パワーアップ 18ターン",
+      "rarity": 6,
+      "hp": 15102,
+      "attack": 21985,
+      "speed": 368
+    },
+    {
+      "id": "594",
+      "name": "聖地の守護神 アヌビス",
+      "attribute": "水",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/594.webp",
+      "source": "https://game.technophere.com/monst/char/592/",
+      "evolution": "神化",
+      "type": "貫通",
+      "style": "スピード",
+      "race": "神",
+      "friendship": "貫通ホーミング8 （水） 副友情 拡散弾L2 （木）",
+      "ss": "守護神の力で自身のスピード＆パワーアップ 18ターン",
+      "rarity": 6,
+      "hp": 14165,
+      "attack": 17696,
+      "speed": 398.3,
+      "gaugeAbilities": [
+        "回復"
+      ]
+    },
+    {
       "id": "596",
       "name": "イシス",
       "attribute": "木",
@@ -4038,39 +4101,6 @@
       "evolution": "進化",
       "type": "反射",
       "style": "砲撃",
-      "race": "神"
-    },
-    {
-      "id": "603",
-      "name": "セト",
-      "attribute": "火",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/602/#f603",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "神"
-    },
-    {
-      "id": "605",
-      "name": "アメン",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/604/#f605",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "神"
-    },
-    {
-      "id": "608",
-      "name": "セルケト",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/606/#f608",
-      "evolution": "神化",
-      "type": "貫通",
-      "style": "バランス",
       "race": "神"
     }
   ]

@@ -2,6 +2,78 @@
   "version": 1,
   "characters": [
     {
+      "id": "4940",
+      "name": "クキータ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4940/#f4940",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "妖精"
+    },
+    {
+      "id": "4946",
+      "name": "真シヴァ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4945/#f4946",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "神"
+    },
+    {
+      "id": "4947",
+      "name": "異世界の魔法皇帝 ナポレオン",
+      "attribute": "水",
+      "abilities": [
+        "アンチ重力バリア",
+        "毒キラーM 友情ブースト"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4947.webp",
+      "source": "https://game.technophere.com/monst/char/559/",
+      "evolution": "獣神化・改",
+      "type": "貫通",
+      "style": "超バランス",
+      "race": "聖騎士",
+      "friendship": "チップソー （無） 副友情 超絶爆発 （無）",
+      "ss": "仲間たちを率いて敵へ撃ちこむ 12+12ターン",
+      "rarity": 6,
+      "hp": 20281,
+      "attack": 22369,
+      "speed": 335,
+      "gaugeAbilities": [
+        "状態異常回復"
+      ],
+      "connectAbilities": [
+        "超マインスイーパー",
+        "SSターン短縮 条件: 聖騎士以外が2体以上／合計ラック100以上"
+      ]
+    },
+    {
+      "id": "4960",
+      "name": "煙花",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4958/#f4960",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "4962",
+      "name": "ペンペンファイターズ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4961/#f4962",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "パワー",
+      "race": "鳥"
+    },
+    {
       "id": "4964",
       "name": "ケモミミガールズ",
       "attribute": "光",
@@ -3754,123 +3826,6 @@
       "hp": 14221,
       "attack": 19815,
       "speed": 166.57
-    },
-    {
-      "id": "5275",
-      "name": "祈願ノ巫女 えまり",
-      "attribute": "木",
-      "abilities": [
-        "亜人キラーM 魔族キラーM"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5275.webp",
-      "source": "https://game.technophere.com/monst/char/5274/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "パワー",
-      "race": "神",
-      "friendship": "ランページウォールボム （無）",
-      "ss": "自身の状態異常を回復し、スピードとパワーがアップ 12ターン",
-      "rarity": 6,
-      "hp": 19736,
-      "attack": 21528,
-      "speed": 177.33,
-      "gaugeAbilities": [
-        "アンチワープ",
-        "ダッシュ"
-      ]
-    },
-    {
-      "id": "5276",
-      "name": "えまり",
-      "attribute": "木",
-      "abilities": [
-        "アンチ重力バリア",
-        "回復M"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5276.webp",
-      "source": "https://game.technophere.com/monst/char/5274/",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "神",
-      "friendship": "全敵貫通ロックオン衝撃波3 （木） 副友情 超絶トライブパルス （無）",
-      "ss": "スピードとパワーがアップ＆停止後にふれた敵に貫通弾で追い討ち 20ターン",
-      "rarity": 6,
-      "hp": 18759,
-      "attack": 16370,
-      "speed": 262,
-      "gaugeAbilities": [
-        "アンチ減速壁"
-      ]
-    },
-    {
-      "id": "5277",
-      "name": "ヤッコ",
-      "attribute": "闇",
-      "abilities": [
-        "回復S"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5277.webp",
-      "source": "https://game.technophere.com/monst/char/5277/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人",
-      "friendship": "拡大貫通ロックオン衝撃波 （無）",
-      "ss": "スピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 16947,
-      "attack": 14714,
-      "speed": 199.5
-    },
-    {
-      "id": "5278",
-      "name": "ヤッコ",
-      "attribute": "闇",
-      "abilities": [
-        "アンチウィンド",
-        "回復"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5278.webp",
-      "source": "https://game.technophere.com/monst/char/5277/",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人",
-      "friendship": "拡大貫通ロックオン衝撃波 （無）",
-      "ss": "貫通タイプになり、敵を貫く＆ブロックを無効化する 12ターン",
-      "rarity": 6,
-      "hp": 19416,
-      "attack": 14766,
-      "speed": 308.1,
-      "gaugeAbilities": [
-        "飛行"
-      ]
-    },
-    {
-      "id": "5279",
-      "name": "サプライズを届けるいたずら魔女 リバティ",
-      "attribute": "光",
-      "abilities": [
-        "マインスイーパーL",
-        "アンチダメージウォール"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5279.webp",
-      "source": "https://game.technophere.com/monst/char/3037/",
-      "evolution": "獣神化",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人",
-      "friendship": "反射衝撃波12 （光） 副友情 中距離毒拡散弾9 （無）",
-      "ss": "ふれた敵にHIT数に応じて威力が増すメテオで追い討ち 20+8ターン",
-      "rarity": 6,
-      "hp": 21287,
-      "attack": 22765,
-      "speed": 307.4,
-      "gaugeAbilities": [
-        "アンチ減速壁",
-        "回復M"
-      ]
     }
   ]
 }

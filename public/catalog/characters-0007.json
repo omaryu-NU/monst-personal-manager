@@ -2,6 +2,72 @@
   "version": 1,
   "characters": [
     {
+      "id": "2811",
+      "name": "小豆あらい",
+      "attribute": "光",
+      "abilities": [
+        "幻獣キラーM"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2811.webp",
+      "source": "https://game.technophere.com/monst/char/2810/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "ロボット",
+      "friendship": "ワンウェイレーザーL （光）",
+      "ss": "ふれた最初の敵を乱打し、レーザーで追い討ち 12ターン",
+      "rarity": 5,
+      "hp": 9406,
+      "attack": 8065,
+      "speed": 231.37,
+      "gaugeAbilities": [
+        "アンチワープ"
+      ]
+    },
+    {
+      "id": "2813",
+      "name": "マツリ",
+      "attribute": "火",
+      "abilities": [
+        "魔人キラー 亜人キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2813.webp",
+      "source": "https://game.technophere.com/monst/char/2813/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "バランス",
+      "race": "妖精",
+      "friendship": "ホライゾンレーザーL （火）",
+      "ss": "ふれた最初の敵を乱打し、レーザーで追い討ち 12ターン",
+      "rarity": 5,
+      "hp": 14429,
+      "attack": 17820,
+      "speed": 226.33
+    },
+    {
+      "id": "2814",
+      "name": "マツリ",
+      "attribute": "火",
+      "abilities": [
+        "魔人キラー 亜人キラー"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2814.webp",
+      "source": "https://game.technophere.com/monst/char/2813/",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "妖精",
+      "friendship": "ホライゾンレーザーL （火）",
+      "ss": "ふれた最初の敵を乱打し、レーザーで追い討ち 12ターン",
+      "rarity": 6,
+      "hp": 18863,
+      "attack": 15762,
+      "speed": 242.73,
+      "gaugeAbilities": [
+        "アンチ重力バリア"
+      ]
+    },
+    {
       "id": "2815",
       "name": "クィーン・スプラティア",
       "attribute": "光",
@@ -4234,74 +4300,6 @@
       "hp": 13333,
       "attack": 19236,
       "speed": 238.33
-    },
-    {
-      "id": "3035",
-      "name": "ニンジャ戦士 ミスターエンパイア",
-      "attribute": "水",
-      "abilities": [
-        "マインスイーパー",
-        "アンチウィンド"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3035.webp",
-      "source": "https://game.technophere.com/monst/char/3034/",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "亜人",
-      "friendship": "バラージショットガン （水）",
-      "ss": "自身のスピードとパワーが一定期間アップ 21ターン",
-      "rarity": 6,
-      "hp": 19281,
-      "attack": 20421,
-      "speed": 295.07,
-      "gaugeAbilities": [
-        "アンチダメージウォール"
-      ]
-    },
-    {
-      "id": "3036",
-      "name": "ワイルドヒーロー ミスターエンパイア",
-      "attribute": "水",
-      "abilities": [
-        "飛行",
-        "アンチ重力バリア"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3036.webp",
-      "source": "https://game.technophere.com/monst/char/3034/",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "スピード",
-      "race": "亜人",
-      "friendship": "超強貫通ロックオン衝撃波6 （無） 副友情 ロックオン毒衝撃波3 （無）",
-      "ss": "仲間たちを率いて敵へ撃ちこむ 12ターン",
-      "rarity": 6,
-      "hp": 17850,
-      "attack": 20074,
-      "speed": 395,
-      "gaugeAbilities": [
-        "回復"
-      ]
-    },
-    {
-      "id": "3037",
-      "name": "リバティ",
-      "attribute": "光",
-      "abilities": [
-        "アンチダメージウォール"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3037.webp",
-      "source": "https://game.technophere.com/monst/char/3037/",
-      "evolution": "進化前",
-      "type": "反射",
-      "style": "砲撃",
-      "race": "亜人",
-      "friendship": "貫通拡散弾EL3 （光）",
-      "ss": "自身のスピードがアップ 12ターン",
-      "rarity": 5,
-      "hp": 14687,
-      "attack": 16655,
-      "speed": 218
     }
   ]
 }

@@ -2,6 +2,74 @@
   "version": 1,
   "characters": [
     {
+      "id": "3035",
+      "name": "ニンジャ戦士 ミスターエンパイア",
+      "attribute": "水",
+      "abilities": [
+        "マインスイーパー",
+        "アンチウィンド"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3035.webp",
+      "source": "https://game.technophere.com/monst/char/3034/",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人",
+      "friendship": "バラージショットガン （水）",
+      "ss": "自身のスピードとパワーが一定期間アップ 21ターン",
+      "rarity": 6,
+      "hp": 19281,
+      "attack": 20421,
+      "speed": 295.07,
+      "gaugeAbilities": [
+        "アンチダメージウォール"
+      ]
+    },
+    {
+      "id": "3036",
+      "name": "ワイルドヒーロー ミスターエンパイア",
+      "attribute": "水",
+      "abilities": [
+        "飛行",
+        "アンチ重力バリア"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3036.webp",
+      "source": "https://game.technophere.com/monst/char/3034/",
+      "evolution": "神化",
+      "type": "反射",
+      "style": "スピード",
+      "race": "亜人",
+      "friendship": "超強貫通ロックオン衝撃波6 （無） 副友情 ロックオン毒衝撃波3 （無）",
+      "ss": "仲間たちを率いて敵へ撃ちこむ 12ターン",
+      "rarity": 6,
+      "hp": 17850,
+      "attack": 20074,
+      "speed": 395,
+      "gaugeAbilities": [
+        "回復"
+      ]
+    },
+    {
+      "id": "3037",
+      "name": "リバティ",
+      "attribute": "光",
+      "abilities": [
+        "アンチダメージウォール"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3037.webp",
+      "source": "https://game.technophere.com/monst/char/3037/",
+      "evolution": "進化前",
+      "type": "反射",
+      "style": "砲撃",
+      "race": "亜人",
+      "friendship": "貫通拡散弾EL3 （光）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 14687,
+      "attack": 16655,
+      "speed": 218
+    },
+    {
       "id": "3038",
       "name": "NYのいたずら魔女 リバティ",
       "attribute": "光",
@@ -329,15 +397,47 @@
       ]
     },
     {
+      "id": "3055",
+      "name": "キャロル",
+      "attribute": "闇",
+      "abilities": [
+        "飛行"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3055.webp",
+      "source": "https://game.technophere.com/monst/char/3055/",
+      "evolution": "進化前",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "妖精",
+      "friendship": "ショットガン （闇）",
+      "ss": "自身のスピードがアップ 12ターン",
+      "rarity": 5,
+      "hp": 16040,
+      "attack": 16102,
+      "speed": 268.97
+    },
+    {
       "id": "3056",
       "name": "キャロル",
       "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3055/#f3056",
+      "abilities": [
+        "飛行"
+      ],
+      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3056.webp",
+      "source": "https://game.technophere.com/monst/char/3055/",
       "evolution": "進化",
       "type": "貫通",
       "style": "バランス",
-      "race": "妖精"
+      "race": "妖精",
+      "friendship": "ショットガン （闇）",
+      "ss": "最初に触れた壁にヒーリングウォールを張る 19ターン",
+      "rarity": 6,
+      "hp": 17292,
+      "attack": 16438,
+      "speed": 251.23,
+      "gaugeAbilities": [
+        "アンチ重力バリア"
+      ]
     },
     {
       "id": "3058",
@@ -2470,50 +2570,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "神"
-    },
-    {
-      "id": "3682",
-      "name": "テニカ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3682/#f3682",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "神"
-    },
-    {
-      "id": "3683",
-      "name": "バーディ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3683/#f3683",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "神"
-    },
-    {
-      "id": "3687",
-      "name": "トリッキィ",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3686/#f3687",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "スピード",
-      "race": "魔王"
-    },
-    {
-      "id": "3689",
-      "name": "レイレイ",
-      "attribute": "光",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/3688/#f3689",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "ドラゴン"
     }
   ]
 }

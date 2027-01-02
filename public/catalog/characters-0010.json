@@ -2,6 +2,61 @@
   "version": 1,
   "characters": [
     {
+      "id": "4362",
+      "name": "オロチ",
+      "attribute": "闇",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4361/#f4362",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "妖怪"
+    },
+    {
+      "id": "4363",
+      "name": "エンマ大王",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4363/#f4363",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "妖怪"
+    },
+    {
+      "id": "4376",
+      "name": "キャンディ",
+      "attribute": "火",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4375/#f4376",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "4378",
+      "name": "ヴァンプキッド",
+      "attribute": "水",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4377/#f4378",
+      "evolution": "進化",
+      "type": "貫通",
+      "style": "バランス",
+      "race": "亜人"
+    },
+    {
+      "id": "4380",
+      "name": "タピルウ",
+      "attribute": "木",
+      "abilities": [],
+      "source": "https://game.technophere.com/monst/char/4379/#f4380",
+      "evolution": "進化",
+      "type": "反射",
+      "style": "バランス",
+      "race": "妖精"
+    },
+    {
       "id": "4383",
       "name": "メア",
       "attribute": "闇",
@@ -2535,78 +2590,6 @@
       "type": "反射",
       "style": "バランス",
       "race": "亜人"
-    },
-    {
-      "id": "4940",
-      "name": "クキータ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4940/#f4940",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "バランス",
-      "race": "妖精"
-    },
-    {
-      "id": "4946",
-      "name": "真シヴァ",
-      "attribute": "闇",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4945/#f4946",
-      "evolution": "進化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "神"
-    },
-    {
-      "id": "4947",
-      "name": "異世界の魔法皇帝 ナポレオン",
-      "attribute": "水",
-      "abilities": [
-        "アンチ重力バリア",
-        "毒キラーM 友情ブースト"
-      ],
-      "image": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4947.webp",
-      "source": "https://game.technophere.com/monst/char/559/",
-      "evolution": "獣神化・改",
-      "type": "貫通",
-      "style": "超バランス",
-      "race": "聖騎士",
-      "friendship": "チップソー （無） 副友情 超絶爆発 （無）",
-      "ss": "仲間たちを率いて敵へ撃ちこむ 12+12ターン",
-      "rarity": 6,
-      "hp": 20281,
-      "attack": 22369,
-      "speed": 335,
-      "gaugeAbilities": [
-        "状態異常回復"
-      ],
-      "connectAbilities": [
-        "超マインスイーパー",
-        "SSターン短縮 条件: 聖騎士以外が2体以上／合計ラック100以上"
-      ]
-    },
-    {
-      "id": "4960",
-      "name": "煙花",
-      "attribute": "水",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4958/#f4960",
-      "evolution": "神化",
-      "type": "反射",
-      "style": "バランス",
-      "race": "亜人"
-    },
-    {
-      "id": "4962",
-      "name": "ペンペンファイターズ",
-      "attribute": "木",
-      "abilities": [],
-      "source": "https://game.technophere.com/monst/char/4961/#f4962",
-      "evolution": "進化",
-      "type": "貫通",
-      "style": "パワー",
-      "race": "鳥"
     }
   ]
 }
